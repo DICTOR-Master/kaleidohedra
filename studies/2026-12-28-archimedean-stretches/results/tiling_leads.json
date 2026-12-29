@@ -1,0 +1,752 @@
+[
+ {
+  "row": 8,
+  "solid": "cube",
+  "caps": 3,
+  "symmetry": "D3",
+  "VEF": [
+   18,
+   33,
+   17
+  ],
+  "classes": [
+   {
+    "deg": 90.0,
+    "cos2": "0",
+    "edges": 3,
+    "length": "3"
+   },
+   {
+    "deg": 116.56505117707799,
+    "cos2": "1/5",
+    "edges": 6,
+    "length": "6"
+   },
+   {
+    "deg": 129.23152048359225,
+    "cos2": "2/5",
+    "edges": 6,
+    "length": "6"
+   },
+   {
+    "deg": 135.0,
+    "cos2": "1/2",
+    "edges": 6,
+    "length": "6"
+   },
+   {
+    "deg": 140.76847951640775,
+    "cos2": "3/5",
+    "edges": 6,
+    "length": "6"
+   },
+   {
+    "deg": 153.43494882292202,
+    "cos2": "4/5",
+    "edges": 6,
+    "length": "6"
+   }
+  ],
+  "configurations": [
+   {
+    "face": false,
+    "counts": [
+     1,
+     0,
+     0,
+     2,
+     0,
+     0
+    ],
+    "exact": true
+   },
+   {
+    "face": false,
+    "counts": [
+     1,
+     0,
+     1,
+     0,
+     1,
+     0
+    ],
+    "exact": true
+   },
+   {
+    "face": false,
+    "counts": [
+     1,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "exact": true
+   },
+   {
+    "face": true,
+    "counts": [
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "exact": true
+   }
+  ],
+  "length_balance_feasible": false,
+  "witness": {}
+ },
+ {
+  "row": 9,
+  "solid": "cube",
+  "caps": 3,
+  "symmetry": "C3v",
+  "VEF": [
+   15,
+   24,
+   11
+  ],
+  "classes": [
+   {
+    "deg": 90.0,
+    "cos2": "0",
+    "edges": 12,
+    "length": "12"
+   },
+   {
+    "deg": 125.26438968275465,
+    "cos2": "1/3",
+    "edges": 3,
+    "length": "3"
+   },
+   {
+    "deg": 135.0,
+    "cos2": "1/2",
+    "edges": 6,
+    "length": "6"
+   },
+   {
+    "deg": 144.73561031724535,
+    "cos2": "2/3",
+    "edges": 3,
+    "length": "3"
+   }
+  ],
+  "configurations": [
+   {
+    "face": false,
+    "counts": [
+     1,
+     0,
+     2,
+     0
+    ],
+    "exact": true
+   },
+   {
+    "face": false,
+    "counts": [
+     1,
+     1,
+     0,
+     1
+    ],
+    "exact": true
+   },
+   {
+    "face": true,
+    "counts": [
+     2,
+     0,
+     0,
+     0
+    ],
+    "exact": true
+   }
+  ],
+  "length_balance_feasible": true,
+  "witness": {
+   "0": "3",
+   "1": "3",
+   "2": "3"
+  }
+ },
+ {
+  "row": 10,
+  "solid": "cube",
+  "caps": 3,
+  "symmetry": "C2v",
+  "VEF": [
+   12,
+   18,
+   8
+  ],
+  "classes": [
+   {
+    "deg": 90.0,
+    "cos2": "0",
+    "edges": 14,
+    "length": "16"
+   },
+   {
+    "deg": 120.0,
+    "cos2": "1/4",
+    "edges": 2,
+    "length": "2"
+   },
+   {
+    "deg": 150.0,
+    "cos2": "3/4",
+    "edges": 2,
+    "length": "2"
+   }
+  ],
+  "configurations": [
+   {
+    "face": false,
+    "counts": [
+     1,
+     1,
+     1
+    ],
+    "exact": true
+   },
+   {
+    "face": true,
+    "counts": [
+     2,
+     0,
+     0
+    ],
+    "exact": true
+   }
+  ],
+  "length_balance_feasible": true,
+  "witness": {
+   "0": "2",
+   "1": "7"
+  },
+  "base": {
+   "sides": [
+    2,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "angles": [
+    90.0,
+    90.0,
+    150.0,
+    120.0,
+    120.0,
+    150.0
+   ]
+  },
+  "parallel_axes": "excluded (Reinhardt, Bollobas)"
+ },
+ {
+  "row": 11,
+  "solid": "cube",
+  "caps": 3,
+  "symmetry": "C2v",
+  "VEF": [
+   14,
+   21,
+   9
+  ],
+  "classes": [
+   {
+    "deg": 90.0,
+    "cos2": "0",
+    "edges": 15,
+    "length": "15"
+   },
+   {
+    "deg": 105.0,
+    "cos2": "1/2 + -1/4*g",
+    "edges": 2,
+    "length": "2"
+   },
+   {
+    "deg": 135.0,
+    "cos2": "1/2",
+    "edges": 2,
+    "length": "2"
+   },
+   {
+    "deg": 165.0,
+    "cos2": "1/2 + 1/4*g",
+    "edges": 2,
+    "length": "2"
+   }
+  ],
+  "configurations": [
+   {
+    "face": false,
+    "counts": [
+     1,
+     0,
+     2,
+     0
+    ],
+    "exact": true
+   },
+   {
+    "face": false,
+    "counts": [
+     1,
+     1,
+     0,
+     1
+    ],
+    "exact": true
+   },
+   {
+    "face": true,
+    "counts": [
+     2,
+     0,
+     0,
+     0
+    ],
+    "exact": true
+   }
+  ],
+  "length_balance_feasible": true,
+  "witness": {
+   "0": "1",
+   "1": "2",
+   "2": "6"
+  },
+  "base": {
+   "sides": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "angles": [
+    105.0,
+    135.0,
+    135.0,
+    105.0,
+    165.0,
+    90.0,
+    165.0
+   ]
+  },
+  "parallel_axes": "excluded (Niven)"
+ },
+ {
+  "row": 12,
+  "solid": "cube",
+  "caps": 3,
+  "symmetry": "C2v",
+  "VEF": [
+   16,
+   26,
+   12
+  ],
+  "classes": [
+   {
+    "deg": 90.0,
+    "cos2": "0",
+    "edges": 8,
+    "length": "8"
+   },
+   {
+    "deg": 98.21321070173819,
+    "cos2": "1/49",
+    "edges": 2,
+    "length": "2"
+   },
+   {
+    "deg": 112.20765429859648,
+    "cos2": "1/7",
+    "edges": 4,
+    "length": "4"
+   },
+   {
+    "deg": 130.8933946491309,
+    "cos2": "3/7",
+    "edges": 4,
+    "length": "4"
+   },
+   {
+    "deg": 135.0,
+    "cos2": "1/2",
+    "edges": 4,
+    "length": "4"
+   },
+   {
+    "deg": 157.79234570140352,
+    "cos2": "6/7",
+    "edges": 4,
+    "length": "4"
+   }
+  ],
+  "configurations": [
+   {
+    "face": false,
+    "counts": [
+     0,
+     1,
+     0,
+     2,
+     0,
+     0
+    ],
+    "exact": true
+   },
+   {
+    "face": false,
+    "counts": [
+     1,
+     0,
+     0,
+     0,
+     2,
+     0
+    ],
+    "exact": true
+   },
+   {
+    "face": false,
+    "counts": [
+     1,
+     0,
+     1,
+     0,
+     0,
+     1
+    ],
+    "exact": true
+   },
+   {
+    "face": true,
+    "counts": [
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "exact": true
+   }
+  ],
+  "length_balance_feasible": true,
+  "witness": {
+   "0": "2",
+   "1": "2",
+   "2": "4",
+   "3": "1"
+  }
+ },
+ {
+  "row": 13,
+  "solid": "cube",
+  "caps": 3,
+  "symmetry": "C2v",
+  "VEF": [
+   14,
+   24,
+   12
+  ],
+  "classes": [
+   {
+    "deg": 90.0,
+    "cos2": "0",
+    "edges": 6,
+    "length": "7"
+   },
+   {
+    "deg": 116.56505117707799,
+    "cos2": "1/5",
+    "edges": 4,
+    "length": "4"
+   },
+   {
+    "deg": 126.86989764584402,
+    "cos2": "9/25",
+    "edges": 2,
+    "length": "2"
+   },
+   {
+    "deg": 129.23152048359225,
+    "cos2": "2/5",
+    "edges": 4,
+    "length": "4"
+   },
+   {
+    "deg": 135.0,
+    "cos2": "1/2",
+    "edges": 4,
+    "length": "6"
+   },
+   {
+    "deg": 140.76847951640775,
+    "cos2": "3/5",
+    "edges": 4,
+    "length": "4"
+   }
+  ],
+  "configurations": [
+   {
+    "face": false,
+    "counts": [
+     0,
+     2,
+     1,
+     0,
+     0,
+     0
+    ],
+    "exact": true
+   },
+   {
+    "face": false,
+    "counts": [
+     1,
+     0,
+     0,
+     0,
+     2,
+     0
+    ],
+    "exact": true
+   },
+   {
+    "face": false,
+    "counts": [
+     1,
+     0,
+     0,
+     1,
+     0,
+     1
+    ],
+    "exact": true
+   },
+   {
+    "face": true,
+    "counts": [
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "exact": true
+   }
+  ],
+  "length_balance_feasible": true,
+  "witness": {
+   "0": "2",
+   "1": "3",
+   "2": "4"
+  }
+ },
+ {
+  "row": 50,
+  "solid": "truncated tetrahedron",
+  "caps": 4,
+  "symmetry": "Td",
+  "VEF": [
+   12,
+   18,
+   8
+  ],
+  "classes": [
+   {
+    "deg": 70.52877936550931,
+    "cos2": "1/9",
+    "edges": 6,
+    "length": "12"
+   },
+   {
+    "deg": 109.47122063449069,
+    "cos2": "1/9",
+    "edges": 12,
+    "length": "12"
+   }
+  ],
+  "configurations": [
+   {
+    "face": false,
+    "counts": [
+     2,
+     2
+    ],
+    "exact": true
+   },
+   {
+    "face": true,
+    "counts": [
+     1,
+     1
+    ],
+    "exact": true
+   }
+  ],
+  "length_balance_feasible": true,
+  "witness": {
+   "0": "6"
+  }
+ },
+ {
+  "row": 53,
+  "solid": "truncated tetrahedron",
+  "caps": 4,
+  "symmetry": "C3v",
+  "VEF": [
+   18,
+   30,
+   14
+  ],
+  "classes": [
+   {
+    "deg": 70.52877936550931,
+    "cos2": "1/9",
+    "edges": 3,
+    "length": "3"
+   },
+   {
+    "deg": 109.47122063449069,
+    "cos2": "1/9",
+    "edges": 12,
+    "length": "15"
+   },
+   {
+    "deg": 125.26438968275465,
+    "cos2": "1/3",
+    "edges": 9,
+    "length": "9"
+   },
+   {
+    "deg": 141.05755873101862,
+    "cos2": "49/81",
+    "edges": 3,
+    "length": "6"
+   },
+   {
+    "deg": 164.20683095173604,
+    "cos2": "25/27",
+    "edges": 3,
+    "length": "3"
+   }
+  ],
+  "configurations": [
+   {
+    "face": false,
+    "counts": [
+     0,
+     1,
+     2,
+     0,
+     0
+    ],
+    "exact": true
+   },
+   {
+    "face": false,
+    "counts": [
+     0,
+     2,
+     0,
+     1,
+     0
+    ],
+    "exact": true
+   },
+   {
+    "face": false,
+    "counts": [
+     1,
+     0,
+     1,
+     0,
+     1
+    ],
+    "exact": true
+   },
+   {
+    "face": false,
+    "counts": [
+     2,
+     2,
+     0,
+     0,
+     0
+    ],
+    "exact": true
+   },
+   {
+    "face": true,
+    "counts": [
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "exact": true
+   }
+  ],
+  "length_balance_feasible": true,
+  "witness": {
+   "0": "3",
+   "1": "6",
+   "2": "3"
+  }
+ },
+ {
+  "row": 75,
+  "solid": "truncated octahedron",
+  "caps": 3,
+  "symmetry": "C3v",
+  "VEF": [
+   24,
+   36,
+   14
+  ],
+  "classes": [
+   {
+    "deg": 109.47122063449069,
+    "cos2": "1/9",
+    "edges": 12,
+    "length": "15"
+   },
+   {
+    "deg": 125.26438968275465,
+    "cos2": "1/3",
+    "edges": 24,
+    "length": "30"
+   }
+  ],
+  "configurations": [
+   {
+    "face": false,
+    "counts": [
+     1,
+     2
+    ],
+    "exact": true
+   }
+  ],
+  "length_balance_feasible": true,
+  "witness": {
+   "0": "15"
+  }
+ }
+]

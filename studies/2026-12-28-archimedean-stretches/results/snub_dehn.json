@@ -1,0 +1,72 @@
+{
+ "snub cube": {
+  "solid": "snub cube",
+  "field": "Q(t)",
+  "field_degree": 3,
+  "angle_classes": [
+   {
+    "edges": 36,
+    "cos2": "1/9 + -4/9*t + 4/9*t^2",
+    "deg": 153.23458771342004
+   },
+   {
+    "edges": 24,
+    "cos2": "5/3 + 2/3*t + -2/3*t^2",
+    "deg": 142.98343007350462
+   }
+  ],
+  "gamma": "156.1728901411338349721602907151835865343",
+  "caps3": {
+   "degree_bound": 48,
+   "n_checked": 101,
+   "n_max": 4608,
+   "min_distance": "0.0085059",
+   "at_n": 104,
+   "nonzero_proved": true
+  },
+  "caps4": {
+   "degree_bound": 96,
+   "n_checked": 194,
+   "n_max": 18432,
+   "min_distance": "0.0026528",
+   "at_n": 32,
+   "nonzero_proved": true
+  },
+  "seconds": 0.1
+ },
+ "snub dodecahedron": {
+  "solid": "snub dodecahedron",
+  "field": "Q(xi)",
+  "field_degree": 6,
+  "angle_classes": [
+   {
+    "edges": 90,
+    "cos2": "1 + -4/3*x^2 + 4/9*x^4",
+    "deg": 164.17536605603388
+   },
+   {
+    "edges": 60,
+    "cos2": "1/5 + -4/5*x + 32/15*x^2 + -4/15*x^3 + -4/5*x^4 + 4/15*x^5",
+    "deg": 152.92992027583503
+   }
+  ],
+  "gamma": "418.0338999685709411468911168991216161018",
+  "caps3": {
+   "degree_bound": 96,
+   "n_checked": 194,
+   "n_max": 18432,
+   "min_distance": "0.0052368",
+   "at_n": 280,
+   "nonzero_proved": true
+  },
+  "caps4": {
+   "degree_bound": 192,
+   "n_checked": 383,
+   "n_max": 73728,
+   "min_distance": "0.0033149",
+   "at_n": 366,
+   "nonzero_proved": true
+  },
+  "seconds": 1.5
+ }
+}

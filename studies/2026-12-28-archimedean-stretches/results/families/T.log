@@ -1,0 +1,51 @@
+tetrahedron | tri3 on a 3-fold axis  | field degree  1 | genuine walls    3, arcs    3 | classes: arcs   1, walls   1 | maps  6 | persistent zeros 9 | hull checks 1/1 | 0.0 s
+    arc  x  3 theta  150.0000.. 270.0000: V=9 E=15 F=8 {'triangle (kept face of P)': 3, '6-gon from triangle and a face of K': 1, 'triangle (kept face of K)': 1, 'rhombus': 3}
+    wall x  3 theta  150.0000: V=6 E=9 F=5 2e=3 {'face of P parallel to an edge of K': 3} {'4-gon from triangle widened by an edge of K (1 side 2e)': 3, '3-gon from triangle and a face of K (3 sides 2e)': 1, 'triangle (kept face of K)': 1}
+tetrahedron | tri2+ on a 3-fold axis | field degree  2 | genuine walls   18, arcs   18 | classes: arcs   2, walls   2 | maps 12 | persistent zeros 1 | hull checks 2/2 | 0.0 s
+    arc  x  6 theta  -97.7612.. -82.2388: V=10 E=18 F=10 {'triangle (kept face of P)': 3, '5-gon from triangle widened by an edge of K': 1, 'triangle (kept face of K)': 2, 'rhombus': 4}
+    arc  x 12 theta    0.0000..  22.2388: V=11 E=20 F=11 {'triangle (kept face of P)': 3, '5-gon from triangle widened by an edge of K': 1, 'triangle (kept face of K)': 2, 'rhombus': 5}
+    wall x 12 theta   37.7612: V=10 E=17 F=9 2e=0 {'face of P parallel to an edge of K': 1} {'triangle (kept face of P)': 2, '5-gon from triangle widened by an edge of K': 2, 'triangle (kept face of K)': 2, 'rhombus': 3}
+    wall x  6 theta  180.0000: V=10 E=18 F=10 2e=1 {'face of P parallel to an edge of K': 1, 'face of K parallel to an edge of P': 2} {'triangle (kept face of P)': 3, '4-gon from triangle widened by an edge of K (1 side 2e)': 1, 'triangle (kept face of K)': 1, '4-gon from a face of K widened by an edge of P (1 side 2e)': 1, 'rhombus': 4}
+tetrahedron | tri2- on a 3-fold axis | field degree  2 | genuine walls    6, arcs    6 | classes: arcs   1, walls   1 | maps 12 | persistent zeros 1 | hull checks 1/1 | 0.0 s
+    arc  x  6 theta  -60.0000..   0.0000: V=10 E=19 F=11 {'triangle (kept face of P)': 4, 'triangle (kept face of K)': 2, 'rhombus': 5}
+    wall x  6 theta  180.0000: V=9 E=16 F=9 2e=1 {'face of P parallel to an edge of K': 1, 'face of K parallel to an edge of P': 2} {'triangle (kept face of P)': 3, '4-gon from triangle widened by an edge of K (1 side 2e)': 1, '4-gon from a face of K widened by an edge of P (1 side 2e)': 1, 'triangle (kept face of K)': 1, 'rhombus': 2, 'square (parallelogram)': 1}
+tetrahedron | tet3+ on a 3-fold axis | field degree  2 | genuine walls    3, arcs    3 | classes: arcs   1, walls   1 | maps  6 | persistent zeros 6 | hull checks 1/1 | 0.1 s
+    arc  x  3 theta  150.0000.. 270.0000: V=13 E=24 F=13 {'triangle (kept face of P)': 3, '6-gon from triangle and a face of K': 1, 'triangle (kept face of K)': 3, 'rhombus': 6}
+    wall x  3 theta  150.0000: V=4 E=6 F=4 2e=6 {'face of P parallel to an edge of K': 9, 'face of K parallel to an edge of P': 9} {'3-gon from triangle and a face of K (3 sides 2e)': 4}
+tetrahedron | tet3- on a 3-fold axis | field degree  2 | genuine walls    3, arcs    3 | classes: arcs   1, walls   1 | maps  6 | persistent zeros 6 | hull checks 1/1 | 0.0 s
+    arc  x  3 theta  150.0000.. 270.0000: V=12 E=24 F=14 {'triangle (kept face of P)': 4, 'triangle (kept face of K)': 4, 'rhombus': 6} regular member: theta = -150.000000 deg
+    wall x  3 theta  150.0000: V=9 E=15 F=8 2e=3 {'face of P parallel to an edge of K': 3, 'face of K parallel to an edge of P': 3} {'4-gon from triangle widened by an edge of K (1 side 2e)': 3, 'triangle (kept face of P)': 1, '4-gon from a face of K widened by an edge of P (1 side 2e)': 3, 'triangle (kept face of K)': 1}
+tetrahedron | tet2 on a 3-fold axis  | field degree  2 | genuine walls   24, arcs   24 | classes: arcs   2, walls   3 | maps 12 | persistent zeros 2 | hull checks 2/2 | 0.1 s
+    arc  x 12 theta    0.0000..  24.2952: V=13 E=25 F=14 {'triangle (kept face of P)': 3, '5-gon from triangle widened by an edge of K': 1, 'triangle (kept face of K)': 4, 'rhombus': 6}
+    arc  x 12 theta   30.0000..  35.7048: V=14 E=27 F=15 {'triangle (kept face of P)': 3, '5-gon from triangle widened by an edge of K': 1, 'triangle (kept face of K)': 4, 'rhombus': 7}
+    wall x  6 theta  -90.0000: V=13 E=25 F=14 2e=1 {'face of P parallel to an edge of K': 1, 'face of K parallel to an edge of P': 3} {'triangle (kept face of P)': 3, '4-gon from triangle widened by an edge of K (1 side 2e)': 1, 'triangle (kept face of K)': 3, '4-gon from a face of K widened by an edge of P (1 side 2e)': 1, 'rhombus': 6}
+    wall x 12 theta   35.7048: V=13 E=24 F=13 2e=0 {'face of P parallel to an edge of K': 1} {'5-gon from triangle widened by an edge of K': 2, 'triangle (kept face of P)': 2, 'triangle (kept face of K)': 4, 'rhombus': 5}
+    wall x  6 theta  180.0000: V=12 E=22 F=12 2e=0 {'face of P parallel to an edge of K': 1, 'face of K parallel to an edge of P': 3} {'triangle (kept face of P)': 3, '5-gon from triangle widened by an edge of K': 1, '5-gon from a face of K widened by an edge of P': 1, 'triangle (kept face of K)': 3, 'rhombus': 4}
+tetrahedron | tri3 on a 2-fold axis  | field degree  2 | genuine walls   12, arcs   12 | classes: arcs   1, walls   1 | maps 24 | persistent zeros 4 | hull checks 1/1 | 0.1 s
+    arc  x 12 theta  -15.0000..  15.0000: V=10 E=17 F=9 {'triangle (kept face of P)': 4, '5-gon from a face of K widened by an edge of P': 2, 'rhombus': 3}
+    wall x 12 theta  -75.0000: V=9 E=15 F=8 2e=1 {'face of P parallel to an edge of K': 2} {'4-gon from triangle widened by an edge of K (1 side 2e)': 1, 'triangle (kept face of P)': 3, '4-gon from a face of K widened by an edge of P (1 side 2e)': 1, '5-gon from a face of K widened by an edge of P': 1, 'rhombus': 2}
+tetrahedron | tri2+ on a 2-fold axis | field degree  2 | genuine walls    6, arcs    6 | classes: arcs   2, walls   2 | maps  4 | persistent zeros 0 | hull checks 2/2 | 0.0 s
+    arc  x  2 theta   90.0000.. 180.0000: V=10 E=19 F=11 {'triangle (kept face of P)': 4, 'triangle (kept face of K)': 2, 'rhombus': 5}
+    arc  x  4 theta  180.0000.. 225.0000: V=12 E=23 F=13 {'triangle (kept face of P)': 4, 'triangle (kept face of K)': 2, 'rhombus': 7}
+    wall x  2 theta   45.0000: V=10 E=18 F=10 2e=1 {'face of K parallel to an edge of P': 2, 'face of P parallel to an edge of K': 2} {'triangle (kept face of P)': 2, '4-gon from triangle widened by an edge of K (1 side 2e)': 2, 'triangle (kept face of K)': 2, 'rhombus': 4}
+    wall x  4 theta  180.0000: V=10 E=17 F=9 2e=0 {'face of K parallel to an edge of P': 4} {'triangle (kept face of P)': 4, '5-gon from a face of K widened by an edge of P': 2, 'rhombus': 3}
+tetrahedron | tet3+ on a 2-fold axis | field degree  4 | genuine walls   24, arcs   24 | classes: arcs   2, walls   3 | maps 12 | persistent zeros 2 | hull checks 2/2 | 0.1 s
+    arc  x 12 theta  -15.0000..   9.2952: V=13 E=25 F=14 {'triangle (kept face of P)': 4, 'triangle (kept face of K)': 3, '5-gon from a face of K widened by an edge of P': 1, 'rhombus': 6}
+    arc  x 12 theta   15.0000..  20.7048: V=14 E=27 F=15 {'triangle (kept face of P)': 4, 'triangle (kept face of K)': 3, '5-gon from a face of K widened by an edge of P': 1, 'rhombus': 7}
+    wall x  6 theta -105.0000: V=13 E=25 F=14 2e=1 {'face of P parallel to an edge of K': 3, 'face of K parallel to an edge of P': 1} {'triangle (kept face of P)': 3, '4-gon from triangle widened by an edge of K (1 side 2e)': 1, 'triangle (kept face of K)': 3, '4-gon from a face of K widened by an edge of P (1 side 2e)': 1, 'rhombus': 6}
+    wall x  6 theta  -75.0000: V=12 E=22 F=12 2e=0 {'face of P parallel to an edge of K': 3, 'face of K parallel to an edge of P': 1} {'triangle (kept face of P)': 3, '5-gon from triangle widened by an edge of K': 1, 'triangle (kept face of K)': 3, '5-gon from a face of K widened by an edge of P': 1, 'rhombus': 4}
+    wall x 12 theta   20.7048: V=13 E=24 F=13 2e=0 {'face of K parallel to an edge of P': 1} {'triangle (kept face of P)': 4, 'triangle (kept face of K)': 2, '5-gon from a face of K widened by an edge of P': 2, 'rhombus': 5}
+tetrahedron | tet2 on a 2-fold axis  | field degree  2 | genuine walls    2, arcs    2 | classes: arcs   1, walls   1 | maps  4 | persistent zeros 0 | hull checks 1/1 | 0.0 s
+    arc  x  2 theta  135.0000.. 315.0000: V=12 E=24 F=14 {'triangle (kept face of P)': 4, 'triangle (kept face of K)': 4, 'rhombus': 6} regular member: theta = -135.000000 deg
+    wall x  2 theta  135.0000: V=4 E=6 F=4 2e=6 {'face of P parallel to an edge of K': 12, 'face of K parallel to an edge of P': 12} {'3-gon from triangle and a face of K (3 sides 2e)': 4}
+  CONTROL PASS stored position 3 caps C3v  V=9 E=15 F=8 (#49: a face of the tetrahedron inscribed in the coordinate cube; C3v: ) found in [('tri3 on a 3-fold axis', 'arc')]
+  CONTROL PASS stored position 3 caps C3v  V=6 E=9 F=5 (#49: a face of the tetrahedron inscribed in the coordinate cube; C3v: ) found in [('tri3 on a 3-fold axis', 'wall')]
+  CONTROL PASS stored position 3 caps C2v  V=10 E=19 F=11 (C2v: in a mirror plane, one corner on a 2-fold axis) found in [('tri2+ on a 2-fold axis', 'arc')]
+  CONTROL PASS stored position 3 caps C2v  V=10 E=18 F=10 (C2v: in a mirror plane, one corner on a 2-fold axis) found in [('tri2+ on a 2-fold axis', 'wall')]
+  CONTROL PASS stored position 4 caps Td   V=4 E=6 F=4 (#49: tetrahedron inscribed in the coordinate cube; C2v: 2-fold axis on) found in [('tet3+ on a 3-fold axis', 'wall'), ('tet2 on a 2-fold axis', 'wall')]
+  CONTROL PASS stored position 4 caps Td   V=12 E=24 F=14 (#49: tetrahedron inscribed in the coordinate cube; C2v: 2-fold axis on) found in [('tet3- on a 3-fold axis', 'arc'), ('tet2 on a 2-fold axis', 'arc')]
+  CONTROL PASS stored position 4 caps C3v  V=13 E=24 F=13 (C3v: 3-fold axis on a 3-fold axis, mirror planes shared) found in [('tet3+ on a 3-fold axis', 'arc')]
+  CONTROL PASS stored position 4 caps C3v  V=9 E=15 F=8 (C3v: 3-fold axis on a 3-fold axis, mirror planes shared) found in [('tet3- on a 3-fold axis', 'wall')]
+tetrahedron: 10 families; hull checks 14/14; 1 s
+controls: stored cap positions found in a family with equal V, E, F, 2e edges: 8/8
+FINAL ok

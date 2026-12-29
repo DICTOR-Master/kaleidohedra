@@ -1,0 +1,31 @@
+tetrahedron                  hypothesis False (two face normals at a corner make an obtuse angle): lemma not used
+cube                         hypothesis True  theta* =  90.0000 deg (cos^2 of the widest normal angle 0); > 90: False, > 108: False, > 120: False
+octahedron                   hypothesis False (two face normals at a corner make an obtuse angle): lemma not used
+dodecahedron                 hypothesis True  theta* = 116.5651 deg (cos^2 of the widest normal angle 1/5); > 90: True, > 108: True, > 120: False
+icosahedron                  hypothesis True  theta* = 109.4712 deg (cos^2 of the widest normal angle 1/9); > 90: True, > 108: True, > 120: False
+truncated tetrahedron        hypothesis False (two face normals at a corner make an obtuse angle): lemma not used
+cuboctahedron                hypothesis True  theta* =  90.0000 deg (cos^2 of the widest normal angle 0); > 90: False, > 108: False, > 120: False
+truncated cube               hypothesis True  theta* =  90.0000 deg (cos^2 of the widest normal angle 0); > 90: False, > 108: False, > 120: False
+truncated octahedron         hypothesis True  theta* = 109.4712 deg (cos^2 of the widest normal angle 1/9); > 90: True, > 108: True, > 120: False
+rhombicuboctahedron          hypothesis True  theta* = 120.0000 deg (cos^2 of the widest normal angle 1/4); > 90: True, > 108: True, > 120: False
+truncated cuboctahedron      hypothesis True  theta* = 125.2644 deg (cos^2 of the widest normal angle 1/3); > 90: True, > 108: True, > 120: True
+snub cube                    hypothesis True  theta* = 125.2644 deg (cos^2 of the widest normal angle 1/3); > 90: True, > 108: True, > 120: True
+icosidodecahedron            hypothesis True  theta* = 116.5651 deg (cos^2 of the widest normal angle 1/5); > 90: True, > 108: True, > 120: False
+truncated dodecahedron       hypothesis True  theta* = 116.5651 deg (cos^2 of the widest normal angle 1/5); > 90: True, > 108: True, > 120: False
+truncated icosahedron        hypothesis True  theta* = 138.1897 deg (cos^2 of the widest normal angle 5/9); > 90: True, > 108: True, > 120: True
+rhombicosidodecahedron       hypothesis True  theta* = 142.6226 deg (cos^2 of the widest normal angle 1/5 + 4/15*p); > 90: True, > 108: True, > 120: True
+truncated icosidodecahedron  hypothesis True  theta* = 142.6226 deg (cos^2 of the widest normal angle 1/5 + 4/15*p); > 90: True, > 108: True, > 120: True
+snub dodecahedron            hypothesis True  theta* = 142.6226 deg (cos^2 of the widest normal angle 1/5 + -8/15*x + 4/15*x^3); > 90: True, > 108: True, > 120: True
+PASS truncated cuboctahedron and truncated icosidodecahedron: hypothesis holds and theta* > 2pi/3 (125.26 and 142.62 deg): every P + K, every K, fills space in no arrangement
+PASS truncated octahedron: hypothesis holds, 3pi/5 < theta* = 109.47 deg <= 2pi/3: excluded wherever an arc is cut
+PASS cube (theta* = 90 deg) and truncated tetrahedron (70.53 deg): the lemma does not apply (as expected)
+truncated octahedron: 14 face normals, 36 normal arcs, 9 lines n_f x n_g: [(0, 0, 1), (0, 1, -1), (0, 1, 0), (0, 1, 1), (1, -1, 0), (1, 0, -1), (1, 0, 0), (1, 0, 1), (1, 1, 0)]
+stretch directions with no cut arc: [(0, 1, -1), (0, 1, 1), (1, -1, 0), (1, 0, -1), (1, 0, 1), (1, 1, 0)]; edge directions of the truncated octahedron: [(0, 1, -1), (0, 1, 1), (1, -1, 0), (1, 0, -1), (1, 0, 1), (1, 1, 0)]
+PASS truncated octahedron stretches: the directions with no belt parallelogram are exactly the 6 edge directions (2-fold axes); every other stretch, in every direction, fills space in no arrangement (lemma (b)); the edge directions give the elongated truncated octahedron, a parallelohedron
+equilateral triangles with all three edge directions among the lines n_f x n_g: 24 (both orientations)
+positions with no cut arc: 24 triangles, 1 class(es) under the symmetry group
+  survivor: C3v V=24 E=36 F=14 {'4-gon from a square (2 sides 2e)': 3, '6-gon from a hexagon and a cap triangle (3 sides 2e)': 2, 'hexagon': 3, '6-gon from a hexagon (2 sides 2e)': 3, 'square': 3} edges {'P': 27, 'cap': 0, 'merged': 9} angles [109.47, 125.26] edge-angle test pass: True; position {'plane_normal_axis': 3, 'corners_axis': [0, 0, 0], 'sides_axis': [2, 2, 2], 'corners_point_at': ['no special point', 'no special point', 'no special point'], 'normal_points_at': ['hexagon centre', 'hexagon centre'], 'sides_parallel_to_edges_of_P': 3}
+PASS truncated octahedron with three caps, EVERY position: the only class with no cut arc is the symmetric C3v position with the triangle sides along edges of P (24 corners, 14 faces; the lead of the caps step); all other positions fill space in no arrangement
+PASS numerical cross-check: 1087 stored dihedral angles of stretches, caps and sphere cells of TO, TCO, TID are all >= theta*, and every stored TO solid with a cut arc has an angle > 141.06 deg (0 exceptions)
+6/6 checks
+FINAL ok

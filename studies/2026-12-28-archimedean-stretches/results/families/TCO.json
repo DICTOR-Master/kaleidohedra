@@ -1,0 +1,2082 @@
+[
+ {
+  "solid": "truncated cuboctahedron",
+  "abbr": "TCO",
+  "family": "tri3 on a 4-fold axis",
+  "ktype": "tri3",
+  "sigma": 1,
+  "axis_order": 4,
+  "axis": [
+   "4",
+   "0",
+   "0"
+  ],
+  "field": "Q(sqrt2)[sqrt]0",
+  "field_degree": 4,
+  "walls": 24,
+  "arcs": 24,
+  "symmetry_maps": 24,
+  "persistent_zero_quantities": 70,
+  "coincident_root_pairs_checked_exactly": 120,
+  "arc_classes": [
+   {
+    "members": 24,
+    "theta_deg": 7.152668749994702,
+    "tau": "1/64",
+    "lo_deg": 0.0,
+    "hi_deg": 15.0,
+    "V": 66,
+    "E": 105,
+    "F": 41,
+    "kinds": {
+     "square (kept face of P)": 12,
+     "hexagon (kept face of P)": 8,
+     "octagon (kept face of P)": 4,
+     "11-gon from octagon and a face of K": 2,
+     "rhombus": 12,
+     "square (parallelogram)": 3
+    },
+    "merged_edges": 0,
+    "equal_edged": true,
+    "regular_member": null,
+    "exact_decisions": 9
+   }
+  ],
+  "wall_classes": [
+   {
+    "members": 12,
+    "theta_deg": -105.0,
+    "events": {
+     "face of P parallel to an edge of K": 6
+    },
+    "V": 60,
+    "E": 94,
+    "F": 36,
+    "kinds": {
+     "square (kept face of P)": 11,
+     "hexagon (kept face of P)": 6,
+     "6-gon from hexagon widened by an edge of K (2 sides 2e)": 2,
+     "octagon (kept face of P)": 4,
+     "10-gon from octagon and a face of K (1 sides 2e)": 2,
+     "4-gon from square widened by an edge of K (2 sides 2e)": 1,
+     "rhombus": 8,
+     "square (parallelogram)": 2
+    },
+    "merged_edges": 4,
+    "equal_edged": false,
+    "regular_faced": false,
+    "exact_decisions": 14
+   },
+   {
+    "members": 12,
+    "theta_deg": 0.0,
+    "events": {
+     "face of P parallel to an edge of K": 6
+    },
+    "V": 60,
+    "E": 94,
+    "F": 36,
+    "kinds": {
+     "4-gon from square widened by an edge of K (2 sides 2e)": 2,
+     "square (kept face of P)": 10,
+     "hexagon (kept face of P)": 8,
+     "octagon (kept face of P)": 3,
+     "8-gon from octagon widened by an edge of K (2 sides 2e)": 1,
+     "10-gon from octagon and a face of K (1 sides 2e)": 2,
+     "rhombus": 8,
+     "square (parallelogram)": 2
+    },
+    "merged_edges": 4,
+    "equal_edged": false,
+    "regular_faced": false,
+    "exact_decisions": 14
+   }
+  ],
+  "seconds": 0.5,
+  "hull_checks": [
+   true
+  ]
+ },
+ {
+  "solid": "truncated cuboctahedron",
+  "abbr": "TCO",
+  "family": "tri2+ on a 4-fold axis",
+  "ktype": "tri2",
+  "sigma": 1,
+  "axis_order": 4,
+  "axis": [
+   "4",
+   "0",
+   "0"
+  ],
+  "field": "Q(sqrt2)[sqrt]1",
+  "field_degree": 4,
+  "walls": 8,
+  "arcs": 8,
+  "symmetry_maps": 8,
+  "persistent_zero_quantities": 18,
+  "coincident_root_pairs_checked_exactly": 328,
+  "arc_classes": [
+   {
+    "members": 8,
+    "theta_deg": -28.072486935852957,
+    "tau": "-1/16",
+    "lo_deg": -45.0,
+    "hi_deg": 0.0,
+    "V": 72,
+    "E": 118,
+    "F": 48,
+    "kinds": {
+     "square (kept face of P)": 12,
+     "hexagon (kept face of P)": 8,
+     "octagon (kept face of P)": 5,
+     "10-gon from octagon widened by an edge of K": 1,
+     "5-gon from a face of K widened by an edge of P": 2,
+     "rhombus": 20
+    },
+    "merged_edges": 0,
+    "equal_edged": true,
+    "regular_member": null,
+    "exact_decisions": 10
+   }
+  ],
+  "wall_classes": [
+   {
+    "members": 4,
+    "theta_deg": 135.0,
+    "events": {
+     "face of P parallel to an edge of K": 10,
+     "face of K parallel to an edge of P": 16
+    },
+    "V": 64,
+    "E": 102,
+    "F": 40,
+    "kinds": {
+     "square (kept face of P)": 10,
+     "6-gon from hexagon widened by an edge of K (2 sides 2e)": 2,
+     "hexagon (kept face of P)": 6,
+     "6-gon from square and a face of K (1 sides 2e)": 2,
+     "octagon (kept face of P)": 5,
+     "8-gon from octagon widened by an edge of K (2 sides 2e)": 1,
+     "rhombus": 12,
+     "square (parallelogram)": 2
+    },
+    "merged_edges": 4,
+    "equal_edged": false,
+    "regular_faced": false,
+    "exact_decisions": 14
+   },
+   {
+    "members": 4,
+    "theta_deg": 180.0,
+    "events": {
+     "face of P parallel to an edge of K": 10,
+     "face of K parallel to an edge of P": 48
+    },
+    "V": 60,
+    "E": 94,
+    "F": 36,
+    "kinds": {
+     "square (kept face of P)": 10,
+     "hexagon (kept face of P)": 8,
+     "4-gon from square widened by an edge of K (2 sides 2e)": 2,
+     "octagon (kept face of P)": 3,
+     "10-gon from octagon and a face of K (1 sides 2e)": 2,
+     "8-gon from octagon widened by an edge of K (2 sides 2e)": 1,
+     "rhombus": 8,
+     "square (parallelogram)": 2
+    },
+    "merged_edges": 4,
+    "equal_edged": false,
+    "regular_faced": false,
+    "exact_decisions": 14
+   }
+  ],
+  "seconds": 0.3,
+  "hull_checks": [
+   true
+  ]
+ },
+ {
+  "solid": "truncated cuboctahedron",
+  "abbr": "TCO",
+  "family": "tet3+ on a 4-fold axis",
+  "ktype": "tet3",
+  "sigma": 1,
+  "axis_order": 4,
+  "axis": [
+   "4",
+   "0",
+   "0"
+  ],
+  "field": "Q(sqrt2)[sqrt]2",
+  "field_degree": 4,
+  "walls": 48,
+  "arcs": 48,
+  "symmetry_maps": 24,
+  "persistent_zero_quantities": 38,
+  "coincident_root_pairs_checked_exactly": 552,
+  "arc_classes": [
+   {
+    "members": 24,
+    "theta_deg": 7.152668749994702,
+    "tau": "1/64",
+    "lo_deg": 0.0,
+    "hi_deg": 9.29518894536457,
+    "V": 77,
+    "E": 130,
+    "F": 55,
+    "kinds": {
+     "square (kept face of P)": 12,
+     "hexagon (kept face of P)": 8,
+     "octagon (kept face of P)": 5,
+     "11-gon from octagon and a face of K": 1,
+     "triangle (kept face of K)": 3,
+     "rhombus": 23,
+     "square (parallelogram)": 3
+    },
+    "merged_edges": 0,
+    "equal_edged": true,
+    "regular_member": null,
+    "exact_decisions": 9
+   },
+   {
+    "members": 24,
+    "theta_deg": 17.76131830104049,
+    "tau": "5/128",
+    "lo_deg": 15.0,
+    "hi_deg": 20.704811054635428,
+    "V": 78,
+    "E": 132,
+    "F": 56,
+    "kinds": {
+     "square (kept face of P)": 12,
+     "hexagon (kept face of P)": 8,
+     "octagon (kept face of P)": 5,
+     "11-gon from octagon and a face of K": 1,
+     "triangle (kept face of K)": 3,
+     "rhombus": 24,
+     "square (parallelogram)": 3
+    },
+    "merged_edges": 0,
+    "equal_edged": true,
+    "regular_member": null,
+    "exact_decisions": 9
+   }
+  ],
+  "wall_classes": [
+   {
+    "members": 12,
+    "theta_deg": -105.0,
+    "events": {
+     "face of P parallel to an edge of K": 10,
+     "face of K parallel to an edge of P": 8
+    },
+    "V": 72,
+    "E": 119,
+    "F": 49,
+    "kinds": {
+     "square (kept face of P)": 11,
+     "hexagon (kept face of P)": 6,
+     "octagon (kept face of P)": 5,
+     "8-gon from hexagon widened by an edge of K": 1,
+     "10-gon from octagon and a face of K (1 sides 2e)": 1,
+     "6-gon from hexagon widened by an edge of K (2 sides 2e)": 1,
+     "4-gon from square widened by an edge of K (2 sides 2e)": 1,
+     "4-gon from a face of K widened by an edge of P (1 side 2e)": 1,
+     "triangle (kept face of K)": 2,
+     "rhombus": 18,
+     "square (parallelogram)": 2
+    },
+    "merged_edges": 3,
+    "equal_edged": false,
+    "regular_faced": false,
+    "exact_decisions": 23
+   },
+   {
+    "members": 12,
+    "theta_deg": 0.0,
+    "events": {
+     "face of P parallel to an edge of K": 8,
+     "face of K parallel to an edge of P": 8
+    },
+    "V": 72,
+    "E": 120,
+    "F": 50,
+    "kinds": {
+     "4-gon from square widened by an edge of K (2 sides 2e)": 1,
+     "square (kept face of P)": 11,
+     "hexagon (kept face of P)": 8,
+     "octagon (kept face of P)": 4,
+     "8-gon from octagon widened by an edge of K (2 sides 2e)": 1,
+     "10-gon from octagon and a face of K (1 sides 2e)": 1,
+     "triangle (kept face of K)": 2,
+     "4-gon from a face of K widened by an edge of P (1 side 2e)": 1,
+     "rhombus": 18,
+     "square (parallelogram)": 3
+    },
+    "merged_edges": 3,
+    "equal_edged": false,
+    "regular_faced": false,
+    "exact_decisions": 22
+   },
+   {
+    "members": 24,
+    "theta_deg": 20.704811054635428,
+    "events": {
+     "face of K parallel to an edge of P": 8
+    },
+    "V": 77,
+    "E": 129,
+    "F": 54,
+    "kinds": {
+     "square (kept face of P)": 12,
+     "hexagon (kept face of P)": 8,
+     "octagon (kept face of P)": 5,
+     "11-gon from octagon and a face of K": 1,
+     "triangle (kept face of K)": 2,
+     "5-gon from a face of K widened by an edge of P": 1,
+     "rhombus": 22,
+     "square (parallelogram)": 3
+    },
+    "merged_edges": 0,
+    "equal_edged": true,
+    "regular_faced": false,
+    "exact_decisions": 16
+   }
+  ],
+  "seconds": 1.3,
+  "hull_checks": [
+   true,
+   true
+  ]
+ },
+ {
+  "solid": "truncated cuboctahedron",
+  "abbr": "TCO",
+  "family": "tet2 on a 4-fold axis",
+  "ktype": "tet2",
+  "sigma": 1,
+  "axis_order": 4,
+  "axis": [
+   "4",
+   "0",
+   "0"
+  ],
+  "field": "Q(sqrt2)",
+  "field_degree": 2,
+  "walls": 8,
+  "arcs": 8,
+  "symmetry_maps": 8,
+  "persistent_zero_quantities": 4,
+  "coincident_root_pairs_checked_exactly": 760,
+  "arc_classes": [
+   {
+    "members": 8,
+    "theta_deg": 28.072486935852957,
+    "tau": "1/16",
+    "lo_deg": 0.0,
+    "hi_deg": 45.0,
+    "V": 76,
+    "E": 128,
+    "F": 54,
+    "kinds": {
+     "square (kept face of P)": 12,
+     "hexagon (kept face of P)": 8,
+     "octagon (kept face of P)": 4,
+     "10-gon from octagon widened by an edge of K": 2,
+     "triangle (kept face of K)": 4,
+     "rhombus": 24
+    },
+    "merged_edges": 0,
+    "equal_edged": true,
+    "regular_member": null,
+    "exact_decisions": 4
+   }
+  ],
+  "wall_classes": [
+   {
+    "members": 4,
+    "theta_deg": 135.0,
+    "events": {
+     "face of P parallel to an edge of K": 44,
+     "face of K parallel to an edge of P": 96
+    },
+    "V": 48,
+    "E": 72,
+    "F": 26,
+    "kinds": {
+     "square (kept face of P)": 12,
+     "hexagon (kept face of P)": 4,
+     "8-gon from octagon widened by an edge of K (2 sides 2e)": 6,
+     "6-gon from hexagon and a face of K (3 sides 2e)": 4
+    },
+    "merged_edges": 12,
+    "equal_edged": false,
+    "regular_faced": false,
+    "exact_decisions": 48
+   },
+   {
+    "members": 4,
+    "theta_deg": 180.0,
+    "events": {
+     "face of P parallel to an edge of K": 20,
+     "face of K parallel to an edge of P": 32
+    },
+    "V": 64,
+    "E": 100,
+    "F": 38,
+    "kinds": {
+     "4-gon from square widened by an edge of K (2 sides 2e)": 4,
+     "hexagon (kept face of P)": 8,
+     "square (kept face of P)": 4,
+     "6-gon from square widened by an edge of K": 4,
+     "octagon (kept face of P)": 4,
+     "8-gon from octagon widened by an edge of K (2 sides 2e)": 2,
+     "4-gon from a face of K widened by an edge of P (1 side 2e)": 4,
+     "rhombus": 8
+    },
+    "merged_edges": 8,
+    "equal_edged": false,
+    "regular_faced": false,
+    "exact_decisions": 44
+   }
+  ],
+  "seconds": 0.4,
+  "hull_checks": [
+   true
+  ]
+ },
+ {
+  "solid": "truncated cuboctahedron",
+  "abbr": "TCO",
+  "family": "tri3 on a 3-fold axis",
+  "ktype": "tri3",
+  "sigma": 1,
+  "axis_order": 3,
+  "axis": [
+   "1",
+   "1",
+   "1"
+  ],
+  "field": "Q(sqrt2)",
+  "field_degree": 2,
+  "walls": 12,
+  "arcs": 12,
+  "symmetry_maps": 12,
+  "persistent_zero_quantities": 54,
+  "coincident_root_pairs_checked_exactly": 132,
+  "arc_classes": [
+   {
+    "members": 12,
+    "theta_deg": -104.8218210620501,
+    "tau": "-3/4",
+    "lo_deg": -120.0,
+    "hi_deg": -90.0,
+    "V": 69,
+    "E": 111,
+    "F": 44,
+    "kinds": {
+     "square (kept face of P)": 12,
+     "hexagon (kept face of P)": 6,
+     "9-gon from hexagon and a face of K": 2,
+     "octagon (kept face of P)": 6,
+     "rhombus": 18
+    },
+    "merged_edges": 0,
+    "equal_edged": true,
+    "regular_member": null,
+    "exact_decisions": 6
+   }
+  ],
+  "wall_classes": [
+   {
+    "members": 6,
+    "theta_deg": -90.0,
+    "events": {
+     "face of P parallel to an edge of K": 18
+    },
+    "V": 48,
+    "E": 72,
+    "F": 26,
+    "kinds": {
+     "square (kept face of P)": 9,
+     "hexagon (kept face of P)": 3,
+     "4-gon from square widened by an edge of K (2 sides 2e)": 3,
+     "6-gon from hexagon and a face of K (3 sides 2e)": 2,
+     "octagon (kept face of P)": 3,
+     "6-gon from hexagon widened by an edge of K (2 sides 2e)": 3,
+     "8-gon from octagon widened by an edge of K (2 sides 2e)": 3
+    },
+    "merged_edges": 12,
+    "equal_edged": false,
+    "regular_faced": false,
+    "exact_decisions": 24
+   },
+   {
+    "members": 6,
+    "theta_deg": -60.0,
+    "events": {
+     "face of P parallel to an edge of K": 6
+    },
+    "V": 66,
+    "E": 102,
+    "F": 38,
+    "kinds": {
+     "square (kept face of P)": 9,
+     "6-gon from square widened by an edge of K": 3,
+     "hexagon (kept face of P)": 6,
+     "9-gon from hexagon and a face of K": 2,
+     "octagon (kept face of P)": 6,
+     "rhombus": 12
+    },
+    "merged_edges": 0,
+    "equal_edged": true,
+    "regular_faced": false,
+    "exact_decisions": 12
+   }
+  ],
+  "seconds": 0.2,
+  "hull_checks": [
+   true
+  ]
+ },
+ {
+  "solid": "truncated cuboctahedron",
+  "abbr": "TCO",
+  "family": "tri2+ on a 3-fold axis",
+  "ktype": "tri2",
+  "sigma": 1,
+  "axis_order": 3,
+  "axis": [
+   "1",
+   "1",
+   "1"
+  ],
+  "field": "Q(sqrt2)",
+  "field_degree": 2,
+  "walls": 24,
+  "arcs": 24,
+  "symmetry_maps": 12,
+  "persistent_zero_quantities": 2,
+  "coincident_root_pairs_checked_exactly": 360,
+  "arc_classes": [
+   {
+    "members": 12,
+    "theta_deg": 12.35678139036538,
+    "tau": "1/16",
+    "lo_deg": 0.0,
+    "hi_deg": 22.238756092964962,
+    "V": 74,
+    "E": 124,
+    "F": 52,
+    "kinds": {
+     "square (kept face of P)": 12,
+     "hexagon (kept face of P)": 7,
+     "octagon (kept face of P)": 6,
+     "8-gon from hexagon widened by an edge of K": 1,
+     "triangle (kept face of K)": 2,
+     "rhombus": 24
+    },
+    "merged_edges": 0,
+    "equal_edged": true,
+    "regular_member": null,
+    "exact_decisions": 2
+   },
+   {
+    "members": 12,
+    "theta_deg": 35.98339777135764,
+    "tau": "3/16",
+    "lo_deg": 30.0,
+    "hi_deg": 37.76124390703504,
+    "V": 74,
+    "E": 124,
+    "F": 52,
+    "kinds": {
+     "square (kept face of P)": 12,
+     "hexagon (kept face of P)": 7,
+     "octagon (kept face of P)": 6,
+     "8-gon from hexagon widened by an edge of K": 1,
+     "triangle (kept face of K)": 2,
+     "rhombus": 24
+    },
+    "merged_edges": 0,
+    "equal_edged": true,
+    "regular_member": null,
+    "exact_decisions": 2
+   }
+  ],
+  "wall_classes": [
+   {
+    "members": 6,
+    "theta_deg": -90.0,
+    "events": {
+     "face of P parallel to an edge of K": 6,
+     "face of K parallel to an edge of P": 32
+    },
+    "V": 70,
+    "E": 112,
+    "F": 44,
+    "kinds": {
+     "square (kept face of P)": 10,
+     "hexagon (kept face of P)": 7,
+     "7-gon from square and a face of K": 2,
+     "octagon (kept face of P)": 6,
+     "8-gon from hexagon widened by an edge of K": 1,
+     "rhombus": 16,
+     "square (parallelogram)": 2
+    },
+    "merged_edges": 0,
+    "equal_edged": true,
+    "regular_faced": false,
+    "exact_decisions": 10
+   },
+   {
+    "members": 12,
+    "theta_deg": 37.76124390703504,
+    "events": {
+     "face of P parallel to an edge of K": 2
+    },
+    "V": 72,
+    "E": 119,
+    "F": 49,
+    "kinds": {
+     "square (kept face of P)": 12,
+     "hexagon (kept face of P)": 6,
+     "octagon (kept face of P)": 6,
+     "8-gon from hexagon widened by an edge of K": 2,
+     "triangle (kept face of K)": 2,
+     "rhombus": 21
+    },
+    "merged_edges": 0,
+    "equal_edged": true,
+    "regular_faced": false,
+    "exact_decisions": 4
+   },
+   {
+    "members": 6,
+    "theta_deg": 180.0,
+    "events": {
+     "face of P parallel to an edge of K": 6,
+     "face of K parallel to an edge of P": 16
+    },
+    "V": 66,
+    "E": 108,
+    "F": 44,
+    "kinds": {
+     "square (kept face of P)": 11,
+     "hexagon (kept face of P)": 6,
+     "octagon (kept face of P)": 5,
+     "6-gon from hexagon widened by an edge of K (2 sides 2e)": 2,
+     "4-gon from square widened by an edge of K (2 sides 2e)": 1,
+     "8-gon from octagon widened by an edge of K (2 sides 2e)": 1,
+     "4-gon from a face of K widened by an edge of P (1 side 2e)": 2,
+     "rhombus": 16
+    },
+    "merged_edges": 5,
+    "equal_edged": false,
+    "regular_faced": false,
+    "exact_decisions": 14
+   }
+  ],
+  "seconds": 0.2,
+  "hull_checks": [
+   true,
+   true
+  ]
+ },
+ {
+  "solid": "truncated cuboctahedron",
+  "abbr": "TCO",
+  "family": "tet3+ on a 3-fold axis",
+  "ktype": "tet3",
+  "sigma": 1,
+  "axis_order": 3,
+  "axis": [
+   "1",
+   "1",
+   "1"
+  ],
+  "field": "Q(sqrt2)[sqrt]3",
+  "field_degree": 4,
+  "walls": 18,
+  "arcs": 18,
+  "symmetry_maps": 6,
+  "persistent_zero_quantities": 30,
+  "coincident_root_pairs_checked_exactly": 648,
+  "arc_classes": [
+   {
+    "members": 6,
+    "theta_deg": 46.82644889274108,
+    "tau": "1/4",
+    "lo_deg": 30.0,
+    "hi_deg": 60.0,
+    "V": 81,
+    "E": 138,
+    "F": 59,
+    "kinds": {
+     "square (kept face of P)": 12,
+     "hexagon (kept face of P)": 7,
+     "octagon (kept face of P)": 6,
+     "9-gon from hexagon and a face of K": 1,
+     "triangle (kept face of K)": 3,
+     "rhombus": 30
+    },
+    "merged_edges": 0,
+    "equal_edged": true,
+    "regular_member": null,
+    "exact_decisions": 6
+   },
+   {
+    "members": 6,
+    "theta_deg": 66.00898319776616,
+    "tau": "3/8",
+    "lo_deg": 60.0,
+    "hi_deg": 74.47751218592992,
+    "V": 81,
+    "E": 138,
+    "F": 59,
+    "kinds": {
+     "square (kept face of P)": 12,
+     "hexagon (kept face of P)": 7,
+     "octagon (kept face of P)": 6,
+     "9-gon from hexagon and a face of K": 1,
+     "triangle (kept face of K)": 3,
+     "rhombus": 30
+    },
+    "merged_edges": 0,
+    "equal_edged": true,
+    "regular_member": null,
+    "exact_decisions": 6
+   },
+   {
+    "members": 6,
+    "theta_deg": 94.53894442320342,
+    "tau": "5/8",
+    "lo_deg": 90.0,
+    "hi_deg": 105.52248781407008,
+    "V": 78,
+    "E": 132,
+    "F": 56,
+    "kinds": {
+     "square (kept face of P)": 12,
+     "hexagon (kept face of P)": 7,
+     "octagon (kept face of P)": 6,
+     "9-gon from hexagon and a face of K": 1,
+     "triangle (kept face of K)": 3,
+     "rhombus": 27
+    },
+    "merged_edges": 0,
+    "equal_edged": true,
+    "regular_member": null,
+    "exact_decisions": 6
+   }
+  ],
+  "wall_classes": [
+   {
+    "members": 6,
+    "theta_deg": 60.0,
+    "events": {
+     "face of P parallel to an edge of K": 6
+    },
+    "V": 78,
+    "E": 129,
+    "F": 53,
+    "kinds": {
+     "square (kept face of P)": 9,
+     "6-gon from square widened by an edge of K": 3,
+     "hexagon (kept face of P)": 7,
+     "octagon (kept face of P)": 6,
+     "9-gon from hexagon and a face of K": 1,
+     "triangle (kept face of K)": 3,
+     "rhombus": 24
+    },
+    "merged_edges": 0,
+    "equal_edged": true,
+    "regular_faced": false,
+    "exact_decisions": 12
+   },
+   {
+    "members": 3,
+    "theta_deg": 90.0,
+    "events": {
+     "face of P parallel to an edge of K": 24,
+     "face of K parallel to an edge of P": 24
+    },
+    "V": 66,
+    "E": 108,
+    "F": 44,
+    "kinds": {
+     "4-gon from square widened by an edge of K (2 sides 2e)": 3,
+     "square (kept face of P)": 9,
+     "6-gon from hexagon widened by an edge of K (2 sides 2e)": 3,
+     "hexagon (kept face of P)": 4,
+     "octagon (kept face of P)": 6,
+     "6-gon from hexagon and a face of K (3 sides 2e)": 1,
+     "4-gon from a face of K widened by an edge of P (1 side 2e)": 3,
+     "rhombus": 12,
+     "square (parallelogram)": 3
+    },
+    "merged_edges": 9,
+    "equal_edged": false,
+    "regular_faced": false,
+    "exact_decisions": 48
+   },
+   {
+    "members": 6,
+    "theta_deg": 105.52248781407008,
+    "events": {
+     "face of K parallel to an edge of P": 24
+    },
+    "V": 78,
+    "E": 129,
+    "F": 53,
+    "kinds": {
+     "square (kept face of P)": 12,
+     "hexagon (kept face of P)": 7,
+     "octagon (kept face of P)": 6,
+     "9-gon from hexagon and a face of K": 1,
+     "5-gon from a face of K widened by an edge of P": 3,
+     "rhombus": 24
+    },
+    "merged_edges": 0,
+    "equal_edged": true,
+    "regular_faced": false,
+    "exact_decisions": 27
+   },
+   {
+    "members": 3,
+    "theta_deg": 150.0,
+    "events": {
+     "face of P parallel to an edge of K": 42,
+     "face of K parallel to an edge of P": 72
+    },
+    "V": 48,
+    "E": 72,
+    "F": 26,
+    "kinds": {
+     "square (kept face of P)": 12,
+     "hexagon (kept face of P)": 4,
+     "8-gon from octagon widened by an edge of K (2 sides 2e)": 6,
+     "6-gon from hexagon and a face of K (3 sides 2e)": 4
+    },
+    "merged_edges": 12,
+    "equal_edged": false,
+    "regular_faced": false,
+    "exact_decisions": 48
+   }
+  ],
+  "seconds": 0.9,
+  "hull_checks": [
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "solid": "truncated cuboctahedron",
+  "abbr": "TCO",
+  "family": "tet2 on a 3-fold axis",
+  "ktype": "tet2",
+  "sigma": 1,
+  "axis_order": 3,
+  "axis": [
+   "1",
+   "1",
+   "1"
+  ],
+  "field": "Q(sqrt2)[sqrt]1",
+  "field_degree": 4,
+  "walls": 48,
+  "arcs": 48,
+  "symmetry_maps": 24,
+  "persistent_zero_quantities": 4,
+  "coincident_root_pairs_checked_exactly": 672,
+  "arc_classes": [
+   {
+    "members": 24,
+    "theta_deg": 122.96170456240633,
+    "tau": "17/16",
+    "lo_deg": 120.0,
+    "hi_deg": 125.70481105463543,
+    "V": 80,
+    "E": 136,
+    "F": 58,
+    "kinds": {
+     "square (kept face of P)": 12,
+     "hexagon (kept face of P)": 6,
+     "8-gon from hexagon widened by an edge of K": 2,
+     "octagon (kept face of P)": 6,
+     "triangle (kept face of K)": 4,
+     "rhombus": 28
+    },
+    "merged_edges": 0,
+    "equal_edged": true,
+    "regular_member": null,
+    "exact_decisions": 4
+   },
+   {
+    "members": 24,
+    "theta_deg": 137.89655112925416,
+    "tau": "3/2",
+    "lo_deg": 135.0,
+    "hi_deg": 144.29518894536457,
+    "V": 80,
+    "E": 136,
+    "F": 58,
+    "kinds": {
+     "square (kept face of P)": 12,
+     "hexagon (kept face of P)": 6,
+     "8-gon from hexagon widened by an edge of K": 2,
+     "octagon (kept face of P)": 6,
+     "triangle (kept face of K)": 4,
+     "rhombus": 28
+    },
+    "merged_edges": 0,
+    "equal_edged": true,
+    "regular_member": null,
+    "exact_decisions": 4
+   }
+  ],
+  "wall_classes": [
+   {
+    "members": 12,
+    "theta_deg": 0.0,
+    "events": {
+     "face of P parallel to an edge of K": 12,
+     "face of K parallel to an edge of P": 40
+    },
+    "V": 72,
+    "E": 119,
+    "F": 49,
+    "kinds": {
+     "square (kept face of P)": 11,
+     "hexagon (kept face of P)": 6,
+     "6-gon from hexagon widened by an edge of K (2 sides 2e)": 1,
+     "octagon (kept face of P)": 5,
+     "8-gon from hexagon widened by an edge of K": 1,
+     "10-gon from octagon and a face of K (1 sides 2e)": 1,
+     "4-gon from square widened by an edge of K (2 sides 2e)": 1,
+     "4-gon from a face of K widened by an edge of P (1 side 2e)": 1,
+     "triangle (kept face of K)": 2,
+     "rhombus": 18,
+     "square (parallelogram)": 2
+    },
+    "merged_edges": 3,
+    "equal_edged": false,
+    "regular_faced": false,
+    "exact_decisions": 23
+   },
+   {
+    "members": 12,
+    "theta_deg": 45.0,
+    "events": {
+     "face of P parallel to an edge of K": 4
+    },
+    "V": 78,
+    "E": 130,
+    "F": 54,
+    "kinds": {
+     "square (kept face of P)": 10,
+     "hexagon (kept face of P)": 6,
+     "8-gon from hexagon widened by an edge of K": 2,
+     "6-gon from square widened by an edge of K": 2,
+     "octagon (kept face of P)": 6,
+     "triangle (kept face of K)": 4,
+     "rhombus": 24
+    },
+    "merged_edges": 0,
+    "equal_edged": true,
+    "regular_faced": false,
+    "exact_decisions": 8
+   },
+   {
+    "members": 24,
+    "theta_deg": 144.29518894536457,
+    "events": {
+     "face of P parallel to an edge of K": 2
+    },
+    "V": 78,
+    "E": 131,
+    "F": 55,
+    "kinds": {
+     "square (kept face of P)": 12,
+     "hexagon (kept face of P)": 5,
+     "8-gon from hexagon widened by an edge of K": 3,
+     "octagon (kept face of P)": 6,
+     "triangle (kept face of K)": 4,
+     "rhombus": 25
+    },
+    "merged_edges": 0,
+    "equal_edged": true,
+    "regular_faced": false,
+    "exact_decisions": 6
+   }
+  ],
+  "seconds": 1.6,
+  "hull_checks": [
+   true,
+   true
+  ]
+ },
+ {
+  "solid": "truncated cuboctahedron",
+  "abbr": "TCO",
+  "family": "tri3 on a 2-fold axis",
+  "ktype": "tri3",
+  "sigma": 1,
+  "axis_order": 2,
+  "axis": [
+   "0",
+   "2",
+   "2"
+  ],
+  "field": "Q(sqrt2)[sqrt]4",
+  "field_degree": 4,
+  "walls": 36,
+  "arcs": 36,
+  "symmetry_maps": 12,
+  "persistent_zero_quantities": 38,
+  "coincident_root_pairs_checked_exactly": 108,
+  "arc_classes": [
+   {
+    "members": 12,
+    "theta_deg": -109.47122063449069,
+    "tau": "-1/2",
+    "lo_deg": -114.73561031724535,
+    "hi_deg": -95.26438968275465,
+    "V": 72,
+    "E": 117,
+    "F": 47,
+    "kinds": {
+     "square (kept face of P)": 10,
+     "hexagon (kept face of P)": 8,
+     "octagon (kept face of P)": 6,
+     "7-gon from square and a face of K": 2,
+     "rhombus": 18,
+     "square (parallelogram)": 3
+    },
+    "merged_edges": 0,
+    "equal_edged": true,
+    "regular_member": null,
+    "exact_decisions": 9
+   },
+   {
+    "members": 12,
+    "theta_deg": -93.3722866834339,
+    "tau": "-3/8",
+    "lo_deg": -95.26438968275465,
+    "hi_deg": -90.0,
+    "V": 72,
+    "E": 117,
+    "F": 47,
+    "kinds": {
+     "square (kept face of P)": 10,
+     "hexagon (kept face of P)": 8,
+     "octagon (kept face of P)": 6,
+     "7-gon from square and a face of K": 2,
+     "rhombus": 18,
+     "square (parallelogram)": 3
+    },
+    "merged_edges": 0,
+    "equal_edged": true,
+    "regular_member": null,
+    "exact_decisions": 9
+   },
+   {
+    "members": 12,
+    "theta_deg": -63.491685087272984,
+    "tau": "-7/32",
+    "lo_deg": -65.26438968275465,
+    "hi_deg": -60.0,
+    "V": 72,
+    "E": 117,
+    "F": 47,
+    "kinds": {
+     "square (kept face of P)": 10,
+     "hexagon (kept face of P)": 8,
+     "octagon (kept face of P)": 6,
+     "7-gon from square and a face of K": 2,
+     "rhombus": 18,
+     "square (parallelogram)": 3
+    },
+    "merged_edges": 0,
+    "equal_edged": true,
+    "regular_member": null,
+    "exact_decisions": 9
+   }
+  ],
+  "wall_classes": [
+   {
+    "members": 12,
+    "theta_deg": -114.73561031724535,
+    "events": {
+     "face of P parallel to an edge of K": 4
+    },
+    "V": 70,
+    "E": 111,
+    "F": 43,
+    "kinds": {
+     "square (kept face of P)": 8,
+     "hexagon (kept face of P)": 8,
+     "octagon (kept face of P)": 6,
+     "6-gon from square widened by an edge of K": 2,
+     "7-gon from square and a face of K": 2,
+     "rhombus": 12,
+     "square (parallelogram)": 5
+    },
+    "merged_edges": 0,
+    "equal_edged": true,
+    "regular_faced": false,
+    "exact_decisions": 15
+   },
+   {
+    "members": 12,
+    "theta_deg": -95.26438968275465,
+    "events": {
+     "face of P parallel to an edge of K": 2
+    },
+    "V": 70,
+    "E": 112,
+    "F": 44,
+    "kinds": {
+     "square (kept face of P)": 10,
+     "hexagon (kept face of P)": 7,
+     "octagon (kept face of P)": 6,
+     "8-gon from hexagon widened by an edge of K": 1,
+     "7-gon from square and a face of K": 2,
+     "rhombus": 16,
+     "square (parallelogram)": 2
+    },
+    "merged_edges": 0,
+    "equal_edged": true,
+    "regular_faced": false,
+    "exact_decisions": 10
+   },
+   {
+    "members": 6,
+    "theta_deg": -90.0,
+    "events": {
+     "face of P parallel to an edge of K": 6
+    },
+    "V": 64,
+    "E": 102,
+    "F": 40,
+    "kinds": {
+     "square (kept face of P)": 10,
+     "hexagon (kept face of P)": 6,
+     "octagon (kept face of P)": 5,
+     "6-gon from hexagon widened by an edge of K (2 sides 2e)": 2,
+     "6-gon from square and a face of K (1 sides 2e)": 2,
+     "8-gon from octagon widened by an edge of K (2 sides 2e)": 1,
+     "rhombus": 12,
+     "square (parallelogram)": 2
+    },
+    "merged_edges": 4,
+    "equal_edged": false,
+    "regular_faced": false,
+    "exact_decisions": 14
+   },
+   {
+    "members": 6,
+    "theta_deg": 60.0,
+    "events": {
+     "face of P parallel to an edge of K": 6
+    },
+    "V": 64,
+    "E": 102,
+    "F": 40,
+    "kinds": {
+     "square (kept face of P)": 9,
+     "hexagon (kept face of P)": 8,
+     "4-gon from square widened by an edge of K (2 sides 2e)": 1,
+     "octagon (kept face of P)": 4,
+     "8-gon from octagon widened by an edge of K (2 sides 2e)": 2,
+     "6-gon from square and a face of K (1 sides 2e)": 2,
+     "rhombus": 12,
+     "square (parallelogram)": 2
+    },
+    "merged_edges": 4,
+    "equal_edged": false,
+    "regular_faced": false,
+    "exact_decisions": 14
+   }
+  ],
+  "seconds": 0.4,
+  "hull_checks": [
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "solid": "truncated cuboctahedron",
+  "abbr": "TCO",
+  "family": "tri2+ on a 2-fold axis",
+  "ktype": "tri2",
+  "sigma": 1,
+  "axis_order": 2,
+  "axis": [
+   "0",
+   "2",
+   "2"
+  ],
+  "field": "Q(sqrt2)[sqrt]1",
+  "field_degree": 4,
+  "walls": 12,
+  "arcs": 12,
+  "symmetry_maps": 4,
+  "persistent_zero_quantities": 18,
+  "coincident_root_pairs_checked_exactly": 340,
+  "arc_classes": [
+   {
+    "members": 4,
+    "theta_deg": -70.52877936550931,
+    "tau": "-1/4",
+    "lo_deg": -90.0,
+    "hi_deg": -54.735610317245346,
+    "V": 74,
+    "E": 122,
+    "F": 50,
+    "kinds": {
+     "square (kept face of P)": 11,
+     "hexagon (kept face of P)": 8,
+     "octagon (kept face of P)": 6,
+     "6-gon from square widened by an edge of K": 1,
+     "5-gon from a face of K widened by an edge of P": 2,
+     "rhombus": 22
+    },
+    "merged_edges": 0,
+    "equal_edged": true,
+    "regular_member": null,
+    "exact_decisions": 10
+   },
+   {
+    "members": 4,
+    "theta_deg": -38.94244126898138,
+    "tau": "-1/8",
+    "lo_deg": -54.735610317245346,
+    "hi_deg": -35.264389682754654,
+    "V": 74,
+    "E": 122,
+    "F": 50,
+    "kinds": {
+     "square (kept face of P)": 11,
+     "hexagon (kept face of P)": 8,
+     "octagon (kept face of P)": 6,
+     "6-gon from square widened by an edge of K": 1,
+     "5-gon from a face of K widened by an edge of P": 2,
+     "rhombus": 22
+    },
+    "merged_edges": 0,
+    "equal_edged": true,
+    "regular_member": null,
+    "exact_decisions": 10
+   },
+   {
+    "members": 4,
+    "theta_deg": -159.9500242758485,
+    "tau": "-2",
+    "lo_deg": 180.0,
+    "hi_deg": 215.26438968275465,
+    "V": 74,
+    "E": 122,
+    "F": 50,
+    "kinds": {
+     "square (kept face of P)": 11,
+     "hexagon (kept face of P)": 8,
+     "octagon (kept face of P)": 6,
+     "6-gon from square widened by an edge of K": 1,
+     "5-gon from a face of K widened by an edge of P": 2,
+     "rhombus": 22
+    },
+    "merged_edges": 0,
+    "equal_edged": true,
+    "regular_member": null,
+    "exact_decisions": 10
+   }
+  ],
+  "wall_classes": [
+   {
+    "members": 4,
+    "theta_deg": -54.735610317245346,
+    "events": {
+     "face of P parallel to an edge of K": 10,
+     "face of K parallel to an edge of P": 32
+    },
+    "V": 66,
+    "E": 102,
+    "F": 38,
+    "kinds": {
+     "square (kept face of P)": 9,
+     "6-gon from square widened by an edge of K": 3,
+     "hexagon (kept face of P)": 6,
+     "octagon (kept face of P)": 6,
+     "9-gon from hexagon and a face of K": 2,
+     "rhombus": 12
+    },
+    "merged_edges": 0,
+    "equal_edged": true,
+    "regular_faced": false,
+    "exact_decisions": 12
+   },
+   {
+    "members": 4,
+    "theta_deg": -35.264389682754654,
+    "events": {
+     "face of P parallel to an edge of K": 4
+    },
+    "V": 72,
+    "E": 116,
+    "F": 46,
+    "kinds": {
+     "6-gon from square widened by an edge of K": 3,
+     "square (kept face of P)": 9,
+     "hexagon (kept face of P)": 8,
+     "octagon (kept face of P)": 6,
+     "5-gon from a face of K widened by an edge of P": 2,
+     "rhombus": 16,
+     "square (parallelogram)": 2
+    },
+    "merged_edges": 0,
+    "equal_edged": true,
+    "regular_faced": false,
+    "exact_decisions": 16
+   },
+   {
+    "members": 2,
+    "theta_deg": 90.0,
+    "events": {
+     "face of P parallel to an edge of K": 10,
+     "face of K parallel to an edge of P": 16
+    },
+    "V": 64,
+    "E": 102,
+    "F": 40,
+    "kinds": {
+     "square (kept face of P)": 9,
+     "hexagon (kept face of P)": 8,
+     "6-gon from square and a face of K (1 sides 2e)": 2,
+     "octagon (kept face of P)": 4,
+     "8-gon from octagon widened by an edge of K (2 sides 2e)": 2,
+     "4-gon from square widened by an edge of K (2 sides 2e)": 1,
+     "rhombus": 12,
+     "square (parallelogram)": 2
+    },
+    "merged_edges": 4,
+    "equal_edged": false,
+    "regular_faced": false,
+    "exact_decisions": 14
+   },
+   {
+    "members": 2,
+    "theta_deg": 180.0,
+    "events": {
+     "face of P parallel to an edge of K": 10,
+     "face of K parallel to an edge of P": 48
+    },
+    "V": 60,
+    "E": 94,
+    "F": 36,
+    "kinds": {
+     "square (kept face of P)": 11,
+     "hexagon (kept face of P)": 6,
+     "octagon (kept face of P)": 4,
+     "6-gon from hexagon widened by an edge of K (2 sides 2e)": 2,
+     "4-gon from square widened by an edge of K (2 sides 2e)": 1,
+     "10-gon from octagon and a face of K (1 sides 2e)": 2,
+     "rhombus": 8,
+     "square (parallelogram)": 2
+    },
+    "merged_edges": 4,
+    "equal_edged": false,
+    "regular_faced": false,
+    "exact_decisions": 14
+   }
+  ],
+  "seconds": 0.2,
+  "hull_checks": [
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "solid": "truncated cuboctahedron",
+  "abbr": "TCO",
+  "family": "tet3+ on a 2-fold axis",
+  "ktype": "tet3",
+  "sigma": 1,
+  "axis_order": 2,
+  "axis": [
+   "0",
+   "2",
+   "2"
+  ],
+  "field": "Q(sqrt2)[sqrt]1",
+  "field_degree": 4,
+  "walls": 84,
+  "arcs": 84,
+  "symmetry_maps": 12,
+  "persistent_zero_quantities": 22,
+  "coincident_root_pairs_checked_exactly": 540,
+  "arc_classes": [
+   {
+    "members": 12,
+    "theta_deg": -112.7114954836216,
+    "tau": "-17/32",
+    "lo_deg": -114.73561031724535,
+    "hi_deg": -110.70481105463543,
+    "V": 79,
+    "E": 134,
+    "F": 57,
+    "kinds": {
+     "square (kept face of P)": 11,
+     "hexagon (kept face of P)": 8,
+     "octagon (kept face of P)": 6,
+     "7-gon from square and a face of K": 1,
+     "triangle (kept face of K)": 3,
+     "rhombus": 25,
+     "square (parallelogram)": 3
+    },
+    "merged_edges": 0,
+    "equal_edged": true,
+    "regular_member": null,
+    "exact_decisions": 9
+   },
+   {
+    "members": 12,
+    "theta_deg": -109.47122063449069,
+    "tau": "-1/2",
+    "lo_deg": -110.70481105463543,
+    "hi_deg": -107.04262183730526,
+    "V": 80,
+    "E": 136,
+    "F": 58,
+    "kinds": {
+     "square (kept face of P)": 11,
+     "hexagon (kept face of P)": 8,
+     "octagon (kept face of P)": 6,
+     "7-gon from square and a face of K": 1,
+     "triangle (kept face of K)": 3,
+     "rhombus": 26,
+     "square (parallelogram)": 3
+    },
+    "merged_edges": 0,
+    "equal_edged": true,
+    "regular_member": null,
+    "exact_decisions": 9
+   },
+   {
+    "members": 12,
+    "theta_deg": -102.11511746203723,
+    "tau": "-7/16",
+    "lo_deg": -107.04262183730526,
+    "hi_deg": -100.52877936550931,
+    "V": 81,
+    "E": 138,
+    "F": 59,
+    "kinds": {
+     "square (kept face of P)": 11,
+     "hexagon (kept face of P)": 8,
+     "octagon (kept face of P)": 6,
+     "7-gon from square and a face of K": 1,
+     "triangle (kept face of K)": 3,
+     "rhombus": 27,
+     "square (parallelogram)": 3
+    },
+    "merged_edges": 0,
+    "equal_edged": true,
+    "regular_member": null,
+    "exact_decisions": 9
+   },
+   {
+    "members": 12,
+    "theta_deg": -97.93485826211425,
+    "tau": "-13/32",
+    "lo_deg": -100.52877936550931,
+    "hi_deg": -96.51384247179595,
+    "V": 81,
+    "E": 138,
+    "F": 59,
+    "kinds": {
+     "square (kept face of P)": 11,
+     "hexagon (kept face of P)": 8,
+     "octagon (kept face of P)": 6,
+     "7-gon from square and a face of K": 1,
+     "triangle (kept face of K)": 3,
+     "rhombus": 27,
+     "square (parallelogram)": 3
+    },
+    "merged_edges": 0,
+    "equal_edged": true,
+    "regular_member": null,
+    "exact_decisions": 9
+   },
+   {
+    "members": 12,
+    "theta_deg": -95.7037194246401,
+    "tau": "-25/64",
+    "lo_deg": -96.51384247179595,
+    "hi_deg": -95.26438968275465,
+    "V": 82,
+    "E": 140,
+    "F": 60,
+    "kinds": {
+     "square (kept face of P)": 11,
+     "hexagon (kept face of P)": 8,
+     "octagon (kept face of P)": 6,
+     "7-gon from square and a face of K": 1,
+     "triangle (kept face of K)": 3,
+     "rhombus": 28,
+     "square (parallelogram)": 3
+    },
+    "merged_edges": 0,
+    "equal_edged": true,
+    "regular_member": null,
+    "exact_decisions": 9
+   },
+   {
+    "members": 12,
+    "theta_deg": -93.3722866834339,
+    "tau": "-3/8",
+    "lo_deg": -95.26438968275465,
+    "hi_deg": -90.0,
+    "V": 82,
+    "E": 140,
+    "F": 60,
+    "kinds": {
+     "square (kept face of P)": 11,
+     "hexagon (kept face of P)": 8,
+     "octagon (kept face of P)": 6,
+     "7-gon from square and a face of K": 1,
+     "triangle (kept face of K)": 3,
+     "rhombus": 28,
+     "square (parallelogram)": 3
+    },
+    "merged_edges": 0,
+    "equal_edged": true,
+    "regular_member": null,
+    "exact_decisions": 9
+   },
+   {
+    "members": 12,
+    "theta_deg": -63.491685087272984,
+    "tau": "-7/32",
+    "lo_deg": -65.26438968275465,
+    "hi_deg": -60.0,
+    "V": 79,
+    "E": 134,
+    "F": 57,
+    "kinds": {
+     "square (kept face of P)": 11,
+     "hexagon (kept face of P)": 8,
+     "octagon (kept face of P)": 6,
+     "7-gon from square and a face of K": 1,
+     "triangle (kept face of K)": 3,
+     "rhombus": 25,
+     "square (parallelogram)": 3
+    },
+    "merged_edges": 0,
+    "equal_edged": true,
+    "regular_member": null,
+    "exact_decisions": 9
+   }
+  ],
+  "wall_classes": [
+   {
+    "members": 12,
+    "theta_deg": -114.73561031724535,
+    "events": {
+     "face of P parallel to an edge of K": 6
+    },
+    "V": 78,
+    "E": 131,
+    "F": 55,
+    "kinds": {
+     "square (kept face of P)": 10,
+     "hexagon (kept face of P)": 8,
+     "octagon (kept face of P)": 6,
+     "6-gon from square widened by an edge of K": 1,
+     "7-gon from square and a face of K": 1,
+     "triangle (kept face of K)": 3,
+     "rhombus": 22,
+     "square (parallelogram)": 4
+    },
+    "merged_edges": 0,
+    "equal_edged": true,
+    "regular_faced": false,
+    "exact_decisions": 16
+   },
+   {
+    "members": 12,
+    "theta_deg": -110.70481105463543,
+    "events": {
+     "face of K parallel to an edge of P": 8
+    },
+    "V": 79,
+    "E": 133,
+    "F": 56,
+    "kinds": {
+     "square (kept face of P)": 11,
+     "hexagon (kept face of P)": 8,
+     "octagon (kept face of P)": 6,
+     "7-gon from square and a face of K": 1,
+     "triangle (kept face of K)": 2,
+     "5-gon from a face of K widened by an edge of P": 1,
+     "rhombus": 24,
+     "square (parallelogram)": 3
+    },
+    "merged_edges": 0,
+    "equal_edged": true,
+    "regular_faced": false,
+    "exact_decisions": 16
+   },
+   {
+    "members": 12,
+    "theta_deg": -107.04262183730526,
+    "events": {
+     "face of K parallel to an edge of P": 8
+    },
+    "V": 80,
+    "E": 135,
+    "F": 57,
+    "kinds": {
+     "square (kept face of P)": 11,
+     "hexagon (kept face of P)": 8,
+     "octagon (kept face of P)": 6,
+     "7-gon from square and a face of K": 1,
+     "5-gon from a face of K widened by an edge of P": 1,
+     "triangle (kept face of K)": 2,
+     "rhombus": 25,
+     "square (parallelogram)": 3
+    },
+    "merged_edges": 0,
+    "equal_edged": true,
+    "regular_faced": false,
+    "exact_decisions": 16
+   },
+   {
+    "members": 12,
+    "theta_deg": -100.52877936550931,
+    "events": {
+     "face of P parallel to an edge of K": 2
+    },
+    "V": 80,
+    "E": 135,
+    "F": 57,
+    "kinds": {
+     "square (kept face of P)": 10,
+     "hexagon (kept face of P)": 8,
+     "octagon (kept face of P)": 6,
+     "7-gon from square and a face of K": 1,
+     "6-gon from square widened by an edge of K": 1,
+     "triangle (kept face of K)": 3,
+     "rhombus": 25,
+     "square (parallelogram)": 3
+    },
+    "merged_edges": 0,
+    "equal_edged": true,
+    "regular_faced": false,
+    "exact_decisions": 11
+   },
+   {
+    "members": 12,
+    "theta_deg": -96.51384247179595,
+    "events": {
+     "face of K parallel to an edge of P": 8
+    },
+    "V": 81,
+    "E": 137,
+    "F": 58,
+    "kinds": {
+     "square (kept face of P)": 11,
+     "hexagon (kept face of P)": 8,
+     "octagon (kept face of P)": 6,
+     "7-gon from square and a face of K": 1,
+     "triangle (kept face of K)": 2,
+     "5-gon from a face of K widened by an edge of P": 1,
+     "rhombus": 26,
+     "square (parallelogram)": 3
+    },
+    "merged_edges": 0,
+    "equal_edged": true,
+    "regular_faced": false,
+    "exact_decisions": 16
+   },
+   {
+    "members": 12,
+    "theta_deg": -95.26438968275465,
+    "events": {
+     "face of P parallel to an edge of K": 2
+    },
+    "V": 80,
+    "E": 135,
+    "F": 57,
+    "kinds": {
+     "square (kept face of P)": 11,
+     "hexagon (kept face of P)": 7,
+     "octagon (kept face of P)": 6,
+     "8-gon from hexagon widened by an edge of K": 1,
+     "7-gon from square and a face of K": 1,
+     "triangle (kept face of K)": 3,
+     "rhombus": 26,
+     "square (parallelogram)": 2
+    },
+    "merged_edges": 0,
+    "equal_edged": true,
+    "regular_faced": false,
+    "exact_decisions": 10
+   },
+   {
+    "members": 6,
+    "theta_deg": -90.0,
+    "events": {
+     "face of P parallel to an edge of K": 12,
+     "face of K parallel to an edge of P": 8
+    },
+    "V": 74,
+    "E": 122,
+    "F": 50,
+    "kinds": {
+     "square (kept face of P)": 9,
+     "hexagon (kept face of P)": 7,
+     "6-gon from square widened by an edge of K": 2,
+     "octagon (kept face of P)": 5,
+     "6-gon from hexagon widened by an edge of K (2 sides 2e)": 1,
+     "6-gon from square and a face of K (1 sides 2e)": 1,
+     "8-gon from octagon widened by an edge of K (2 sides 2e)": 1,
+     "triangle (kept face of K)": 2,
+     "4-gon from a face of K widened by an edge of P (1 side 2e)": 1,
+     "rhombus": 18,
+     "square (parallelogram)": 3
+    },
+    "merged_edges": 3,
+    "equal_edged": false,
+    "regular_faced": false,
+    "exact_decisions": 26
+   },
+   {
+    "members": 6,
+    "theta_deg": 60.0,
+    "events": {
+     "face of P parallel to an edge of K": 8,
+     "face of K parallel to an edge of P": 8
+    },
+    "V": 74,
+    "E": 124,
+    "F": 52,
+    "kinds": {
+     "square (kept face of P)": 10,
+     "hexagon (kept face of P)": 8,
+     "4-gon from square widened by an edge of K (2 sides 2e)": 1,
+     "octagon (kept face of P)": 5,
+     "8-gon from octagon widened by an edge of K (2 sides 2e)": 1,
+     "6-gon from square and a face of K (1 sides 2e)": 1,
+     "triangle (kept face of K)": 2,
+     "4-gon from a face of K widened by an edge of P (1 side 2e)": 1,
+     "rhombus": 20,
+     "square (parallelogram)": 3
+    },
+    "merged_edges": 3,
+    "equal_edged": false,
+    "regular_faced": false,
+    "exact_decisions": 22
+   }
+  ],
+  "seconds": 1.1,
+  "hull_checks": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "solid": "truncated cuboctahedron",
+  "abbr": "TCO",
+  "family": "tet2 on a 2-fold axis",
+  "ktype": "tet2",
+  "sigma": 1,
+  "axis_order": 2,
+  "axis": [
+   "0",
+   "2",
+   "2"
+  ],
+  "field": "Q(sqrt2)",
+  "field_degree": 2,
+  "walls": 40,
+  "arcs": 40,
+  "symmetry_maps": 8,
+  "persistent_zero_quantities": 4,
+  "coincident_root_pairs_checked_exactly": 704,
+  "arc_classes": [
+   {
+    "members": 8,
+    "theta_deg": -80.03964099861301,
+    "tau": "-19/64",
+    "lo_deg": -80.26438968275465,
+    "hi_deg": -78.83045286935605,
+    "V": 82,
+    "E": 140,
+    "F": 60,
+    "kinds": {
+     "square (kept face of P)": 10,
+     "hexagon (kept face of P)": 8,
+     "octagon (kept face of P)": 6,
+     "6-gon from square widened by an edge of K": 2,
+     "triangle (kept face of K)": 4,
+     "rhombus": 30
+    },
+    "merged_edges": 0,
+    "equal_edged": true,
+    "regular_member": null,
+    "exact_decisions": 4
+   },
+   {
+    "members": 8,
+    "theta_deg": -70.52877936550931,
+    "tau": "-1/4",
+    "lo_deg": -78.83045286935605,
+    "hi_deg": -64.47122063449069,
+    "V": 80,
+    "E": 136,
+    "F": 58,
+    "kinds": {
+     "square (kept face of P)": 10,
+     "hexagon (kept face of P)": 8,
+     "octagon (kept face of P)": 6,
+     "6-gon from square widened by an edge of K": 2,
+     "triangle (kept face of K)": 4,
+     "rhombus": 28
+    },
+    "merged_edges": 0,
+    "equal_edged": true,
+    "regular_member": null,
+    "exact_decisions": 4
+   },
+   {
+    "members": 8,
+    "theta_deg": -63.491685087272984,
+    "tau": "-7/32",
+    "lo_deg": -64.47122063449069,
+    "hi_deg": -59.35923223486535,
+    "V": 80,
+    "E": 136,
+    "F": 58,
+    "kinds": {
+     "square (kept face of P)": 10,
+     "hexagon (kept face of P)": 8,
+     "octagon (kept face of P)": 6,
+     "6-gon from square widened by an edge of K": 2,
+     "triangle (kept face of K)": 4,
+     "rhombus": 28
+    },
+    "merged_edges": 0,
+    "equal_edged": true,
+    "regular_member": null,
+    "exact_decisions": 4
+   },
+   {
+    "members": 8,
+    "theta_deg": -55.8767054592047,
+    "tau": "-3/16",
+    "lo_deg": -59.35923223486535,
+    "hi_deg": -45.0,
+    "V": 78,
+    "E": 132,
+    "F": 56,
+    "kinds": {
+     "square (kept face of P)": 10,
+     "hexagon (kept face of P)": 8,
+     "octagon (kept face of P)": 6,
+     "6-gon from square widened by an edge of K": 2,
+     "triangle (kept face of K)": 4,
+     "rhombus": 26
+    },
+    "merged_edges": 0,
+    "equal_edged": true,
+    "regular_member": null,
+    "exact_decisions": 4
+   },
+   {
+    "members": 8,
+    "theta_deg": -5.060986079918235,
+    "tau": "-1/64",
+    "lo_deg": -9.735610317245346,
+    "hi_deg": 0.0,
+    "V": 82,
+    "E": 140,
+    "F": 60,
+    "kinds": {
+     "square (kept face of P)": 10,
+     "hexagon (kept face of P)": 8,
+     "octagon (kept face of P)": 6,
+     "6-gon from square widened by an edge of K": 2,
+     "triangle (kept face of K)": 4,
+     "rhombus": 30
+    },
+    "merged_edges": 0,
+    "equal_edged": true,
+    "regular_member": null,
+    "exact_decisions": 4
+   }
+  ],
+  "wall_classes": [
+   {
+    "members": 8,
+    "theta_deg": -80.26438968275465,
+    "events": {
+     "face of P parallel to an edge of K": 4
+    },
+    "V": 78,
+    "E": 130,
+    "F": 54,
+    "kinds": {
+     "square (kept face of P)": 10,
+     "8-gon from hexagon widened by an edge of K": 2,
+     "hexagon (kept face of P)": 6,
+     "octagon (kept face of P)": 6,
+     "6-gon from square widened by an edge of K": 2,
+     "triangle (kept face of K)": 4,
+     "rhombus": 24
+    },
+    "merged_edges": 0,
+    "equal_edged": true,
+    "regular_faced": false,
+    "exact_decisions": 8
+   },
+   {
+    "members": 8,
+    "theta_deg": -78.83045286935605,
+    "events": {
+     "face of K parallel to an edge of P": 16
+    },
+    "V": 80,
+    "E": 134,
+    "F": 56,
+    "kinds": {
+     "square (kept face of P)": 10,
+     "hexagon (kept face of P)": 8,
+     "octagon (kept face of P)": 6,
+     "6-gon from square widened by an edge of K": 2,
+     "5-gon from a face of K widened by an edge of P": 2,
+     "triangle (kept face of K)": 2,
+     "rhombus": 26
+    },
+    "merged_edges": 0,
+    "equal_edged": true,
+    "regular_faced": false,
+    "exact_decisions": 18
+   },
+   {
+    "members": 8,
+    "theta_deg": -64.47122063449069,
+    "events": {
+     "face of P parallel to an edge of K": 4
+    },
+    "V": 78,
+    "E": 130,
+    "F": 54,
+    "kinds": {
+     "square (kept face of P)": 8,
+     "hexagon (kept face of P)": 8,
+     "6-gon from square widened by an edge of K": 4,
+     "octagon (kept face of P)": 6,
+     "triangle (kept face of K)": 4,
+     "rhombus": 22,
+     "square (parallelogram)": 2
+    },
+    "merged_edges": 0,
+    "equal_edged": true,
+    "regular_faced": false,
+    "exact_decisions": 10
+   },
+   {
+    "members": 8,
+    "theta_deg": -59.35923223486535,
+    "events": {
+     "face of K parallel to an edge of P": 16
+    },
+    "V": 78,
+    "E": 130,
+    "F": 54,
+    "kinds": {
+     "square (kept face of P)": 10,
+     "hexagon (kept face of P)": 8,
+     "octagon (kept face of P)": 6,
+     "6-gon from square widened by an edge of K": 2,
+     "triangle (kept face of K)": 2,
+     "5-gon from a face of K widened by an edge of P": 2,
+     "rhombus": 24
+    },
+    "merged_edges": 0,
+    "equal_edged": true,
+    "regular_faced": false,
+    "exact_decisions": 18
+   },
+   {
+    "members": 4,
+    "theta_deg": -45.0,
+    "events": {
+     "face of K parallel to an edge of P": 32,
+     "face of P parallel to an edge of K": 20
+    },
+    "V": 64,
+    "E": 100,
+    "F": 38,
+    "kinds": {
+     "square (kept face of P)": 4,
+     "hexagon (kept face of P)": 8,
+     "4-gon from square widened by an edge of K (2 sides 2e)": 4,
+     "6-gon from square widened by an edge of K": 4,
+     "octagon (kept face of P)": 4,
+     "8-gon from octagon widened by an edge of K (2 sides 2e)": 2,
+     "4-gon from a face of K widened by an edge of P (1 side 2e)": 4,
+     "rhombus": 8
+    },
+    "merged_edges": 8,
+    "equal_edged": false,
+    "regular_faced": false,
+    "exact_decisions": 44
+   },
+   {
+    "members": 4,
+    "theta_deg": 0.0,
+    "events": {
+     "face of P parallel to an edge of K": 12,
+     "face of K parallel to an edge of P": 32
+    },
+    "V": 68,
+    "E": 112,
+    "F": 46,
+    "kinds": {
+     "square (kept face of P)": 10,
+     "hexagon (kept face of P)": 6,
+     "6-gon from hexagon widened by an edge of K (2 sides 2e)": 2,
+     "octagon (kept face of P)": 4,
+     "8-gon from octagon widened by an edge of K (2 sides 2e)": 2,
+     "4-gon from square widened by an edge of K (2 sides 2e)": 2,
+     "4-gon from a face of K widened by an edge of P (1 side 2e)": 4,
+     "rhombus": 16
+    },
+    "merged_edges": 8,
+    "equal_edged": false,
+    "regular_faced": false,
+    "exact_decisions": 36
+   }
+  ],
+  "seconds": 0.4,
+  "hull_checks": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ }
+]

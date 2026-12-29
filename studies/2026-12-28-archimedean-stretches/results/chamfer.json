@@ -1,0 +1,120 @@
+{
+ "A_corners": [
+  [
+   "1 + 1/2*s",
+   "1 + 1/2*s",
+   "1 + 1/2*s"
+  ],
+  [
+   "1 + 1/2*s",
+   "1 + 1/2*s",
+   "-1 + 1/2*s"
+  ],
+  [
+   "1 + 1/2*s",
+   "1 + -1/2*s",
+   "-1 + -1/2*s"
+  ],
+  [
+   "1 + -1/2*s",
+   "1 + 1/2*s",
+   "-1 + -1/2*s"
+  ],
+  [
+   "1 + 1/2*s",
+   "-1 + 1/2*s",
+   "1 + 1/2*s"
+  ],
+  [
+   "1 + 1/2*s",
+   "-1 + -1/2*s",
+   "1 + -1/2*s"
+  ],
+  [
+   "1 + -1/2*s",
+   "-1 + -1/2*s",
+   "1 + 1/2*s"
+  ],
+  [
+   "1 + 1/2*s",
+   "-1 + -1/2*s",
+   "-1 + -1/2*s"
+  ],
+  [
+   "-1 + 1/2*s",
+   "1 + 1/2*s",
+   "1 + 1/2*s"
+  ],
+  [
+   "-1 + -1/2*s",
+   "1 + 1/2*s",
+   "1 + -1/2*s"
+  ],
+  [
+   "-1 + -1/2*s",
+   "1 + -1/2*s",
+   "1 + 1/2*s"
+  ],
+  [
+   "-1 + -1/2*s",
+   "1 + 1/2*s",
+   "-1 + -1/2*s"
+  ],
+  [
+   "-1 + -1/2*s",
+   "-1 + -1/2*s",
+   "1 + 1/2*s"
+  ],
+  [
+   "-1 + 1/2*s",
+   "-1 + -1/2*s",
+   "-1 + -1/2*s"
+  ],
+  [
+   "-1 + -1/2*s",
+   "-1 + 1/2*s",
+   "-1 + -1/2*s"
+  ],
+  [
+   "-1 + -1/2*s",
+   "-1 + -1/2*s",
+   "-1 + 1/2*s"
+  ]
+ ],
+ "parities": [
+  [
+   1,
+   24
+  ],
+  [
+   -1,
+   24
+  ]
+ ],
+ "checks": [
+  [
+   "K regular of side 2 (squared side 4)",
+   true
+  ],
+  [
+   "construction A: V=16 E=24 F=10, faces {3: 4, 6: 6}, squared edge lengths ['4']",
+   true
+  ],
+  [
+   "construction B (cut corners of parity +1): V=16 E=24 F=10, faces {3: 4, 6: 6}, squared edge lengths ['4'] (equilateral chamfered tetrahedron)",
+   true
+  ],
+  [
+   "construction B (cut corners of parity -1): V=16 E=24 F=10, faces {3: 4, 6: 6}, squared edge lengths ['4'] (equilateral chamfered tetrahedron)",
+   true
+  ],
+  [
+   "the cap solid (cube + four caps, K inscribed) is congruent to the equilateral chamfered tetrahedron: exact corner match (maps found for parities [(1, 24), (-1, 24)])",
+   true
+  ],
+  [
+   "CONTROL must fail: the same construction with a wrong cut depth (c = 1, not equilateral) is not congruent to A",
+   true
+  ]
+ ]
+}

@@ -1,7 +1,7 @@
 # Archimedean stretches, first step: every Platonic and Archimedean solid stretched along every rotation axis (28 Dec 2026)
 
 Concordance gap #49, "Archimedean stretches and caps; prior art for the five-fold stretch" (open). DICTO, 28 Dec 2026: "yes ... try the stretches".
-With Claude (Anthropic). Status: stretches along symmetry axes done (28 Dec, exact); caps in symmetric positions done and the Dehn-zero stretches tested for space-filling (29 Dec, exact; two sections near the end).
+With Claude (Anthropic). Status: stretches along symmetry axes done (28 Dec, exact); caps in symmetric positions done and the Dehn-zero stretches tested for space-filling (29 Dec, exact; two sections near the end). 29 Dec evening: general directions settled exactly by the angle bound (Lemma 3), one-parameter cap families (17 of 18 solids), tiling tests of the cap leads, snub caps' Dehn invariant proved nonzero, chamfered tetrahedron identity proved by corners, cap figures; draft UNFINISHED-archimedean-stretches-and-caps-2912-2259.pdf (three open items, section "Not done").
 
 **Known / new.** Known: the construction (P plus a segment, the Minkowski sum) is classical, and its use as a design tool on Platonic and
 Archimedean seeds is George Hart's *zonish polyhedra* (1998). Hart shows exactly one single-segment case: the icosidodecahedron plus one
@@ -137,7 +137,7 @@ of rotation axis.
 
 ## Dehn invariant (screen; leads only)
 **Proposition 2.** For every convex P and every segment s, D(P + s) = D(P). *Proof.* An edge d of P on the outline seen along u appears in
-S twice, at both ends of its belt parallelogram, with dihedral angles α + β = θ_d (the parallelogram's plane splits the old dihedral angle): d ⊗ α + d ⊗ β = d ⊗ θ_d. The other edges of P keep their angles.
+S twice, at both ends of its belt parallelogram, with dihedral angles α + β = π + θ_d (corrected 29 Dec evening; first written α + β = θ_d, see RECHECK-LEDGER): d ⊗ α + d ⊗ β = d ⊗ θ_d, because d ⊗ π = 0. The other edges of P keep their angles.
 The new edges are translates of s, one per outline vertex, all of length |s|. Their dihedral angles are the angles of the outline polygon,
 which sum to (k − 2)π, so they contribute |s| ⊗ (k − 2)π = 0. Edges of P parallel to u are lengthened, but their dihedral angle is the angle of the outline polygon at that
 vertex: same count. ∎ (Equivalently: S = (P + s) ∪ oblique prisms over the lower faces, and prisms have Dehn invariant 0; or Minkowski additivity of
@@ -262,7 +262,7 @@ identity, Dehn); all data with corners and faces: `results/caps.json`. Per solid
   names (J3, cuboctahedron, truncated tetrahedron).
 - Kept symmetry of the 114: C2v 42, C3v 29, D3 14, Td 7, T 8, D2d 5, D2 1, C3 8 (the rows not fixed by symmetry).
 - Other identities (not regular-faced): the cube with four caps in the inscribed position is the equilateral chamfered tetrahedron (4 triangles, 6
-  equilateral hexagons; matched by face counts, Td and equal edges; no reference corners to compare). The tetrahedron with four caps turned the same way is
+  equilateral hexagons; matched by face counts, Td and equal edges; corners compared exactly 29 Dec evening, section "Chamfered tetrahedron"). The tetrahedron with four caps turned the same way is
   the tetrahedron of edge 2e. The truncated tetrahedron with four caps turned the same way as the tetrahedron it was cut from (corners towards the triangles) is the
   tetrahedron of edge 4e with its four corners of edge e cut off (4 triangles, 4 hexagons with sides 2e, e, 2e, e, 2e, e). The cube with three caps in a mirror plane ⊥ a 4-fold axis is a right prism of
   height e over a hexagon (corner on a 4-fold axis) or a heptagon (corner on a 2-fold axis).
@@ -280,7 +280,7 @@ dihedral angles sum to mπ − (π − θ_d) ≡ θ_d modulo π. The same holds 
   in all four positions.** One of them is the truncated octahedron; the other three are new Dehn-zero solids.
 - Exact for every row except the two snubs. The rhombicosidodecahedron, numerical only in the stretch step, is now exact: D = −60 ⊗ A − 60 ⊗ B at edge 1
   (`caps_dehn.py`, all angle relations certified), so nonzero. Snub cube and snub dodecahedron: no rational relation between π and the sum of the dihedral
-  angles, or that sum plus 6T, with coefficients up to 10⁶ at 80 digits: nonzero numerically only.
+  angles, or that sum plus 6T, with coefficients up to 10⁶ at 80 digits: nonzero numerically only (exact proof since 29 Dec evening: section "Snub caps: Dehn invariant nonzero").
 - Exact engine controls (`caps_dehn.py`, corners of S only, true size): D(S) = D(P) + D(K) in 13 of 13 cases: cuboctahedron, truncated tetrahedron, all four
   truncated-tetrahedron four-caps (each exactly 0), cube and truncated octahedron with three caps (0) and four caps (12 and 6√2 on T), dodecahedron with
   three caps in #49's position (= D(dodecahedron)), icosahedron with four caps. Must be nonzero, and is: the truncated tetrahedron plus a tetrahedron of
@@ -290,7 +290,7 @@ dihedral angles sum to mπ − (π − θ_d) ≡ θ_d modulo π. The same holds 
   and the truncated tetrahedron with four caps in the C3v position with the corner towards a triangle. **10 pass:** the truncated octahedron (known space-filler: must
   pass, does), and 9 leads: the six three-caps of the cube, the truncated octahedron with three caps ⊥ a 3-fold axis with corners in mirror planes (14
   faces), and the truncated tetrahedron with four caps turned the same way (the cut tetrahedron above) and in the C3v position with the corner towards a hexagon (14 faces).
-  None of the 9 is centrally symmetric, so none tiles by translations alone (Venkov–McMullen); with turned copies: not tested.
+  None of the 9 is centrally symmetric, so none tiles by translations alone (Venkov–McMullen); with turned copies: tested 29 Dec evening (section "Tiling tests of the cap leads"): row 8 excluded, eight open.
 
 **Prior art (sources checked, 29 Dec 2026).** Reference library, four meaning searches (`results/ask-library-caps.txt`: Minkowski sum of a polyhedron and a
 regular tetrahedron; and an equilateral triangle; truncated octahedron as a sum of truncated tetrahedron and tetrahedron; equilateral chamfered
@@ -367,21 +367,21 @@ octahedron 3-fold and 4-fold) are closed: they do not fill space, with or withou
 parallelohedron passes the edge-angle test; the four classical tilers get an exact lattice. Must fail, and do: the truncated cuboctahedron and truncated
 icosidodecahedron themselves (belts of 8; of 12; every dihedral angle without completion), which do not fill space alone.
 
-## Not done (named obstacles; updated 29 Dec)
-- Cap positions not fixed by symmetry: only #49's cube position is listed among them (10 rows). The others form continuous families (three turning
-  angles of K). The routine for the direction sphere now exists (section "General directions (sphere cells, 29 Dec)"); its extension to the rotation
-  space of K is described there and is not done: the walls are quadric surfaces, not great circles.
-- The nine Dehn-zero cap solids that pass the edge-angle test (six three-caps of the cube, one three-cap of the truncated octahedron, two four-caps of the
-  truncated tetrahedron): not tested for space-filling. None tiles by translations alone (not centrally symmetric). Obstacle: a tiling needs turned copies,
-  and a search over crystallographic arrangements has not been written; the edge-angle test cannot decide them.
-- Dehn invariant of the caps of the two snubs: nonzero numerically only. Obstacle: their dihedral angles lie outside the certified basis π, T, A, B; an
-  exact answer needs a proof that the angle sum is not a rational multiple of π.
-- Identity of the cube with four caps as the equilateral chamfered tetrahedron rests on face counts, symmetry and equal edges; no reference corners were
-  compared (the app's reference set has no chamfered tetrahedron).
-- No figures of the cap solids yet (corners and faces of all 160 are in `results/caps.json`, ready for `render.py`).
-- Stretch directions other than rotation axes: done 29 Dec, section "General directions (sphere cells, 29 Dec)" below.
+## Not done (named obstacles; updated 29 Dec, 23:00)
+- **Caps in three-parameter positions** (K turned freely). Obstacle: the walls in the rotation space of K are quadric surfaces; listing face
+  structures needs an exact cell decomposition of an arrangement of real quadrics in projective 3-space (cylindrical algebraic decomposition or a
+  sweep), not written. Done instead: the one-parameter families (K turned about one axis, section "Caps turned about an axis"), and space filling
+  for the truncated octahedron, truncated cuboctahedron and truncated icosidodecahedron in EVERY position (section "Angle bound"). Open: tiling of
+  the cube's three caps and the truncated tetrahedron's four caps off the symmetric positions (Dehn-zero in every position).
+- **Eight Dehn-zero cap leads undecided** (caps.json rows 9, 10, 11, 12, 13, 50, 53, 75; row 8 is now excluded). Obstacle: no general method decides
+  whether one polyhedron tiles space; edge configurations, length balance, prism sections, Lemma 3 and the honeycomb search (index <= 40) do not decide
+  them. Queued: row 50 with period index 60 (`scripts/queue_families.sh`, part c).
+- **Snub dodecahedron families and the hull cross-checks of eight solids** (SC D I ID TD TI RID TID): longer than one foreground run; queued
+  (`scripts/queue_families.sh`, parts a, b). Their face structures are exact by the overlay rule and their controls pass.
 - Exact coordinates of the equal-edged stretch itself (λ = e/|a|) are not stored for all 52 rows. Proposition 1 makes the face structure exact without
   them; `tiling.py` builds them exactly (field extended by √2 or √3) for the four tilers.
+- Closed 29 Dec evening: general directions (no exceptional set left), snub caps' Dehn invariant (exact proof), chamfered tetrahedron (exact corners),
+  cap figures.
 
 ## General directions (sphere cells, 29 Dec)
 
@@ -452,20 +452,16 @@ the edge-angle test of the tiling section (every edge must be surrounded by dihe
 - **Cube: every stretch in every direction is a parallelohedron** (3 classes: cuboid at the 4-fold axes; hexagonal prism for u in a face plane;
   the rhombic dodecahedron type, 12 faces, for all other u).
 - **Truncated octahedron:** u parallel to an edge (the 2-fold axis, 12 directions): the elongated truncated octahedron, a parallelohedron, as
-  found on 28 Dec. u on a 4-fold axis: no tiling in any arrangement (exact). Both arc classes and both open classes: not parallelohedra (a belt
-  of 8 or more), and no tiling in any arrangement for almost every direction of the cell.
-- **Truncated cuboctahedron:** no class is a parallelohedron; the 4 vertex classes are excluded exactly; the 5 arc and 2 open classes for almost
-  every direction.
-- **Truncated icosidodecahedron:** no class is a parallelohedron; the 6 vertex classes are excluded exactly; the 9 arc and 4 open classes for almost
-  every direction.
+  found on 28 Dec. Every other direction (4-fold axis, both arc classes, both open classes): not a parallelohedron (a belt of 8 or more) and no
+  tiling in any arrangement, exactly, by Lemma 3 (b) (section "Angle bound", below).
+- **Truncated cuboctahedron:** no class is a parallelohedron; every direction excluded exactly (Lemma 3 (a); the 4 vertex classes also by the
+  edge-angle test).
+- **Truncated icosidodecahedron:** no class is a parallelohedron; every direction excluded exactly (Lemma 3 (a); the 6 vertex classes also by the
+  edge-angle test).
 
-"Almost every direction": in a class of positive dimension the dihedral angles vary with u. The script finds an edge whose angle has no completion
-to 2π or π at the sample, using the relations among the angle classes that hold at three exact points of the cell. A relation that fails at one
-point of a connected cell holds only on a set of measure zero in it (the angles are analytic in u); finitely many relations, so the exceptional set
-has measure zero. **Not decided: the directions of that exceptional set** (curves in open cells, points on arcs) where an accidental angle relation
-holds. Obstacle: each such relation is a transcendental equation in u (sums of arccosines equal to a multiple of π); listing their solution sets
-needs the rational points of these curves or a different argument. For translation tilings nothing is left open: Venkov's conditions fail on the
-whole cell.
+Superseded 29 Dec evening (RECHECK-LEDGER): the sphere-cell script first gave the arc and open classes as excluded "for almost every direction"
+(angle relations tested at three exact points of each cell, exceptional set of measure zero left open). Lemma 3 removes the exceptional set: the
+verdicts above hold on whole cells. The script's own per-sample verdicts remain in stretch_cells.log as a numerical cross-check.
 
 **Controls.** Pass: the exact hull (corners in the number field, face planes, counts) agrees with the sign rule in 417 of 417 classes; the 52 rows
 of stretches.json are recovered at the cells that hold the axes (52 of 52); cube = three classical solids. Must fail, and does: comparing each
@@ -478,7 +474,7 @@ structure changes when an edge of R·K becomes parallel to a face plane of P or 
 3-dimensional rotation space, not great circles. The sphere routine splits convex cells by linear forms and does not apply. What is needed:
 (1) a cell decomposition of an arrangement of real quadrics in projective 3-space (cylindrical algebraic decomposition, or a sweep), exact;
 (2) one sample per cell and the same sign rule, which carries over (signs of n_f · R k and (R m) · a decide the faces). One-parameter families
-(K turned about one fixed axis) are within reach of the present tools: the walls are then finitely many angles, roots of quadratics in tan(θ/2).
+(K turned about one fixed axis): done 29 Dec evening, section "Caps turned about an axis" below; the walls are roots of quadratics in tan(θ/2).
 Not straightforward in three parameters, so not done; the row stays parked with this as its unpark step.
 
 **Run** (compute host, from scripts/; each call under 3 minutes): `python stretch_cells.py ../results T C O D I TT CO TC TO RCO TCO SC ID TD TI RID
@@ -487,6 +483,76 @@ TID` (2 min); `python stretch_cells.py ../results SD:0/6` ... `SD:5/6`, then `SD
 
 **Credits.** Stretch: #49. Fan of a Minkowski sum: classical (Ziegler). Parallelohedra: Fedorov, Venkov, McMullen. Dehn invariant under stretching:
 Proposition 2 (Sydler, Jessen for the converse). With Claude (Anthropic).
+
+## Angle bound (Lemma 3, 29 Dec evening)
+
+**Lemma 3.** If at every corner of P the face normals have pairwise non-negative dot products, put θ*(P) = π − (largest angle between two face
+normals at one corner). Then every dihedral angle of P + K, for EVERY convex K (segment, triangle, tetrahedron, any position and size), is ≥ θ*(P);
+and if the normal arc of an edge d of P is cut by the fan of K, P + K has an edge parallel to d with angle ≥ (π + θ_d)/2. Proof in
+`scripts/angle_lemma.py` (docstring) and the paper. **Corollary:** if θ* > π/2 exactly three wedges meet at every edge of a tiling; (a) θ* > 2π/3:
+no tiling for any K; (b) θ* > 3π/5 and an arc cut: no tiling. Values (exact): truncated cuboctahedron 125.26°, truncated icosidodecahedron 142.62°
+(case a), truncated octahedron 109.47° (case b); cube 90°, truncated tetrahedron (hypothesis fails): not applicable.
+Results (`results/angle_lemma.log/.json`, 6/6, FINAL ok): no stretch and no cap solid of TCO or TID fills space, in any direction or position; TO
+stretches: the uncut directions are exactly the 6 edge directions (elongated TO, parallelohedron), all other directions excluded; TO three caps in
+every position: 24 triangles with all edge directions on the 9 lines n_f × n_g, 1 class = caps.json row 75; all other positions excluded.
+Cross-check: 1087 stored angles ≥ θ*, 0 exceptions.
+
+## Caps turned about an axis (one-parameter families, 29 Dec evening)
+
+`scripts/families.py` (docstring = method): K with one of its axes on a rotation axis a of P, turned through θ. Kinds tri3, tri2±, tet3±, tet2.
+Every n · R(θ)v = A + B cos θ + C sin θ/|a| (exact); walls = roots of (A − B)|a|²τ² + 2Cτ + (A + B), τ = tan(θ/2)/|a|; genuine walls only; face
+structure from the overlay of the two normal fans (F = faces of P + unmerged faces of K + crossings; V = 2 − F + E); signs at 100 digits, every value
+below 10^-40 decided exactly (identical zero, exact gcd with the wall quadratic, or the exact value at the rational sample; at θ = π the value A − B
+exactly). Classes under the symmetries of P keeping the line of a and the turns of K. Regular-faced members in arcs: exact linear solve (rank ≤ 1:
+the quadratic in τ). Summary (`results/families/SUMMARY.log`): 17 solids, 200 families, 8354 arcs, 8354 walls, 690 arc classes, 820 wall classes;
+regular-faced only the cuboctahedron (T arcs), truncated tetrahedron (O walls), truncated octahedron (TT walls). Controls: every stored cap position of
+the 17 solids (154) lies in a family with equal V, E, F and 2e count, 154/154; exact hull at the sample of every arc class on T C O TT CO TC TO RCO
+TCO: 190/190. Queued (`scripts/queue_families.sh`): SD families (field degree up to 24; family 2 needs dps=200 and > 165 s) and the hull checks of
+SC D I ID TD TI RID TID. Run: `python families.py ../results T C O TT CO TC TO hulls=99`, `... RCO TCO hulls=99`, `... SC hulls=0`, `... D I ID hulls=0`,
+`... TD TI hulls=0`, `... RID TID hulls=0`; `python families_summary.py ../results`.
+
+## Tiling tests of the cap leads (29 Dec evening)
+
+`scripts/tiling_leads.py` (`results/tiling_leads.log/.json`, configurations exact 28/28, FINAL ok): edge configurations (each proved by minimal
+polynomials of ∏(cos θ + i sin θ)^n), length balance (weights w_c ≥ 0 with Σ w_c n_(a,c) = L_a; necessary, from counting edge length in a large
+ball), prism sections (all axes parallel ⇒ plane tiling by the base; Reinhardt 1918 types 1–3, complete by Bollobás 1963; Niven 1978 for ≥ 7 sides;
+the labelling of the Reinhardt test checked on the regular hexagon and the hexagon 2,1,1,2,1,1). `scripts/tile_search_tetoct.py`
+(`results/tile_search_tetoct.log/.json`): row 50 = 16 + 4 tetrahedra and 10 octahedra of the tetrahedral-octahedral honeycomb; honeycomb placements
+= translates of it and of its point reflection; period index 20p; exact cover over every period lattice of index 20 (1085) and 40 (4805): none.
+
+| caps.json row | solid | verdict |
+|---|---|---|
+| 8 | cube, 3 caps, D3, 18/33/17 | **fills space in no arrangement** (length balance infeasible: 30e of non-right-angled edges each need a right angle, 15e; a tile has 3e) |
+| 9 | cube, 3 caps, C3v (#49), 15/24/11 | open (all tests pass) |
+| 10 | cube, 3 caps, C2v, right prism over the hexagon 2,1,1,1,1,1 / 90,90,150,120,120,150 | open; tilings with all axes parallel excluded (the hexagon is of no Reinhardt type) |
+| 11 | cube, 3 caps, C2v, right prism over an equilateral heptagon | open; tilings with all axes parallel excluded (Niven) |
+| 12 | cube, 3 caps, C2v, 16/26/12 | open |
+| 13 | cube, 3 caps, C2v, 14/24/12 | open |
+| 50 | truncated tetrahedron, 4 caps, Td, 12/18/8 | open; no honeycomb-aligned periodic tiling of index ≤ 40; index 60 queued |
+| 53 | truncated tetrahedron, 4 caps, C3v, 18/30/14 | open |
+| 75 | truncated octahedron, 3 caps, C3v, 24/36/14 | open; only configuration 109.47 + 2 × 125.26 at every edge (Lemma 3) |
+
+The earlier note "row 10's hexagon satisfies Reinhardt type 2 under one convention" is withdrawn: in the Grünbaum–Shephard labelling (corner A
+between sides a = FA and b = AB, fixed by type 3: A = C = E = 120°, a = b, c = d, e = f) no labelling fits any type (RECHECK-LEDGER).
+
+## Snub caps: Dehn invariant nonzero (exact, 29 Dec evening)
+
+`scripts/snub_dehn.py` (`results/snub_dehn.log/.json`, 6/6, FINAL ok). All edges e, so D = e ⊗ γ (γ = sum of dihedral angles, + 6 arccos(1/3) for four
+caps); D = 0 iff γ ∈ Qπ. z = e^{iγ} lies in a field of degree ≤ B = d·4^m (·2 for four caps); a primitive n-th root of unity has degree φ(n), so
+φ(n) ≤ B, n ≤ 2B²; every such n checked at 150 digits. Snub cube: B = 48 (3 caps, 101 orders, least distance 0.0085059 at n = 104), B = 96 (4 caps,
+194 orders, 0.0026528 at n = 32). Snub dodecahedron: B = 96 (194 orders, 0.0052368 at n = 280), B = 192 (383 orders, 0.0033149 at n = 366). Controls:
+cube hit at n = 1; truncated octahedron sum/2π = 12.
+
+## Chamfered tetrahedron (exact, 29 Dec evening)
+
+`scripts/chamfer.py` (`results/chamfer.log/.json`, FINAL ok): cube (±1,±1,±1) + inscribed tetrahedron of side 2 (V 16, E 24, F 10, 4 triangles + 6
+hexagons, squared edges 4) against the cube [−h, h]³ with alternate corners cut at depth c = √2, h = 1 + √2/2 (both parities): 24 signed
+permutations map one onto the other exactly. Control: c = 1 not congruent.
+
+## Figures of the caps (29 Dec evening)
+
+`scripts/render_caps.py ../results ../figures`: caps-platonic (46), caps-octahedral (63), caps-icosahedral (51), caps-leads (the nine leads, two views).
+Drawn from the floating corners of the exact hulls in caps.json; no claim rests on them.
 
 ## Files
 `scripts/` (nf.py, geom.py, sd_find.py, stretch.py, dehn_check.py, render.py, tables.py, dehn_engine/), `results/` (stretches.json: all 52 with exact
@@ -498,3 +564,9 @@ dihedral angles), caps-table.md, caps.log, caps/ (one log per solid, CTRL = cont
 Run 29 Dec: `cd scripts; python caps.py ../results T C O D I TT CO TC TO RCO TCO SC ID TD TI RID TID SD CTRL; python caps_merge.py ../results;
 python caps_dehn.py ../results; python tiling.py ../results` (caps.py writes one json per solid to results/caps/, merged into caps.json; the per-solid json are not kept).
 Run: `cd scripts; python sd_find.py; python stretch.py ../results; python dehn_check.py ../results; python render.py ../results ../figures; python tables.py ../results`.
+29 Dec evening: `scripts/` angle_lemma.py, families.py, families_summary.py, queue_families.sh (queue job, not run here), tiling_leads.py,
+tile_search_tetoct.py, snub_dehn.py, chamfer.py, render_caps.py; `results/` angle_lemma.*, families/ (one json + log per solid, SUMMARY.*; SD.log is
+the partial first run, two families, until the queue job replaces it), tiling_leads.*, tile_search_tetoct.*, snub_dehn.*, chamfer.*; `figures/` and
+`summary/figures/` caps-platonic, caps-octahedral, caps-icosahedral, caps-leads; `summary/` UNFINISHED-archimedean-stretches-and-caps-2912-2259.pdf.
+Run (compute host, scripts/): `python angle_lemma.py ../results; python snub_dehn.py ../results; python chamfer.py ../results;
+python tiling_leads.py ../results; python tile_search_tetoct.py ../results 2; python render_caps.py ../results ../figures` (families: see its section).

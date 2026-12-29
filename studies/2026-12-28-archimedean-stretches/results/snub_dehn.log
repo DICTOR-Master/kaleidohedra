@@ -1,0 +1,10 @@
+PASS snub cube + 3 caps: [L:Q] <= 3*4^2 = 48; 101 orders n with phi(n) <= 48 (n <= 4608); min over n of dist(n*angle sum/2pi, Z) = 0.0085059 at n = 104 (error < 4.61e-137): not a rational multiple of pi, D != 0
+PASS snub cube + 4 caps: [L:Q] <= 3*4^2*2 = 96; 194 orders n with phi(n) <= 96 (n <= 18432); min over n of dist(n*angle sum/2pi, Z) = 0.0026528 at n = 32 (error < 1.84e-136): not a rational multiple of pi, D != 0
+snub cube: 2 dihedral angle classes [{'edges': 36, 'cos2': '1/9 + -4/9*t + 4/9*t^2', 'deg': 153.23458771342004}, {'edges': 24, 'cos2': '5/3 + 2/3*t + -2/3*t^2', 'deg': 142.98343007350462}]; angle sum 156.172890141133834972160290715; 0.1 s
+PASS snub dodecahedron + 3 caps: [L:Q] <= 6*4^2 = 96; 194 orders n with phi(n) <= 96 (n <= 18432); min over n of dist(n*angle sum/2pi, Z) = 0.0052368 at n = 280 (error < 1.84e-136): not a rational multiple of pi, D != 0
+PASS snub dodecahedron + 4 caps: [L:Q] <= 6*4^2*2 = 192; 383 orders n with phi(n) <= 192 (n <= 73728); min over n of dist(n*angle sum/2pi, Z) = 0.0033149 at n = 366 (error < 7.37e-136): not a rational multiple of pi, D != 0
+snub dodecahedron: 2 dihedral angle classes [{'edges': 90, 'cos2': '1 + -4/3*x^2 + 4/9*x^4', 'deg': 164.17536605603388}, {'edges': 60, 'cos2': '1/5 + -4/5*x + 32/15*x^2 + -4/15*x^3 + -4/5*x^4 + 4/15*x^5', 'deg': 152.92992027583503}]; angle sum 418.033899968570941146891116899; 1.5 s
+PASS CONTROL must fail to certify: cube, sum of dihedral angles 12 * pi/2 = 6 pi gives distance 0 at n = 1
+PASS CONTROL must hit: truncated octahedron angle sum / 2pi = 12.0 is rational (n = [1])
+6/6 checks
+FINAL ok

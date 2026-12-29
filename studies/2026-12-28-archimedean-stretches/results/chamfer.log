@@ -1,0 +1,9 @@
+PASS K regular of side 2 (squared side 4)
+PASS construction A: V=16 E=24 F=10, faces {3: 4, 6: 6}, squared edge lengths ['4']
+PASS construction B (cut corners of parity +1): V=16 E=24 F=10, faces {3: 4, 6: 6}, squared edge lengths ['4'] (equilateral chamfered tetrahedron)
+  parity +1: centre of B ['0', '0', '0'], centre of A ['0', '0', '0']; 24 signed permutations map B onto A exactly 
+PASS construction B (cut corners of parity -1): V=16 E=24 F=10, faces {3: 4, 6: 6}, squared edge lengths ['4'] (equilateral chamfered tetrahedron)
+  parity -1: centre of B ['0', '0', '0'], centre of A ['0', '0', '0']; 24 signed permutations map B onto A exactly 
+PASS the cap solid (cube + four caps, K inscribed) is congruent to the equilateral chamfered tetrahedron: exact corner match (maps found for parities [(1, 24), (-1, 24)])
+PASS CONTROL must fail: the same construction with a wrong cut depth (c = 1, not equilateral) is not congruent to A
+FINAL ok

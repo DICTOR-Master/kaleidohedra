@@ -1,0 +1,276 @@
+{
+ "theta_star": [
+  {
+   "solid": "tetrahedron",
+   "abbr": "T",
+   "hypothesis": false,
+   "theta_star_deg": null,
+   "theta_star_cos2": null,
+   "gt90": false,
+   "gt108": false,
+   "gt120": false
+  },
+  {
+   "solid": "cube",
+   "abbr": "C",
+   "hypothesis": true,
+   "theta_star_deg": 90.0,
+   "theta_star_cos2": "0",
+   "gt90": false,
+   "gt108": false,
+   "gt120": false
+  },
+  {
+   "solid": "octahedron",
+   "abbr": "O",
+   "hypothesis": false,
+   "theta_star_deg": null,
+   "theta_star_cos2": null,
+   "gt90": false,
+   "gt108": false,
+   "gt120": false
+  },
+  {
+   "solid": "dodecahedron",
+   "abbr": "D",
+   "hypothesis": true,
+   "theta_star_deg": 116.5651,
+   "theta_star_cos2": "1/5",
+   "gt90": true,
+   "gt108": true,
+   "gt120": false
+  },
+  {
+   "solid": "icosahedron",
+   "abbr": "I",
+   "hypothesis": true,
+   "theta_star_deg": 109.4712,
+   "theta_star_cos2": "1/9",
+   "gt90": true,
+   "gt108": true,
+   "gt120": false
+  },
+  {
+   "solid": "truncated tetrahedron",
+   "abbr": "TT",
+   "hypothesis": false,
+   "theta_star_deg": null,
+   "theta_star_cos2": null,
+   "gt90": false,
+   "gt108": false,
+   "gt120": false
+  },
+  {
+   "solid": "cuboctahedron",
+   "abbr": "CO",
+   "hypothesis": true,
+   "theta_star_deg": 90.0,
+   "theta_star_cos2": "0",
+   "gt90": false,
+   "gt108": false,
+   "gt120": false
+  },
+  {
+   "solid": "truncated cube",
+   "abbr": "TC",
+   "hypothesis": true,
+   "theta_star_deg": 90.0,
+   "theta_star_cos2": "0",
+   "gt90": false,
+   "gt108": false,
+   "gt120": false
+  },
+  {
+   "solid": "truncated octahedron",
+   "abbr": "TO",
+   "hypothesis": true,
+   "theta_star_deg": 109.4712,
+   "theta_star_cos2": "1/9",
+   "gt90": true,
+   "gt108": true,
+   "gt120": false
+  },
+  {
+   "solid": "rhombicuboctahedron",
+   "abbr": "RCO",
+   "hypothesis": true,
+   "theta_star_deg": 120.0,
+   "theta_star_cos2": "1/4",
+   "gt90": true,
+   "gt108": true,
+   "gt120": false
+  },
+  {
+   "solid": "truncated cuboctahedron",
+   "abbr": "TCO",
+   "hypothesis": true,
+   "theta_star_deg": 125.2644,
+   "theta_star_cos2": "1/3",
+   "gt90": true,
+   "gt108": true,
+   "gt120": true
+  },
+  {
+   "solid": "snub cube",
+   "abbr": "SC",
+   "hypothesis": true,
+   "theta_star_deg": 125.2644,
+   "theta_star_cos2": "1/3",
+   "gt90": true,
+   "gt108": true,
+   "gt120": true
+  },
+  {
+   "solid": "icosidodecahedron",
+   "abbr": "ID",
+   "hypothesis": true,
+   "theta_star_deg": 116.5651,
+   "theta_star_cos2": "1/5",
+   "gt90": true,
+   "gt108": true,
+   "gt120": false
+  },
+  {
+   "solid": "truncated dodecahedron",
+   "abbr": "TD",
+   "hypothesis": true,
+   "theta_star_deg": 116.5651,
+   "theta_star_cos2": "1/5",
+   "gt90": true,
+   "gt108": true,
+   "gt120": false
+  },
+  {
+   "solid": "truncated icosahedron",
+   "abbr": "TI",
+   "hypothesis": true,
+   "theta_star_deg": 138.1897,
+   "theta_star_cos2": "5/9",
+   "gt90": true,
+   "gt108": true,
+   "gt120": true
+  },
+  {
+   "solid": "rhombicosidodecahedron",
+   "abbr": "RID",
+   "hypothesis": true,
+   "theta_star_deg": 142.6226,
+   "theta_star_cos2": "1/5 + 4/15*p",
+   "gt90": true,
+   "gt108": true,
+   "gt120": true
+  },
+  {
+   "solid": "truncated icosidodecahedron",
+   "abbr": "TID",
+   "hypothesis": true,
+   "theta_star_deg": 142.6226,
+   "theta_star_cos2": "1/5 + 4/15*p",
+   "gt90": true,
+   "gt108": true,
+   "gt120": true
+  },
+  {
+   "solid": "snub dodecahedron",
+   "abbr": "SD",
+   "hypothesis": true,
+   "theta_star_deg": 142.6226,
+   "theta_star_cos2": "1/5 + -8/15*x + 4/15*x^3",
+   "gt90": true,
+   "gt108": true,
+   "gt120": true
+  }
+ ],
+ "TO_stretch_nocut": [
+  [
+   0,
+   1,
+   -1
+  ],
+  [
+   0,
+   1,
+   1
+  ],
+  [
+   1,
+   -1,
+   0
+  ],
+  [
+   1,
+   0,
+   -1
+  ],
+  [
+   1,
+   0,
+   1
+  ],
+  [
+   1,
+   1,
+   0
+  ]
+ ],
+ "TO_three_caps_nocut": [
+  {
+   "K": [
+    [
+     "-4/3",
+     "2/3",
+     "2/3"
+    ],
+    [
+     "2/3",
+     "-4/3",
+     "2/3"
+    ],
+    [
+     "2/3",
+     "2/3",
+     "-4/3"
+    ]
+   ],
+   "V": 24,
+   "E": 36,
+   "F": 14,
+   "faces": {
+    "4-gon from a square (2 sides 2e)": 3,
+    "6-gon from a hexagon and a cap triangle (3 sides 2e)": 2,
+    "hexagon": 3,
+    "6-gon from a hexagon (2 sides 2e)": 3,
+    "square": 3
+   },
+   "symmetry": "C3v",
+   "position": {
+    "plane_normal_axis": 3,
+    "corners_axis": [
+     0,
+     0,
+     0
+    ],
+    "sides_axis": [
+     2,
+     2,
+     2
+    ],
+    "corners_point_at": [
+     "no special point",
+     "no special point",
+     "no special point"
+    ],
+    "normal_points_at": [
+     "hexagon centre",
+     "hexagon centre"
+    ],
+    "sides_parallel_to_edges_of_P": 3
+   },
+   "dihedrals_deg": [
+    109.4712,
+    125.2644
+   ],
+   "edge_angle_test_pass": true
+  }
+ ]
+}

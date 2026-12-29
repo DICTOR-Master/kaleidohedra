@@ -1,0 +1,6 @@
+U: 30 cells: tetrahedra 16 + 4 (two kinds), octahedra 10
+-U: kind-a tetrahedra 4 (so U and -U use the two kinds in the ratios 16:4 and 4:16)
+counts per period of index n: octahedra n, kind-a n, kind-b n; p copies of U and q of -U: 16p+4q = n = 4p+16q, 10(p+q) = n  =>  p = q, n = 20p
+index 20 (p = 1): 1085 period lattices, 0 with a tiling; 11 s
+index 40 (p = 2): 4805 period lattices, 0 with a tiling; 108 s
+FINAL no periodic tiling with p <= 2

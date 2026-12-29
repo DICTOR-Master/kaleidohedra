@@ -1,0 +1,90 @@
+row 8: cube, 3 caps, D3, V/E/F 18/33/17
+   angle class 0: 90.0000 deg, cos^2 0, 3 edges, total length 3 e
+   angle class 1: 116.5651 deg, cos^2 1/5, 6 edges, total length 6 e
+   angle class 2: 129.2315 deg, cos^2 2/5, 6 edges, total length 6 e
+   angle class 3: 135.0000 deg, cos^2 1/2, 6 edges, total length 6 e
+   angle class 4: 140.7685 deg, cos^2 3/5, 6 edges, total length 6 e
+   angle class 5: 153.4349 deg, cos^2 4/5, 6 edges, total length 6 e
+   configuration 1 x 90.00 + 2 x 135.00  exact True
+   configuration 1 x 90.00 + 1 x 129.23 + 1 x 140.77  exact True
+   configuration 1 x 90.00 + 1 x 116.57 + 1 x 153.43  exact True
+   configuration face + 2 x 90.00  exact True
+   length balance: INFEASIBLE -> fills space in no arrangement
+row 9: cube, 3 caps, C3v, V/E/F 15/24/11
+   angle class 0: 90.0000 deg, cos^2 0, 12 edges, total length 12 e
+   angle class 1: 125.2644 deg, cos^2 1/3, 3 edges, total length 3 e
+   angle class 2: 135.0000 deg, cos^2 1/2, 6 edges, total length 6 e
+   angle class 3: 144.7356 deg, cos^2 2/3, 3 edges, total length 3 e
+   configuration 1 x 90.00 + 2 x 135.00  exact True
+   configuration 1 x 90.00 + 1 x 125.26 + 1 x 144.74  exact True
+   configuration face + 2 x 90.00  exact True
+   length balance: FEASIBLE, e.g. 3 x [1x90.00 + 2x135.00], 3 x [1x90.00 + 1x125.26 + 1x144.74], 3 x [face + 2x90.00]
+row 10: cube, 3 caps, C2v, V/E/F 12/18/8 (2e edges)
+   angle class 0: 90.0000 deg, cos^2 0, 14 edges, total length 16 e
+   angle class 1: 120.0000 deg, cos^2 1/4, 2 edges, total length 2 e
+   angle class 2: 150.0000 deg, cos^2 3/4, 2 edges, total length 2 e
+   configuration 1 x 90.00 + 1 x 120.00 + 1 x 150.00  exact True
+   configuration face + 2 x 90.00  exact True
+   length balance: FEASIBLE, e.g. 2 x [1x90.00 + 1x120.00 + 1x150.00], 7 x [face + 2x90.00]
+   right prism; base 6-gon, sides (in e) [2, 1, 1, 1, 1, 1], angles [90.0, 90.0, 150.0, 120.0, 120.0, 150.0] (the angle at corner j lies between sides j-1 and j)
+   Reinhardt types 1-3 satisfied by some labelling: none
+row 11: cube, 3 caps, C2v, V/E/F 14/21/9
+   angle class 0: 90.0000 deg, cos^2 0, 15 edges, total length 15 e
+   angle class 1: 105.0000 deg, cos^2 1/2 + -1/4*g, 2 edges, total length 2 e
+   angle class 2: 135.0000 deg, cos^2 1/2, 2 edges, total length 2 e
+   angle class 3: 165.0000 deg, cos^2 1/2 + 1/4*g, 2 edges, total length 2 e
+   configuration 1 x 90.00 + 2 x 135.00  exact True
+   configuration 1 x 90.00 + 1 x 105.00 + 1 x 165.00  exact True
+   configuration face + 2 x 90.00  exact True
+   length balance: FEASIBLE, e.g. 1 x [1x90.00 + 2x135.00], 2 x [1x90.00 + 1x105.00 + 1x165.00], 6 x [face + 2x90.00]
+   right prism; base 7-gon, sides (in e) [1, 1, 1, 1, 1, 1, 1], angles [105.0, 135.0, 135.0, 105.0, 165.0, 90.0, 165.0] (the angle at corner j lies between sides j-1 and j)
+   base: a convex heptagon; no convex polygon with 7 or more sides tiles the plane (Niven 1978) -> no tiling with all axes parallel
+row 12: cube, 3 caps, C2v, V/E/F 16/26/12
+   angle class 0: 90.0000 deg, cos^2 0, 8 edges, total length 8 e
+   angle class 1: 98.2132 deg, cos^2 1/49, 2 edges, total length 2 e
+   angle class 2: 112.2077 deg, cos^2 1/7, 4 edges, total length 4 e
+   angle class 3: 130.8934 deg, cos^2 3/7, 4 edges, total length 4 e
+   angle class 4: 135.0000 deg, cos^2 1/2, 4 edges, total length 4 e
+   angle class 5: 157.7923 deg, cos^2 6/7, 4 edges, total length 4 e
+   configuration 1 x 98.21 + 2 x 130.89  exact True
+   configuration 1 x 90.00 + 2 x 135.00  exact True
+   configuration 1 x 90.00 + 1 x 112.21 + 1 x 157.79  exact True
+   configuration face + 2 x 90.00  exact True
+   length balance: FEASIBLE, e.g. 2 x [1x98.21 + 2x130.89], 2 x [1x90.00 + 2x135.00], 4 x [1x90.00 + 1x112.21 + 1x157.79], 1 x [face + 2x90.00]
+row 13: cube, 3 caps, C2v, V/E/F 14/24/12 (2e edges)
+   angle class 0: 90.0000 deg, cos^2 0, 6 edges, total length 7 e
+   angle class 1: 116.5651 deg, cos^2 1/5, 4 edges, total length 4 e
+   angle class 2: 126.8699 deg, cos^2 9/25, 2 edges, total length 2 e
+   angle class 3: 129.2315 deg, cos^2 2/5, 4 edges, total length 4 e
+   angle class 4: 135.0000 deg, cos^2 1/2, 4 edges, total length 6 e
+   angle class 5: 140.7685 deg, cos^2 3/5, 4 edges, total length 4 e
+   configuration 2 x 116.57 + 1 x 126.87  exact True
+   configuration 1 x 90.00 + 2 x 135.00  exact True
+   configuration 1 x 90.00 + 1 x 129.23 + 1 x 140.77  exact True
+   configuration face + 2 x 90.00  exact True
+   length balance: FEASIBLE, e.g. 2 x [2x116.57 + 1x126.87], 3 x [1x90.00 + 2x135.00], 4 x [1x90.00 + 1x129.23 + 1x140.77]
+row 50: truncated tetrahedron, 4 caps, Td, V/E/F 12/18/8 (2e edges)
+   angle class 0: 70.5288 deg, cos^2 1/9, 6 edges, total length 12 e
+   angle class 1: 109.4712 deg, cos^2 1/9, 12 edges, total length 12 e
+   configuration 2 x 70.53 + 2 x 109.47  exact True
+   configuration face + 1 x 70.53 + 1 x 109.47  exact True
+   length balance: FEASIBLE, e.g. 6 x [2x70.53 + 2x109.47]
+row 53: truncated tetrahedron, 4 caps, C3v, V/E/F 18/30/14 (2e edges)
+   angle class 0: 70.5288 deg, cos^2 1/9, 3 edges, total length 3 e
+   angle class 1: 109.4712 deg, cos^2 1/9, 12 edges, total length 15 e
+   angle class 2: 125.2644 deg, cos^2 1/3, 9 edges, total length 9 e
+   angle class 3: 141.0576 deg, cos^2 49/81, 3 edges, total length 6 e
+   angle class 4: 164.2068 deg, cos^2 25/27, 3 edges, total length 3 e
+   configuration 1 x 109.47 + 2 x 125.26  exact True
+   configuration 2 x 109.47 + 1 x 141.06  exact True
+   configuration 1 x 70.53 + 1 x 125.26 + 1 x 164.21  exact True
+   configuration 2 x 70.53 + 2 x 109.47  exact True
+   configuration face + 1 x 70.53 + 1 x 109.47  exact True
+   length balance: FEASIBLE, e.g. 3 x [1x109.47 + 2x125.26], 6 x [2x109.47 + 1x141.06], 3 x [1x70.53 + 1x125.26 + 1x164.21]
+row 75: truncated octahedron, 3 caps, C3v, V/E/F 24/36/14 (2e edges)
+   angle class 0: 109.4712 deg, cos^2 1/9, 12 edges, total length 15 e
+   angle class 1: 125.2644 deg, cos^2 1/3, 24 edges, total length 30 e
+   configuration 1 x 109.47 + 2 x 125.26  exact True
+   length balance: FEASIBLE, e.g. 15 x [1x109.47 + 2x125.26]
+exact checks of configurations: 28/28
+FINAL ok

@@ -1,0 +1,59 @@
+cube | tri3 on a 4-fold axis  | field degree  2 | genuine walls   12, arcs   12 | classes: arcs   1, walls   1 | maps 24 | persistent zeros 22 | hull checks 1/1 | 0.1 s
+    arc  x 12 theta  -90.0000.. -60.0000: V=14 E=21 F=9 {'square (kept face of P)': 4, '7-gon from square and a face of K': 2, 'square (parallelogram)': 3}
+    wall x 12 theta    0.0000: V=12 E=18 F=8 2e=2 {'face of P parallel to an edge of K': 2} {'square (kept face of P)': 3, '6-gon from square and a face of K (1 sides 2e)': 2, '4-gon from square widened by an edge of K (2 sides 2e)': 1, 'square (parallelogram)': 2}
+cube | tri2+ on a 4-fold axis | field degree  2 | genuine walls    4, arcs    4 | classes: arcs   1, walls   1 | maps  8 | persistent zeros 10 | hull checks 1/1 | 0.0 s
+    arc  x  4 theta    0.0000..  90.0000: V=16 E=26 F=12 {'square (kept face of P)': 5, '6-gon from square widened by an edge of K': 1, '5-gon from a face of K widened by an edge of P': 2, 'rhombus': 4}
+    wall x  4 theta  180.0000: V=12 E=18 F=8 2e=2 {'face of P parallel to an edge of K': 6, 'face of K parallel to an edge of P': 8} {'square (kept face of P)': 3, '6-gon from square and a face of K (1 sides 2e)': 2, '4-gon from square widened by an edge of K (2 sides 2e)': 1, 'square (parallelogram)': 2}
+cube | tet3+ on a 4-fold axis | field degree  4 | genuine walls   12, arcs   12 | classes: arcs   1, walls   1 | maps 24 | persistent zeros 14 | hull checks 1/1 | 0.1 s
+    arc  x 12 theta  -90.0000.. -60.0000: V=18 E=32 F=16 {'square (kept face of P)': 5, '7-gon from square and a face of K': 1, 'triangle (kept face of K)': 3, 'rhombus': 4, 'square (parallelogram)': 3}
+    wall x 12 theta    0.0000: V=16 E=28 F=14 2e=2 {'face of P parallel to an edge of K': 4, 'face of K parallel to an edge of P': 4} {'square (kept face of P)': 4, '6-gon from square and a face of K (1 sides 2e)': 1, '4-gon from square widened by an edge of K (2 sides 2e)': 1, 'triangle (kept face of K)': 2, '4-gon from a face of K widened by an edge of P (1 side 2e)': 1, 'rhombus': 2, 'square (parallelogram)': 3}
+cube | tet2 on a 4-fold axis  | field degree  2 | genuine walls    8, arcs    8 | classes: arcs   1, walls   2 | maps  8 | persistent zeros 4 | hull checks 1/1 | 0.1 s
+    arc  x  8 theta    0.0000..  45.0000: V=20 E=36 F=18 {'square (kept face of P)': 4, '6-gon from square widened by an edge of K': 2, 'triangle (kept face of K)': 4, 'rhombus': 8}
+    wall x  4 theta  135.0000: V=16 E=24 F=10 2e=0 {'face of P parallel to an edge of K': 8} {'6-gon from square widened by an edge of K': 6, 'triangle (kept face of K)': 4}
+    wall x  4 theta  180.0000: V=16 E=28 F=14 2e=4 {'face of P parallel to an edge of K': 4, 'face of K parallel to an edge of P': 16} {'square (kept face of P)': 4, '4-gon from square widened by an edge of K (2 sides 2e)': 2, '4-gon from a face of K widened by an edge of P (1 side 2e)': 4, 'rhombus': 4}
+cube | tri3 on a 3-fold axis  | field degree  1 | genuine walls    6, arcs    6 | classes: arcs   1, walls   1 | maps 12 | persistent zeros 0 | hull checks 1/1 | 0.0 s
+    arc  x  6 theta  -90.0000.. -30.0000: V=18 E=33 F=17 {'square (kept face of P)': 6, 'triangle (kept face of K)': 2, 'rhombus': 9}
+    wall x  6 theta  -90.0000: V=15 E=24 F=11 2e=0 {'face of P parallel to an edge of K': 6} {'square (kept face of P)': 3, '6-gon from square widened by an edge of K': 3, 'triangle (kept face of K)': 2, 'square (parallelogram)': 3}
+cube | tri2+ on a 3-fold axis | field degree  2 | genuine walls   12, arcs   12 | classes: arcs   1, walls   2 | maps 12 | persistent zeros 0 | hull checks 1/1 | 0.0 s
+    arc  x 12 theta    0.0000..  30.0000: V=18 E=33 F=17 {'square (kept face of P)': 6, 'triangle (kept face of K)': 2, 'rhombus': 9}
+    wall x  6 theta  -90.0000: V=17 E=29 F=14 2e=0 {'face of K parallel to an edge of P': 8} {'square (kept face of P)': 6, '5-gon from a face of K widened by an edge of P': 2, 'rhombus': 6}
+    wall x  6 theta  180.0000: V=17 E=30 F=15 2e=0 {'face of P parallel to an edge of K': 2} {'square (kept face of P)': 5, '6-gon from square widened by an edge of K': 1, 'triangle (kept face of K)': 2, 'rhombus': 6, 'square (parallelogram)': 1}
+cube | tet3+ on a 3-fold axis | field degree  2 | genuine walls    9, arcs    9 | classes: arcs   2, walls   2 | maps  6 | persistent zeros 0 | hull checks 2/2 | 0.1 s
+    arc  x  6 theta   30.0000..  74.4775: V=22 E=42 F=22 {'square (kept face of P)': 6, 'triangle (kept face of K)': 4, 'rhombus': 12}
+    arc  x  3 theta   74.4775.. 105.5225: V=19 E=36 F=19 {'square (kept face of P)': 6, 'triangle (kept face of K)': 4, 'rhombus': 9}
+    wall x  6 theta  105.5225: V=19 E=33 F=16 2e=0 {'face of K parallel to an edge of P': 12} {'square (kept face of P)': 6, '5-gon from a face of K widened by an edge of P': 3, 'triangle (kept face of K)': 1, 'rhombus': 6}
+    wall x  3 theta  150.0000: V=16 E=24 F=10 2e=0 {'face of P parallel to an edge of K': 12} {'6-gon from square widened by an edge of K': 6, 'triangle (kept face of K)': 4}
+cube | tet2 on a 3-fold axis  | field degree  2 | genuine walls   12, arcs   12 | classes: arcs   1, walls   1 | maps 24 | persistent zeros 0 | hull checks 1/1 | 0.1 s
+    arc  x 12 theta  180.0000.. 210.0000: V=20 E=38 F=20 {'square (kept face of P)': 6, 'triangle (kept face of K)': 4, 'rhombus': 10}
+    wall x 12 theta    0.0000: V=18 E=32 F=16 2e=0 {'face of P parallel to an edge of K': 6, 'face of K parallel to an edge of P': 8} {'square (kept face of P)': 5, '7-gon from square and a face of K': 1, 'triangle (kept face of K)': 3, 'rhombus': 4, 'square (parallelogram)': 3}
+cube | tri3 on a 2-fold axis  | field degree  2 | genuine walls   12, arcs   12 | classes: arcs   1, walls   2 | maps 12 | persistent zeros 8 | hull checks 1/1 | 0.0 s
+    arc  x 12 theta  -90.0000.. -60.0000: V=17 E=29 F=14 {'square (kept face of P)': 6, '5-gon from a face of K widened by an edge of P': 2, 'rhombus': 6}
+    wall x  6 theta  -90.0000: V=16 E=26 F=12 2e=0 {'face of P parallel to an edge of K': 2} {'square (kept face of P)': 5, '6-gon from square widened by an edge of K': 1, '5-gon from a face of K widened by an edge of P': 2, 'rhombus': 4}
+    wall x  6 theta   60.0000: V=14 E=24 F=12 2e=3 {'face of P parallel to an edge of K': 4} {'square (kept face of P)': 4, '4-gon from square widened by an edge of K (2 sides 2e)': 2, '4-gon from a face of K widened by an edge of P (1 side 2e)': 2, 'rhombus': 4}
+cube | tri2+ on a 2-fold axis | field degree  2 | genuine walls    4, arcs    4 | classes: arcs   1, walls   2 | maps  4 | persistent zeros 0 | hull checks 1/1 | 0.0 s
+    arc  x  4 theta  180.0000.. 270.0000: V=18 E=33 F=17 {'square (kept face of P)': 6, 'triangle (kept face of K)': 2, 'rhombus': 9}
+    wall x  2 theta   90.0000: V=14 E=24 F=12 2e=3 {'face of P parallel to an edge of K': 4, 'face of K parallel to an edge of P': 8} {'square (kept face of P)': 4, '4-gon from square widened by an edge of K (2 sides 2e)': 2, '4-gon from a face of K widened by an edge of P (1 side 2e)': 2, 'rhombus': 4}
+    wall x  2 theta  180.0000: V=14 E=21 F=9 2e=0 {'face of P parallel to an edge of K': 6, 'face of K parallel to an edge of P': 16} {'square (kept face of P)': 4, '7-gon from square and a face of K': 2, 'square (parallelogram)': 3}
+cube | tet3+ on a 2-fold axis | field degree  4 | genuine walls   24, arcs   24 | classes: arcs   2, walls   3 | maps 12 | persistent zeros 4 | hull checks 2/2 | 0.2 s
+    arc  x 12 theta -110.7048.. -90.0000: V=21 E=39 F=20 {'square (kept face of P)': 6, 'triangle (kept face of K)': 3, '5-gon from a face of K widened by an edge of P': 1, 'rhombus': 10}
+    arc  x 12 theta  -69.2952.. -60.0000: V=20 E=37 F=19 {'square (kept face of P)': 6, 'triangle (kept face of K)': 3, '5-gon from a face of K widened by an edge of P': 1, 'rhombus': 9}
+    wall x 12 theta -110.7048: V=20 E=36 F=18 2e=0 {'face of K parallel to an edge of P': 4} {'square (kept face of P)': 6, 'triangle (kept face of K)': 2, '5-gon from a face of K widened by an edge of P': 2, 'rhombus': 8}
+    wall x  6 theta  -90.0000: V=20 E=36 F=18 2e=0 {'face of P parallel to an edge of K': 2} {'square (kept face of P)': 5, '6-gon from square widened by an edge of K': 1, 'triangle (kept face of K)': 3, '5-gon from a face of K widened by an edge of P': 1, 'rhombus': 8}
+    wall x  6 theta   60.0000: V=18 E=33 F=17 2e=2 {'face of P parallel to an edge of K': 6, 'face of K parallel to an edge of P': 4} {'square (kept face of P)': 5, '4-gon from square widened by an edge of K (2 sides 2e)': 1, 'triangle (kept face of K)': 2, '4-gon from a face of K widened by an edge of P (1 side 2e)': 2, 'rhombus': 6, 'square (parallelogram)': 1}
+cube | tet2 on a 2-fold axis  | field degree  2 | genuine walls    8, arcs    8 | classes: arcs   1, walls   2 | maps  8 | persistent zeros 0 | hull checks 1/1 | 0.1 s
+    arc  x  8 theta  -45.0000..   0.0000: V=20 E=38 F=20 {'square (kept face of P)': 6, 'triangle (kept face of K)': 4, 'rhombus': 10}
+    wall x  4 theta  -45.0000: V=16 E=28 F=14 2e=4 {'face of P parallel to an edge of K': 8, 'face of K parallel to an edge of P': 16} {'square (kept face of P)': 4, '4-gon from square widened by an edge of K (2 sides 2e)': 2, '4-gon from a face of K widened by an edge of P (1 side 2e)': 4, 'rhombus': 4}
+    wall x  4 theta    0.0000: V=16 E=29 F=15 2e=3 {'face of P parallel to an edge of K': 6, 'face of K parallel to an edge of P': 8} {'square (kept face of P)': 4, '4-gon from square widened by an edge of K (2 sides 2e)': 2, 'triangle (kept face of K)': 2, '4-gon from a face of K widened by an edge of P (1 side 2e)': 2, 'rhombus': 4, 'square (parallelogram)': 1}
+  CONTROL PASS stored position 3 caps D3   V=18 E=33 F=17 (D3: corners on 2-fold axes) found in [('tri3 on a 3-fold axis', 'arc'), ('tri2+ on a 2-fold axis', 'arc')]
+  CONTROL PASS stored position 3 caps C3v  V=15 E=24 F=11 (#49: a face of the tetrahedron inscribed in the coordinate cube; C3v: ) found in [('tri3 on a 3-fold axis', 'wall')]
+  CONTROL PASS stored position 3 caps C2v  V=12 E=18 F=8 (C2v: in a mirror plane, one corner on a 2-fold axis) found in [('tri3 on a 4-fold axis', 'wall'), ('tri2+ on a 4-fold axis', 'wall')]
+  CONTROL PASS stored position 3 caps C2v  V=14 E=21 F=9 (C2v: in a mirror plane, one corner on a 2-fold axis) found in [('tri3 on a 4-fold axis', 'arc'), ('tri2+ on a 2-fold axis', 'wall')]
+  CONTROL PASS stored position 3 caps C2v  V=16 E=26 F=12 (C2v: in a mirror plane, one corner on a 2-fold axis) found in [('tri2+ on a 4-fold axis', 'arc'), ('tri3 on a 2-fold axis', 'wall')]
+  CONTROL PASS stored position 3 caps C2v  V=14 E=24 F=12 (C2v: in a mirror plane, one corner on a 2-fold axis) found in [('tri3 on a 2-fold axis', 'wall'), ('tri2+ on a 2-fold axis', 'wall')]
+  CONTROL PASS stored position 4 caps Td   V=16 E=24 F=10 (#49: tetrahedron inscribed in the coordinate cube; C2v: 2-fold axis on) found in [('tet2 on a 4-fold axis', 'wall'), ('tet3+ on a 3-fold axis', 'wall')]
+  CONTROL PASS stored position 4 caps D2d  V=16 E=28 F=14 (C2v: 2-fold axis on a 2-fold axis, two mirror planes shared; D2: 2-fol) found in [('tet2 on a 4-fold axis', 'wall'), ('tet2 on a 2-fold axis', 'wall')]
+  CONTROL PASS stored position 4 caps C3v  V=19 E=36 F=19 (C3v: 3-fold axis on a 3-fold axis, mirror planes shared) found in [('tet3+ on a 3-fold axis', 'arc')]
+  CONTROL PASS stored position 4 caps C2v  V=16 E=29 F=15 (C2v: 2-fold axis on a 2-fold axis, two mirror planes shared) found in [('tet2 on a 2-fold axis', 'wall')]
+cube: 12 families; hull checks 14/14; 2 s
+controls: stored cap positions found in a family with equal V, E, F, 2e edges: 10/10
+FINAL ok

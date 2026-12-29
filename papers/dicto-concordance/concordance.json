@@ -14098,7 +14098,8 @@
   ],
   "49": [
    "Credit George W. Hart, 'Zonish Polyhedra' (1998), for stretching Platonic/Archimedean seeds along edge directions; add the stretch census (52 classes on rotation axes, exact face structures, 95/95 checks; regular-faced only J7, J15, J36, J43; Dehn zero only for cube, TO, tCO, tID stretches): studies/2026-12-28-archimedean-stretches. Open question 2 (five-fold stretch prior art) stays: not found in the sources checked. (29 Dec 2026)",
-   "Answer open question 1 for the caps: 114 cap solids of the 13 Archimedean solids in symmetric positions (66 three caps, 48 four caps; 39 equal-edged; regular-faced only one, truncated tetrahedron + four caps turned the other way = truncated octahedron; Dehn zero 21: all three-caps of TO, tCO, tID and all four-caps of the truncated tetrahedron), with the 46 Platonic ones (J3, cuboctahedron, truncated tetrahedron as #49 states; cube + four caps = equilateral chamfered tetrahedron). Credit MathWorld for tetrahedron + reflected tetrahedron = cuboctahedron. Tiling of the Dehn-zero stretches settled: cube 4-, 3-, 2-fold and TO 2-fold tile by a lattice (exact lattices); TO 3- and 4-fold, all tCO and tID stretches fill space in no arrangement (edge-angle test; translations by Venkov-McMullen). studies/2026-12-28-archimedean-stretches, README sections 'Caps (29 Dec)' and 'Tiling tests of the Dehn-zero stretches (29 Dec)'; caps 17/17, Dehn controls 16/16, tiling 20/20 checks. (29 Dec 2026)"
+   "Answer open question 1 for the caps: 114 cap solids of the 13 Archimedean solids in symmetric positions (66 three caps, 48 four caps; 39 equal-edged; regular-faced only one, truncated tetrahedron + four caps turned the other way = truncated octahedron; Dehn zero 21: all three-caps of TO, tCO, tID and all four-caps of the truncated tetrahedron), with the 46 Platonic ones (J3, cuboctahedron, truncated tetrahedron as #49 states; cube + four caps = equilateral chamfered tetrahedron). Credit MathWorld for tetrahedron + reflected tetrahedron = cuboctahedron. Tiling of the Dehn-zero stretches settled: cube 4-, 3-, 2-fold and TO 2-fold tile by a lattice (exact lattices); TO 3- and 4-fold, all tCO and tID stretches fill space in no arrangement (edge-angle test; translations by Venkov-McMullen). studies/2026-12-28-archimedean-stretches, README sections 'Caps (29 Dec)' and 'Tiling tests of the Dehn-zero stretches (29 Dec)'; caps 17/17, Dehn controls 16/16, tiling 20/20 checks. (29 Dec 2026)",
+   "Add (29 Dec 2026, evening; same study): stretches in every direction (417 classes; no regular-faced stretch off the axes); an angle bound for Minkowski sums (Lemma 3: theta* bound; no stretch or cap solid of tCO or tID ever fills space; the TO stretch tiles only along its edge directions; TO three caps tile-candidate only at the symmetric C3v position); 200 one-parameter cap families on 17 solids (1510 classes, controls 154/154, hull checks 190/190; snub dodecahedron queued); snub caps' Dehn invariant nonzero, exact proof; cube + four caps = equilateral chamfered tetrahedron by exact corners (credit MathWorld); Proposition 2 wording corrected (alpha + beta = pi + theta_d); Dehn-zero cap leads: cube three-cap D3 excluded by length balance, eight open (see parked). Draft UNFINISHED-archimedean-stretches-and-caps-2912-2259.pdf."
   ],
   "139": [
    "Division completeness (Fable, 29 Dec; studies/2026-12-28-goldberg-division-atlas): Theorems A and B: 8-XXXVI is not a symmetry division of 16-I at any fraction, nor of either symmetric half of 16-I; state as theorems with the complete division lists (TO 163, 16-I 73 pairs) and their limits (convex parts, central planar cuts, RUNNER reading for k >= 5 open, family step by hand until the sphere-cell routine lands). Also 8-XXX: no hexagonal prism is four copies (proved every member, Prism pairs by other motions, 29 Dec); '1/4' = by volume, column tiling Cmc2_1. (29 Dec 2026)"
@@ -15431,27 +15432,20 @@
     "unpark_when": "spherical polygon tilings in the library, or a decision to formalise them for the Goldberg book"
    },
    {
-    "what": "General-direction stretches of the truncated octahedron, truncated cuboctahedron and truncated icosidodecahedron: the exceptional directions (measure zero in each cell) where an accidental dihedral-angle relation could allow a tiling by other motions",
-    "where": "studies/2026-12-28-archimedean-stretches (README \"General directions (sphere cells, 29 Dec)\")",
-    "since": "2026-12-29 (Claude, sphere cells step)",
-    "why": "each relation is a transcendental equation in the direction (arccosines summing to a multiple of pi); translation tilings are fully excluded, other motions only for almost every direction",
-    "unpark_when": "a method for the solution sets of such angle relations on a cell, or a use for one of these solids",
-    "last_looked": "2026-12-29"
+    "what": "Archimedean caps in three-parameter positions (K turned freely): face structures, and tiling of the cube's three caps and the truncated tetrahedron's four caps off the symmetric positions (one-parameter families done 29 Dec; TO, tCO, tID settled in every position by the angle bound)",
+    "where": "studies/2026-12-28-archimedean-stretches (README \"Not done\", \"Caps turned about an axis\", \"Angle bound\")",
+    "since": "2026-12-29 (Claude, from the caps step of 29 Dec)",
+    "why": "with three turning angles the walls are quadric surfaces in rotation space; an exact cell decomposition of a quadric arrangement (CAD or sweep) is not written",
+    "unpark_when": "an exact cell decomposition of an arrangement of quadrics in rotation space, or DICTO asks for a particular cap family",
+    "last_looked": "2026-12-29 (one-parameter families step)"
    },
    {
-    "what": "Archimedean caps in positions not fixed by symmetry (only #49's cube position is listed among them; the others are continuous families)",
-    "where": "studies/2026-12-28-archimedean-stretches (README \"General directions (sphere cells, 29 Dec)\", last part; \"Not done\")",
+    "what": "Archimedean caps: eight Dehn-zero cap solids undecided for space filling (caps.json rows 9-13 cube three-caps, 50 and 53 truncated-tetrahedron four-caps, 75 truncated-octahedron three-cap; row 8 excluded by length balance 29 Dec)",
+    "where": "studies/2026-12-28-archimedean-stretches (README \"Tiling tests of the cap leads\", \"Not done\")",
     "since": "2026-12-29 (Claude, from the caps step of 29 Dec)",
-    "why": "the direction-sphere routine exists (29 Dec) but does not carry over: with three turning angles the walls are quadric surfaces in rotation space, not great circles",
-    "unpark_when": "an exact cell decomposition of an arrangement of quadrics in rotation space (or a decision to do the one-parameter families, K turned about one axis, which the present tools reach)",
-    "last_looked": "2026-12-29 (sphere cells step)"
-   },
-   {
-    "what": "Archimedean caps: space-filling tests of the nine Dehn-zero cap solids that pass the edge-angle test (six three-caps of the cube, one three-cap of the truncated octahedron, two four-caps of the truncated tetrahedron)",
-    "where": "studies/2026-12-28-archimedean-stretches (README \"Not done\")",
-    "since": "2026-12-29 (Claude, from the caps step of 29 Dec)",
-    "why": "none is centrally symmetric, so no translation tiling; a tiling needs turned copies and no search over crystallographic arrangements is written",
-    "unpark_when": "a crystallographic tiling search for a single convex solid exists, or DICTO asks for these nine"
+    "why": "every necessary test passes (edge configurations, length balance, prism sections, angle bound, honeycomb search to period index 40); no general method decides whether one polyhedron tiles space",
+    "unpark_when": "the queued index-60 honeycomb search for row 50 ends (scripts/queue_families.sh), a corona (Heesch) search for a single convex solid exists, or DICTO asks for one of the eight",
+    "last_looked": "2026-12-29 (tiling tests of the leads)"
    },
    {
     "what": "8-XXX: is every tiling by 8-XXX made of hexagonal-prism columns, and can a column be filled a second way?",
