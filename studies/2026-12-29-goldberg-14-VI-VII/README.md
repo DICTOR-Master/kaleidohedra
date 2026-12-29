@@ -50,7 +50,7 @@ the lattice cell, checked exactly in every run.
   foreground only); stopped by hand, fitter made faster and split in two stages; a second run was again moved to the
   background when the stop instruction arrived, and was stopped.
 
-## Verdicts (as of the stop)
+## Verdicts (as of the stop; superseded: see "Fig. 3 fit through the queue" and "Plate 2 fits" below: 14-VI MATCHED, 14-VII UNDECIDED)
 - 14-VI: rebuilt exactly, row matches; drawing match not finished: **NOT YET MATCHED** (first row 0.76 px, no control yet).
 - 14-VII: rebuilt exactly, row matches; drawing not compared: **NOT YET MATCHED**.
 Corner lists: not written to a file yet. They come from g14lib.cell(D, G), e.g. cell(Fr(3,4), Fr(1,2)) for 14-VI and

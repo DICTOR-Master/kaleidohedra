@@ -4,6 +4,9 @@ DICTO 28 Dec 2026: Goldberg's constructions do not exist in isolation: he worked
 joining, trimming), so all his papers are one connected study; what is solved should settle what is open, connections make the proofs,
 and "if all divisions of parent solids are known there is probably little else to find". A new final paper on Goldberg will connect
 his constructions and proofs across all his papers, built from a concordance of Goldberg that we also use to work through his papers.
+Sources: Goldberg's Parts I-VII as in each Part's study; the 1979 rows from M. Goldberg, Convex polyhedral space-fillers of more than
+twelve faces, Geom. Dedicata 8 (1979) 491-500, doi:10.1007/BF00183263.
+
 
 - goldberg-concordance.json (scripts/concordance.py): one record per symbol: part, construction, parent and fraction, printed row,
   Lean space-filling theorem (by name), siblings (same parent). First version: 194 symbols, 76 with a parsed parent, 110 printed rows,
@@ -647,11 +650,12 @@ Union instance (12-X on a median = four 7-XXIX-1): NOT FINISHED, stopped on inst
    Obstacle: the lemma needs the union of the four pieces to be convex, i.e. equal to the hull of the 14 corners; "hull inside
    the union" is a covering statement with symbolic (f, g) in the root-3 coordinates of Part III, which needs a second
    separation proof of the size of the one above (the hull against every other pinwheel piece). Not mathematical; not done.
-5. 14-VI and 14-VII: no solid exists to state a theorem about. The atlas has their rows only (rows1979.py); Goldberg's text
-   says "similar to" 13-III (triangular honeycomb); no coordinates have been rebuilt in any study. Obstacle: the rebuild from
-   the 1979 figures comes first (drawing-first rule), then a certificate as for 14-V.
-6. 14-VIII and 13-I-0 (and 13-I): the same obstacle. Part V's thirteen-I study has a floating-point cell family being fitted
-   to Goldberg's Figs. 5 to 7 (open14.py, cell_family.py), no exact solid yet.
+5. 14-VI and 14-VII: (updated 29 Dec) rebuilt exactly as Dirichlet regions of the 13-III honeycomb (study
+   2026-12-29-goldberg-14-VI-VII: 14-VI at D = 3/4, G < 1; 14-VII on D = 1/4 + G/2); 14-VI drawing MATCHED (Fig. 3), 14-VII
+   undecided. Left: their Lean certificates.
+6. 14-VIII, 13-I-0, 13-I: (updated 29 Dec) 13-I and 13-I-0 are exact Dirichlet cells of the 4_2 orbit (gaps36 Lean scratch;
+   one member each in Lean, region proof under way). 14-VIII: only a candidate (the 14-faced region of the 13-I family, with its
+   row), not yet compared with Goldberg's drawing or the earlier rebuild.
 7. 14-V, 14-V-0, 13-II, 13-II-0 over every layer distance: proved for one layer distance each with all linear images; the
    family is not one theorem because Cert needs rational corners. The symbolic method used for 12-X would apply (parameters:
    the layer distance); not done.
