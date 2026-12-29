@@ -557,4 +557,6 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
   with the cut corner); fixed on the 4x grid before any number was used; (g) a trivial python3 print chained before a grep
   on the interface machine, against the compute-host rule; refused by the permission check, nothing ran. STATUS: verdicts entered (README,
   goldberg-concordance.json); drawing-sweep.json still lists 10-XIV as undecided (not named in the brief; left for the
-  coordinator); open: 10-XXIII against its recorded parent 74-74.
+  coordinator); open: 10-XXIII against its recorded parent 74-74. (h) the commit hooks refused twice: capfam_fit.py printed FINAL ok
+  unconditionally (now conditional), and two script docstrings and one output named the host python path and home folder (removed,
+  commit amended before the push).
