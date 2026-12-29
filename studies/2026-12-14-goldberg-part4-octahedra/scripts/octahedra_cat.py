@@ -4,7 +4,7 @@ the exact script checking that symbol also checks. Each construction is taken fr
 intersection of half-spaces or the hull of given corners: no new geometry, except the right prisms 8-I, 8-II, 8-III, built here
 over one hexagon of each of the three plane-filling families (Reinhardt; Kershner [9]); their family conditions are checked
 exactly by hexagon_types() (side lengths squared and angle sums, under every labelling).
-Not here: 8-XXX and 8-XXXVI (not rebuilt, parked), 8-II-s, 8-III-s and their -0 forms (not rebuilt), 8-I-2-0 (a heptahedron,
+Not here: 8-XXX (rebuilt and proved in Lean, P4XXX.lean; drawn in its own script) and 8-XXXVI (not found), 8-II-s, 8-III-s and their -0 forms (not rebuilt), 8-I-2-0 (a heptahedron,
 exact_i_slices.py). The checks (8 faces, Goldberg's printed formula) are made by fig_p4_gallery.py. With Claude (Anthropic)."""
 import os, itertools
 from fractions import Fraction as Fr
