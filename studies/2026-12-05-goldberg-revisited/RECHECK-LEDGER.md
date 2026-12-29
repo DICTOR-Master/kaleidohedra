@@ -475,3 +475,4 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
   matching reversed, caught by the tiling check (overlaps). All fixed before any claim. (i) the root chains of the 19 Part I
   rows were all "to check" because lineage.py had not been rerun after they were added; rerun, 68 -> 36 to check. STATUS:
   resolved as stated; open items listed with obstacles in the README sections.
+- 29 Dec: stills-only film runs printed 'FINAL ok (stills only)'; dbbjob.sh needs a plain 'FINAL ok' line, so five good runs raised failure alerts. Fixed in run_pilot_whole.sh (plain FINAL ok after a 'stills only' line).

@@ -195,3 +195,13 @@ DICTO 28 Dec could not see the T and O gaps fill as clearly as the other three (
 ## Jewel colours (DICTO 29 Dec)
 
 DICTO: "deeper richer colours ... translucent but deep colours like jewels: amethyst, blue sapphire, emerald, ruby, citrine ... tips only, not too visible, so facets are the focus". film.js: deep element hues (D 6a1fb8, I 0d3fc4, C 078a4c, T b30a2c, O e39c0c), classes as depths of one jewel (no white tints), outward tips at alpha factor 0.45; ghost lines and number rows keep the element colours. Trial platfilm-jewels1 FINAL ok (stills of all five, T clip) looked at and shown to DICTO; he asked for the full re-render and the site swap (platfilm-jewels-full).
+
+## Building block, wire outlines, tip fade (DICTO 29 Dec) and full render platfilm-jewels-full2
+DICTO 29 Dec: "the spikes need to be fainter", "heptahedra go more transparent towards the tips … only by a fine degree",
+"heptahedra should only be in one position as a placeholder the rest should be wire frames, only building one shows to show
+what is building block", "do by volume". page-v2/film.js: tips beyond the current shell's facet planes fade (TIP_F 0.22,
+TIP_D 0.04); each piece eases toward its tips (PIECE_TIP_A 0.72); the waiting solids keep wire outlines, and one heptahedron
+(K0) stands at each solid's slot during its passage, scaled to equal volume (BLOCK_V = tetrahedron block volume at reach
+0.85; scale cbrt(BLOCK_V / vol(K0))). Trials platfilm-jewels2..5 (stills, looked at). Full render platfilm-jewels-full2:
+FINAL ok; frames compared with the trial stills (match); homepage loop 60.03 s, 0 decode errors. Queued for the site
+(dictospheres 46acf2e, cache ?v=3). Stills-only runs now print a plain FINAL ok line (they had raised false failure alerts).
