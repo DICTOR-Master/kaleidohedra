@@ -1092,9 +1092,9 @@
    "app_build": "none",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part IV drawing once-over\": by eye; 8-XXX drawn ratios (123/627 -> z9 = -3/4); 8-XXXVI structure Q fits 14.4 px (not in the concordance)",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B4)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "famfit 30 Dec (b300a044a): his edge graph is V27 (hexagonal sixth) corner for corner, but proportions differ for every member (best 4.14 vs control 7-XXIX 4.74); reading (a) (Part IV Lean, 1/6 of 14-I) excluded exactly: five parallel edge lines drawn, (a) allows four (x27_drawinv.py)",
+   "needs_fit": false,
    "batch": "B4"
   },
   "8-XXVII-0": {
@@ -1909,9 +1909,9 @@
    "app_build": "none",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part VI: every rebuilt decahedron compared\": p6_drawfit grid search (line for line 10-XXVI, 10-XXII, 10-XIII, 10-XXV; good 10-II, 10-XVIII, 10-XXI, 10-XXIII, 10-XIX); search failed its recovery test, no wrong-model control: not verdicts",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B6)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "famfit 30 Dec (b300a044a): own best 3.68 vs controls 3.73 (9-XXII half), 3.88 (8-XXXIX half), no margin; exact check x23_drawinv.py: apex-parallel segments are 1/2 the apex span for every member, drawn 0.54-0.59 (his parent has lower caps)",
+   "needs_fit": false,
    "batch": "B6"
   },
   "10-XXV": {
