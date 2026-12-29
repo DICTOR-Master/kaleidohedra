@@ -1,0 +1,277 @@
+{
+ "polytope": "16-cell",
+ "cones (pieces of the body)": 16,
+ "vertices": 8,
+ "volume control": "sum of the 16 cone simplices = 2/3 = known volume of the polytope (Coxeter)",
+ "body": "16 pieces, 3/4 of the polytope: volume 1/2",
+ "shells": [
+  {
+   "d": 0,
+   "pieces per cone": 1,
+   "pieces": 16,
+   "build pieces": 16,
+   "turned pieces": 0,
+   "corners of whole shell d": 33,
+   "corners of the filled build to depth d": 33,
+   "lattice corners per cone": 11
+  },
+  {
+   "d": 1,
+   "pieces per cone": 5,
+   "pieces": 80,
+   "build pieces": 64,
+   "turned pieces": 16,
+   "corners of whole shell d": 136,
+   "corners of the filled build to depth d": 137,
+   "lattice corners per cone": 31
+  },
+  {
+   "d": 2,
+   "pieces per cone": 14,
+   "pieces": 224,
+   "build pieces": 160,
+   "turned pieces": 64,
+   "corners of whole shell d": 368,
+   "corners of the filled build to depth d": 377,
+   "lattice corners per cone": 65
+  },
+  {
+   "d": 3,
+   "pieces per cone": 30,
+   "pieces": 480,
+   "build pieces": 320,
+   "turned pieces": 160,
+   "corners of whole shell d": 792,
+   "corners of the filled build to depth d": 833,
+   "lattice corners per cone": 117
+  },
+  {
+   "d": 4,
+   "pieces per cone": 55,
+   "pieces": 880,
+   "build pieces": 560,
+   "turned pieces": 320,
+   "corners of whole shell d": 1472,
+   "corners of the filled build to depth d": 1601,
+   "lattice corners per cone": 191
+  },
+  {
+   "d": 5,
+   "pieces per cone": 91,
+   "pieces": 1456,
+   "build pieces": 896,
+   "turned pieces": 560,
+   "corners of whole shell d": 2472,
+   "corners of the filled build to depth d": 2793,
+   "lattice corners per cone": 291
+  },
+  {
+   "d": 6,
+   "pieces per cone": 140,
+   "pieces": 2240,
+   "build pieces": 1344,
+   "turned pieces": 896,
+   "corners of whole shell d": 3856,
+   "corners of the filled build to depth d": 4537,
+   "lattice corners per cone": 421
+  },
+  {
+   "d": 7,
+   "pieces per cone": 204,
+   "pieces": 3264,
+   "build pieces": 1920,
+   "turned pieces": 1344,
+   "corners of whole shell d": 5688,
+   "corners of the filled build to depth d": 6977,
+   "lattice corners per cone": 585
+  },
+  {
+   "d": 8,
+   "pieces per cone": 285,
+   "pieces": 4560,
+   "build pieces": 2640,
+   "turned pieces": 1920,
+   "corners of whole shell d": 8032,
+   "corners of the filled build to depth d": 10273,
+   "lattice corners per cone": 787
+  },
+  {
+   "d": 9,
+   "pieces per cone": 385,
+   "pieces": 6160,
+   "build pieces": 3520,
+   "turned pieces": 2640,
+   "corners of whole shell d": 10952,
+   "corners of the filled build to depth d": 14601,
+   "lattice corners per cone": 1031
+  }
+ ],
+ "sequences": {
+  "pieces": [
+   16,
+   80,
+   224,
+   480,
+   880,
+   1456,
+   2240,
+   3264,
+   4560,
+   6160
+  ],
+  "pieces in all": [
+   16,
+   96,
+   320,
+   800,
+   1680,
+   3136,
+   5376,
+   8640,
+   13200,
+   19360
+  ],
+  "corners of whole shell": [
+   33,
+   136,
+   368,
+   792,
+   1472,
+   2472,
+   3856,
+   5688,
+   8032,
+   10952
+  ],
+  "corners of the filled build": [
+   33,
+   137,
+   377,
+   833,
+   1601,
+   2793,
+   4537,
+   6977,
+   10273,
+   14601
+  ]
+ },
+ "corners on the polytope scaled by L/2, cone lattice (L = 1, 2, ...)": [
+  8,
+  32,
+  88,
+  192,
+  360,
+  608,
+  952,
+  1408,
+  1992,
+  2720,
+  3608
+ ],
+ "fits": {
+  "corners of whole shell": [
+   {
+    "degree": 3,
+    "coefficients (constant first)": [
+     "33",
+     "119/2",
+     "33",
+     "21/2"
+    ],
+    "holds on all computed terms": false,
+    "terms beyond the fit": 6,
+    "from d": 0
+   },
+   {
+    "degree": 3,
+    "coefficients (constant first)": [
+     "32",
+     "184/3",
+     "32",
+     "32/3"
+    ],
+    "holds on all computed terms": true,
+    "terms beyond the fit": 5,
+    "from d": 1
+   },
+   {
+    "degree": 3,
+    "coefficients (constant first)": [
+     "32",
+     "184/3",
+     "32",
+     "32/3"
+    ],
+    "holds on all computed terms": true,
+    "terms beyond the fit": 4,
+    "from d": 2
+   }
+  ],
+  "corners of the filled build": [
+   {
+    "degree": 4,
+    "coefficients (constant first)": [
+     "33",
+     "176/3",
+     "106/3",
+     "28/3",
+     "2/3"
+    ],
+    "holds on all computed terms": true,
+    "terms beyond the fit": 5,
+    "from d": 0
+   },
+   {
+    "degree": 4,
+    "coefficients (constant first)": [
+     "33",
+     "176/3",
+     "106/3",
+     "28/3",
+     "2/3"
+    ],
+    "holds on all computed terms": true,
+    "terms beyond the fit": 4,
+    "from d": 1
+   },
+   {
+    "degree": 4,
+    "coefficients (constant first)": [
+     "33",
+     "176/3",
+     "106/3",
+     "28/3",
+     "2/3"
+    ],
+    "holds on all computed terms": true,
+    "terms beyond the fit": 3,
+    "from d": 2
+   }
+  ],
+  "skin corners (L from 1)": [
+   {
+    "degree": 3,
+    "coefficients (constant first)": [
+     "0",
+     "16/3",
+     "0",
+     "8/3"
+    ],
+    "holds on all computed terms": true,
+    "terms beyond the fit": 7
+   }
+  ]
+ },
+ "filling check": {
+  "depth": 2,
+  "sample points in the polytope scaled by (D+1)/2": 60,
+  "in exactly one cone": 60,
+  "in exactly one piece of the filled build": 60,
+  "control, windows left empty: points in no piece": 4,
+  "control, corners cut by a third instead of a half: points in no piece": 14,
+  "fixed controls": "centre of a turned piece: in one piece of the filled build, in none when the windows are left empty; a point with fractional sum 39/20: in one piece, in none when the corners are cut by a third"
+ },
+ "seconds": 0.3,
+ "FINAL": "ok"
+}

@@ -1,0 +1,547 @@
+{
+ "5-cell": {
+  "star": {
+   "cells": 4,
+   "link corners": 4,
+   "link solid": "tetrahedron (T)"
+  },
+  "squash": {
+   "edge^2 of the cell": "8",
+   "(centre to corner)^2 in the shadow": "3"
+  },
+  "test 1: growth on the cell hyperplanes through v, projected along v": {
+   "0": {
+    "pieces": 4,
+    "shadow = whole shell of the link solid, piece by piece": true,
+    "control (pieces cut by a half)": false
+   },
+   "1": {
+    "pieces": 16,
+    "shadow = whole shell of the link solid, piece by piece": true,
+    "control (pieces cut by a half)": false
+   },
+   "2": {
+    "pieces": 36,
+    "shadow = whole shell of the link solid, piece by piece": true,
+    "control (pieces cut by a half)": false
+   },
+   "shell 1 leaves the surface": "a point of a shell-1 piece lies in its cell hyperplane and outside the polytope (cell inequality 1.8333 > 1)"
+  },
+  "test 2: 4D growth cut by s_v = 1/2, projected along v": {
+   "0": {
+    "pieces": 4,
+    "corners of each section": 10,
+    "section at s_v = 1/2, projected = whole shell of the link solid scaled by 3/4": true,
+    "control (section at s_v = 1/3)": false
+   },
+   "affine dimension of the section hypersurface over the star": 4,
+   "1": {
+    "pieces": 16,
+    "corners of each section": 10,
+    "section at s_v = 1/2, projected = whole shell of the link solid scaled by 3/4": true,
+    "control (section at s_v = 1/3)": false
+   },
+   "2": {
+    "pieces": 36,
+    "corners of each section": 10,
+    "section at s_v = 1/2, projected = whole shell of the link solid scaled by 3/4": true,
+    "control (section at s_v = 1/3)": false
+   }
+  },
+  "test 3: flat slices at right angles to v": {
+   "between +0.3750 (3/8)": {
+    "pieces cut": 60,
+    "sections with 10 corners and 7 faces": 52,
+    "(shell, corners, faces): count": {
+     "(0, 4, 4)": 4,
+     "(1, 9, 8)": 4,
+     "(2, 10, 7)": 16,
+     "(3, 10, 7)": 36
+    }
+   },
+   "quarter +0.2500 (1/4)": {
+    "pieces cut": 72,
+    "sections with 10 corners and 7 faces": 40,
+    "(shell, corners, faces): count": {
+     "(0, 10, 7)": 4,
+     "(1, 4, 4)": 12,
+     "(1, 9, 8)": 4,
+     "(2, 4, 4)": 4,
+     "(2, 9, 8)": 12,
+     "(3, 10, 7)": 36
+    }
+   },
+   "quarter +0.7500 (3/4)": {
+    "pieces cut": 36,
+    "sections with 10 corners and 7 faces": 4,
+    "(shell, corners, faces): count": {
+     "(1, 10, 7)": 4,
+     "(2, 4, 4)": 12,
+     "(2, 9, 8)": 4,
+     "(3, 4, 4)": 4,
+     "(3, 9, 8)": 12
+    }
+   }
+  },
+  "test 3: depth of the filled build cut": 3,
+  "test 3: slices made of heptahedra only": [],
+  "test 4: shadow of the 4D body pieces of the star": {
+   "pieces": 4,
+   "each shadow": "the link tetrahedron (centre, a, b, c) cut at a, b, c by a half: 7 corners, 7 faces (3 four-sided, 4 triangles)",
+   "outer corners = edge midpoints of the link solid": 6
+  }
+ },
+ "16-cell": {
+  "star": {
+   "cells": 8,
+   "link corners": 6,
+   "link solid": "octahedron (O)"
+  },
+  "squash": {
+   "edge^2 of the cell": "2",
+   "(centre to corner)^2 in the shadow": "1"
+  },
+  "test 1: growth on the cell hyperplanes through v, projected along v": {
+   "0": {
+    "pieces": 8,
+    "shadow = whole shell of the link solid, piece by piece": true,
+    "control (pieces cut by a half)": false
+   },
+   "1": {
+    "pieces": 32,
+    "shadow = whole shell of the link solid, piece by piece": true,
+    "control (pieces cut by a half)": false
+   },
+   "2": {
+    "pieces": 72,
+    "shadow = whole shell of the link solid, piece by piece": true,
+    "control (pieces cut by a half)": false
+   },
+   "shell 1 leaves the surface": "a point of a shell-1 piece lies in its cell hyperplane and outside the polytope (cell inequality 1.3333 > 1)"
+  },
+  "test 2: 4D growth cut by s_v = 1/2, projected along v": {
+   "0": {
+    "pieces": 8,
+    "corners of each section": 10,
+    "section at s_v = 1/2, projected = whole shell of the link solid scaled by 3/4": true,
+    "control (section at s_v = 1/3)": false
+   },
+   "affine dimension of the section hypersurface over the star": 3,
+   "1": {
+    "pieces": 32,
+    "corners of each section": 10,
+    "section at s_v = 1/2, projected = whole shell of the link solid scaled by 3/4": true,
+    "control (section at s_v = 1/3)": false
+   },
+   "2": {
+    "pieces": 72,
+    "corners of each section": 10,
+    "section at s_v = 1/2, projected = whole shell of the link solid scaled by 3/4": true,
+    "control (section at s_v = 1/3)": false
+   }
+  },
+  "test 3: flat slices at right angles to v": {
+   "between -0.5000 (-1/2)": {
+    "pieces cut": 0,
+    "sections with 10 corners and 7 faces": 0,
+    "(shell, corners, faces): count": {}
+   },
+   "layer +0.0000 (0)": {
+    "pieces cut": 0,
+    "sections with 10 corners and 7 faces": 0,
+    "(shell, corners, faces): count": {}
+   },
+   "between +0.5000 (1/2)": {
+    "pieces cut": 0,
+    "sections with 10 corners and 7 faces": 0,
+    "(shell, corners, faces): count": {}
+   },
+   "quarter +0.2500 (1/4)": {
+    "pieces cut": 240,
+    "sections with 10 corners and 7 faces": 240,
+    "(shell, corners, faces): count": {
+     "(0, 10, 7)": 8,
+     "(1, 10, 7)": 32,
+     "(2, 10, 7)": 72,
+     "(3, 10, 7)": 128
+    }
+   },
+   "quarter +0.7500 (3/4)": {
+    "pieces cut": 112,
+    "sections with 10 corners and 7 faces": 112,
+    "(shell, corners, faces): count": {
+     "(1, 10, 7)": 8,
+     "(2, 10, 7)": 32,
+     "(3, 10, 7)": 72
+    }
+   }
+  },
+  "test 3: depth of the filled build cut": 3,
+  "test 3: slices made of heptahedra only": [
+   "quarter +0.2500 (1/4)",
+   "quarter +0.7500 (3/4)"
+  ],
+  "test 4: shadow of the 4D body pieces of the star": {
+   "pieces": 8,
+   "each shadow": "the link tetrahedron (centre, a, b, c) cut at a, b, c by a half: 7 corners, 7 faces (3 four-sided, 4 triangles)",
+   "outer corners = edge midpoints of the link solid": 12
+  }
+ },
+ "600-cell": {
+  "star": {
+   "cells": 20,
+   "link corners": 12,
+   "link solid": "icosahedron (I, the Cleo-Icos)"
+  },
+  "squash": {
+   "edge^2 of the cell": "(3/2-1/2*r5)",
+   "(centre to corner)^2 in the shadow": "(5/8-1/8*r5)"
+  },
+  "test 1: growth on the cell hyperplanes through v, projected along v": {
+   "0": {
+    "pieces": 20,
+    "shadow = whole shell of the link solid, piece by piece": true,
+    "control (pieces cut by a half)": false
+   },
+   "1": {
+    "pieces": 80,
+    "shadow = whole shell of the link solid, piece by piece": true,
+    "control (pieces cut by a half)": false
+   },
+   "2": {
+    "pieces": 180,
+    "shadow = whole shell of the link solid, piece by piece": true,
+    "control (pieces cut by a half)": false
+   },
+   "shell 1 leaves the surface": "a point of a shell-1 piece lies in its cell hyperplane and outside the polytope (cell inequality 1.0243 > 1)"
+  },
+  "test 2: 4D growth cut by s_v = 1/2, projected along v": {
+   "0": {
+    "pieces": 20,
+    "corners of each section": 10,
+    "section at s_v = 1/2, projected = whole shell of the link solid scaled by 3/4": true,
+    "control (section at s_v = 1/3)": false
+   },
+   "affine dimension of the section hypersurface over the star": 4,
+   "1": {
+    "pieces": 80,
+    "corners of each section": 10,
+    "section at s_v = 1/2, projected = whole shell of the link solid scaled by 3/4": true,
+    "control (section at s_v = 1/3)": false
+   },
+   "2": {
+    "pieces": 180,
+    "corners of each section": 10,
+    "section at s_v = 1/2, projected = whole shell of the link solid scaled by 3/4": true,
+    "control (section at s_v = 1/3)": false
+   }
+  },
+  "test 3: flat slices at right angles to v": {
+   "between -0.9045 ((-5/8-1/8*r5))": {
+    "pieces cut": 470,
+    "sections with 10 corners and 7 faces": 60,
+    "(shell, corners, faces): count": {
+     "(1, 4, 4)": 80,
+     "(1, 6, 5)": 60,
+     "(1, 8, 6)": 30,
+     "(1, 9, 8)": 40,
+     "(1, 10, 7)": 60,
+     "(1, 11, 8)": 120,
+     "(1, 12, 8)": 80
+    }
+   },
+   "layer -0.8090 ((-1/4-1/4*r5))": {
+    "pieces cut": 590,
+    "sections with 10 corners and 7 faces": 0,
+    "(shell, corners, faces): count": {
+     "(0, 9, 8)": 20,
+     "(1, 4, 4)": 80,
+     "(1, 6, 5)": 120,
+     "(1, 8, 6)": 60,
+     "(1, 8, 7)": 60,
+     "(1, 9, 7)": 120,
+     "(1, 9, 8)": 20,
+     "(1, 11, 8)": 30,
+     "(1, 12, 8)": 20,
+     "(1, 14, 9)": 60
+    }
+   },
+   "between -0.6545 ((-3/8-1/8*r5))": {
+    "pieces cut": 800,
+    "sections with 10 corners and 7 faces": 0,
+    "(shell, corners, faces): count": {
+     "(0, 6, 5)": 30,
+     "(0, 9, 8)": 20,
+     "(0, 12, 8)": 20,
+     "(1, 4, 4)": 200,
+     "(1, 6, 5)": 230,
+     "(1, 8, 6)": 60,
+     "(1, 8, 7)": 180,
+     "(1, 11, 8)": 60
+    }
+   },
+   "layer -0.5000 (-1/2)": {
+    "pieces cut": 1050,
+    "sections with 10 corners and 7 faces": 80,
+    "(shell, corners, faces): count": {
+     "(0, 10, 7)": 20,
+     "(0, 11, 8)": 90,
+     "(0, 12, 8)": 20,
+     "(1, 4, 4)": 320,
+     "(1, 6, 5)": 300,
+     "(1, 8, 6)": 120,
+     "(1, 9, 7)": 60,
+     "(1, 10, 7)": 60,
+     "(1, 12, 8)": 60
+    }
+   },
+   "between -0.4045 ((-1/8-1/8*r5))": {
+    "pieces cut": 890,
+    "sections with 10 corners and 7 faces": 20,
+    "(shell, corners, faces): count": {
+     "(0, 4, 4)": 20,
+     "(0, 6, 5)": 80,
+     "(0, 8, 6)": 30,
+     "(0, 8, 7)": 60,
+     "(1, 4, 4)": 200,
+     "(1, 6, 5)": 300,
+     "(1, 8, 6)": 120,
+     "(1, 8, 7)": 60,
+     "(1, 10, 7)": 20
+    }
+   },
+   "layer -0.3090 ((1/4-1/4*r5))": {
+    "pieces cut": 1130,
+    "sections with 10 corners and 7 faces": 200,
+    "(shell, corners, faces): count": {
+     "(0, 4, 4)": 20,
+     "(0, 6, 5)": 80,
+     "(0, 8, 6)": 30,
+     "(0, 10, 7)": 60,
+     "(0, 12, 8)": 60,
+     "(1, 4, 4)": 260,
+     "(1, 6, 5)": 300,
+     "(1, 8, 7)": 60,
+     "(1, 10, 7)": 140,
+     "(1, 12, 8)": 120
+    }
+   },
+   "between -0.1545 ((1/8-1/8*r5))": {
+    "pieces cut": 650,
+    "sections with 10 corners and 7 faces": 100,
+    "(shell, corners, faces): count": {
+     "(0, 4, 4)": 130,
+     "(0, 6, 5)": 60,
+     "(0, 8, 7)": 60,
+     "(0, 10, 7)": 20,
+     "(1, 6, 5)": 120,
+     "(1, 7, 6)": 60,
+     "(1, 8, 7)": 120,
+     "(1, 10, 7)": 80
+    }
+   },
+   "layer +0.0000 (0)": {
+    "pieces cut": 240,
+    "sections with 10 corners and 7 faces": 0,
+    "(shell, corners, faces): count": {
+     "(0, 7, 6)": 60,
+     "(1, 7, 6)": 180
+    }
+   },
+   "between +0.1545 ((-1/8+1/8*r5))": {
+    "pieces cut": 650,
+    "sections with 10 corners and 7 faces": 100,
+    "(shell, corners, faces): count": {
+     "(0, 4, 4)": 130,
+     "(0, 6, 5)": 60,
+     "(0, 8, 7)": 60,
+     "(0, 10, 7)": 20,
+     "(1, 6, 5)": 120,
+     "(1, 7, 6)": 60,
+     "(1, 8, 7)": 120,
+     "(1, 10, 7)": 80
+    }
+   },
+   "layer +0.3090 ((-1/4+1/4*r5))": {
+    "pieces cut": 1130,
+    "sections with 10 corners and 7 faces": 200,
+    "(shell, corners, faces): count": {
+     "(0, 4, 4)": 20,
+     "(0, 6, 5)": 80,
+     "(0, 8, 6)": 30,
+     "(0, 10, 7)": 60,
+     "(0, 12, 8)": 60,
+     "(1, 4, 4)": 260,
+     "(1, 6, 5)": 300,
+     "(1, 8, 7)": 60,
+     "(1, 10, 7)": 140,
+     "(1, 12, 8)": 120
+    }
+   },
+   "between +0.4045 ((1/8+1/8*r5))": {
+    "pieces cut": 890,
+    "sections with 10 corners and 7 faces": 20,
+    "(shell, corners, faces): count": {
+     "(0, 4, 4)": 20,
+     "(0, 6, 5)": 80,
+     "(0, 8, 6)": 30,
+     "(0, 8, 7)": 60,
+     "(1, 4, 4)": 200,
+     "(1, 6, 5)": 300,
+     "(1, 8, 6)": 120,
+     "(1, 8, 7)": 60,
+     "(1, 10, 7)": 20
+    }
+   },
+   "layer +0.5000 (1/2)": {
+    "pieces cut": 1050,
+    "sections with 10 corners and 7 faces": 80,
+    "(shell, corners, faces): count": {
+     "(0, 10, 7)": 20,
+     "(0, 11, 8)": 90,
+     "(0, 12, 8)": 20,
+     "(1, 4, 4)": 320,
+     "(1, 6, 5)": 300,
+     "(1, 8, 6)": 120,
+     "(1, 9, 7)": 60,
+     "(1, 10, 7)": 60,
+     "(1, 12, 8)": 60
+    }
+   },
+   "between +0.6545 ((3/8+1/8*r5))": {
+    "pieces cut": 800,
+    "sections with 10 corners and 7 faces": 0,
+    "(shell, corners, faces): count": {
+     "(0, 6, 5)": 30,
+     "(0, 9, 8)": 20,
+     "(0, 12, 8)": 20,
+     "(1, 4, 4)": 200,
+     "(1, 6, 5)": 230,
+     "(1, 8, 6)": 60,
+     "(1, 8, 7)": 180,
+     "(1, 11, 8)": 60
+    }
+   },
+   "layer +0.8090 ((1/4+1/4*r5))": {
+    "pieces cut": 590,
+    "sections with 10 corners and 7 faces": 0,
+    "(shell, corners, faces): count": {
+     "(0, 9, 8)": 20,
+     "(1, 4, 4)": 80,
+     "(1, 6, 5)": 120,
+     "(1, 8, 6)": 60,
+     "(1, 8, 7)": 60,
+     "(1, 9, 7)": 120,
+     "(1, 9, 8)": 20,
+     "(1, 11, 8)": 30,
+     "(1, 12, 8)": 20,
+     "(1, 14, 9)": 60
+    }
+   },
+   "between +0.9045 ((5/8+1/8*r5))": {
+    "pieces cut": 470,
+    "sections with 10 corners and 7 faces": 60,
+    "(shell, corners, faces): count": {
+     "(1, 4, 4)": 80,
+     "(1, 6, 5)": 60,
+     "(1, 8, 6)": 30,
+     "(1, 9, 8)": 40,
+     "(1, 10, 7)": 60,
+     "(1, 11, 8)": 120,
+     "(1, 12, 8)": 80
+    }
+   },
+   "quarter +0.2500 (1/4)": {
+    "pieces cut": 790,
+    "sections with 10 corners and 7 faces": 120,
+    "(shell, corners, faces): count": {
+     "(0, 4, 4)": 70,
+     "(0, 6, 5)": 120,
+     "(0, 8, 6)": 60,
+     "(1, 4, 4)": 60,
+     "(1, 6, 5)": 240,
+     "(1, 8, 6)": 60,
+     "(1, 8, 7)": 60,
+     "(1, 10, 7)": 120
+    }
+   },
+   "quarter +0.7500 (3/4)": {
+    "pieces cut": 700,
+    "sections with 10 corners and 7 faces": 180,
+    "(shell, corners, faces): count": {
+     "(0, 6, 5)": 30,
+     "(0, 12, 8)": 40,
+     "(1, 4, 4)": 80,
+     "(1, 6, 5)": 60,
+     "(1, 8, 6)": 60,
+     "(1, 10, 7)": 180,
+     "(1, 11, 8)": 180,
+     "(1, 12, 8)": 40,
+     "(1, 14, 9)": 30
+    }
+   }
+  },
+  "test 3: depth of the filled build cut": 1,
+  "test 3: slices made of heptahedra only": [],
+  "test 4: shadow of the 4D body pieces of the star": {
+   "pieces": 20,
+   "each shadow": "the link tetrahedron (centre, a, b, c) cut at a, b, c by a half: 7 corners, 7 faces (3 four-sided, 4 triangles)",
+   "outer corners = edge midpoints of the link solid": 30
+  }
+ },
+ "tesseract, one cell (cube: C heptahedra)": {
+  "tetrahedra of the cell from its centre": 24,
+  "0": {
+   "pieces": 24,
+   "section at s_C = 1/2, projected = whole shell of the cell scaled by 3/4": true,
+   "control (section at s_C = 1/3)": false
+  },
+  "1": {
+   "pieces": 96,
+   "section at s_C = 1/2, projected = whole shell of the cell scaled by 3/4": true,
+   "control (section at s_C = 1/3)": false
+  },
+  "2": {
+   "pieces": 216,
+   "section at s_C = 1/2, projected = whole shell of the cell scaled by 3/4": true,
+   "control (section at s_C = 1/3)": false
+  }
+ },
+ "24-cell, one cell (octahedron: O heptahedra)": {
+  "tetrahedra of the cell from its centre": 8,
+  "0": {
+   "pieces": 8,
+   "section at s_C = 1/2, projected = whole shell of the cell scaled by 3/4": true,
+   "control (section at s_C = 1/3)": false
+  },
+  "1": {
+   "pieces": 32,
+   "section at s_C = 1/2, projected = whole shell of the cell scaled by 3/4": true,
+   "control (section at s_C = 1/3)": false
+  },
+  "2": {
+   "pieces": 72,
+   "section at s_C = 1/2, projected = whole shell of the cell scaled by 3/4": true,
+   "control (section at s_C = 1/3)": false
+  }
+ },
+ "120-cell (Red Queen), one cell (dodecahedron: D heptahedra)": {
+  "tetrahedra of the cell from its centre": 60,
+  "0": {
+   "pieces": 60,
+   "section at s_C = 1/2, projected = whole shell of the cell scaled by 3/4": true,
+   "control (section at s_C = 1/3)": false
+  },
+  "1": {
+   "pieces": 240,
+   "section at s_C = 1/2, projected = whole shell of the cell scaled by 3/4": true,
+   "control (section at s_C = 1/3)": false
+  },
+  "2": {
+   "pieces": 540,
+   "section at s_C = 1/2, projected = whole shell of the cell scaled by 3/4": true,
+   "control (section at s_C = 1/3)": false
+  }
+ },
+ "FINAL": "ok"
+}

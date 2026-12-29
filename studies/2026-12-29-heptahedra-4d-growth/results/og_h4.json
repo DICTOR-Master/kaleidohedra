@@ -1,0 +1,525 @@
+{
+ "axis": "a vertex of the 600-cell (the first coordinate axis)",
+ "OG": {
+  "corners": 102,
+  "faces": 80
+ },
+ "polytopes": {
+  "600-cell": {
+   "rings": [
+    4
+   ],
+   "vertices": 120,
+   "edges": 720,
+   "edges at a vertex": 12,
+   "vertex layers along the axis": 9,
+   "slices tested": 15,
+   "corner counts of the slices (distinct values)": [
+    12,
+    32,
+    42,
+    72,
+    132
+   ],
+   "closest slice corner counts to 102": [
+    72,
+    132,
+    42
+   ],
+   "shadow: projected points": 75,
+   "shadow corners": 42,
+   "shadow corners by distance from the axis (sizes)": [
+    12,
+    30
+   ],
+   "control: sizes are sums of icosahedral orbits 12, 20, 30, 60, 120": true
+  },
+  "120-cell": {
+   "rings": [
+    1
+   ],
+   "vertices": 600,
+   "edges": 1200,
+   "edges at a vertex": 4,
+   "vertex layers along the axis": 15,
+   "slices tested": 27,
+   "corner counts of the slices (distinct values)": [
+    20,
+    30,
+    60,
+    80,
+    120
+   ],
+   "closest slice corner counts to 102": [
+    120,
+    80,
+    60
+   ],
+   "shadow: projected points": 330,
+   "shadow corners": 80,
+   "shadow corners by distance from the axis (sizes)": [
+    20,
+    60
+   ],
+   "control: sizes are sums of icosahedral orbits 12, 20, 30, 60, 120": true
+  },
+  "rectified 600-cell": {
+   "rings": [
+    3
+   ],
+   "vertices": 720,
+   "edges": 3600,
+   "edges at a vertex": 10,
+   "vertex layers along the axis": 17,
+   "slices tested": 31,
+   "corner counts of the slices (distinct values)": [
+    30,
+    60,
+    120,
+    132,
+    150,
+    180,
+    192,
+    240,
+    300,
+    360
+   ],
+   "closest slice corner counts to 102": [
+    120,
+    132,
+    60
+   ],
+   "shadow: projected points": 396,
+   "shadow corners": 132,
+   "shadow corners by distance from the axis (sizes)": [
+    60,
+    72
+   ],
+   "control: sizes are sums of icosahedral orbits 12, 20, 30, 60, 120": true
+  },
+  "rectified 120-cell": {
+   "rings": [
+    2
+   ],
+   "vertices": 1200,
+   "edges": 3600,
+   "edges at a vertex": 6,
+   "vertex layers along the axis": 21,
+   "slices tested": 39,
+   "corner counts of the slices (distinct values)": [
+    20,
+    60,
+    120,
+    140,
+    150,
+    180,
+    240
+   ],
+   "closest slice corner counts to 102": [
+    120,
+    140,
+    60
+   ],
+   "shadow: projected points": 640,
+   "shadow corners": 140,
+   "shadow corners by distance from the axis (sizes)": [
+    60,
+    80
+   ],
+   "control: sizes are sums of icosahedral orbits 12, 20, 30, 60, 120": true
+  },
+  "truncated 600-cell": {
+   "rings": [
+    3,
+    4
+   ],
+   "vertices": 1440,
+   "edges": 4320,
+   "edges at a vertex": 6,
+   "vertex layers along the axis": 29,
+   "slices tested": 55,
+   "corner counts of the slices (distinct values)": [
+    12,
+    60,
+    72,
+    120,
+    132,
+    180,
+    192,
+    240,
+    252,
+    300,
+    312,
+    360
+   ],
+   "closest slice corner counts to 102": [
+    120,
+    72,
+    132
+   ],
+   "shadow: projected points": 780,
+   "shadow corners": 192,
+   "shadow corners by distance from the axis (sizes)": [
+    72,
+    120
+   ],
+   "control: sizes are sums of icosahedral orbits 12, 20, 30, 60, 120": true
+  },
+  "truncated 120-cell": {
+   "rings": [
+    1,
+    2
+   ],
+   "vertices": 2400,
+   "edges": 4800,
+   "edges at a vertex": 4,
+   "vertex layers along the axis": 33,
+   "slices tested": 63,
+   "corner counts of the slices (distinct values)": [
+    20,
+    60,
+    80,
+    120,
+    180,
+    200,
+    240
+   ],
+   "closest slice corner counts to 102": [
+    120,
+    80,
+    60
+   ],
+   "shadow: projected points": 1260,
+   "shadow corners": 200,
+   "shadow corners by distance from the axis (sizes)": [
+    80,
+    120
+   ],
+   "control: sizes are sums of icosahedral orbits 12, 20, 30, 60, 120": true
+  },
+  "runcinated 120-cell": {
+   "rings": [
+    1,
+    4
+   ],
+   "vertices": 2400,
+   "edges": 7200,
+   "edges at a vertex": 6,
+   "vertex layers along the axis": 29,
+   "slices tested": 55,
+   "corner counts of the slices (distinct values)": [
+    60,
+    120,
+    180,
+    200,
+    240,
+    260,
+    300,
+    360,
+    420,
+    480,
+    540
+   ],
+   "closest slice corner counts to 102": [
+    120,
+    60,
+    180
+   ],
+   "shadow: projected points": 1260,
+   "shadow corners": 240,
+   "shadow corners by distance from the axis (sizes)": [
+    120,
+    120
+   ],
+   "control: sizes are sums of icosahedral orbits 12, 20, 30, 60, 120": true
+  },
+  "bitruncated 120-cell": {
+   "rings": [
+    2,
+    3
+   ],
+   "vertices": 3600,
+   "edges": 7200,
+   "edges at a vertex": 4,
+   "vertex layers along the axis": 43,
+   "slices tested": 83,
+   "corner counts of the slices (distinct values)": [
+    30,
+    60,
+    120,
+    150,
+    180,
+    240,
+    300,
+    360
+   ],
+   "closest slice corner counts to 102": [
+    120,
+    60,
+    150
+   ],
+   "shadow: projected points": 1860,
+   "shadow corners": 240,
+   "shadow corners by distance from the axis (sizes)": [
+    120,
+    120
+   ],
+   "control: sizes are sums of icosahedral orbits 12, 20, 30, 60, 120": true
+  },
+  "cantellated 600-cell": {
+   "rings": [
+    2,
+    4
+   ],
+   "vertices": 3600,
+   "edges": 10800,
+   "edges at a vertex": 6,
+   "vertex layers along the axis": 39,
+   "slices tested": 75,
+   "corner counts of the slices (distinct values)": [
+    60,
+    120,
+    240,
+    300,
+    360,
+    420,
+    450,
+    480,
+    540,
+    600
+   ],
+   "closest slice corner counts to 102": [
+    120,
+    60,
+    240
+   ],
+   "shadow: projected points": 1860,
+   "shadow corners": 300,
+   "shadow corners by distance from the axis (sizes)": [
+    120,
+    180
+   ],
+   "control: sizes are sums of icosahedral orbits 12, 20, 30, 60, 120": true
+  },
+  "cantellated 120-cell": {
+   "rings": [
+    1,
+    3
+   ],
+   "vertices": 3600,
+   "edges": 10800,
+   "edges at a vertex": 6,
+   "vertex layers along the axis": 37,
+   "slices tested": 71,
+   "corner counts of the slices (distinct values)": [
+    60,
+    120,
+    150,
+    180,
+    240,
+    300,
+    360,
+    420,
+    480,
+    600
+   ],
+   "closest slice corner counts to 102": [
+    120,
+    60,
+    150
+   ],
+   "shadow: projected points": 1860,
+   "shadow corners": 300,
+   "shadow corners by distance from the axis (sizes)": [
+    120,
+    180
+   ],
+   "control: sizes are sums of icosahedral orbits 12, 20, 30, 60, 120": true
+  },
+  "cantitruncated 600-cell": {
+   "rings": [
+    2,
+    3,
+    4
+   ],
+   "vertices": 7200,
+   "edges": 14400,
+   "edges at a vertex": 4,
+   "vertex layers along the axis": 65,
+   "slices tested": 127,
+   "corner counts of the slices (distinct values)": [
+    60,
+    120,
+    240,
+    300,
+    360,
+    420,
+    480,
+    540,
+    600
+   ],
+   "closest slice corner counts to 102": [
+    120,
+    60,
+    240
+   ],
+   "shadow: projected points": 3660,
+   "shadow corners": 360,
+   "shadow corners by distance from the axis (sizes)": [
+    120,
+    240
+   ],
+   "control: sizes are sums of icosahedral orbits 12, 20, 30, 60, 120": true
+  },
+  "cantitruncated 120-cell": {
+   "rings": [
+    1,
+    2,
+    3
+   ],
+   "vertices": 7200,
+   "edges": 14400,
+   "edges at a vertex": 4,
+   "vertex layers along the axis": 65,
+   "slices tested": 127,
+   "corner counts of the slices (distinct values)": [
+    60,
+    120,
+    180,
+    240,
+    300,
+    360,
+    420,
+    480,
+    600
+   ],
+   "closest slice corner counts to 102": [
+    120,
+    60,
+    180
+   ],
+   "shadow: projected points": 3660,
+   "shadow corners": 360,
+   "shadow corners by distance from the axis (sizes)": [
+    120,
+    240
+   ],
+   "control: sizes are sums of icosahedral orbits 12, 20, 30, 60, 120": true
+  },
+  "runcitruncated 600-cell": {
+   "rings": [
+    1,
+    3,
+    4
+   ],
+   "vertices": 7200,
+   "edges": 18000,
+   "edges at a vertex": 5,
+   "vertex layers along the axis": 59,
+   "slices tested": 115,
+   "corner counts of the slices (distinct values)": [
+    60,
+    120,
+    180,
+    240,
+    300,
+    360,
+    420,
+    480,
+    540,
+    600,
+    660,
+    720,
+    780
+   ],
+   "closest slice corner counts to 102": [
+    120,
+    60,
+    180
+   ],
+   "shadow: projected points": 3660,
+   "shadow corners": 420,
+   "shadow corners by distance from the axis (sizes)": [
+    120,
+    300
+   ],
+   "control: sizes are sums of icosahedral orbits 12, 20, 30, 60, 120": true
+  },
+  "runcitruncated 120-cell": {
+   "rings": [
+    1,
+    2,
+    4
+   ],
+   "vertices": 7200,
+   "edges": 18000,
+   "edges at a vertex": 5,
+   "vertex layers along the axis": 59,
+   "slices tested": 115,
+   "corner counts of the slices (distinct values)": [
+    60,
+    120,
+    180,
+    240,
+    300,
+    360,
+    420,
+    480,
+    540,
+    600,
+    660,
+    840
+   ],
+   "closest slice corner counts to 102": [
+    120,
+    60,
+    180
+   ],
+   "shadow: projected points": 3660,
+   "shadow corners": 420,
+   "shadow corners by distance from the axis (sizes)": [
+    120,
+    300
+   ],
+   "control: sizes are sums of icosahedral orbits 12, 20, 30, 60, 120": true
+  },
+  "omnitruncated 120-cell": {
+   "rings": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "vertices": 14400,
+   "edges": 28800,
+   "edges at a vertex": 4,
+   "vertex layers along the axis": 96,
+   "slices tested": 189,
+   "corner counts of the slices (distinct values)": [
+    120,
+    240,
+    360,
+    480,
+    600,
+    720,
+    840,
+    960
+   ],
+   "closest slice corner counts to 102": [
+    120,
+    240,
+    360
+   ],
+   "shadow: projected points": 7200,
+   "shadow corners": 480,
+   "shadow corners by distance from the axis (sizes)": [
+    480
+   ],
+   "control: sizes are sums of icosahedral orbits 12, 20, 30, 60, 120": true
+  }
+ },
+ "slices or shadows with 102 corners": [],
+ "slices tested in all": 1187,
+ "seconds": 2.8,
+ "FINAL": "ok"
+}

@@ -1,0 +1,478 @@
+{
+ "5-cell": {
+  "fan f-vector (rays, 2-cones, 3-cones, cones)": [
+   5,
+   10,
+   10,
+   5
+  ],
+  "shells checked": 10,
+  "skin terms checked": 11,
+  "formula holds": true,
+  "sequences": {
+   "pieces": [
+    5,
+    25,
+    70,
+    150,
+    275,
+    455,
+    700,
+    1020,
+    1425,
+    1925
+   ],
+   "pieces in all": [
+    5,
+    30,
+    100,
+    250,
+    525,
+    980,
+    1680,
+    2700,
+    4125,
+    6050
+   ],
+   "corners of whole shell": [
+    16,
+    55,
+    135,
+    275,
+    495,
+    815,
+    1255,
+    1835,
+    2575,
+    3495
+   ],
+   "corners of the filled build": [
+    16,
+    56,
+    141,
+    296,
+    551,
+    941,
+    1506,
+    2291,
+    3346,
+    4726
+   ]
+  },
+  "skin": [
+   5,
+   15,
+   35,
+   70,
+   125,
+   205,
+   315,
+   460,
+   645,
+   875,
+   1155
+  ],
+  "filling check": {
+   "depth": 2,
+   "sample points in the polytope scaled by (D+1)/2": 60,
+   "in exactly one cone": 60,
+   "in exactly one piece of the filled build": 60,
+   "control, windows left empty: points in no piece": 7,
+   "control, corners cut by a third instead of a half: points in no piece": 8,
+   "fixed controls": "centre of a turned piece: in one piece of the filled build, in none when the windows are left empty; a point with fractional sum 39/20: in one piece, in none when the corners are cut by a third"
+  },
+  "volume control": "sum of the 5 cone simplices = 2/3*r5 = known volume of the polytope (Coxeter)"
+ },
+ "16-cell": {
+  "fan f-vector (rays, 2-cones, 3-cones, cones)": [
+   8,
+   24,
+   32,
+   16
+  ],
+  "shells checked": 10,
+  "skin terms checked": 11,
+  "formula holds": true,
+  "sequences": {
+   "pieces": [
+    16,
+    80,
+    224,
+    480,
+    880,
+    1456,
+    2240,
+    3264,
+    4560,
+    6160
+   ],
+   "pieces in all": [
+    16,
+    96,
+    320,
+    800,
+    1680,
+    3136,
+    5376,
+    8640,
+    13200,
+    19360
+   ],
+   "corners of whole shell": [
+    33,
+    136,
+    368,
+    792,
+    1472,
+    2472,
+    3856,
+    5688,
+    8032,
+    10952
+   ],
+   "corners of the filled build": [
+    33,
+    137,
+    377,
+    833,
+    1601,
+    2793,
+    4537,
+    6977,
+    10273,
+    14601
+   ]
+  },
+  "skin": [
+   8,
+   32,
+   88,
+   192,
+   360,
+   608,
+   952,
+   1408,
+   1992,
+   2720,
+   3608
+  ],
+  "filling check": {
+   "depth": 2,
+   "sample points in the polytope scaled by (D+1)/2": 60,
+   "in exactly one cone": 60,
+   "in exactly one piece of the filled build": 60,
+   "control, windows left empty: points in no piece": 4,
+   "control, corners cut by a third instead of a half: points in no piece": 14,
+   "fixed controls": "centre of a turned piece: in one piece of the filled build, in none when the windows are left empty; a point with fractional sum 39/20: in one piece, in none when the corners are cut by a third"
+  },
+  "volume control": "sum of the 16 cone simplices = 2/3 = known volume of the polytope (Coxeter)"
+ },
+ "600-cell": {
+  "fan f-vector (rays, 2-cones, 3-cones, cones)": [
+   120,
+   720,
+   1200,
+   600
+  ],
+  "shells checked": 9,
+  "skin terms checked": 10,
+  "formula holds": true,
+  "sequences": {
+   "pieces": [
+    600,
+    3000,
+    8400,
+    18000,
+    33000,
+    54600,
+    84000,
+    122400,
+    171000
+   ],
+   "pieces in all": [
+    600,
+    3600,
+    12000,
+    30000,
+    63000,
+    117600,
+    201600,
+    324000,
+    495000
+   ],
+   "corners of whole shell": [
+    841,
+    4200,
+    12360,
+    27720,
+    52680,
+    89640,
+    141000,
+    209160,
+    296520
+   ],
+   "corners of the filled build": [
+    841,
+    4201,
+    12481,
+    28681,
+    56401,
+    99841,
+    163801,
+    253681,
+    375481
+   ]
+  },
+  "skin": [
+   120,
+   840,
+   2760,
+   6480,
+   12600,
+   21720,
+   34440,
+   51360,
+   73080,
+   100200
+  ],
+  "filling check": {
+   "depth": 2,
+   "sample points in the polytope scaled by (D+1)/2": 60,
+   "in exactly one cone": 60,
+   "in exactly one piece of the filled build": 60,
+   "control, windows left empty: points in no piece": 2,
+   "control, corners cut by a third instead of a half: points in no piece": 13,
+   "fixed controls": "centre of a turned piece: in one piece of the filled build, in none when the windows are left empty; a point with fractional sum 39/20: in one piece, in none when the corners are cut by a third"
+  },
+  "volume control": "sum of the 600 cone simplices = (-25/8+25/8*r5) = known volume of the polytope (Coxeter)"
+ },
+ "tesseract": {
+  "fan f-vector (rays, 2-cones, 3-cones, cones)": [
+   48,
+   240,
+   384,
+   192
+  ],
+  "shells checked": 10,
+  "skin terms checked": 11,
+  "formula holds": true,
+  "sequences": {
+   "pieces": [
+    192,
+    960,
+    2688,
+    5760,
+    10560,
+    17472,
+    26880,
+    39168,
+    54720,
+    73920
+   ],
+   "pieces in all": [
+    192,
+    1152,
+    3840,
+    9600,
+    20160,
+    37632,
+    64512,
+    103680,
+    158400,
+    232320
+   ],
+   "corners of whole shell": [
+    289,
+    1392,
+    4032,
+    8976,
+    16992,
+    28848,
+    45312,
+    67152,
+    95136,
+    130032
+   ],
+   "corners of the filled build": [
+    289,
+    1393,
+    4081,
+    9313,
+    18241,
+    32209,
+    52753,
+    81601,
+    120673,
+    172081
+   ]
+  },
+  "skin": [
+   48,
+   288,
+   912,
+   2112,
+   4080,
+   7008,
+   11088,
+   16512,
+   23472,
+   32160,
+   42768
+  ],
+  "filling check": {
+   "depth": 2,
+   "sample points in the polytope scaled by (D+1)/2": 60,
+   "in exactly one cone": 60,
+   "in exactly one piece of the filled build": 60,
+   "control, windows left empty: points in no piece": 3,
+   "control, corners cut by a third instead of a half: points in no piece": 18,
+   "fixed controls": "centre of a turned piece: in one piece of the filled build, in none when the windows are left empty; a point with fractional sum 39/20: in one piece, in none when the corners are cut by a third"
+  },
+  "volume control": "sum of the 192 cone simplices = 16 = known volume of the polytope (Coxeter)"
+ },
+ "24-cell": {
+  "fan f-vector (rays, 2-cones, 3-cones, cones)": [
+   48,
+   240,
+   384,
+   192
+  ],
+  "shells checked": 10,
+  "skin terms checked": 11,
+  "formula holds": true,
+  "sequences": {
+   "pieces": [
+    192,
+    960,
+    2688,
+    5760,
+    10560,
+    17472,
+    26880,
+    39168,
+    54720,
+    73920
+   ],
+   "pieces in all": [
+    192,
+    1152,
+    3840,
+    9600,
+    20160,
+    37632,
+    64512,
+    103680,
+    158400,
+    232320
+   ],
+   "corners of whole shell": [
+    289,
+    1392,
+    4032,
+    8976,
+    16992,
+    28848,
+    45312,
+    67152,
+    95136,
+    130032
+   ],
+   "corners of the filled build": [
+    289,
+    1393,
+    4081,
+    9313,
+    18241,
+    32209,
+    52753,
+    81601,
+    120673,
+    172081
+   ]
+  },
+  "skin": [
+   48,
+   288,
+   912,
+   2112,
+   4080,
+   7008,
+   11088,
+   16512,
+   23472,
+   32160,
+   42768
+  ],
+  "filling check": {
+   "depth": 2,
+   "sample points in the polytope scaled by (D+1)/2": 60,
+   "in exactly one cone": 60,
+   "in exactly one piece of the filled build": 60,
+   "control, windows left empty: points in no piece": 2,
+   "control, corners cut by a third instead of a half: points in no piece": 10,
+   "fixed controls": "centre of a turned piece: in one piece of the filled build, in none when the windows are left empty; a point with fractional sum 39/20: in one piece, in none when the corners are cut by a third"
+  },
+  "volume control": "sum of the 192 cone simplices = 8 = known volume of the polytope (Coxeter)"
+ },
+ "120-cell": {
+  "fan f-vector (rays, 2-cones, 3-cones, cones)": [
+   1440,
+   8640,
+   14400,
+   7200
+  ],
+  "shells checked": 5,
+  "skin terms checked": 6,
+  "formula holds": true,
+  "sequences": {
+   "pieces": [
+    7200,
+    36000,
+    100800,
+    216000,
+    396000
+   ],
+   "pieces in all": [
+    7200,
+    43200,
+    144000,
+    360000,
+    756000
+   ],
+   "corners of whole shell": [
+    10081,
+    50400,
+    148320,
+    332640,
+    632160
+   ],
+   "corners of the filled build": [
+    10081,
+    50401,
+    149761,
+    344161,
+    676801
+   ]
+  },
+  "skin": [
+   1440,
+   10080,
+   33120,
+   77760,
+   151200,
+   260640
+  ],
+  "filling check": {
+   "depth": 2,
+   "sample points in the polytope scaled by (D+1)/2": 25,
+   "in exactly one cone": 25,
+   "in exactly one piece of the filled build": 25,
+   "control, windows left empty: points in no piece": 0,
+   "control, corners cut by a third instead of a half: points in no piece": 3,
+   "fixed controls": "centre of a turned piece: in one piece of the filled build, in none when the windows are left empty; a point with fractional sum 39/20: in one piece, in none when the corners are cut by a third"
+  },
+  "volume control": "sum of the 7200 cone simplices = (1575/4+705/4*r5) = known volume of the polytope (Coxeter)"
+ },
+ "formula": "sigma(0)=1, sigma(L)=f0+f1(L-1)+f2 C(L-1,2)+f3 C(L-1,3); corners of whole shell d = sigma(d)+sigma(d+1)+sigma(d+2)-f0+f3 C(d+2,3); control: changing f3 C(d+2,3) to f3 C(d+1,3) fails",
+ "FINAL": "ok"
+}

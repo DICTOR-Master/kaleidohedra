@@ -15283,7 +15283,7 @@
     "why": "no result",
     "unpark_when": "a 4D method or the Vacuus 4D shadow paper (28 Dec)",
     "gap": "Vacuus paper",
-    "last_looked": "2026-12-29 (in a candidate tie)"
+    "last_looked": "2026-12-29 (tie 5, studies/2026-12-29-heptahedra-4d-growth: settled by an exact count, no slice and no shadow of the 15 uniform polytopes of the 600-cell family has 102 corners; ready to leave the parked list)"
    },
    {
     "what": "exact keying of the RD bridge",
@@ -15542,6 +15542,16 @@
     "study": "studies/2026-12-29-close-packing-surfaces",
     "since": "2026-12-29",
     "outcome": "PROVED: the cut corners of every skin of all eight convex deltahedra (tetrahedron, octahedron, icosahedron included) are a close packing of equal spheres on the skin (triangular lattice on each face, touching across edges, none overlapping; every n); cube skin = the face-centred cubic points on a cube surface (square packing, not close); dodecahedron skin no packing. Counts c k^2/2 + 2 all in the OEIS (A005893, A005918, A005899, A010001, A005897, A005919, A008527, A005901, A005914, A005903); icosahedron totals = Mackay 13, 55, 147; no Marks decahedra. Corners decide, proved: a triangular packing passes a corner only if its defect is a multiple of 60 degrees (cube 90, dodecahedron 36: never); for hard spheres every edge must be a lattice line. Yantra: the 20-yantra layout is skin 0 of the icosahedron build (circle tan = 1/phi^2 on every Mackay shell), the 81-triangle sphere is skin 1; lattice lines run on as great circles only on the 6 decagon circles, k even; no yantra line is a lattice line (numerical). Open: 'several shapes matching', 5/7 defects, diamond yantras (still parked)"
+   },
+   {
+    "ties": [
+     "Ogdoecontahedron in 4D",
+     "Cleo-Icos and the 600-cell (12 Dec)",
+     "whole-shells avenue 5: growth on the 120-cell and 600-cell"
+    ],
+    "study": "studies/2026-12-29-heptahedra-4d-growth",
+    "since": "2026-12-29",
+    "outcome": "4D growth defined and proved round all six regular polytopes: the piece is the 4-simplex cut at its four outer corners by a half (#126 Proposition 9(a); 4 heptahedra, 4 tetrahedra, 1 octahedron as cells), whole shells of N(d+1)(d+2)(2d+3)/6 pieces (N = 5, 16, 192, 192, 600, 7200; square pyramidal numbers), filling space. New law: the squares of the cuts sum to one (Dehn–Hadwiger invariant (1 − Σc²) D(T)), which with disjoint corners leaves only the half cut; forced for the 5-cell and 600-cell, nothing forced for the other four (D(T) = 0). Shadow and section: the 3D whole-shell growth of T, O, I is the shadow of the regular piece grown on the cell hyperplanes through a vertex (every shell), and the 4D growth cut along the wall hypersurface s = 1/2 and projected gives the whole shells of all five heptahedra (T, O, I at vertices of the 5-cell, 16-cell, 600-cell; C, O, D at cells of the tesseract, 24-cell, 120-cell), scaled 3/4; that hypersurface is bent, except for the 16-cell where it is the flat slice at a quarter height; DICTO's flat slices of the 600-cell are not made of heptahedra. Counts: corners per whole shell and of the filled build by closed formulas, not in the OEIS (56 searches); scaled-polytope corners are multiples of known sequences (A004068, A005900, A008412, A004006). Ogdoecontahedron: no slice (1,187) and no shadow (15) of the uniform polytopes of the 600-cell family has 102 corners, exact. Not done: angle sequence of the 4D shells; cuts with overlapping corners."
    }
   ],
   "candidates_note": "Untied loose ends are the parked rows (c['parked']['rows']) and the open gaps; candidate ties (two loose ends that could become one study) are proposed to DICTO, never started without his yes.",

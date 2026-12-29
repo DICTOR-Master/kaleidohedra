@@ -1,0 +1,1017 @@
+{
+ "date": "2026-12-29",
+ "searches": [
+  {
+   "sequence": "CONTROL square pyramidal numbers",
+   "terms sent": [
+    1,
+    5,
+    14,
+    30,
+    55,
+    91,
+    140,
+    204
+   ],
+   "results": 5,
+   "first hits": [
+    {
+     "A": "A000330",
+     "name": "Square pyramidal numbers: a(n) = 0^2 + 1^2 + 2^2 + ... + n^2 = n*(n+1)*(2*n+1)/6."
+    },
+    {
+     "A": "A074784",
+     "name": "a(n) = a(n-1) + square of the sum of digits of n."
+    },
+    {
+     "A": "A231685",
+     "name": "a(n) = Sum_{i=0..n} digsum_9(i)^2, where digsum_9(i) = A053830(i)."
+    },
+    {
+     "A": "A266783",
+     "name": "The growth series for the affine Coxeter (or Weyl) group [3,3,5] (or H_4)."
+    },
+    {
+     "A": "A109678",
+     "name": "Sequence and first differences include all square numbers exactly once."
+    }
+   ]
+  },
+  {
+   "sequence": "5-cell: pieces per whole shell",
+   "terms sent": [
+    5,
+    25,
+    70,
+    150,
+    275,
+    455,
+    700,
+    1020
+   ],
+   "results": 0,
+   "first hits": []
+  },
+  {
+   "sequence": "5-cell: pieces in all",
+   "terms sent": [
+    5,
+    30,
+    100,
+    250,
+    525,
+    980,
+    1680,
+    2700
+   ],
+   "results": 0,
+   "first hits": []
+  },
+  {
+   "sequence": "5-cell: corners of whole shell",
+   "terms sent": [
+    16,
+    55,
+    135,
+    275,
+    495,
+    815,
+    1255,
+    1835
+   ],
+   "results": 0,
+   "first hits": []
+  },
+  {
+   "sequence": "5-cell: corners of the filled build",
+   "terms sent": [
+    16,
+    56,
+    141,
+    296,
+    551,
+    941,
+    1506,
+    2291
+   ],
+   "results": 0,
+   "first hits": []
+  },
+  {
+   "sequence": "5-cell: corners on the scaled polytope (skin)",
+   "terms sent": [
+    5,
+    15,
+    35,
+    70,
+    125,
+    205,
+    315,
+    460
+   ],
+   "results": 2,
+   "first hits": [
+    {
+     "A": "A062985",
+     "name": "Generalized Catalan array FS(5; n,r)."
+    },
+    {
+     "A": "A008487",
+     "name": "Expansion of (1-x^5) / (1-x)^5."
+    }
+   ]
+  },
+  {
+   "sequence": "16-cell: pieces per whole shell",
+   "terms sent": [
+    16,
+    80,
+    224,
+    480,
+    880,
+    1456,
+    2240,
+    3264
+   ],
+   "results": 0,
+   "first hits": []
+  },
+  {
+   "sequence": "16-cell: pieces in all",
+   "terms sent": [
+    16,
+    96,
+    320,
+    800,
+    1680,
+    3136,
+    5376,
+    8640
+   ],
+   "results": 0,
+   "first hits": []
+  },
+  {
+   "sequence": "16-cell: corners of whole shell",
+   "terms sent": [
+    33,
+    136,
+    368,
+    792,
+    1472,
+    2472,
+    3856,
+    5688
+   ],
+   "results": 0,
+   "first hits": []
+  },
+  {
+   "sequence": "16-cell: corners of the filled build",
+   "terms sent": [
+    33,
+    137,
+    377,
+    833,
+    1601,
+    2793,
+    4537,
+    6977
+   ],
+   "results": 0,
+   "first hits": []
+  },
+  {
+   "sequence": "16-cell: corners on the scaled polytope (skin)",
+   "terms sent": [
+    8,
+    32,
+    88,
+    192,
+    360,
+    608,
+    952,
+    1408
+   ],
+   "results": 1,
+   "first hits": [
+    {
+     "A": "A008412",
+     "name": "Coordination sequence for 4-dimensional cubic lattice (points on surface of 4-dimensional cross-polytope)."
+    }
+   ]
+  },
+  {
+   "sequence": "600-cell: pieces per whole shell",
+   "terms sent": [
+    600,
+    3000,
+    8400,
+    18000,
+    33000,
+    54600,
+    84000,
+    122400
+   ],
+   "results": 0,
+   "first hits": []
+  },
+  {
+   "sequence": "600-cell: pieces in all",
+   "terms sent": [
+    600,
+    3600,
+    12000,
+    30000,
+    63000,
+    117600,
+    201600,
+    324000
+   ],
+   "results": 0,
+   "first hits": []
+  },
+  {
+   "sequence": "600-cell: corners of whole shell",
+   "terms sent": [
+    841,
+    4200,
+    12360,
+    27720,
+    52680,
+    89640,
+    141000,
+    209160
+   ],
+   "results": 0,
+   "first hits": []
+  },
+  {
+   "sequence": "600-cell: corners of the filled build",
+   "terms sent": [
+    841,
+    4201,
+    12481,
+    28681,
+    56401,
+    99841,
+    163801,
+    253681
+   ],
+   "results": 0,
+   "first hits": []
+  },
+  {
+   "sequence": "600-cell: corners on the scaled polytope (skin)",
+   "terms sent": [
+    120,
+    840,
+    2760,
+    6480,
+    12600,
+    21720,
+    34440,
+    51360
+   ],
+   "results": 0,
+   "first hits": []
+  },
+  {
+   "sequence": "tesseract: pieces per whole shell",
+   "terms sent": [
+    192,
+    960,
+    2688,
+    5760,
+    10560,
+    17472,
+    26880,
+    39168
+   ],
+   "results": 0,
+   "first hits": []
+  },
+  {
+   "sequence": "tesseract: pieces in all",
+   "terms sent": [
+    192,
+    1152,
+    3840,
+    9600,
+    20160,
+    37632,
+    64512,
+    103680
+   ],
+   "results": 0,
+   "first hits": []
+  },
+  {
+   "sequence": "tesseract: corners of whole shell",
+   "terms sent": [
+    289,
+    1392,
+    4032,
+    8976,
+    16992,
+    28848,
+    45312,
+    67152
+   ],
+   "results": 0,
+   "first hits": []
+  },
+  {
+   "sequence": "tesseract: corners of the filled build",
+   "terms sent": [
+    289,
+    1393,
+    4081,
+    9313,
+    18241,
+    32209,
+    52753,
+    81601
+   ],
+   "results": 0,
+   "first hits": []
+  },
+  {
+   "sequence": "tesseract: corners on the scaled polytope (skin)",
+   "terms sent": [
+    48,
+    288,
+    912,
+    2112,
+    4080,
+    7008,
+    11088,
+    16512
+   ],
+   "results": 0,
+   "first hits": []
+  },
+  {
+   "sequence": "120-cell: pieces per whole shell",
+   "terms sent": [
+    7200,
+    36000,
+    100800,
+    216000,
+    396000
+   ],
+   "results": 0,
+   "first hits": []
+  },
+  {
+   "sequence": "120-cell: pieces in all",
+   "terms sent": [
+    7200,
+    43200,
+    144000,
+    360000,
+    756000
+   ],
+   "results": 0,
+   "first hits": []
+  },
+  {
+   "sequence": "120-cell: corners of whole shell",
+   "terms sent": [
+    10081,
+    50400,
+    148320,
+    332640,
+    632160
+   ],
+   "results": 0,
+   "first hits": []
+  },
+  {
+   "sequence": "120-cell: corners of the filled build",
+   "terms sent": [
+    10081,
+    50401,
+    149761,
+    344161,
+    676801
+   ],
+   "results": 0,
+   "first hits": []
+  },
+  {
+   "sequence": "120-cell: corners on the scaled polytope (skin)",
+   "terms sent": [
+    1440,
+    10080,
+    33120,
+    77760,
+    151200,
+    260640
+   ],
+   "results": 0,
+   "first hits": []
+  },
+  {
+   "sequence": "5-cell: pieces per whole shell, divided by 5",
+   "terms sent": [
+    1,
+    5,
+    14,
+    30,
+    55,
+    91,
+    140,
+    204
+   ],
+   "results": 5,
+   "first hits": [
+    {
+     "A": "A000330",
+     "name": "Square pyramidal numbers: a(n) = 0^2 + 1^2 + 2^2 + ... + n^2 = n*(n+1)*(2*n+1)/6."
+    },
+    {
+     "A": "A074784",
+     "name": "a(n) = a(n-1) + square of the sum of digits of n."
+    },
+    {
+     "A": "A231685",
+     "name": "a(n) = Sum_{i=0..n} digsum_9(i)^2, where digsum_9(i) = A053830(i)."
+    },
+    {
+     "A": "A266783",
+     "name": "The growth series for the affine Coxeter (or Weyl) group [3,3,5] (or H_4)."
+    },
+    {
+     "A": "A109678",
+     "name": "Sequence and first differences include all square numbers exactly once."
+    }
+   ]
+  },
+  {
+   "sequence": "5-cell: pieces in all, divided by 5",
+   "terms sent": [
+    1,
+    6,
+    20,
+    50,
+    105,
+    196,
+    336,
+    540
+   ],
+   "results": 1,
+   "first hits": [
+    {
+     "A": "A002415",
+     "name": "4-dimensional pyramidal numbers: a(n) = n^2*(n^2-1)/12."
+    }
+   ]
+  },
+  {
+   "sequence": "5-cell: corners of whole shell, from shell 1",
+   "terms sent": [
+    55,
+    135,
+    275,
+    495,
+    815,
+    1255,
+    1835,
+    2575
+   ],
+   "results": 0,
+   "first hits": []
+  },
+  {
+   "sequence": "5-cell: corners of whole shell, from shell 1, divided by 5",
+   "terms sent": [
+    11,
+    27,
+    55,
+    99,
+    163,
+    251,
+    367,
+    515
+   ],
+   "results": 0,
+   "first hits": []
+  },
+  {
+   "sequence": "5-cell: corners of the filled build, from shell 1",
+   "terms sent": [
+    56,
+    141,
+    296,
+    551,
+    941,
+    1506,
+    2291,
+    3346
+   ],
+   "results": 0,
+   "first hits": []
+  },
+  {
+   "sequence": "5-cell: corners on the scaled polytope (skin), divided by 5",
+   "terms sent": [
+    1,
+    3,
+    7,
+    14,
+    25,
+    41,
+    63,
+    92
+   ],
+   "results": 2,
+   "first hits": [
+    {
+     "A": "A004006",
+     "name": "a(n) = C(n,1) + C(n,2) + C(n,3), or n*(n^2 + 5)/6."
+    },
+    {
+     "A": "A365641",
+     "name": "The minimum number of ways to label each triangle of a triangulation of an n-gon with one of its vertices so t"
+    }
+   ]
+  },
+  {
+   "sequence": "16-cell: pieces per whole shell, divided by 16",
+   "terms sent": [
+    1,
+    5,
+    14,
+    30,
+    55,
+    91,
+    140,
+    204
+   ],
+   "results": 5,
+   "first hits": [
+    {
+     "A": "A000330",
+     "name": "Square pyramidal numbers: a(n) = 0^2 + 1^2 + 2^2 + ... + n^2 = n*(n+1)*(2*n+1)/6."
+    },
+    {
+     "A": "A074784",
+     "name": "a(n) = a(n-1) + square of the sum of digits of n."
+    },
+    {
+     "A": "A231685",
+     "name": "a(n) = Sum_{i=0..n} digsum_9(i)^2, where digsum_9(i) = A053830(i)."
+    },
+    {
+     "A": "A266783",
+     "name": "The growth series for the affine Coxeter (or Weyl) group [3,3,5] (or H_4)."
+    },
+    {
+     "A": "A109678",
+     "name": "Sequence and first differences include all square numbers exactly once."
+    }
+   ]
+  },
+  {
+   "sequence": "16-cell: pieces in all, divided by 16",
+   "terms sent": [
+    1,
+    6,
+    20,
+    50,
+    105,
+    196,
+    336,
+    540
+   ],
+   "results": 1,
+   "first hits": [
+    {
+     "A": "A002415",
+     "name": "4-dimensional pyramidal numbers: a(n) = n^2*(n^2-1)/12."
+    }
+   ]
+  },
+  {
+   "sequence": "16-cell: corners of whole shell, from shell 1",
+   "terms sent": [
+    136,
+    368,
+    792,
+    1472,
+    2472,
+    3856,
+    5688,
+    8032
+   ],
+   "results": 0,
+   "first hits": []
+  },
+  {
+   "sequence": "16-cell: corners of whole shell, from shell 1, divided by 8",
+   "terms sent": [
+    17,
+    46,
+    99,
+    184,
+    309,
+    482,
+    711,
+    1004
+   ],
+   "results": 0,
+   "first hits": []
+  },
+  {
+   "sequence": "16-cell: corners of the filled build, from shell 1",
+   "terms sent": [
+    137,
+    377,
+    833,
+    1601,
+    2793,
+    4537,
+    6977,
+    10273
+   ],
+   "results": 0,
+   "first hits": []
+  },
+  {
+   "sequence": "16-cell: corners on the scaled polytope (skin), divided by 8",
+   "terms sent": [
+    1,
+    4,
+    11,
+    24,
+    45,
+    76,
+    119,
+    176
+   ],
+   "results": 2,
+   "first hits": [
+    {
+     "A": "A006527",
+     "name": "a(n) = (n^3 + 2*n)/3."
+    },
+    {
+     "A": "A167875",
+     "name": "One third of product plus sum of three consecutive nonnegative integers; a(n)=(n+1)(n^2+2n+3)/3."
+    }
+   ]
+  },
+  {
+   "sequence": "600-cell: pieces per whole shell, divided by 600",
+   "terms sent": [
+    1,
+    5,
+    14,
+    30,
+    55,
+    91,
+    140,
+    204
+   ],
+   "results": 5,
+   "first hits": [
+    {
+     "A": "A000330",
+     "name": "Square pyramidal numbers: a(n) = 0^2 + 1^2 + 2^2 + ... + n^2 = n*(n+1)*(2*n+1)/6."
+    },
+    {
+     "A": "A074784",
+     "name": "a(n) = a(n-1) + square of the sum of digits of n."
+    },
+    {
+     "A": "A231685",
+     "name": "a(n) = Sum_{i=0..n} digsum_9(i)^2, where digsum_9(i) = A053830(i)."
+    },
+    {
+     "A": "A266783",
+     "name": "The growth series for the affine Coxeter (or Weyl) group [3,3,5] (or H_4)."
+    },
+    {
+     "A": "A109678",
+     "name": "Sequence and first differences include all square numbers exactly once."
+    }
+   ]
+  },
+  {
+   "sequence": "600-cell: pieces in all, divided by 600",
+   "terms sent": [
+    1,
+    6,
+    20,
+    50,
+    105,
+    196,
+    336,
+    540
+   ],
+   "results": 1,
+   "first hits": [
+    {
+     "A": "A002415",
+     "name": "4-dimensional pyramidal numbers: a(n) = n^2*(n^2-1)/12."
+    }
+   ]
+  },
+  {
+   "sequence": "600-cell: corners of whole shell, from shell 1",
+   "terms sent": [
+    4200,
+    12360,
+    27720,
+    52680,
+    89640,
+    141000,
+    209160,
+    296520
+   ],
+   "results": 0,
+   "first hits": []
+  },
+  {
+   "sequence": "600-cell: corners of whole shell, from shell 1, divided by 120",
+   "terms sent": [
+    35,
+    103,
+    231,
+    439,
+    747,
+    1175,
+    1743,
+    2471
+   ],
+   "results": 0,
+   "first hits": []
+  },
+  {
+   "sequence": "600-cell: corners of the filled build, from shell 1",
+   "terms sent": [
+    4201,
+    12481,
+    28681,
+    56401,
+    99841,
+    163801,
+    253681,
+    375481
+   ],
+   "results": 0,
+   "first hits": []
+  },
+  {
+   "sequence": "600-cell: corners on the scaled polytope (skin), divided by 120",
+   "terms sent": [
+    1,
+    7,
+    23,
+    54,
+    105,
+    181,
+    287,
+    428
+   ],
+   "results": 1,
+   "first hits": [
+    {
+     "A": "A004068",
+     "name": "Number of atoms in a decahedron with n shells."
+    }
+   ]
+  },
+  {
+   "sequence": "tesseract: pieces per whole shell, divided by 192",
+   "terms sent": [
+    1,
+    5,
+    14,
+    30,
+    55,
+    91,
+    140,
+    204
+   ],
+   "results": 5,
+   "first hits": [
+    {
+     "A": "A000330",
+     "name": "Square pyramidal numbers: a(n) = 0^2 + 1^2 + 2^2 + ... + n^2 = n*(n+1)*(2*n+1)/6."
+    },
+    {
+     "A": "A074784",
+     "name": "a(n) = a(n-1) + square of the sum of digits of n."
+    },
+    {
+     "A": "A231685",
+     "name": "a(n) = Sum_{i=0..n} digsum_9(i)^2, where digsum_9(i) = A053830(i)."
+    },
+    {
+     "A": "A266783",
+     "name": "The growth series for the affine Coxeter (or Weyl) group [3,3,5] (or H_4)."
+    },
+    {
+     "A": "A109678",
+     "name": "Sequence and first differences include all square numbers exactly once."
+    }
+   ]
+  },
+  {
+   "sequence": "tesseract: pieces in all, divided by 192",
+   "terms sent": [
+    1,
+    6,
+    20,
+    50,
+    105,
+    196,
+    336,
+    540
+   ],
+   "results": 1,
+   "first hits": [
+    {
+     "A": "A002415",
+     "name": "4-dimensional pyramidal numbers: a(n) = n^2*(n^2-1)/12."
+    }
+   ]
+  },
+  {
+   "sequence": "tesseract: corners of whole shell, from shell 1",
+   "terms sent": [
+    1392,
+    4032,
+    8976,
+    16992,
+    28848,
+    45312,
+    67152,
+    95136
+   ],
+   "results": 0,
+   "first hits": []
+  },
+  {
+   "sequence": "tesseract: corners of whole shell, from shell 1, divided by 48",
+   "terms sent": [
+    29,
+    84,
+    187,
+    354,
+    601,
+    944,
+    1399,
+    1982
+   ],
+   "results": 0,
+   "first hits": []
+  },
+  {
+   "sequence": "tesseract: corners of the filled build, from shell 1",
+   "terms sent": [
+    1393,
+    4081,
+    9313,
+    18241,
+    32209,
+    52753,
+    81601,
+    120673
+   ],
+   "results": 0,
+   "first hits": []
+  },
+  {
+   "sequence": "tesseract: corners on the scaled polytope (skin), divided by 48",
+   "terms sent": [
+    1,
+    6,
+    19,
+    44,
+    85,
+    146,
+    231,
+    344
+   ],
+   "results": 1,
+   "first hits": [
+    {
+     "A": "A005900",
+     "name": "Octahedral numbers: a(n) = n*(2*n^2 + 1)/3."
+    }
+   ]
+  },
+  {
+   "sequence": "120-cell: pieces per whole shell, divided by 7200",
+   "terms sent": [
+    1,
+    5,
+    14,
+    30,
+    55
+   ],
+   "results": 10,
+   "first hits": [
+    {
+     "A": "A000330",
+     "name": "Square pyramidal numbers: a(n) = 0^2 + 1^2 + 2^2 + ... + n^2 = n*(n+1)*(2*n+1)/6."
+    },
+    {
+     "A": "A053461",
+     "name": "a(0) = 0; a(n) = a(n-1) - n^2 if positive and new, otherwise a(n) = a(n-1) + n^2."
+    },
+    {
+     "A": "A074784",
+     "name": "a(n) = a(n-1) + square of the sum of digits of n."
+    },
+    {
+     "A": "A231673",
+     "name": "a(n) = Sum_{i=0..n} digsum_6(i)^2, where digsum_6(i) = A053827(i)."
+    },
+    {
+     "A": "A231685",
+     "name": "a(n) = Sum_{i=0..n} digsum_9(i)^2, where digsum_9(i) = A053830(i)."
+    }
+   ]
+  },
+  {
+   "sequence": "120-cell: pieces in all, divided by 7200",
+   "terms sent": [
+    1,
+    6,
+    20,
+    50,
+    105
+   ],
+   "results": 3,
+   "first hits": [
+    {
+     "A": "A002415",
+     "name": "4-dimensional pyramidal numbers: a(n) = n^2*(n^2-1)/12."
+    },
+    {
+     "A": "A161409",
+     "name": "Number of reduced words of length n in the Weyl group E_6 on 6 generators and order 51840."
+    },
+    {
+     "A": "A241188",
+     "name": "Triangle T(n,s) of Dynkin type D_n read by rows (n >= 2, 0 <= s <= n)."
+    }
+   ]
+  },
+  {
+   "sequence": "120-cell: corners of whole shell, from shell 1",
+   "terms sent": [
+    50400,
+    148320,
+    332640,
+    632160
+   ],
+   "results": 0,
+   "first hits": []
+  },
+  {
+   "sequence": "120-cell: corners of whole shell, from shell 1, divided by 1440",
+   "terms sent": [
+    35,
+    103,
+    231,
+    439
+   ],
+   "results": 0,
+   "first hits": []
+  },
+  {
+   "sequence": "120-cell: corners of the filled build, from shell 1",
+   "terms sent": [
+    50401,
+    149761,
+    344161,
+    676801
+   ],
+   "results": 0,
+   "first hits": []
+  },
+  {
+   "sequence": "120-cell: corners on the scaled polytope (skin), divided by 1440",
+   "terms sent": [
+    1,
+    7,
+    23,
+    54,
+    105,
+    181
+   ],
+   "results": 1,
+   "first hits": [
+    {
+     "A": "A004068",
+     "name": "Number of atoms in a decahedron with n shells."
+    }
+   ]
+  }
+ ]
+}

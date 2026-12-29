@@ -1,0 +1,225 @@
+{
+ "piece4d": {
+  "f_vector(V,E,F,C)": [
+   11,
+   28,
+   26,
+   9
+  ],
+  "facets(vertices, faces, sides of faces)": [
+   [
+    "4",
+    "4",
+    "(3, 3, 3, 3)"
+   ],
+   [
+    "4",
+    "4",
+    "(3, 3, 3, 3)"
+   ],
+   [
+    "4",
+    "4",
+    "(3, 3, 3, 3)"
+   ],
+   [
+    "4",
+    "4",
+    "(3, 3, 3, 3)"
+   ],
+   [
+    "6",
+    "8",
+    "(3, 3, 3, 3, 3, 3, 3, 3)"
+   ],
+   [
+    "7",
+    "7",
+    "(3, 3, 3, 3, 4, 4, 4)"
+   ],
+   [
+    "7",
+    "7",
+    "(3, 3, 3, 3, 4, 4, 4)"
+   ],
+   [
+    "7",
+    "7",
+    "(3, 3, 3, 3, 4, 4, 4)"
+   ],
+   [
+    "7",
+    "7",
+    "(3, 3, 3, 3, 4, 4, 4)"
+   ]
+  ]
+ },
+ "piece3d_control": {
+  "f_vector": [
+   10,
+   15,
+   7
+  ]
+ },
+ "volume": {
+  "piece/parallelotope": "1/2",
+  "piece/simplex": "3/4",
+  "control: cut 1/3 in 4D, piece/parallelotope (edges = 2/3 of the simplex edges)": "77/384"
+ },
+ "dehn_hadwiger_of_cut_simplex": {
+  "['1/2', '1/2', '1/2', '1/2']": {
+   "vertices": 11,
+   "coefficient of every A_ij (x) theta_ij": "0"
+  },
+  "['1/3', '1/3', '1/3', '1/3']": {
+   "vertices": 17,
+   "coefficient of every A_ij (x) theta_ij": "5/9"
+  },
+  "['1/4', '1/4', '1/4', '1/4']": {
+   "vertices": 17,
+   "coefficient of every A_ij (x) theta_ij": "3/4"
+  },
+  "['1/2', '1/4', '1/4', '1/8']": {
+   "vertices": 17,
+   "coefficient of every A_ij (x) theta_ij": "39/64"
+  },
+  "['2/3', '1/3', '1/3', '1/3']": {
+   "vertices": 14,
+   "coefficient of every A_ij (x) theta_ij": "2/9"
+  }
+ },
+ "dehn_hadwiger_note": "D(piece) = (1 - c1^2 - c2^2 - c3^2 - c4^2) D(T), checked 2-face by 2-face for five sets of cuts; zero for (1/2,1/2,1/2,1/2); 5/9 D(T) for thirds (control)",
+ "grid_solutions_sum_squares_one (cuts as 60ths, sorted)": [
+  [
+   0,
+   0,
+   0,
+   60
+  ],
+  [
+   30,
+   30,
+   30,
+   30
+  ]
+ ],
+ "every_dimension: sum_k (-1)^k C(d,k) (1-2k/d)_+^(d-2), d = 3..12": {
+  "3": "0",
+  "4": "0",
+  "5": "0",
+  "6": "0",
+  "7": "0",
+  "8": "0",
+  "9": "0",
+  "10": "0",
+  "11": "0",
+  "12": "0"
+ },
+ "cone_simplices": {
+  "5-cell (centre, cell)": {
+   "two-faces": 10,
+   "rational angles": 6,
+   "irrational": [
+    {
+     "facets": [
+      0,
+      1
+     ],
+     "cos(2 theta)": "1/4",
+     "area^2": "12"
+    },
+    {
+     "facets": [
+      0,
+      2
+     ],
+     "cos(2 theta)": "1/4",
+     "area^2": "12"
+    },
+    {
+     "facets": [
+      0,
+      3
+     ],
+     "cos(2 theta)": "1/4",
+     "area^2": "12"
+    },
+    {
+     "facets": [
+      0,
+      4
+     ],
+     "cos(2 theta)": "1/4",
+     "area^2": "12"
+    }
+   ],
+   "D(T)": "NOT zero",
+   "irrational angle = half the dihedral angle of the polytope, cos(dihedral)": "1/4"
+  },
+  "16-cell (centre, cell)": {
+   "two-faces": 10,
+   "rational angles": 10,
+   "irrational": [],
+   "D(T)": "zero (every dihedral angle a rational multiple of pi)"
+  },
+  "600-cell (centre, cell)": {
+   "two-faces": 10,
+   "rational angles": 6,
+   "irrational": [
+    {
+     "facets": [
+      0,
+      1
+     ],
+     "cos(2 theta)": "(-1/8-3/8*r5)",
+     "area^2": "(21/32-9/32*r5)"
+    },
+    {
+     "facets": [
+      0,
+      2
+     ],
+     "cos(2 theta)": "(-1/8-3/8*r5)",
+     "area^2": "(21/32-9/32*r5)"
+    },
+    {
+     "facets": [
+      0,
+      3
+     ],
+     "cos(2 theta)": "(-1/8-3/8*r5)",
+     "area^2": "(21/32-9/32*r5)"
+    },
+    {
+     "facets": [
+      0,
+      4
+     ],
+     "cos(2 theta)": "(-1/8-3/8*r5)",
+     "area^2": "(21/32-9/32*r5)"
+    }
+   ],
+   "D(T)": "NOT zero",
+   "irrational angle = half the dihedral angle of the polytope, cos(dihedral)": "(-1/8-3/8*r5)"
+  },
+  "tesseract (centre, cell centre, face centre, edge)": {
+   "two-faces": 10,
+   "rational angles": 10,
+   "irrational": [],
+   "D(T)": "zero (every dihedral angle a rational multiple of pi)"
+  },
+  "24-cell (centre, cell centre, triangle)": {
+   "two-faces": 10,
+   "rational angles": 10,
+   "irrational": [],
+   "D(T)": "zero (every dihedral angle a rational multiple of pi)"
+  },
+  "120-cell (centre, cell centre, face centre, edge)": {
+   "two-faces": 10,
+   "rational angles": 10,
+   "irrational": [],
+   "D(T)": "zero (every dihedral angle a rational multiple of pi)"
+  }
+ },
+ "FINAL": "ok"
+}
