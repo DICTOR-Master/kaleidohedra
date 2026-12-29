@@ -15330,13 +15330,13 @@
     "last_looked": "2026-12-29"
    },
    {
-    "what": "heptahedra placement on cube outside",
+    "what": "heptahedra placement on cube outside: one size CLOSED 29 Dec (impossible; studies/2026-12-29-cube-one-heptahedron); other sizes parked as before",
     "where": "studies/2026-12-10-platonic-flat-outside",
     "since": "2026-12-10 (DICTO: \"moot point\")",
     "why": "cube self-similar at any scale",
     "unpark_when": "a non-cube host that needs heptahedra",
     "gap": null,
-    "last_looked": "2026-12-29 (in a candidate tie)"
+    "last_looked": "2026-12-29"
    },
    {
     "what": "yew cambium sample",
@@ -15511,6 +15511,16 @@
     "study": "studies/2026-12-29-heptahedra-scutoid-frusta",
     "since": "2026-12-29",
     "outcome": "PROVED: every DICTO heptahedron (T, C, O, D, I of #126, the 11 deltahedra shapes, any tetrahedron, any cuts with c_i + c_j < 1) is a convex Scutoid-Frustum of type SF 3-5-2.2 in exactly three ways (a wall pentagon + the cut triangle opposite; ends parallel, areas 1 : 7); the hexagon is never an end, so centre-to-skin growth is not a reading; the space-filling is a stack of Scutoid-Frustum layers in three directions; two corners cut = the smallest proper Scutoid-Frustum. Fair dice: none built from heptahedra or from pieces of that type (40 stored cells, 0); every Aequus grows by heptahedra with c(n+1)^2 pieces per whole shell (c = 40 to 672 over the 1232 dice), fairness not used; Scutoid-Frusta layers round a die give N, N, N only; names: one syllable per digit of the die number (9, 90, 900, 233 dice with 1, 2, 3, 4 syllables). Print gap: status only, closable by corrected STL files, not made. Open: prior-art search; piece shapes per die (commit ff7ae6930)"
+   },
+   {
+    "ties": [
+     "cube build matches no crystal",
+     "item 6: one heptahedron type only (DICTO)",
+     "heptahedra placement on cube outside"
+    ],
+    "study": "studies/2026-12-29-cube-one-heptahedron",
+    "since": "2026-12-29",
+    "outcome": "see candidate tie 1 (12732e577)"
    }
   ],
   "candidates_note": "Untied loose ends are the parked rows (c['parked']['rows']) and the open gaps; candidate ties (two loose ends that could become one study) are proposed to DICTO, never started without his yes.",
@@ -15522,7 +15532,7 @@
      "item 6: cube builds from one heptahedron type (queued)"
     ],
     "would_be": "one study: the cube's heptahedra, inside and out, one type, with crystal matches",
-    "state": "APPROVED by DICTO 29 Dec ('yes to all six ties'); queued: merged into item 6 (next free slot)"
+    "state": "DONE 29 Dec (12732e577): best one-type cube = octahedron heptahedra two to a small cube (ReO3 / perovskite sites; with 8 tips meeting: bcc tips, H3S sites, all 48 symmetries for even edge); outside with one size impossible"
    },
    {
     "n": 2,
