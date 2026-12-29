@@ -591,6 +591,44 @@ half-turn lowered to height L - 1/4 the generator finds no separating plane for 
 Area3Sixths 6 s, Area3XIIVolume 3 s. The layer lemma as a separate general statement (a layer between the graphs of m and -m)
 was not needed and is not written: the family is proved directly.
 
+
+### Third pass (29 Dec): rows, 1/3 volumes; union instance STOPPED PART WAY
+
+Done, compiled on the compute host (each file one `lean` run under 5 minutes, exit 0, axioms propext, Classical.choice,
+Quot.sound; no sorry):
+
+| Item | Theorems, file | Statement |
+|---|---|---|
+| 1/3 volumes | p7cone_eq_orbitCone, area3_truncOct_third_volume, area3_cell16_third_volume, area3_10XIX_volume, area3_12IX_volume (Area3Thirds.lean) | the wedge of Part VII with a + b + c = 0 is the orbit cone of the three turns of (0, b, b + c); every third of the truncated octahedron and of 16-I about (1, 1, 1) has exactly a third of the volume; 10-XIX; 12-IX for every t |
+| Rows of the cut pieces | area3_N_hull, area3_N_row for N = 12VIII, 10XXII, 10XXVI, 13V, 10XIX, 12IX, 10XVIII, 10VI, 6XII (Area3RowN.lean, one generated file each) | the piece equals the hull of its listed corners (the parent cut one plane at a time, hull_cut of Part IV), and Octahedra.FaceData: corners, faces, edges, faces by corners, corners by faces, equal to the printed row. 12-IX: the member t = 1/6 only |
+| Rows of the certificate cells | area3_N_row_frame, area3_N_row for N = 14IV, 13IV, 14V, 14V0, 13II, 13II0 (Area3RowN.lean) | the same for the cell in the frame of the layers and for its image by hexF |
+| 6-XII | area3_6XII_eq (Area3Row6XII.lean) | truncOct ∩ orbitCone vtx24 = goldberg6XII (Part II's eight corners): closes item 3 below |
+| Control | Area3RowControlFail.lean | the 6-XII row with 13 edges: rejected (decide proves it false) |
+
+Generator scripts/area3_gen_rows.py (run on the compute host; results/area3_gen_rows.out, FINAL ok: 15 rows equal to the
+printed rows). The rows of 8-XVIII, 8-XIX, 8-XXVII, 8-XXXI are already in the Part IV library (fd_goldberg8XVIII and
+siblings). Area3XII.lean: my rotZ renamed rotZ24 (it clashed with HexaWedge.rotZ of the library); recompiled.
+
+Union instance (12-X on a median = four 7-XXIX-1): NOT FINISHED, stopped on instruction (budget), 29 Dec.
+- Finding: the library's tiling pin3_isTiling (turns only) has no four tiles with a convex union (searched on the compute
+  host, three members). The four pieces of Part VII (p7_x_union1.py: pieces 0, 6, 54, 60, two pairs of opposite hand) are
+  P, its mirror image in the base plane z = -1 - g, its mirror image in the side wall x - √3 y = 1, and both. They belong
+  to a second tiling, the six pieces of the prism reflected in the five walls of the prism, which is not in the library.
+- Written, not yet compiled through: scripts/area3_gen_union.py, area3_union_lib.py, area3_union_tiling.lean (they write
+  Area3Union.lean: the mirror tiling `utiling`, 72 maps and a lattice, by tiling_of_cells; cells of the wall arrangement;
+  canonical form of the 72 maps, tables exact, FINAL ok). First compile gave three errors, corrected in the text; the
+  second compile was running when work stopped, so its result is unknown. Area3Union.lean is not in lean/ for that reason.
+- Next step: (1) compile Area3Union.lean (`area3_compile.sh Area3Union`) and repair until `utiling` passes; (2) second
+  file: K = ⋃ j, uTau g j '' pin3 f g; hull H of the 14 corners (five roof corners of P, two more of ρP, and their mirror
+  images; the eight base corners are midpoints); K ⊆ H by corners; H ⊆ K: H meets every other tile in a null set (tiles in
+  other cells by the levels 0 ≤ l0, l1 ≤ 1 and two layers; the 20 other tiles of the four prisms by sep_null with the
+  images under uTau of Part III's planes of pin3_int_0_k, c = 0 to be checked), and an open part of H outside the closed
+  set K would have positive volume; (3) isTiling_union with e the regrouping ((k, c), x), j ↦ (((k, c), j), x), hg by rfl.
+  No mathematical obstacle is known.
+
+
+(Items 1, 3 and 4 of the list below: 1 and 3 are closed by the third pass above; 4 is in the state described there.)
+
 **Left, with the obstacle.**
 1. Rows in Lean for the other pieces (faces and edges of the halves, thirds, quarter, sixths, 24th, and of the certificate
    cells 14-IV, 13-IV, 14-V, 13-II). In Lean now: the complete rows of 12-X and 12-X-0 (every P) and the 1/k volumes listed

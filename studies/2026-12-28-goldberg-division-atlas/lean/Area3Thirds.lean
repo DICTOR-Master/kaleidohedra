@@ -28,7 +28,7 @@ theorem a3u3_inj {b c : ℝ} (h : ¬ (b = 0 ∧ c = 0)) : Function.Injective (a3
 /-- **the wedge of Part VII is an orbit cone** -/
 theorem p7cone_eq_orbitCone {a b c : ℝ} (hs : a + b + c = 0) : p7cone a b c = orbitCone (a3u3 b c) := by
   ext z
-  simp only [p7cone, orbitCone, mem_inter_iff, mem_ofPred_eq, inner3, Fin.forall_fin_succ, a3u3]
+  simp only [p7cone, orbitCone, mem_inter_iff, mem_setOf_eq, inner3, Fin.forall_fin_succ, a3u3]
   simp
   have ha : a = -b - c := by linarith
   subst ha
