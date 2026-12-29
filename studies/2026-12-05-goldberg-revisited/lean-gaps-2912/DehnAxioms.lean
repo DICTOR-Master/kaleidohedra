@@ -51,3 +51,13 @@ open GoldbergRevisited
 #print axioms goldberg6XV_dehnSet
 #print axioms goldberg6XVII_dehnSet
 #print axioms isPoly_of_split2
+#print axioms goldberg6II1_dehnSet
+#print axioms goldberg6V1_dehnSet
+#print axioms goldberg6V0_dehnSet
+#print axioms goldberg6VIII_dehnSet
+#print axioms goldberg6XI_dehnSet
+#print axioms goldberg6XII_dehnSet
+#print axioms goldberg6XIV_dehnSet
+#print axioms truncOct_dehnSet
+#print axioms control_cert_period
+#print axioms control_parent

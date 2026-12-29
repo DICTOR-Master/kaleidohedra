@@ -826,10 +826,10 @@ Official Palomar gate on c77c45d (two README sentences changed; request gr129rea
 ## Lean gaps Parts I-II (29 Dec)
 
 Purpose: close the Part I and Part II rows of the 28 Dec inventory "Goldberg Lean gaps, provable now". Files in
-`lean-gaps-2912/` (copies; the working branch is `final-lean-gaps-2912`, commit f3b34f1, on top of the Part II
+`lean-gaps-2912/` (copies; the working branch is `final-lean-gaps-2912`, commit e9088b5, on top of the Part II
 v3-release sources 62c1eb1, in a scratch clone, not pushed). Lean 4.35.0-rc2 with Mathlib; no `sorry`, no
-`native_decide`; `#print axioms` on 51 declarations gives `propext, Classical.choice, Quot.sound` only (`axioms.log`).
-The six modules build on the existing library in seconds; no full build was run and nothing is wired into
+`native_decide`; `#print axioms` on 61 declarations gives `propext, Classical.choice, Quot.sound` only (`axioms.log`).
+The eight modules build on the existing library in under a minute; no full build was run and nothing is wired into
 `Challenge`/`Solution` yet (that step needs the full build and gate from the job queue).
 
 **New general theorems** (`DehnPeriodic.lean`, `DehnPrism.lean`; Dehn invariant = `dehnSet` of the DehnCanon library)
@@ -856,16 +856,22 @@ ranges of the fills-space theorems; the paper states them at the Table 4 represe
 `goldberg5XIV1_dehnSet`, `goldberg5XIV0_dehnSet`. No dihedral angle is computed: each proof follows the proof that the
 piece fills space.
 
-**Part II, Dehn invariants (Proposition 6): proved for 19 of the 26 hexahedra** (`DehnHexa.lean`, half-space
-certificates in `DehnHexaCerts.lean`, generator `gen_piece_pcerts.py`). At the representatives: 6-I, 6-III-1,
-6-III-0, 6-IV-1, 6-IV-0, 6-X, 6-XVIII, 6-XIX. Single solids: 6-VI, 6-IX, 6-XIII, 6-XVI, 6-XX. Every member: 6-II-0,
-6-VII, 6-XV, 6-XVII, 6-XX-0, 6-XXI. Theorem names `goldberg6…_dehnSet`.
+**Part II, Dehn invariants (Proposition 6): proved for all 26 hexahedra** (`DehnHexa.lean`, `DehnHexa2.lean`;
+certificates in `DehnHexaCerts.lean`, `DehnHexaCerts2.lean`, generators `gen_piece_pcerts.py`,
+`gen_parent_certs.py`). Theorem names `goldberg6…_dehnSet`.
 
-Not done, Part II: 6-II-1, 6-V-1, 6-V-0, 6-VIII, 6-XI, 6-XII, 6-XIV. Their tilings are built by prism stacking, a
-cube-cut transfer or a rotated octahedron certificate, not by one `Cert`; each needs a half-space certificate of the
-piece and its tiling put in the periodic form of `dehnSet_eq_zero_of_isTiling` (or the Dehn invariant of the parent
-of `goldberg_fractions`). The method is in place; no mathematical obstacle is known. Also not done: the "second
-rational point" of Proposition 6 for the eight chiral representatives (needs tiling certificates at those points).
+- From the piece's own tiling certificate: 6-I, 6-III-1, 6-III-0, 6-IV-1, 6-IV-0, 6-X, 6-XVIII, 6-XIX (at the
+  representatives); 6-VI, 6-IX, 6-XIII, 6-XVI, 6-XX (single solids); every member of 6-II-0, 6-VII, 6-XX-0, 6-XXI.
+- As convex halves (every member): 6-XV (half of 5-XII), 6-XVII (half of 6-XVI).
+- Through the parent of `goldberg_fractions` (at the representatives): 6-II-1 and 6-V-0 (parallelepipeds, which
+  tile by translations: `tr6II1Cert`, `tr6V0Cert`); 6-XII (the truncated octahedron, body-centred cubic
+  translations: `tr6XIICert`, giving also `truncOct_dehnSet`); 6-XI (the octahedron of two cube-centre pyramids,
+  library certificate `octCert`); 6-V-1, 6-VIII, 6-XIV (their parents are those of 6-IV-1, 6-VII, 6-XIII, whose
+  Dehn invariant is zero by additivity: `FracCert.dehn_up`, then `FracCert.dehn_down`).
+
+Not done: the "second rational point" of Proposition 6 for the eight chiral representatives. Obstacle: no tiling
+certificate exists at those points; one must be generated per piece before the same proof applies. The
+every-member versions of 6-II-1, 6-V-1, 6-V-0, 6-VIII, 6-XI, 6-XIV are beyond the paper's statement and not done.
 
 Not done, Part II Proposition 4 (the sixteen-faced solid at ρ = 1/3 has non-zero Dehn invariant). Obstacle: the
 library computes dihedral terms only for tetrahedra (`IsTetraData.dehnSet_eq`); the solid needs a certified
@@ -889,5 +895,6 @@ identities of algebraic functions with sign conditions).
 invariant in DehnCanon) has no lattice-periodic tiling (`tetra_no_periodic_tiling`), so the theorem is not vacuous; a
 half-space certificate with one changed offset or one changed corner is rejected by the kernel
 (`control_pcert_offset`, `control_pcert_corner`); the corners of one piece fail against another piece's certificate
-(`control_sameQ`); four statements that must fail do fail (5-IX at a = 3, 5-VIII-1 with W below 3hc, a changed
-offset claimed true, 6-I with a changed parameter).
+(`control_sameQ`); a translation certificate with one changed period vector is rejected (`control_cert_period`); a parent
+fails against another parent's certificate (`control_parent`); five statements that must fail do fail (5-IX at
+a = 3, 5-VIII-1 with W below 3hc, a changed offset claimed true, 6-I and 6-II-1 with a changed parameter).

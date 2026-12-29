@@ -1,6 +1,6 @@
 module
 
-public import GoldbergRevisited.DehnHexa
+public import GoldbergRevisited.DehnHexa2
 public import DehnCanon.Dehn4Similar
 
 @[expose] public section
@@ -44,5 +44,14 @@ theorem control_sameQ : sameQ d6ICert.corners pp_d6III1.rc = false := by decide 
 (`3 h c < W`) fail at the changed width `W = 1` of the representative `h = 1, c = 1/2` -/
 theorem control_ranges : ¬ ((3 : ℝ) ≤ 2) ∧ ¬ (3 * ((1 : ℝ) * (1 / 2)) < 1) := by
   constructor <;> norm_num
+
+/-- **control (changed coefficient)**: the translation certificate of the truncated octahedron with one period
+vector changed from `(-2, 2, 2)` to `(-2, 2, 3)` is rejected -/
+theorem control_cert_period :
+    ({ tr6XIICert with basis := ![![-2, 2, 3], ![2, -2, 2], ![2, 2, -2]] } : Cert).check = false := by
+  decide +kernel
+
+/-- **control (wrong parent)**: the parallelepiped of 6-II-1 is not the piece of the certificate of 6-V-0's -/
+theorem control_parent : sameQ fc6II1.reg.rc tr6V0Cert.corners = false := by decide +kernel
 
 end GoldbergRevisited
