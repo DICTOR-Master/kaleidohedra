@@ -1,0 +1,9 @@
+'GoldbergRevisited.dirichlet_isTiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.dirichlet_fillsSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.dirichletCell_image_of_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.cell13_isTiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.cell13_fillsSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.cell13_halfAxis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.cell13_halfHorizontal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.cell13_halfVertical' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0

@@ -970,11 +970,12 @@ a = 3, 5-VIII-1 with W below 3hc, a changed offset claimed true, 6-I and 6-II-1 
 
 Files in `lean-gaps-3to6-2912/` (new files only; no entry repository was changed). Each file was compiled alone, one
 `lean` run under five minutes, against an already built entry library (`compile.sh`; `recompile_all.sh` runs all of
-them in order). Lean v4.35.0-rc2 with Mathlib. No `sorry`, no `native_decide`; `#print axioms` of 49 theorems
-(`Gaps36Axioms1/2/3.lean`, logs in `logs/`) gives `propext`, `Classical.choice`, `Quot.sound` or fewer. Built
-libraries used: the Part VI entry at 5333b06 (Dirichlet, Cell13), the Part VII entry at e7b10ab (it holds the Part III
+them in order). Lean v4.35.0-rc2 with Mathlib. No `sorry`, no `native_decide`; `#print axioms` of 67 theorems
+(`Gaps36Axioms1` to `5`, logs in `logs/`) gives `propext`, `Classical.choice`, `Quot.sound` or fewer. Built
+libraries used: the Part V entry at daea0f8 (Dirichlet, Cell13, the identification of 13-I and 13-I-0; the first two
+were first compiled against the Part VI entry at 5333b06), the Part VII entry at e7b10ab (it holds the Part III
 and Part IV statements and the face-data lemmas), the Part III entry at 80482ab (Proposition 5 bridge). Scratch branch
-`final-lean-gaps-3to6-2912`, not pushed: gaps project 64ea371, Part III clone 5547d91. With Claude (Anthropic).
+`final-lean-gaps-3to6-2912`, not pushed (hashes in the report). With Claude (Anthropic).
 
 **Part V, the other members of 13-I and 13-I-0; Part VI, 10-X and 10-XI: proved for the family as Dirichlet regions.**
 - `dirichlet_isTiling`, `dirichlet_fillsSpace` (`Gaps36Dirichlet.lean`): for a family of isometries closed under
@@ -983,16 +984,32 @@ and Part IV statements and the face-data lemmas), the Part III entry at 80482ab 
   its images) is a convex body and its copies under the family tile space. `dirichletCell_image_of_symm`: an isometry
   that is its own inverse, fixes the point and permutes the images maps the region onto itself.
 - `cell13_isTiling`, `cell13_fillsSpace` (`Gaps36Cell13.lean`): for every 0 < a < 1/2 and every h > 0, the Dirichlet
-  region of the point (a, 1/2 − a, 0) under the screw (x, y, z) ↦ (−y, x, z + h) and the unit translations along x and y
-  fills space. This is every member of the family of 13-I (Part V, Section 4), in true coordinates.
+  region of the point (a, 1/2 − a, 0) under the group of Part V, Section 4.11 (the quarter turns about the z axis,
+  the odd ones with a rise of h, and the translations (1, 0, 0), (0, 1, 0), (0, 0, 2h): a 4₂ screw) fills space. This
+  is every member of the family of 13-I, in true coordinates.
 - `cell13_halfAxis`: every half of every member by a plane through its 2-fold axis x + y = 1/2, z = 0 fills space
   (the family of 10-X and 10-XI, and of the halves 9-XIII to 9-XVI); `cell13_halfHorizontal`, `cell13_halfVertical`
   are the two mirror positions.
-- Not proved, obstacle: which members have 13 faces with the formula of 13-I and which are 13-I-0 (the region is
-  given by infinitely many half-spaces; its corners for a general member need the finite list of neighbours as a
-  function of a and h, a case analysis not done); the member a = 1/6, h² = 1/20 is not identified with the corner
-  list of the entry (which is in the coordinates (x, y, z/h)); for the same reason the halves are not shown to have
-  10 faces away from the entry's member.
+- `goldberg13I_eq_C13`, `goldberg13I_dirichlet` (`Gaps36Cell13Id.lean`, made by `gen_c13id.py`): the entry's 13-I (21
+  corners, coordinates (x, y, z/h)) IS the Dirichlet region at a = 1/6, h² = 1/20: v is in the entry's solid exactly when
+  (v₀, v₁, h v₂) is in `cell13 (1/6) h`. `M130.goldberg13I0_eq_C13`, `M130.goldberg13I0_dirichlet`
+  (`Gaps36Cell13Id0.lean`): the same for the entry's 13-I-0 (19 corners) at a = 1/8, h² = 1/4. So the two entry solids
+  are members of the family that `cell13_fillsSpace` covers, and their halves are among those of `cell13_halfAxis`.
+  The finite neighbour list at both members: the six translation neighbours (±1, 0, 0), (0, ±1, 0), (0, 0, ±2h) bound
+  the region in a box, and the same eleven further neighbours cut the box to the solid (`c13s1` to `c13s11`; indices
+  (quarter turn, x, y, layer): (2,0,1,0), (1,0,0,−1), (1,0,0,0), (1,1,0,−1), (1,1,0,0), (3,0,0,−1), (3,0,0,0),
+  (3,0,1,−1), (3,0,1,0), (2,0,0,0), (2,1,1,0)); every other orbit point is farther from every corner (`corner_near`:
+  a finite check of 900 orbit points and an estimate for the rest). `Gaps36CutBase6.lean` holds the hull-cut lemmas
+  copied from the Part IV modules, which the Part V library does not contain.
+- Remaining, no obstacle known: the neighbour list as a function of (a, h). At the two members it is the same list;
+  the paper reads 13-I-0 as a transition member (faces become quadrilaterals; the entry's solid has 19 corners
+  against 21), so the row changes within the family. What is needed is the chain of cuts of `gen_c13id.py` with a and h² as real
+  parameters (each `ratHull_cut` check becomes a list of polynomial sign conditions in a and h²) and the region of
+  (a, h²) where all of them hold; the paper states the ranges from spot checks, not intervals. Not started.
+  A computed map, not a proof (`scan_c13.py`, exact arithmetic, a = 1/24 to 11/24, h² from 1/100 to 2, 99 points):
+  the row of 13-I, 1(10)20-1(20) with 21 corners, at 48 points (at every a tried except 1/4); the row of 13-I-0,
+  850-3(16), at 4 points ((1/8, 1/4), (1/6, 1/6), (1/3, 1/6), (3/8, 1/4)); 14-VIII, 8060-(24), at 13 points
+  (a from 1/6 to 1/3, h² ≤ 1/4); a twelve-faced region 4080-2(16) at 33 points; (12)0-68 at (1/4, 1/4).
 
 **Part III, Table 2 (Section 5), table check and shape counts: proved for the 56 exact pieces of the study.**
 - `faceData_of_rat` (`Gaps36FaceRat.lean`): face data (corners, faces, edges, faces by number of sides, corners by
@@ -1005,9 +1022,13 @@ and Part IV statements and the face-data lemmas), the Part III entry at 80482ab 
 - `pentPrism_faces`, `pentPrism_faces_image` (`Gaps36PentPrism.lean`): every right prism over a strictly convex
   pentagon, and every invertible linear image, is 250-(10) with 15 edges; `goldberg7II_faces`, `goldberg7VI_faces`,
   `goldberg7VII_faces`, `goldberg7VIII_faces`, `goldberg7IX_faces`: every convex member of these entry definitions.
-- Not proved, obstacle: the 56 study pieces are not proved equal to the entry's definitions `goldberg7…` (other
-  coordinates and, for the families, one member only); 7-I, 7-III, 7-IV, 7-V of the entry are defined by their own
-  corner lists, so the pentagonal-prism theorem is not yet stated for them.
+- `goldberg7III_faces`, `goldberg7IV_faces`, `goldberg7V_faces` (`Gaps36PentPrism2.lean`): the entry's 7-III, 7-IV,
+  7-V (defined by ten corners) are 250-(10) with 15 edges for every member whose pentagon is strictly convex in the
+  listed order; `t3_member`, `t4_member`, `t5_member`: the hypothesis holds at one member each.
+- Remaining, no obstacle known: 7-I of the entry (a prism in a skew frame f₁, f₂, f₃, E, o: needs the face data of an
+  affine image with a translation, and the pentagon written in the basis f₁, f₂ + f₃); the 56 study pieces as images
+  of the entry's definitions (one affine map per piece; the study pieces are in the study's frame, the entry's
+  definitions are families or cuts of parents, so each of the 56 needs its own set equality). Not started.
 
 **Part III, ColumnsProp5 into the compared theorems: wired in a scratch clone; the full build and comparator remain.**
 - `part3-prop5-compared.patch` (made by `wire_p3.py`): the definitions `t3S`, `t4S`, `t5S`, `topEig` into
@@ -1027,13 +1048,17 @@ and Part IV statements and the face-data lemmas), the Part III entry at 80482ab 
   r/t = 858/625: 17 edges, 2042-1(10)), `c8Is`, `c8Is0` (the same for the prism over the gabled square p = q = 1/2,
   e1 = e2 = 1, slopes 1/4 and 1/3), `c8VII1`, `c8VII2`, `c8VII3` (plane x + 2y = 0: 15 edges, 143-36), `c8XXVIII`
   (H = 1, k = 1: 18 edges, 11213-(12)), `c8XXIX` (unstretched bipyramid, plane 2x + z = 0: 15 edges, 1034-36).
-- Found while choosing members: 8-XXVIII as defined has eight faces only for the slope k strictly between 1/2 and 2
-  (at H = 1; seven faces outside), and 8-I-s at this member only below slope 1/3. The stretches are computed, not
-  proved in Lean.
-- Not proved, obstacle: every position of the plane on a stretch (the corners of the cut then depend on the
-  parameters; the certificate has to be written with real parameters and sign conditions, as for the prisms in
-  P4FamFaces); 8-III-s and 8-III-s-0 (corners in Q(√3); `ratHull` is rational); 8-IV (2222-(12)) and 8-XXIX on a
-  stretched bipyramid (not attempted).
+- 8-XXVIII as defined has eight faces only for the slope k strictly between 1/2 and 2 (at H = 1; seven faces
+  outside). Checked against the paper and the entry: the paper says the same ("between the two corner slopes it is
+  F8, 18 edges, 11213-(12)"), and the entry's theorem `goldberg8XXVIII_fillsSpace` claims only that every half fills
+  space, for every k, which is true for every k. No conflict. The stretches are computed, not proved in Lean.
+- Remaining, no obstacle known: every position of the plane on a stretch. The half is not an affine image of one
+  member (the crossing points move along the edges), so each family needs `hull_cut_le` and `faceData_of_slack` with
+  the slope as a real parameter: the weights of the crossing certificates become rational functions of the slope and
+  the slacks polynomials with a sign on the stretch. 8-IV (2222-(12)) and 8-XXIX on a stretched bipyramid: the same
+  generator with their parents. 8-III-s and 8-III-s-0: corners in Q(√3); a check in Q(√3) is feasible (pairs of
+  rationals with decidable order, since a + b√3 ≥ 0 is decided by signs and squares), and `ratHull_cut` and
+  `faceData_of_rat` would have to be restated over that field. None of these is started.
 
 **Part IV, Federico numbers: proved from the solid for F54 and F74, by enumeration.**
 - `Gaps36Graph.lean`: `HasIncidence` (the corner-face table of a solid), `hasIncidence_of_rat`, `edgesOf`,
@@ -1043,9 +1068,17 @@ and Part IV statements and the face-data lemmas), the Part III entry at 80482ab 
 - `f8II_incidence`, `f8II_federico` (`Gaps36FedA.lean`): the prism of 8-II-s: 18 edges, symmetry 24, 8100 spanning
   trees (F54). `f8IIs_…` (`FedB`): its half below the critical slope, the same numbers. `f8IIs0_…` (`FedC`) and
   `f8Is0_…` (`FedD`): the halves at the critical slope: 17 edges, symmetry 4, 4680 (F74).
-- Not proved, obstacle: that Federico's list has these rows (the list is a printed table, not in Lean); the
-  matrix-tree theorem is not in Mathlib, so the count is by enumeration (about two minutes for 18 edges) and not by
-  a determinant; the Federico numbers of the other rows of Table 1 are quoted in the paper, not recomputed.
+- `f8XXVIII_federico` (`FedE`): the half 8-XXVIII at H = 1, k = 1: 18 edges, symmetry 1, 6235 (F46, as printed).
+  `f8VI_federico` (`FedF`), `f8VI_trees` (`FedG`): the gabled rhombohedron 8-VI of the entry: 18 edges, symmetry 8,
+  8640 spanning trees (F58, as printed). Here the trees are counted edge by edge (`treeCountP`, `Gaps36Graph2.lean`:
+  the same sets, a branch left as soon as a cycle appears); `treeCountP_controls` checks it on the triangular prism,
+  the cube and the hexagonal prism (75, 384, 8100). That `treeCountP` equals `treeCount` in general is not proved.
+- Obstacle: the matrix-tree theorem is not in Mathlib, so the count is by enumeration (two to three minutes for 18
+  edges) and not by a determinant; Federico's list is a printed table, not in Lean.
+- Remaining, no obstacle known: the other rows of Table 1. The entry defines most octahedra as cuts or joins of
+  parents and proves their face data with the corner table hidden behind "there exist"; the enumeration needs the
+  table itself, so each piece needs its corners restated as here (`…_cut`, then `…_incidence`). Rows whose formula is
+  not among the twenty rows of Federico's list transcribed in `p4fed.py` could be counted but not matched.
 
 **Normal-form completeness (Parts III and IV): proved for the three families given by equal vectors or fixed turns.**
 - `hexFam1_normalForm` (`Gaps36NormalForms.lean`): every strictly convex hexagon with two opposite sides equal and
@@ -1055,11 +1088,18 @@ and Part IV statements and the face-data lemmas), the Part III entry at 80482ab 
   B, D, F is an equilateral triangle and in its frame the corners are those of the entry's normal form.
 - `pentType4_normalForm`: a pentagon with two quarter turns with equal arms is a similar image of the type-4 normal
   form.
-- Not proved, obstacle: pentagon types 1, 2, 6 to 9 and the second hexagon family are defined in the literature by a
-  sum of angles and equal sides; the entries hold no definition of these families by angles, and the passage from the
-  angle conditions to the normal form (a classification up to congruence, with the choice of branch for each type)
-  is a development of its own. Type 3 and type 5 pentagons (turns by 120° and 60°) follow the pattern of
-  `pentType4_normalForm` and are not written.
+- `pentType5_normalForm`, `pentType3_normalForm` (`Gaps36NormalForms2.lean`): type 5 (an angle of 60° with equal
+  arms and an angle of 120° with equal arms) and type 3 (an angle of 120° with equal arms, two more angles of 120°,
+  one side as long as its two neighbours together), written with a primitive sixth root of unity, are similar images
+  of the entry's normal forms `t5S` and `t3S`.
+- Remaining: pentagon types 1, 2, 6 to 9 and the second hexagon family. These are defined by a sum of angles equal
+  to 360° (or 180°) together with equal sides. Two steps are missing. (i) A definition: the entries hold no angle
+  of a polygon corner; a sum of three angles equal to 360° has to be stated with oriented turns (the product of
+  the three turning factors of the sides is a negative real number), since the angle of Mathlib is unoriented and
+  loses the sum. (ii) For each type, the closing equation of the polygon solved for the remaining corners in the
+  free parameters; for types 7, 8 and 9 the entry's normal forms are one-parameter families with square roots, so
+  the solution has a choice of root that must be matched with convexity. Step (ii) is the classification step; it
+  has not been attempted here, and no obstacle is known beyond the work.
 
 **Controls** (`Gaps36Controls.lean`, compiles only if each changed proof fails): 7-I with one corner moved; the cut of
 8-XXIX with the plane moved; wrong numbers of spanning trees and symmetries; the hexagonal prism is not the row F74.

@@ -1,0 +1,6 @@
+'GoldbergRevisited.ratHull_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.goldberg13I_eq_C13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.goldberg13I_dirichlet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.M130.goldberg13I0_eq_C13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.M130.goldberg13I0_dirichlet' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
