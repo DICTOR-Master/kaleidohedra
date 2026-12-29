@@ -111,3 +111,7 @@ fitting them picks his member of the family his construction fixes, not an added
   overlay is line for line, the hatched layer included. Not done: Plate 2 (perspective view; by eye a small kite at top and bottom,
   as the member has); a Lean statement at the member (any rational member of region 3 is covered by `c13_region3`).
 - Mistakes of this task: results/../../2026-12-05-goldberg-revisited/RECHECK-LEDGER.md, 29 Dec "14-VIII drawing fit".
+
+Overlay check by the main session (29 Dec 2026): fit_own_exact_full.png looked at: the exact member a = 5/32, D = 7/32 lies on
+every drawn line of the six cells (kites, spokes, outlines, edge-on vertical faces), and the hidden-line lower layer follows the
+hatched regions; fit_ctrl_r5.png misses the kites and the cell corners throughout. MATCHED on Fig. 5 confirmed; Plate 2 not fitted.
