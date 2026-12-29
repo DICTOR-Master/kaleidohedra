@@ -881,3 +881,9 @@ an earlier script: dc_quad.py now skips a curve that is zero at the axis point o
 pencil cube, whose apex lies on the axis); the two recorded lists are unchanged by it (regression above).
 **Credits.** As in the two sections above; P. J. Federico, Polyhedra with 4 to 8 faces (1975), for the type numbers.
 With Claude (Anthropic).
+
+## Two-way link with the DICTO Concordance (29 Dec)
+goldberg-concordance.json (this folder) is the symbol-by-symbol Goldberg record; the DICTO Concordance
+(papers/dicto-concordance/concordance.json, section lean.goldberg_concordance) points here, and its parked rows,
+loose ends and book homes for Goldberg point to symbols here. Rule from 29 Dec: every Goldberg result is entered in both at
+the same commit (symbol row here: lean, note; Concordance: parked/loose-end/next_versions as it applies).

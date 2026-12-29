@@ -11,7 +11,8 @@
   "root_chain": [
    "parallelepiped",
    "fedorov: parallelepiped"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026, scratch branch, not yet in a Palomar entry): Dehn invariant zero for every member (goldberg5I_dehnSet). Complete achiral set proved: right prisms, or isosceles base with the lateral edge in its mirror plane (goldberg5I_achiral_iff)."
  },
  "5-II-1": {
   "symbol": "5-II-1",
@@ -27,7 +28,8 @@
   "root_chain": [
    "doubly truncated rhombic prism",
    "TO CHECK"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026, scratch branch, not yet in a Palomar entry): Dehn invariant zero for every member (goldberg5II1_dehnSet)."
  },
  "5-II-0": {
   "symbol": "5-II-0",
@@ -43,7 +45,8 @@
   "root_chain": [
    "doubly truncated rhombic prism",
    "TO CHECK"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026, scratch branch, not yet in a Palomar entry): Dehn invariant zero for every member (goldberg5II0_dehnSet)."
  },
  "5-III": {
   "symbol": "5-III",
@@ -59,7 +62,8 @@
   "root_chain": [
    "rhombohedron",
    "fedorov: parallelepiped"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026, scratch branch, not yet in a Palomar entry): Dehn invariant zero for every member (goldberg5III_dehnSet)."
  },
  "5-IV": {
   "symbol": "5-IV",
@@ -75,7 +79,8 @@
   "root_chain": [
    "rhombohedron",
    "fedorov: parallelepiped"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026, scratch branch, not yet in a Palomar entry): Dehn invariant zero for every member (goldberg5IV_dehnSet)."
  },
  "5-V": {
   "symbol": "5-V",
@@ -89,7 +94,8 @@
   "root_chain": [
    "sommerville’s tetrahedron no. 1",
    "fedorov: rhombic dodecahedron"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026, scratch branch, not yet in a Palomar entry): Dehn invariant zero for every member (goldberg5V_dehnSet)."
  },
  "5-VI-1": {
   "symbol": "5-VI-1",
@@ -107,7 +113,8 @@
    "5-v",
    "sommerville’s tetrahedron no. 1",
    "fedorov: rhombic dodecahedron"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026, scratch branch, not yet in a Palomar entry): Dehn invariant zero for every member (goldberg5VI1_dehnSet)."
  },
  "5-VI-0": {
   "symbol": "5-VI-0",
@@ -125,7 +132,8 @@
    "5-v",
    "sommerville’s tetrahedron no. 1",
    "fedorov: rhombic dodecahedron"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026, scratch branch, not yet in a Palomar entry): Dehn invariant zero for every member (goldberg5VI0_dehnSet)."
  },
  "5-VII": {
   "symbol": "5-VII",
@@ -143,7 +151,8 @@
    "5-v",
    "sommerville’s tetrahedron no. 1",
    "fedorov: rhombic dodecahedron"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026, scratch branch, not yet in a Palomar entry): Dehn invariant zero for every member (goldberg5VII_dehnSet)."
  },
  "5-VIII-1": {
   "symbol": "5-VIII-1",
@@ -160,7 +169,8 @@
    "trapezoidal prism",
    "trapezoid prism",
    "fedorov: parallelepiped"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026, scratch branch, not yet in a Palomar entry): Dehn invariant zero for every member (goldberg5VIII1_dehnSet). Chirality across the whole family proved (Multi namespace)."
  },
  "5-VIII-0": {
   "symbol": "5-VIII-0",
@@ -177,7 +187,8 @@
    "trapezoidal prism",
    "trapezoid prism",
    "fedorov: parallelepiped"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026, scratch branch, not yet in a Palomar entry): Dehn invariant zero for every member (goldberg5VIII0_dehnSet)."
  },
  "5-IX": {
   "symbol": "5-IX",
@@ -192,7 +203,8 @@
    "cube’s centre pyramid (a special 5-iii)",
    "cube",
    "fedorov: parallelepiped"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026, scratch branch, not yet in a Palomar entry): Dehn invariant zero for every member (goldberg5IX_dehnSet)."
  },
  "5-X": {
   "symbol": "5-X",
@@ -207,7 +219,8 @@
    "special 5-iv (two of sommerville’s tetrahedra no. 1)",
    "sommerville’s tetrahedron no. 1",
    "fedorov: rhombic dodecahedron"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026, scratch branch, not yet in a Palomar entry): Dehn invariant zero for every member (goldberg5X_dehnSet)."
  },
  "5-XI": {
   "symbol": "5-XI",
@@ -221,7 +234,8 @@
   "root_chain": [
    "symmetric tetrahedron of goldberg’s first family",
    "TO CHECK"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026, scratch branch, not yet in a Palomar entry): Dehn invariant zero for every member (goldberg5XI_dehnSet). Chirality across the whole family proved (Multi namespace)."
  },
  "5-XII": {
   "symbol": "5-XII",
@@ -239,7 +253,8 @@
    "triangular prism (one 120° screw period of the column)",
    "triangular prism",
    "fedorov: parallelepiped"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026, scratch branch, not yet in a Palomar entry): Dehn invariant zero for every member (goldberg5XII_dehnSet). Chirality across the whole family proved (Multi namespace)."
  },
  "5-XIII-1": {
   "symbol": "5-XIII-1",
@@ -257,7 +272,8 @@
    "triangular prism (one 120° screw period of the column)",
    "triangular prism",
    "fedorov: parallelepiped"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026, scratch branch, not yet in a Palomar entry): Dehn invariant zero for every member (goldberg5XIII1_dehnSet). Chirality across the whole family proved (Multi namespace)."
  },
  "5-XIII-0": {
   "symbol": "5-XIII-0",
@@ -275,7 +291,8 @@
    "triangular prism (one 120° screw period of the column)",
    "triangular prism",
    "fedorov: parallelepiped"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026, scratch branch, not yet in a Palomar entry): Dehn invariant zero for every member (goldberg5XIII0_dehnSet). Chirality across the whole family proved (Multi namespace)."
  },
  "5-XIV-1": {
   "symbol": "5-XIV-1",
@@ -293,7 +310,8 @@
    "triangular prism (one 120° screw period of the column)",
    "triangular prism",
    "fedorov: parallelepiped"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026, scratch branch, not yet in a Palomar entry): Dehn invariant zero for every member (goldberg5XIV1_dehnSet). Chirality across the whole family proved (Multi namespace)."
  },
  "5-XIV-0": {
   "symbol": "5-XIV-0",
@@ -311,7 +329,8 @@
    "triangular prism (one 120° screw period of the column)",
    "triangular prism",
    "fedorov: parallelepiped"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026, scratch branch, not yet in a Palomar entry): Dehn invariant zero for every member (goldberg5XIV0_dehnSet). Chirality across the whole family proved (Multi namespace)."
  },
  "8-I": {
   "symbol": "8-I",
@@ -2160,7 +2179,7 @@
    24,
    "1630-(16)"
   ],
-  "lean": null,
+  "lean": "area3_10XVIII (scratch branch, not yet in a Palomar entry)",
   "siblings": [
    "8-XVIII",
    "8-XIX",
@@ -2179,7 +2198,8 @@
   "root_chain": [
    "truncated octahedron",
    "fedorov: truncated octahedron"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026): area3_10XVIII: orbit cone; 1/4 volume and face row in Lean."
  },
  "10-XIX": {
   "symbol": "10-XIX",
@@ -2191,7 +2211,7 @@
    24,
    "1630-(16)"
   ],
-  "lean": null,
+  "lean": "area3_10XIX (scratch branch, not yet in a Palomar entry)",
   "siblings": [
    "8-XVIII",
    "8-XIX",
@@ -2210,7 +2230,8 @@
   "root_chain": [
    "truncated octahedron",
    "fedorov: truncated octahedron"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026): area3_10XIX: 1/3 volume and face row in Lean."
  },
  "10-XX": {
   "symbol": "10-XX",
@@ -2265,7 +2286,7 @@
    24,
    "3250-(16)"
   ],
-  "lean": null,
+  "lean": "area3_10XXII (scratch branch, not yet in a Palomar entry)",
   "siblings": [
    "8-XVIII",
    "8-XIX",
@@ -2284,7 +2305,8 @@
   "root_chain": [
    "truncated octahedron",
    "fedorov: truncated octahedron"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026): area3_10XXII: central half of the truncated octahedron; volume and face row in Lean."
  },
  "10-XXIII": {
   "symbol": "10-XXIII",
@@ -2333,7 +2355,7 @@
    24,
    "104014-(16)"
   ],
-  "lean": null,
+  "lean": "area3_10XXVI (scratch branch, not yet in a Palomar entry)",
   "siblings": [
    "8-XVIII",
    "8-XIX",
@@ -2352,7 +2374,8 @@
   "root_chain": [
    "truncated octahedron",
    "fedorov: truncated octahedron"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026): area3_10XXVI: central half of the truncated octahedron; volume and face row in Lean."
  },
  "6-I": {
   "symbol": "6-I",
@@ -2366,7 +2389,8 @@
   "root_chain": [
    "quadrilateral prism",
    "fedorov: hexagonal prism"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026, scratch branch, not yet in a Palomar entry): Dehn invariant zero at the paper's scope."
  },
  "6-II-1": {
   "symbol": "6-II-1",
@@ -2382,7 +2406,8 @@
   "root_chain": [
    "rhombic prism",
    "fedorov: parallelepiped"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026, scratch branch, not yet in a Palomar entry): Dehn invariant zero at the paper's scope."
  },
  "6-II-0": {
   "symbol": "6-II-0",
@@ -2398,7 +2423,8 @@
   "root_chain": [
    "rhombic prism",
    "fedorov: parallelepiped"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026, scratch branch, not yet in a Palomar entry): Dehn invariant zero at the paper's scope."
  },
  "6-III-1": {
   "symbol": "6-III-1",
@@ -2415,7 +2441,8 @@
    "isosceles trapezoidal prism",
    "trapezoid prism",
    "fedorov: parallelepiped"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026, scratch branch, not yet in a Palomar entry): Dehn invariant zero at the paper's scope."
  },
  "6-III-0": {
   "symbol": "6-III-0",
@@ -2432,7 +2459,8 @@
    "isosceles trapezoidal prism",
    "trapezoid prism",
    "fedorov: parallelepiped"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026, scratch branch, not yet in a Palomar entry): Dehn invariant zero at the paper's scope."
  },
  "6-IV-1": {
   "symbol": "6-IV-1",
@@ -2450,7 +2478,8 @@
   "root_chain": [
    "square prism",
    "fedorov: parallelepiped"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026, scratch branch, not yet in a Palomar entry): Dehn invariant zero at the paper's scope."
  },
  "6-IV-0": {
   "symbol": "6-IV-0",
@@ -2467,7 +2496,8 @@
   "root_chain": [
    "prism of square section",
    "fedorov: parallelepiped"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026, scratch branch, not yet in a Palomar entry): Dehn invariant zero at the paper's scope."
  },
  "6-V-1": {
   "symbol": "6-V-1",
@@ -2484,7 +2514,8 @@
   "root_chain": [
    "prism of square section",
    "fedorov: parallelepiped"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026, scratch branch, not yet in a Palomar entry): Dehn invariant zero at the paper's scope."
  },
  "6-V-0": {
   "symbol": "6-V-0",
@@ -2501,7 +2532,8 @@
   "root_chain": [
    "prism of square section",
    "fedorov: parallelepiped"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026, scratch branch, not yet in a Palomar entry): Dehn invariant zero at the paper's scope."
  },
  "6-VI": {
   "symbol": "6-VI",
@@ -2518,7 +2550,8 @@
   "root_chain": [
    "cube",
    "fedorov: parallelepiped"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026, scratch branch, not yet in a Palomar entry): Dehn invariant zero at the paper's scope."
  },
  "6-VII": {
   "symbol": "6-VII",
@@ -2535,7 +2568,8 @@
   "root_chain": [
    "rhombohedron",
    "fedorov: parallelepiped"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026, scratch branch, not yet in a Palomar entry): Dehn invariant zero at the paper's scope."
  },
  "6-VIII": {
   "symbol": "6-VIII",
@@ -2552,7 +2586,8 @@
   "root_chain": [
    "rhombohedron",
    "fedorov: parallelepiped"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026, scratch branch, not yet in a Palomar entry): Dehn invariant zero at the paper's scope."
  },
  "6-IX": {
   "symbol": "6-IX",
@@ -2569,7 +2604,8 @@
   "root_chain": [
    "cube",
    "fedorov: parallelepiped"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026, scratch branch, not yet in a Palomar entry): Dehn invariant zero at the paper's scope."
  },
  "6-X": {
   "symbol": "6-X",
@@ -2586,7 +2622,8 @@
   "root_chain": [
    "cube",
    "fedorov: parallelepiped"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026, scratch branch, not yet in a Palomar entry): Dehn invariant zero at the paper's scope."
  },
  "6-XI": {
   "symbol": "6-XI",
@@ -2600,7 +2637,8 @@
   "root_chain": [
    "space-filling octahedron",
    "TO CHECK"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026, scratch branch, not yet in a Palomar entry): Dehn invariant zero at the paper's scope."
  },
  "6-XII": {
   "symbol": "6-XII",
@@ -2609,7 +2647,7 @@
   "fraction": "1/24",
   "parent": "truncated octahedron",
   "printed": null,
-  "lean": null,
+  "lean": "area3_6XII (scratch branch, not yet in a Palomar entry)",
   "siblings": [
    "8-XVIII",
    "8-XIX",
@@ -2628,7 +2666,8 @@
   "root_chain": [
    "truncated octahedron",
    "fedorov: truncated octahedron"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026): area3_6XII: 1/24 of the truncated octahedron, equal to Part II's goldberg6XII (area3_6XII_eq); Dehn invariant zero (goldberg6XII_dehnSet)."
  },
  "6-XIII": {
   "symbol": "6-XIII",
@@ -2645,7 +2684,8 @@
    "16-faced space-filler",
    "16-i",
    "voronoi: diamond (16-i)"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026, scratch branch, not yet in a Palomar entry): Dehn invariant zero at the paper's scope."
  },
  "6-XIV": {
   "symbol": "6-XIV",
@@ -2662,7 +2702,8 @@
    "16-faced space-filler",
    "16-i",
    "voronoi: diamond (16-i)"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026, scratch branch, not yet in a Palomar entry): Dehn invariant zero at the paper's scope."
  },
  "6-XV": {
   "symbol": "6-XV",
@@ -2679,7 +2720,8 @@
    "triangular prism (one 120° screw period of the column)",
    "triangular prism",
    "fedorov: parallelepiped"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026, scratch branch, not yet in a Palomar entry): Dehn invariant zero at the paper's scope."
  },
  "6-XVI": {
   "symbol": "6-XVI",
@@ -2693,7 +2735,8 @@
   "root_chain": [
    "double triangular pyramid",
    "TO CHECK"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026, scratch branch, not yet in a Palomar entry): Dehn invariant zero at the paper's scope."
  },
  "6-XVII": {
   "symbol": "6-XVII",
@@ -2707,7 +2750,8 @@
   "root_chain": [
    "double triangular pyramid",
    "TO CHECK"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026, scratch branch, not yet in a Palomar entry): Dehn invariant zero at the paper's scope."
  },
  "6-XVIII": {
   "symbol": "6-XVIII",
@@ -2722,7 +2766,8 @@
    "prism of rectangular isosceles pentagon section",
    "pentagon prism",
    "TO CHECK"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026, scratch branch, not yet in a Palomar entry): Dehn invariant zero at the paper's scope."
  },
  "6-XIX": {
   "symbol": "6-XIX",
@@ -2737,7 +2782,8 @@
    "prism of isosceles triangular section",
    "triangular prism",
    "fedorov: parallelepiped"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026, scratch branch, not yet in a Palomar entry): Dehn invariant zero at the paper's scope."
  },
  "6-XX": {
   "symbol": "6-XX",
@@ -2751,7 +2797,8 @@
   "root_chain": [
    "diamond-seven",
    "TO CHECK"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026, scratch branch, not yet in a Palomar entry): Dehn invariant zero at the paper's scope."
  },
  "6-XX-0": {
   "symbol": "6-XX-0",
@@ -2769,7 +2816,8 @@
   "root_chain": [
    "square prism",
    "fedorov: parallelepiped"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026, scratch branch, not yet in a Palomar entry): Dehn invariant zero at the paper's scope."
  },
  "6-XXI": {
   "symbol": "6-XXI",
@@ -2783,7 +2831,8 @@
   "root_chain": [
    "seven-cube star",
    "fedorov: parallelepiped"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026, scratch branch, not yet in a Palomar entry): Dehn invariant zero at the paper's scope."
  },
  "7-I": {
   "symbol": "7-I",
@@ -3842,7 +3891,8 @@
    "trapezoidal cell 12-v",
    "trapezoid prism",
    "fedorov: parallelepiped"
-  ]
+  ],
+  "note": " Drawing (29 Dec): outline matched; inner lines of Fig. 7 not explained by any single quantity (Fig. 4 has the apex right; Fig. 7's faces cannot be flat); none added."
  },
  "12-V-0": {
   "symbol": "12-V-0",
@@ -3913,7 +3963,8 @@
   "root_chain": [
    "parallelogram cell 12-vii",
    "fedorov: parallelepiped"
-  ]
+  ],
+  "note": " Drawing (29 Dec): MATCHED, 0.80 px against 5.78 px for the wrong model (panel = plan, front and side elevations)."
  },
  "12-VII-0": {
   "symbol": "12-VII-0",
@@ -3942,7 +3993,7 @@
    30,
    "104151-(20)"
   ],
-  "lean": null,
+  "lean": "area3_12VIII (scratch branch, not yet in a Palomar entry)",
   "siblings": [
    "8-XVIII",
    "8-XIX",
@@ -3961,7 +4012,8 @@
   "root_chain": [
    "truncated octahedron",
    "fedorov: truncated octahedron"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026): area3_12VIII: central half of the truncated octahedron; volume and face row in Lean."
  },
  "12-IX": {
   "symbol": "12-IX",
@@ -3973,7 +4025,7 @@
    25,
    "3135-5(10)"
   ],
-  "lean": null,
+  "lean": "area3_12IX (scratch branch, not yet in a Palomar entry)",
   "siblings": [
    "8-XXXII",
    "8-XXXIII",
@@ -3985,7 +4037,8 @@
   "root_chain": [
    "16-i",
    "voronoi: diamond (16-i)"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026): area3_12IX: by fillsSpace_of_split, n = 3; 1/3 volume in Lean; face row at t = 1/6."
  },
  "12-X": {
   "symbol": "12-X",
@@ -3997,7 +4050,7 @@
    24,
    "(12)0-68"
   ],
-  "lean": null,
+  "lean": "area3_12X_family (scratch branch, not yet in a Palomar entry)",
   "siblings": [],
   "root_chain": [
    "7-xxix-1 (modified type 3 hexagonal prism)",
@@ -4005,7 +4058,7 @@
    "triangular prism",
    "fedorov: parallelepiped"
   ],
-  "note": "Fable area 4 (29 Dec 2026): fills space for every inner point P and every 0 < d <= L (layer proof; exact certificate at five members, fa4_12x.py). Off the medians it is not a union of 7-XXIX (Part VII), so the parent named here holds for the members on the medians only."
+  "note": "Fable area 4 (29 Dec 2026): fills space for every inner point P and every 0 < d <= L (layer proof; exact certificate at five members, fa4_12x.py). Off the medians it is not a union of 7-XXIX (Part VII), so the parent named here holds for the members on the medians only. Lean (29 Dec 2026): area3_12X_family: EVERY inner point P and every 0 <= d <= L; face row (14 corners, 12 faces, 24 edges) in Lean; four 7-XXIX-1 union not yet in Lean."
  },
  "12-X-0": {
   "symbol": "12-X-0",
@@ -4017,7 +4070,7 @@
    21,
    "66-92"
   ],
-  "lean": null,
+  "lean": "area3_12X0_family (scratch branch, not yet in a Palomar entry)",
   "siblings": [
    "8-XXIII",
    "8-XXIII-1"
@@ -4027,7 +4080,8 @@
    "7-xxix",
    "triangular prism",
    "fedorov: parallelepiped"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026): area3_12X0_family: every P (d = L); face row (11 corners, 12 faces, 21 edges) in Lean."
  },
  "7-XXXVI": {
   "symbol": "7-XXXVI",
@@ -4052,12 +4106,13 @@
   "fraction": "built from",
   "parent": "pentagon prism type 4",
   "printed": null,
-  "lean": null,
+  "lean": "goldberg13I_dirichlet, cell13_fillsSpace (scratch branch, not yet in a Palomar entry)",
   "siblings": [],
   "root_chain": [
    "pentagon prism type 4",
    "fedorov: hexagonal prism"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026): goldberg13I_dirichlet, cell13_fillsSpace: the entry's 13-I is the Dirichlet cell of Goldberg's 4_2 group at a = 1/6, h^2 = 1/20; every member of the family fills space; rows by region computed (D < t), proof for all members open."
  },
  "13-I-0": {
   "symbol": "13-I-0",
@@ -4066,12 +4121,13 @@
   "fraction": "built from",
   "parent": "pentagon prism type 4",
   "printed": null,
-  "lean": null,
+  "lean": "goldberg13I0_dirichlet (scratch branch, not yet in a Palomar entry)",
   "siblings": [],
   "root_chain": [
    "pentagon prism type 4",
    "fedorov: hexagonal prism"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026): goldberg13I0_dirichlet: Dirichlet cell at a = 1/8, h^2 = 1/4 (region D = t)."
  },
  "14-VIII": {
   "symbol": "14-VIII",
@@ -4085,7 +4141,8 @@
   "root_chain": [
    "pentagon prism type 4",
    "fedorov: hexagonal prism"
-  ]
+  ],
+  "note": " Candidate (29 Dec): the 14-faced region t < D < 1/4 + t^2 of the 13-I Dirichlet family has 14-VIII's row (M14a, Gaps36Cell14a.lean); not yet compared with his drawing or the earlier rebuild."
  },
  "13-III": {
   "symbol": "13-III",
@@ -4109,7 +4166,7 @@
   "fraction": "built from",
   "parent": "13-iii-0",
   "printed": null,
-  "lean": null,
+  "lean": "area3_13III0 (scratch branch, not yet in a Palomar entry)",
   "siblings": [],
   "root_chain": [
    "13-iii-0",
@@ -4117,7 +4174,8 @@
    "triangular-prism cell 13-iii",
    "triangular prism",
    "fedorov: parallelepiped"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026): area3_13III0: Part V's goldberg13III_fillsSpaceZ restated."
  },
  "14-IV": {
   "symbol": "14-IV",
@@ -4126,11 +4184,12 @@
   "fraction": "built from",
   "parent": "Fedorov: hexagonal prism",
   "printed": null,
-  "lean": null,
+  "lean": "area3_14IV (scratch branch, not yet in a Palomar entry)",
   "siblings": [],
   "root_chain": [
    "fedorov: hexagonal prism"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026): area3_14IV: hexagonal-frame cell by certificate; face row in Lean."
  },
  "14-V": {
   "symbol": "14-V",
@@ -4139,12 +4198,12 @@
   "fraction": "built from",
   "parent": "Fedorov: hexagonal prism",
   "printed": null,
-  "lean": null,
+  "lean": "area3_14V (scratch branch, not yet in a Palomar entry)",
   "siblings": [],
   "root_chain": [
    "fedorov: hexagonal prism"
   ],
-  "note": "Fable area 2 (29 Dec 2026, exact): true row faces 0,0,6,4,4,0 (6 hexagons, 4 pentagons, 4 quadrilaterals), 36 edges, 24 corners of degree three; the printed 32 edges and 20 corners are wrong. Chiral (four proper symmetries). 14-V-0: 4 hexagons, 6 quadrilaterals, 4 triangles, 30 edges, 18 corners (6 of degree four, 12 of degree three)."
+  "note": "Fable area 2 (29 Dec 2026, exact): true row faces 0,0,6,4,4,0 (6 hexagons, 4 pentagons, 4 quadrilaterals), 36 edges, 24 corners of degree three; the printed 32 edges and 20 corners are wrong. Chiral (four proper symmetries). 14-V-0: 4 hexagons, 6 quadrilaterals, 4 triangles, 30 edges, 18 corners (6 of degree four, 12 of degree three). Lean (29 Dec 2026): area3_14V: certificate; face row in Lean."
  },
  "13-II": {
   "symbol": "13-II",
@@ -4153,13 +4212,13 @@
   "fraction": "built from",
   "parent": "double bee-cell",
   "printed": null,
-  "lean": null,
+  "lean": "area3_13II (scratch branch, not yet in a Palomar entry)",
   "siblings": [],
   "root_chain": [
    "double bee-cell",
    "fedorov: hexagonal prism"
   ],
-  "note": "Fable area 2 (29 Dec 2026, exact): true row faces 0,0,2,4,7,0 (2 hexagons, 4 pentagons, 7 quadrilaterals, as his text), 30 edges, vertices 0,0,3,16; the printed row (2, 6, 5; 31 edges; 0,0,0,10) is wrong. 13-II-0: 2 hexagons, 9 quadrilaterals, 2 triangles, 27 edges, 16 corners (6 of degree four, 10 of degree three)."
+  "note": "Fable area 2 (29 Dec 2026, exact): true row faces 0,0,2,4,7,0 (2 hexagons, 4 pentagons, 7 quadrilaterals, as his text), 30 edges, vertices 0,0,3,16; the printed row (2, 6, 5; 31 edges; 0,0,0,10) is wrong. 13-II-0: 2 hexagons, 9 quadrilaterals, 2 triangles, 27 edges, 16 corners (6 of degree four, 10 of degree three). Lean (29 Dec 2026): area3_13II: certificate; face row in Lean."
  },
  "13-IV": {
   "symbol": "13-IV",
@@ -4168,13 +4227,13 @@
   "fraction": "1/2",
   "parent": "14-IV",
   "printed": null,
-  "lean": null,
+  "lean": "area3_13IV (scratch branch, not yet in a Palomar entry)",
   "siblings": [],
   "root_chain": [
    "14-iv",
    "fedorov: hexagonal prism"
   ],
-  "note": "Fable area 2 (29 Dec 2026, exact): half of 14-IV by the vertical plane of Fig. 8 through the prism axis; face sizes 10,7,7,6,6,5,5,4,4,3,3,3,3 = the printed eight entries 1,0,0,2,2,2,2,4 read as decagons down to triangles (row right, table heading too short); 33 edges, 22 corners of degree three."
+  "note": "Fable area 2 (29 Dec 2026, exact): half of 14-IV by the vertical plane of Fig. 8 through the prism axis; face sizes 10,7,7,6,6,5,5,4,4,3,3,3,3 = the printed eight entries 1,0,0,2,2,2,2,4 read as decagons down to triangles (row right, table heading too short); 33 edges, 22 corners of degree three. Lean (29 Dec 2026): area3_13IV: central half of 14-IV; face row in Lean."
  },
  "13-V": {
   "symbol": "13-V",
@@ -4183,12 +4242,13 @@
   "fraction": "built from",
   "parent": "16-i",
   "printed": null,
-  "lean": null,
+  "lean": "area3_13V (scratch branch, not yet in a Palomar entry)",
   "siblings": [],
   "root_chain": [
    "16-i",
    "voronoi: diamond (16-i)"
-  ]
+  ],
+  "note": " Lean (29 Dec 2026): area3_13V: axis half of 16-I; volume and face row in Lean."
  },
  "14-VI": {
   "symbol": "14-VI",
@@ -4202,7 +4262,8 @@
   "root_chain": [
    "triangular prism",
    "fedorov: parallelepiped"
-  ]
+  ],
+  "note": " Rebuilt exactly (29 Dec) as a Dirichlet region of the 13-III honeycomb, D = 3/4, G < 1; row exact; drawing match pending (fit job g14fit1)."
  },
  "14-VII": {
   "symbol": "14-VII",
@@ -4216,7 +4277,8 @@
   "root_chain": [
    "triangular prism",
    "fedorov: parallelepiped"
-  ]
+  ],
+  "note": " Rebuilt exactly (29 Dec) as a Dirichlet region of the 13-III honeycomb, D = 1/4 + G/2; row exact; drawing match pending (fit job g14fit1). His text says one triangle, table and build two."
  },
  "14-II": {
   "symbol": "14-II",
@@ -4375,9 +4437,9 @@
    19,
    "244-56"
   ],
-  "lean": null,
+  "lean": "area3_10VI (scratch branch, not yet in a Palomar entry)",
   "siblings": [],
-  "note": "Fable area 5 (29 Dec 2026, exact): the cone over a cube face cuts 16-I into six congruent parts of formula 244-56, 19 edges; each is two mirror-image twelfths 52-26. Row and structure match; identity with Goldberg's metric family (two 7-XIII) not established.",
+  "note": "Fable area 5 (29 Dec 2026, exact): the cone over a cube face cuts 16-I into six congruent parts of formula 244-56, 19 edges; each is two mirror-image twelfths 52-26. Row and structure match; identity with Goldberg's metric family (two 7-XIII) not established. Lean (29 Dec 2026): area3_10VI: orbit cone; 1/6 volume and face row in Lean.",
   "root_chain": [
    "16-i",
    "voronoi: diamond (16-i)"

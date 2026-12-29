@@ -18,6 +18,10 @@ D67 = json.load(open(os.path.join(HERE, '..', 'results', 'descriptions_5to7.json
 for k, v in D67.items():
     if k in C and not isinstance(C[k][1], str) or k not in C or str(C[k][1]).startswith('{'): C[k] = [C.get(k, ['II' if k.startswith('6') else 'III'])[0], v]
 T = targets.load()
+_OUT = os.path.join(HERE, '..', 'goldberg-concordance.json')
+if os.path.exists(_OUT) and '--reseed' not in sys.argv:
+    sys.exit('goldberg-concordance.json exists and holds hand-entered notes and Lean results (29 Dec); '
+             'reseeding would erase them. Edit rows in place; pass --reseed only to rebuild from scratch.')
 lean = {}
 for f in glob.glob(os.path.join(S, '2026-12-*goldberg*', 'lean', '*.lean')):
     part = re.search(r'part(\d)', f); part = {'3': 'III', '4': 'IV', '5': 'V', '6': 'VI'}.get(part.group(1)) if part else '?'
