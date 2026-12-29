@@ -567,3 +567,10 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
   coordinator); open: 10-XXIII against its recorded parent 74-74. (h) the commit hooks refused twice: capfam_fit.py printed FINAL ok
   unconditionally (now conditional), and two script docstrings and one output named the host python path and home folder (removed,
   commit amended before the push).
+
+- 29 Dec 2026, Part V entry (aff474a, kit READY, gate PASS, review CLEAN): the 9-VIII wedge docstring (Challenge.lean 683,
+  Statement 828, P5VIII 13 and 24, from gen_p5_viii.py) said the second half-plane runs towards (-1,2,-1); p5w8cone
+  (0 <= -y+z, 0 <= x-y) runs towards (-1,-1,2). Found by the world agent reading the cone. Missed by gate (docstrings are not
+  checked) and by final review 8. Fix: branch v1-wedge-doc 793ba34 (docstrings only, compare_statements FINAL ok); kit block
+  set to HOLD; rebuild + gate + re-review before the block returns. Guard: reviews check every direction/normal stated in a
+  docstring against the definition's vectors.
