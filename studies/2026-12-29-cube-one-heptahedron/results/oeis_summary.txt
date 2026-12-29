@@ -1,0 +1,50 @@
+control: squares A000290 | from the first term | 1,4,9,16,25,36,49,64 -> A000290 The squares: a(n) = n^2.; A003132 Sum of squares of digits of n.; A057147 a(n) = n times sum of digits of n.; A052041 Squares lacking the digit zero in their decimal expansion.
+control: squares A000290 | from the second term | 4,9,16,25,36,49,64 -> A000290 The squares: a(n) = n^2.; A003132 Sum of squares of digits of n.; A057147 a(n) = n times sum of digits of n.; A052041 Squares lacking the digit zero in their decimal expansion.
+(a) pieces 2n^3 | from the first term | 2,16,54,128,250,432,686,1024 -> A033431 a(n) = 2*n^3.; A225051 Numbers of the form x^3 + SumOfCubedDigits(x).
+(a) pieces 2n^3 | from the second term | 16,54,128,250,432,686,1024 -> A033431 a(n) = 2*n^3.; A184537 a(n) = floor(1/{(2+n^4)^(1/4)}), where {} = fractional part.; A225051 Numbers of the form x^3 + SumOfCubedDigits(x).
+(a) sites (n+1)^2 (4n+1) | from the first term | 20,81,208,425,756,1225,1856,2673 -> A103532 Number of divisors of 240^n.
+(a) sites (n+1)^2 (4n+1) | from the second term | 81,208,425,756,1225,1856,2673 -> A103532 Number of divisors of 240^n.
+(a) division 1, corners 4n^3+9n^2+1 | from the first term | 14,69,190,401,726,1189,1814,2625 -> no hits
+(a) division 1, corners 4n^3+9n^2+1 | from the second term | 69,190,401,726,1189,1814,2625 -> no hits
+(a) division 2 from a corner, corners | from the first term | 14,51,136,269,486,775,1184,1689 -> no hits
+(a) division 2 from a corner, corners | from the second term | 51,136,269,486,775,1184,1689 -> no hits
+(a) division 2, edge 2m, pieces 16m^3 | from the first term | 16,128,432,1024,2000,3456 -> no hits
+(a) division 2, edge 2m, pieces 16m^3 | from the second term | 128,432,1024,2000,3456 -> A396280 a(1) = 2, a(2) = 8, a(3) = 32; a(n) = 16*(n-2)^3 for n >= 4.
+(a) division 2, edge 2m, corners 20m^3+24m^2+6m+1 | from the first term | 51,269,775,1689,3131,5221 -> no hits
+(a) division 2, edge 2m, corners 20m^3+24m^2+6m+1 | from the second term | 269,775,1689,3131,5221 -> no hits
+(a) division 2, edge 2m, sites | from the first term | 81,425,1225,2673,4961,8281 -> no hits
+(a) division 2, edge 2m, sites | from the second term | 425,1225,2673,4961,8281 -> no hits
+(a) pieces in layer m: 16(3m^2-3m+1) | from the first term | 16,112,304,592,976,1456,2032,2704 -> no hits
+(a) pieces in layer m: 16(3m^2-3m+1) | from the second term | 112,304,592,976,1456,2032,2704 -> no hits
+(a) fully symmetric divisions of the cube of edge 2m | from the first term | 1,4,256,1048576,1099511627776 -> no hits
+(a) fully symmetric divisions of the cube of edge 2m | from the second term | 4,256,1048576,1099511627776 -> no hits
+(c) 12 cones (centre + h | pieces_open | from the first term | 12,48,120,240,420,672 -> A280058 Number of 2 X 2 matrices with entries in {0,1,...,n} with determinant 
+(c) 12 cones (centre + h | pieces_open | from the second term | 48,120,240,420,672 -> A280058 Number of 2 X 2 matrices with entries in {0,1,...,n} with determinant 
+(c) 12 cones (centre + h | pieces_filled | from the first term | 12,60,168,360,660,1092 -> A300758 a(n) = 2n*(n+1)*(2n+1).; A337995 T(n, k) = A337994(n, k) / A099398(n). Triangle read by rows, for 0 <= 
+(c) 12 cones (centre + h | pieces_filled | from the second term | 60,168,360,660,1092 -> A300758 a(n) = 2n*(n+1)*(2n+1).; A337995 T(n, k) = A337994(n, k) / A099398(n). Triangle read by rows, for 0 <= 
+(c) 12 cones (centre + h | corners_open | from the first term | 45,179,451,909,1601,2575 -> no hits
+(c) 12 cones (centre + h | corners_open | from the second term | 179,451,909,1601,2575 -> no hits
+(c) 12 cones (centre + h | corners_filled | from the first term | 45,191,487,981,1721,2755 -> no hits
+(c) 12 cones (centre + h | corners_filled | from the second term | 191,487,981,1721,2755 -> no hits
+(c) 12 cones (centre + h | sites_filled | from the first term | 53,207,511,1013,1761,2803 -> no hits
+(c) 12 cones (centre + h | sites_filled | from the second term | 207,511,1013,1761,2803 -> no hits
+(d) 24 cones (centre, fa | pieces_open | from the first term | 24,96,240,480,840,1344 -> A272871 Imaginary part of (n + i)^4.
+(d) 24 cones (centre, fa | pieces_open | from the second term | 96,240,480,840,1344 -> A272871 Imaginary part of (n + i)^4.
+(d) 24 cones (centre, fa | pieces_filled | from the first term | 24,120,336,720,1320,2184 -> A069074 a(n) = (2*n+2)*(2*n+3)*(2*n+4) = 24*A000330(n+1).
+(d) 24 cones (centre, fa | pieces_filled | from the second term | 120,336,720,1320,2184 -> A069074 a(n) = (2*n+2)*(2*n+3)*(2*n+4) = 24*A000330(n+1).
+(d) 24 cones (centre, fa | corners_open | from the first term | 87,353,895,1809,3191,5137 -> no hits
+(d) 24 cones (centre, fa | corners_open | from the second term | 353,895,1809,3191,5137 -> no hits
+(d) 24 cones (centre, fa | corners_filled | from the first term | 87,377,967,1953,3431,5497 -> no hits
+(d) 24 cones (centre, fa | corners_filled | from the second term | 377,967,1953,3431,5497 -> no hits
+(d) 24 cones (centre, fa | sites_filled | from the first term | 101,405,1009,2009,3501,5581 -> no hits
+(d) 24 cones (centre, fa | sites_filled | from the second term | 405,1009,2009,3501,5581 -> no hits
+48 path tetrahedra (cent | pieces_open | from the first term | 48,192,480,960,1680,2688 -> no hits
+48 path tetrahedra (cent | pieces_open | from the second term | 192,480,960,1680,2688 -> no hits
+48 path tetrahedra (cent | pieces_filled | from the first term | 48,240,672,1440,2640,4368 -> A181773 Molecular topological indices of the cocktail party graphs.
+48 path tetrahedra (cent | pieces_filled | from the second term | 240,672,1440,2640,4368 -> A181773 Molecular topological indices of the cocktail party graphs.
+48 path tetrahedra (cent | corners_open | from the first term | 171,701,1783,3609,6371,10261 -> no hits
+48 path tetrahedra (cent | corners_open | from the second term | 701,1783,3609,6371,10261 -> no hits
+48 path tetrahedra (cent | corners_filled | from the first term | 171,749,1927,3897,6851,10981 -> no hits
+48 path tetrahedra (cent | corners_filled | from the second term | 749,1927,3897,6851,10981 -> no hits
+48 path tetrahedra (cent | sites_filled | from the first term | 197,801,2005,4001,6981,11137 -> no hits
+48 path tetrahedra (cent | sites_filled | from the second term | 801,2005,4001,6981,11137 -> no hits

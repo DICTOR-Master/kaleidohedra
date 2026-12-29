@@ -1,0 +1,156 @@
+
+=== 0. Lemma A (one type <=> congruent pointed tetrahedra) and the 8/9 law: controls ===
+ok    cube tetrahedron (O, F, A, B): three pointed types, kept O, kept F, kept A = mirror image of kept B
+ok    control (different types rejected): the three heptahedra of that one tetrahedron have three different sets of corner distances
+ok    control (same type recovered): a moved copy has the same pointed types and corner distances
+ok    every piece is 8/9 of its tetrahedron (three corners of 1/27 each): a cube cut into tetrahedra, each cut, is never filled
+
+=== (a) the cube = an octahedron heptahedron + its point reflection ===
+ok    octahedron piece, corners = the frame corners HC of #126 Proposition 3 (steps a_i = unit vectors)
+ok    the piece = unit cube cut by x + y + z <= 3/2 (same 10 corners)
+ok    its point reflection in (1/2,1/2,1/2) = the other half x + y + z >= 3/2: together the cube, meeting only in the hexagon
+ok    control (wrong cut rejected): cut at x + y + z <= 1 the two parts are not point reflections of each other
+ok    the hexagon is regular (six sides of squared length 1/2, centre the cube centre) and its plane is square to the body diagonal from the tip (0,0,0) to (1,1,1)
+ok    the piece has a mirror (swap of two axes): its mirror image is itself turned, so no mirror images are needed
+  sites of the cut cube grid (corners and long-edge sites): lattice isometries 48; point group m-3m (order 48); lattice cP; symmorphic; space group Pm-3m (No. 221)
+      orbit site: 1 per primitive cell, site symmetry m-3m (order 48), e.g. (0, 0, 0)
+      orbit site: 3 per primitive cell, site symmetry 4/mmm (order 16), e.g. (1/2, 0, 0)
+ok    (a) sites: Pm-3m, 1 + 3 to a cube
+ok    (a) sites = AFLOW alpha-ReO3 positions literally (Re 1a: tips and cut corners; O 3d: hexagon corners and long-edge sites)
+ok    (a) sites + hexagon centres = AFLOW cubic perovskite after the shift (1/2,1/2,1/2): Ti = tips and cut corners, O = edge midpoints, Ca = hexagon centres
+ok    (a) tips and cut corners alone = the simple cubic lattice, AFLOW alpha-Po (A_cP1_221_a)
+ok    control (wrong structure rejected): the sites are not the Cu3Au positions under any shift by halves
+ok    control (known structure recovered): the same test finds ReO3 in a shifted copy of itself
+  division 1: every cube cut across the same diagonal (#126 Corollary 2): lattice isometries 48; point group -3m (order 12); lattice hR; symmorphic; space group R-3m (No. 166)
+      orbit site: 1 per primitive cell, site symmetry -3m (order 12), e.g. (0, 0, 0)
+      orbit site: 3 per primitive cell, site symmetry 2/m (order 4), e.g. (1/2, 0, 0)
+      orbit centroid of a piece: 2 per primitive cell, site symmetry 3m (order 6), e.g. (35/96, 35/96, 35/96)
+ok    (a) division 1 (same diagonal everywhere): R-3m
+ok    (a) division 2 (diagonal from the all-even to the all-odd corner): every site has one kind only
+  division 2: cubes cut towards the body-centred points (8 pieces round each: truncated octahedra): lattice isometries 48; point group m-3m (order 48); lattice cI; symmorphic; space group Im-3m (No. 229)
+      orbit tip: 1 per primitive cell, site symmetry m-3m (order 48), e.g. (0, 0, 0)
+      orbit cut corner: 3 per primitive cell, site symmetry 4/mmm (order 16), e.g. (1/2, 1/2, 0)
+      orbit long-edge site: 6 per primitive cell, site symmetry 4mm (order 8), e.g. (1/4, 1/4, 0)
+      orbit hexagon corner: 6 per primitive cell, site symmetry -42m (order 8), e.g. (3/4, 1/2, 1/4)
+      orbit centroid of a piece: 8 per primitive cell, site symmetry 3m (order 6), e.g. (61/96, 61/96, 61/96)
+ok    (a) division 2: Im-3m; to a primitive cell 1 tip (m-3m), 3 cut corners, 6 hexagon corners, 6 long-edge sites, 8 pieces (site symmetry 3m)
+ok    (a) division 2: tips = AFLOW body-centred cubic W (2a); tips + cut corners = AFLOW high-pressure H3S (S 2a, H 6b)
+      symmetry order of the cube of edge n: division 1: [12, 12, 12, 12] ; division 2 from a corner: [12, 48, 12, 48] ; division 2, edge 2m about a body-centred point: [48, 48, 48]
+ok    (a) cube of edge n, division 1: symmetry order 12 (the group of the one diagonal) for every n
+ok    (a) cube of even edge 2m about a body-centred point, division 2: all 48 symmetries of the cube
+ok    (a) cube of odd edge, division 2: 12
+ok    the three chosen maps generate all 48 symmetries of the cube
+ok    (a) number of fully symmetric divisions of the cube of edge 2m = 2^(m(m^2-1)/3): 1, 4, 256, 2^20, 2^40 (edge 2 also by trying all 4^8 divisions) : (1, [1, 4, 256, 1048576])
+      division 1, edge n = 1..12: pieces [2, 16, 54, 128, 250, 432, 686, 1024, 1458, 2000, 2662, 3456] ; corners [14, 69, 190, 401, 726, 1189, 1814, 2625, 3646, 4901, 6414, 8209] ; sites [20, 81, 208, 425, 756, 1225, 1856, 2673, 3700, 4961, 6480, 8281]
+      division 2 from a corner, edge n = 1..12: corners [14, 51, 136, 269, 486, 775, 1184, 1689, 2350, 3131, 4104, 5221] ; sites [20, 81, 208, 425, 756, 1225, 1856, 2673, 3700, 4961, 6480, 8281]
+      division 2, edge 2m, m = 1..6: pieces [16, 128, 432, 1024, 2000, 3456] ; corners [51, 269, 775, 1689, 3131, 5221] ; sites [81, 425, 1225, 2673, 4961, 8281]
+ok    (a) pieces 2n^3; sites (n+1)^2 (4n+1) (all corners and edge midpoints of the grid), the same for both divisions
+ok    (a) division 1: corners 4n^3 + 9n^2 + 1 : (4) n^3 + (9) n^2 + (1) n^0
+      division 2 corners: even n fit (5/2) n^3 + (6) n^2 + (3) n^1 + (1) n^0 ; odd n fit (5/2) n^3 + (6) n^2 + (9/2) n^1 + (1) n^0
+ok    (a) division 2: corners follow one cubic for even n and one for odd n (n = 1..12); the cube of edge 2m about a body-centred point is the even case : ('(5/2) n^3 + (6) n^2 + (3) n^1 + (1) n^0', '(5/2) n^3 + (6) n^2 + (9/2) n^1 + (1) n^0')
+ok    (a) growth by layers: the cube of edge 2m - 2 lies inside the cube of edge 2m with the same pieces; the layer adds 16(3m^2 - 3m + 1) pieces
+
+=== (b) every cut of the cube into tetrahedra with corners at the cube corners ===
+ok    58 tetrahedra with corners at cube corners; 182 cuts of the cube into them, in 10 classes under the 48 symmetries : (58, 182, 10)
+ok    control (known count recovered): the cuts that meet face to face are the 74 triangulations of the cube, in 6 classes : (74, 6)
+ok    control (overlap rejected): two tetrahedra sharing an inner point are not called disjoint; two halves of a cut are
+  class of  2 cuts, 5 tetrahedra, face to face: {'corner (three right angles)': 4, 'regular': 1}; one type possible: NO
+  class of 12 cuts, 6 tetrahedra, face to face: {'corner (three right angles)': 2, 'path (Kuhn; Hill) L': 1, 'path (Kuhn; Hill) R': 1, 'slanted': 2}; one type possible: NO
+  class of 24 cuts, 6 tetrahedra, face to face: {'corner (three right angles)': 1, 'path (Kuhn; Hill) L': 2, 'path (Kuhn; Hill) R': 2, 'slanted': 1}; one type possible: NO
+  class of 24 cuts, 6 tetrahedra, face to face: {'corner (three right angles)': 2, 'path (Kuhn; Hill) L': 1, 'path (Kuhn; Hill) R': 1, 'slanted': 2}; one type possible: NO
+  class of 24 cuts, 6 tetrahedra, NOT face to face: {'corner (three right angles)': 2, 'path (Kuhn; Hill) L': 2, 'slanted': 2}; one type possible: NO
+  class of 48 cuts, 6 tetrahedra, NOT face to face: {'corner (three right angles)': 1, 'path (Kuhn; Hill) L': 3, 'path (Kuhn; Hill) R': 1, 'slanted': 1}; one type possible: NO
+  class of 24 cuts, 6 tetrahedra, NOT face to face: {'corner (three right angles)': 2, 'path (Kuhn; Hill) L': 2, 'slanted': 2}; one type possible: NO
+  class of  8 cuts, 6 tetrahedra, face to face: {'corner (three right angles)': 3, 'slanted': 3}; one type possible: NO
+  class of 12 cuts, 6 tetrahedra, NOT face to face: {'path (Kuhn; Hill) L': 2, 'path (Kuhn; Hill) R': 4}; one type possible: yes
+        kept-corner type [1, 1, 2, 1, 3, 2]: mirror images needed: True; pair cell: slanted; hands available per tetrahedron: ['[-1]', '[1]']
+        kept-corner type [1, 2, 3, 1, 2, 1]: mirror images needed: True; pair cell: slanted; hands available per tetrahedron: ['[-1]', '[1]']
+  class of  4 cuts, 6 tetrahedra, face to face: {'path (Kuhn; Hill) L': 3, 'path (Kuhn; Hill) R': 3}; one type possible: yes
+        kept-corner type [1, 1, 2, 1, 3, 2]: mirror images needed: True; pair cell: slanted; hands available per tetrahedron: ['[-1]', '[1]']
+        kept-corner type [1, 2, 3, 1, 2, 1]: mirror images needed: True; pair cell: slanted; hands available per tetrahedron: ['[-1]', '[1]']
+ok    (b) 5 tetrahedra (1 regular + 4 corner): two shapes of different volume (2 : 1), so never one type
+ok    (b) of the nine classes with 6 tetrahedra exactly TWO have all six congruent, both of path tetrahedra: 3 left + 3 right round a body diagonal (4 cuts, face to face: Freudenthal 1942, Kuhn 1960), and 2 + 4 (12 cuts, not face to face)
+ok    (b) no cut of the cube into tetrahedra with corners at its corners has six path tetrahedra of one hand: every one-type choice needs mirror images; two choices each (kept end of the path, kept middle); no pair cell is a box
+ok    the six path tetrahedra 0, e_p1, e_p1 + e_p2, (1,1,1) are that class; left or right = the sign of the permutation; turning a path end for end is a rotation
+ok    (b) the corner tetrahedron kept at the cube corner is the octahedron piece (same shape, scale 2/3); the regular one gives the regular piece of #126 Theorem 1
+
+=== (c), (d) and the 48: cuts through the centre; every one-type choice of kept corners; the pair cell and its lattice tiling ===
+      12 cones: the 64 choices of face diagonals fall into 7 classes; (symmetry order, choices): [(2, 24), (4, 12), (4, 12), (8, 6), (12, 4), (12, 4), (24, 2)]
+ok    (c) 12 cones: the 64 choices of diagonals; the most symmetric has order 24 (the six diagonals are the edges of an inscribed regular tetrahedron); none keeps all 48 : [(2, 24), (4, 12), (4, 12), (8, 6), (12, 4), (12, 4), (24, 2)]
+ok    (d) 24 cones and the 48: the cut keeps all 48 symmetries; volumes add up to the cube (27) for the 12, the 24 and the 48
+
+ cube corners only: 6 path tetrahedra (Kuhn): 6 tetrahedra, shapes ['(Fraction(9, 1), Fraction(9, 1), Fraction(9, 1), Fraction(18, 1), Fraction(18, 1), Fraction(27, 1)) L', '(Fraction(9, 1), Fraction(9, 1), Fraction(9, 1), Fraction(18, 1), Fraction(18, 1), Fraction(27, 1)) R']
+   kept = a middle point of the path: mirror images needed: True; steps a = [('-2', '0', '0'), ('0', '2', '0'), ('0', '2', '2')]; pair cell: slanted;
+        lattice Pm-3m (No. 221); sites point group 4/mmm, lattice tP, not symmorphic; lattice tiling P-1 (No. 2); pits in one cube hold [2, 6] cut corners (a piece = 24): largest pit = 1/4 piece
+   kept = an end of the path: mirror images needed: True; steps a = [('2', '0', '0'), ('2', '2', '0'), ('2', '2', '2')]; pair cell: slanted;
+        lattice Pm-3m (No. 221); sites point group 4/mmm, lattice tP, not symmorphic; lattice tiling P-1 (No. 2); pits in one cube hold [2, 6] cut corners (a piece = 24): largest pit = 1/4 piece
+
+ (c) 12 cones (centre + half a face): 12 tetrahedra, shapes ['((Fraction(27, 4), Fraction(27, 4), Fraction(27, 4), Fraction(9, 1), Fraction(9, 1), Fraction(18, 1)), 0)']
+   kept = the centre: mirror images needed: False; steps a = [('1', '1', '1'), ('1', '1', '-1'), ('1', '-1', '-1')]; pair cell: slanted;
+        lattice Im-3m (No. 229); sites R-3m (No. 166); lattice tiling C2/m (No. 12); pits in one cube hold [3, 6] cut corners (a piece = 24): largest pit = 1/4 piece
+   kept = the right-angled corner of the face triangle: mirror images needed: False; steps a = [('-1', '-1', '1'), ('0', '0', '2'), ('0', '-2', '0')]; pair cell: slanted;
+        lattice Im-3m (No. 229); sites R-3m (No. 166); lattice tiling C2/m (No. 12); pits in one cube hold [6, 12] cut corners (a piece = 24): largest pit = 1/2 piece
+   kept = an acute corner of the face triangle: mirror images needed: False; steps a = [('-1', '-1', '-1'), ('0', '0', '-2'), ('0', '-2', '-2')]; pair cell: slanted;
+        lattice Im-3m (No. 229); sites R-3m (No. 166); lattice tiling P-1 (No. 2); pits in one cube hold [3, 12] cut corners (a piece = 24): largest pit = 1/2 piece
+
+ (d) 24 cones (centre, face centre, edge): 24 tetrahedra, shapes ['((Fraction(9, 4), Fraction(9, 2), Fraction(9, 2), Fraction(9, 1), Fraction(27, 4), Fraction(27, 4)), 0)']
+   kept = the face centre: mirror images needed: False; steps a = [('-1', '0', '0'), ('0', '1', '1'), ('0', '1', '-1')]; pair cell: box, edges NOT in whole-number ratio;
+        lattice P4/mmm (No. 123); sites P4/mmm (No. 123); lattice tiling C2/m (No. 12); pits in one cube hold [6, 24] cut corners (a piece = 24): largest pit = 1 piece
+   kept = the centre: mirror images needed: False; steps a = [('1', '0', '0'), ('1', '1', '1'), ('1', '1', '-1')]; pair cell: slanted;
+        lattice P4/mmm (No. 123); sites P4/mmm (No. 123); lattice tiling C2/m (No. 12); pits in one cube hold [4, 6] cut corners (a piece = 24): largest pit = 1/4 piece
+   kept = a cube corner: mirror images needed: False; steps a = [('-1', '-1', '-1'), ('0', '-1', '-1'), ('0', '0', '-2')]; pair cell: slanted;
+        lattice P4/mmm (No. 123); sites P4/mmm (No. 123); lattice tiling P-1 (No. 2); pits in one cube hold [3, 4, 24] cut corners (a piece = 24): largest pit = 1 piece
+
+ 48 path tetrahedra (centre, face centre, edge midpoint, corner): 48 tetrahedra, shapes ['((Fraction(9, 4), Fraction(9, 4), Fraction(9, 2), Fraction(9, 4), Fraction(27, 4), Fraction(9, 2)), -1)', '((Fraction(9, 4), Fraction(9, 4), Fraction(9, 2), Fraction(9, 4), Fraction(27, 4), Fraction(9, 2)), 1)']
+   kept = a middle point of the path: mirror images needed: True; steps a = [('-1', '0', '0'), ('0', '1', '0'), ('0', '1', '1')]; pair cell: slanted;
+        lattice Pm-3m (No. 221); sites point group 4/mmm, lattice tP, not symmorphic; lattice tiling P-1 (No. 2); pits in one cube hold [4, 6, 48] cut corners (a piece = 24): largest pit = 2 piece
+   kept = an end of the path: mirror images needed: True; steps a = [('1', '0', '0'), ('1', '1', '0'), ('1', '1', '1')]; pair cell: slanted;
+        lattice Pm-3m (No. 221); sites point group 4/mmm, lattice tP, not symmorphic; lattice tiling P-1 (No. 2); pits in one cube hold [4, 6, 8] cut corners (a piece = 24): largest pit = 1/3 piece
+ok    Theorem C on the candidates: no pair cell of the cuts through the centre or of the Kuhn cut is a cube; only the corner tetrahedron kept at its right-angled corner gives one : ['box, edges NOT in whole-number ratio', 'slanted']
+ok    (d) kept face centre: the pair cell is a box 1 x sqrt2 x sqrt2 (edges not in whole-number ratio); sites P4/mmm : [['1', '0', '0'], ['0', '2', '0'], ['0', '0', '2']]
+ok    (d) kept face centre: sites = the ReO3 positions (lattice points + the three edge midpoints) in a box pressed to c/a = 1/sqrt2: not cubic
+ok    (c), (d) kept centre: one type without mirror images; the 48: one type, 24 left + 24 right
+ok    pits: a piece has the volume of 24 cut corners; the largest pits are the centre pits: 24 corners (24 cones kept at face centres or cube corners) and 48 (the 48 kept at a middle point) : [('cube corners', 'a middle point of the path', [2, 6]), ('cube corners', 'an end of the path', [2, 6]), ('(c) 12 cones', 'the centre', [3, 6]), ('(c) 12 cones', 'the right-angled corner of the face triangle', [6, 12]), ('(c) 12 cones', 'an acute corner of the face triangle', [3, 12]), ('(d) 24 cones', 'the face centre', [6, 24]), ('(d) 24 cones', 'the centre', [4, 6]), ('(d) 24 cones', 'a cube corner', [3, 4, 24]), ('48 path tetr', 'a middle point of the path', [4, 6, 48]), ('48 path tetr', 'an end of the path', [4, 6, 8])]
+  sites of the path piece (kept end): lattice isometries 48; point group 4/mmm (order 16); lattice tP; not symmorphic; space group ?
+      orbit site: 2 per primitive cell, site symmetry mmm (order 8), e.g. (0, 0, 0)
+      orbit site: 2 per primitive cell, site symmetry mmm (order 8), e.g. (1/2, 0, 0)
+ok    path piece (Kuhn cut, the 48): the lattice is the simple cubic one, but the sites have only tetragonal symmetry: 16 maps to a cell, two orbits of 2 with site symmetry mmm
+ok    ... they are the positions 2a + 2c of P4_2/mmc (No. 131) with c = a: the set is kept by the generators of that group (4_2 screw, 2-fold, inversion), which give 16 maps to a cell : [((0, 2, 1), (Fraction(1, 2), Fraction(0, 1), Fraction(1, 2)))]
+ok    control (wrong structure rejected): not the AFLOW PtS positions 2c + 2e of the same group (the only Part 1 entry of No. 131), under any axis order and shift by quarters
+ok    (d) kept centre: sites 1a, 1b, 2e of P4/mmm; kept face centre: 1a, 1b, 2f; neither is the CuTi3 or the CaCuO2 positions (AFLOW Part 1, No. 123) : ([('0', '0', '0'), ('0', '0', '1/2'), ('0', '1/2', '1/2'), ('1/2', '0', '1/2')], [('0', '0', '0'), ('0', '0', '1/2'), ('0', '1/2', '0'), ('1/2', '0', '0')])
+ok    control (known structure recovered): the same test finds CaCuO2 in a shifted copy of itself
+  (c) 12-cone piece, sites: lattice isometries 48; point group -3m (order 12); lattice hR; symmorphic; space group R-3m (No. 166)
+      orbit site: 1 per primitive cell, site symmetry -3m (order 12), e.g. (0, 0, 0)
+      orbit site: 3 per primitive cell, site symmetry 2/m (order 4), e.g. (1/2, 0, 0)
+ok    (c) sites of the 12-cone piece: R-3m, 1 point of site symmetry -3m and 3 of 2/m (letters d or e); none of the 11 AFLOW Part 1 labels of No. 166 has a position d or e
+ok    box family: legs 1:1:2 give a box 1 x 1 x 2 and a piece with a mirror; legs 1:2:3 a box 1 x 2 x 3 and a piece without mirror (its point reflection is its mirror image)
+ok    box family: only legs 1:1:1 give sites of cubic symmetry (1:1:2: P4/mmm; 1:2:3: Pmmm)
+
+=== (c), (d), 48: builds from the centre (#126 Theorem 7): one lattice or several, counts ===
+  (c) 12 cones (centre + half a face): 12 cones; walls 18, seams 0; different lattices 1 (Im-3m (No. 229)); different site sets 4 (cones in each: [3, 3, 3, 3])
+      depth 0..5: pieces (open build) [12, 48, 120, 240, 420, 672]; corners (open) [45, 179, 451, 909, 1601, 2575]; pieces (windows filled) [12, 60, 168, 360, 660, 1092]; corners (filled) [45, 191, 487, 981, 1721, 2755]; sites (filled) [53, 207, 511, 1013, 1761, 2803]
+      fits: {'corners_open': '(8) n^3 + (45) n^2 + (81) n^1 + (45) n^0', 'corners_filled': '(8) n^3 + (51) n^2 + (87) n^1 + (45) n^0', 'sites_filled': '(8) n^3 + (51) n^2 + (95) n^1 + (53) n^0'}
+  (d) 24 cones (centre, face centre, edge): 24 cones; walls 36, seams 12; different lattices 3 (P4/mmm (No. 123)); different site sets 3 (cones in each: [8, 8, 8])
+      depth 0..5: pieces (open build) [24, 96, 240, 480, 840, 1344]; corners (open) [87, 353, 895, 1809, 3191, 5137]; pieces (windows filled) [24, 120, 336, 720, 1320, 2184]; corners (filled) [87, 377, 967, 1953, 3431, 5497]; sites (filled) [101, 405, 1009, 2009, 3501, 5581]
+      fits: {'corners_open': '(16) n^3 + (90) n^2 + (160) n^1 + (87) n^0', 'corners_filled': '(16) n^3 + (102) n^2 + (172) n^1 + (87) n^0', 'sites_filled': '(16) n^3 + (102) n^2 + (186) n^1 + (101) n^0'}
+  48 path tetrahedra (centre, face centre, edge midpoint, corner): 48 cones; walls 72, seams 0; different lattices 1 (Pm-3m (No. 221)); different site sets 6 (cones in each: [8, 8, 8, 8, 8, 8])
+      depth 0..5: pieces (open build) [48, 192, 480, 960, 1680, 2688]; corners (open) [171, 701, 1783, 3609, 6371, 10261]; pieces (windows filled) [48, 240, 672, 1440, 2640, 4368]; corners (filled) [171, 749, 1927, 3897, 6851, 10981]; sites (filled) [197, 801, 2005, 4001, 6981, 11137]
+      fits: {'corners_open': '(32) n^3 + (180) n^2 + (318) n^1 + (171) n^0', 'corners_filled': '(32) n^3 + (204) n^2 + (342) n^1 + (171) n^0', 'sites_filled': '(32) n^3 + (204) n^2 + (368) n^1 + (197) n^0'}
+ok    (c) 12 cones: ONE lattice across all 18 walls, body-centred cubic (no seams); but 4 different site sets, 3 cones each : {'cones': 12, 'lattices': 1, 'lattice': 'Im-3m (No. 229)', 'site_sets': [3, 3, 3, 3], 'walls': 18, 'seams': 0, 'counts': [(12, 45, 12, 45, 53), (48, 179, 60, 191, 207), (120, 451, 168, 487, 511), (240, 909, 360, 981, 1013), (420, 1601, 660, 1721, 1761), (672, 2575, 1092, 2755, 2803)]}
+ok    (d) 24 cones (#126 build): 3 lattices, seams on the 12 cube edges, 3 site sets of 8 cones (as found in the pyramids study) : {'cones': 24, 'lattices': 3, 'lattice': 'P4/mmm (No. 123)', 'site_sets': [8, 8, 8], 'walls': 36, 'seams': 12, 'counts': [(24, 87, 24, 87, 101), (96, 353, 120, 377, 405), (240, 895, 336, 967, 1009), (480, 1809, 720, 1953, 2009), (840, 3191, 1320, 3431, 3501), (1344, 5137, 2184, 5497, 5581)]}
+ok    48 cones: ONE lattice across all 72 walls, simple cubic (no seams); 6 different site sets, 8 cones each : {'cones': 48, 'lattices': 1, 'lattice': 'Pm-3m (No. 221)', 'site_sets': [8, 8, 8, 8, 8, 8], 'walls': 72, 'seams': 0, 'counts': [(48, 171, 48, 171, 197), (192, 701, 240, 749, 801), (480, 1783, 672, 1927, 2005), (960, 3609, 1440, 3897, 4001), (1680, 6371, 2640, 6851, 6981), (2688, 10261, 4368, 10981, 11137)]}
+ok    12 cones: pieces 12 x tetrahedral numbers (open), 12 x square pyramidal numbers (filled)
+ok    24 cones: pieces 24 x tetrahedral numbers (open), 24 x square pyramidal numbers (filled)
+ok    48 cones: pieces 48 x tetrahedral numbers (open), 48 x square pyramidal numbers (filled)
+ok    12 cones: the counts do not depend on the choice of face diagonals (least symmetric choice compared, depth 0..3)
+ok    (c) 12-cone build: every site is a point of the body-centred cubic lattice (cell edge 2) or a quarter point (odd/2, odd/2, odd/2): positions 2a + 8c of Im-3m; all the quarter points occur, each cone has three of their four kinds; no AFLOW Part 1 label of No. 229 is a + c alone
+ok    48-cone build: every site is a point of the simple cubic lattice of half the edge, and all 8 kinds occur; each cone has 4 of the 8
+ok    (c) the pair cell of the 12-cone piece is the cell of the tetrahedron piece of #126 (the primitive cell of the body-centred cubic lattice, scale 1/2), cut across another diagonal: squared diagonal 11 against 3 for edges of squared length 3 : ([[Fraction(3, 1), Fraction(1, 1), Fraction(-1, 1)], [Fraction(1, 1), Fraction(3, 1), Fraction(1, 1)], [Fraction(-1, 1), Fraction(1, 1), Fraction(3, 1)]], [[Fraction(12, 1), Fraction(-4, 1), Fraction(-4, 1)], [Fraction(-4, 1), Fraction(12, 1), Fraction(-4, 1)], [Fraction(-4, 1), Fraction(-4, 1), Fraction(12, 1)]])
+ok    frame lemma: every plane parallel to the parent face (sum of frame coordinates = c, c = 1/4 ... 6 in quarters) passes through the inside of a piece; so no scaled copy of the cube about the centre is a union of whole pieces, at any depth
+ok    control (a plane that cuts no piece is recognised): the planes s1 = whole number pass through no piece (every piece has s1 between n1 and n1 + 1)
+
+=== (e) pits and heptahedra on the outside (tie 1: studies/2026-12-10-platonic-flat-outside) ===
+ok    #126 cube build: 6 face pits of 4 cut corners and 8 corner pits of 6: 1/6 and 1/4 of a piece (as in the 10 Dec study), so no piece of the same size fits in a pit
+ok    (d) kept face centre: the 24 corners cut at the centre make exactly the cube of edge 1 (a third), volume 1 = one piece, but a cube is not a heptahedron
+
+FINAL ok: 66 of 66 checks

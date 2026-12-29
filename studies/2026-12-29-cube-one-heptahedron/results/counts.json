@@ -1,0 +1,781 @@
+{
+ "a_division1": {
+  "pieces": [
+   2,
+   16,
+   54,
+   128,
+   250,
+   432,
+   686,
+   1024,
+   1458,
+   2000,
+   2662,
+   3456
+  ],
+  "corners": [
+   14,
+   69,
+   190,
+   401,
+   726,
+   1189,
+   1814,
+   2625,
+   3646,
+   4901,
+   6414,
+   8209
+  ],
+  "sites": [
+   20,
+   81,
+   208,
+   425,
+   756,
+   1225,
+   1856,
+   2673,
+   3700,
+   4961,
+   6480,
+   8281
+  ]
+ },
+ "a_division2_from_corner": {
+  "corners": [
+   14,
+   51,
+   136,
+   269,
+   486,
+   775,
+   1184,
+   1689,
+   2350,
+   3131,
+   4104,
+   5221
+  ]
+ },
+ "a_division2_edge_2m": {
+  "pieces": [
+   16,
+   128,
+   432,
+   1024,
+   2000,
+   3456
+  ],
+  "corners": [
+   51,
+   269,
+   775,
+   1689,
+   3131,
+   5221
+  ],
+  "sites": [
+   81,
+   425,
+   1225,
+   2673,
+   4961,
+   8281
+  ]
+ },
+ "a_symmetric_divisions_edge_2m": [
+  1,
+  4,
+  256,
+  1048576,
+  1099511627776
+ ],
+ "cube_corner_cuts": [
+  {
+   "n": 5,
+   "members": 2,
+   "face_to_face": true,
+   "shapes": {
+    "corner (three right angles)": 4,
+    "regular": 1
+   },
+   "one_type": []
+  },
+  {
+   "n": 6,
+   "members": 12,
+   "face_to_face": true,
+   "shapes": {
+    "corner (three right angles)": 2,
+    "path (Kuhn; Hill) L": 1,
+    "path (Kuhn; Hill) R": 1,
+    "slanted": 2
+   },
+   "one_type": []
+  },
+  {
+   "n": 6,
+   "members": 24,
+   "face_to_face": true,
+   "shapes": {
+    "corner (three right angles)": 1,
+    "path (Kuhn; Hill) L": 2,
+    "path (Kuhn; Hill) R": 2,
+    "slanted": 1
+   },
+   "one_type": []
+  },
+  {
+   "n": 6,
+   "members": 24,
+   "face_to_face": true,
+   "shapes": {
+    "corner (three right angles)": 2,
+    "path (Kuhn; Hill) L": 1,
+    "path (Kuhn; Hill) R": 1,
+    "slanted": 2
+   },
+   "one_type": []
+  },
+  {
+   "n": 6,
+   "members": 24,
+   "face_to_face": false,
+   "shapes": {
+    "corner (three right angles)": 2,
+    "path (Kuhn; Hill) L": 2,
+    "slanted": 2
+   },
+   "one_type": []
+  },
+  {
+   "n": 6,
+   "members": 48,
+   "face_to_face": false,
+   "shapes": {
+    "corner (three right angles)": 1,
+    "path (Kuhn; Hill) L": 3,
+    "path (Kuhn; Hill) R": 1,
+    "slanted": 1
+   },
+   "one_type": []
+  },
+  {
+   "n": 6,
+   "members": 24,
+   "face_to_face": false,
+   "shapes": {
+    "corner (three right angles)": 2,
+    "path (Kuhn; Hill) L": 2,
+    "slanted": 2
+   },
+   "one_type": []
+  },
+  {
+   "n": 6,
+   "members": 8,
+   "face_to_face": true,
+   "shapes": {
+    "corner (three right angles)": 3,
+    "slanted": 3
+   },
+   "one_type": []
+  },
+  {
+   "n": 6,
+   "members": 12,
+   "face_to_face": false,
+   "shapes": {
+    "path (Kuhn; Hill) L": 2,
+    "path (Kuhn; Hill) R": 4
+   },
+   "one_type": [
+    {
+     "kept": [
+      1,
+      1,
+      2,
+      1,
+      3,
+      2
+     ],
+     "mirror_needed": true,
+     "cell": "slanted",
+     "hands": [
+      "[-1]",
+      "[-1]",
+      "[-1]",
+      "[-1]",
+      "[1]",
+      "[1]"
+     ]
+    },
+    {
+     "kept": [
+      1,
+      2,
+      3,
+      1,
+      2,
+      1
+     ],
+     "mirror_needed": true,
+     "cell": "slanted",
+     "hands": [
+      "[-1]",
+      "[-1]",
+      "[1]",
+      "[1]",
+      "[1]",
+      "[1]"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "members": 4,
+   "face_to_face": true,
+   "shapes": {
+    "path (Kuhn; Hill) L": 3,
+    "path (Kuhn; Hill) R": 3
+   },
+   "one_type": [
+    {
+     "kept": [
+      1,
+      1,
+      2,
+      1,
+      3,
+      2
+     ],
+     "mirror_needed": true,
+     "cell": "slanted",
+     "hands": [
+      "[-1]",
+      "[-1]",
+      "[-1]",
+      "[1]",
+      "[1]",
+      "[1]"
+     ]
+    },
+    {
+     "kept": [
+      1,
+      2,
+      3,
+      1,
+      2,
+      1
+     ],
+     "mirror_needed": true,
+     "cell": "slanted",
+     "hands": [
+      "[-1]",
+      "[-1]",
+      "[-1]",
+      "[1]",
+      "[1]",
+      "[1]"
+     ]
+    }
+   ]
+  }
+ ],
+ "types": [
+  {
+   "cut": "cube corners only: 6 path tetrahedra (Kuhn)",
+   "kept": "a middle point of the path",
+   "mirror_needed": true,
+   "hands": [
+    -1,
+    1
+   ],
+   "gram": [
+    [
+     "4",
+     "0",
+     "0"
+    ],
+    [
+     "0",
+     "4",
+     "4"
+    ],
+    [
+     "0",
+     "4",
+     "8"
+    ]
+   ],
+   "cell": "slanted",
+   "lattice": "Pm-3m (No. 221)",
+   "sites": "point group 4/mmm, lattice tP, not symmorphic",
+   "tiling": "P-1 (No. 2)",
+   "pit_corner_counts": [
+    2,
+    6
+   ],
+   "largest_pit_in_pieces": "1/4"
+  },
+  {
+   "cut": "cube corners only: 6 path tetrahedra (Kuhn)",
+   "kept": "an end of the path",
+   "mirror_needed": true,
+   "hands": [
+    -1,
+    1
+   ],
+   "gram": [
+    [
+     "4",
+     "4",
+     "4"
+    ],
+    [
+     "4",
+     "8",
+     "8"
+    ],
+    [
+     "4",
+     "8",
+     "12"
+    ]
+   ],
+   "cell": "slanted",
+   "lattice": "Pm-3m (No. 221)",
+   "sites": "point group 4/mmm, lattice tP, not symmorphic",
+   "tiling": "P-1 (No. 2)",
+   "pit_corner_counts": [
+    2,
+    6
+   ],
+   "largest_pit_in_pieces": "1/4"
+  },
+  {
+   "cut": "(c) 12 cones (centre + half a face)",
+   "kept": "the centre",
+   "mirror_needed": false,
+   "hands": [
+    0
+   ],
+   "gram": [
+    [
+     "3",
+     "1",
+     "-1"
+    ],
+    [
+     "1",
+     "3",
+     "1"
+    ],
+    [
+     "-1",
+     "1",
+     "3"
+    ]
+   ],
+   "cell": "slanted",
+   "lattice": "Im-3m (No. 229)",
+   "sites": "R-3m (No. 166)",
+   "tiling": "C2/m (No. 12)",
+   "pit_corner_counts": [
+    3,
+    6
+   ],
+   "largest_pit_in_pieces": "1/4"
+  },
+  {
+   "cut": "(c) 12 cones (centre + half a face)",
+   "kept": "the right-angled corner of the face triangle",
+   "mirror_needed": false,
+   "hands": [
+    0
+   ],
+   "gram": [
+    [
+     "3",
+     "2",
+     "2"
+    ],
+    [
+     "2",
+     "4",
+     "0"
+    ],
+    [
+     "2",
+     "0",
+     "4"
+    ]
+   ],
+   "cell": "slanted",
+   "lattice": "Im-3m (No. 229)",
+   "sites": "R-3m (No. 166)",
+   "tiling": "C2/m (No. 12)",
+   "pit_corner_counts": [
+    6,
+    12
+   ],
+   "largest_pit_in_pieces": "1/2"
+  },
+  {
+   "cut": "(c) 12 cones (centre + half a face)",
+   "kept": "an acute corner of the face triangle",
+   "mirror_needed": false,
+   "hands": [
+    -1,
+    1
+   ],
+   "gram": [
+    [
+     "3",
+     "2",
+     "4"
+    ],
+    [
+     "2",
+     "4",
+     "4"
+    ],
+    [
+     "4",
+     "4",
+     "8"
+    ]
+   ],
+   "cell": "slanted",
+   "lattice": "Im-3m (No. 229)",
+   "sites": "R-3m (No. 166)",
+   "tiling": "P-1 (No. 2)",
+   "pit_corner_counts": [
+    3,
+    12
+   ],
+   "largest_pit_in_pieces": "1/2"
+  },
+  {
+   "cut": "(d) 24 cones (centre, face centre, edge)",
+   "kept": "the face centre",
+   "mirror_needed": false,
+   "hands": [
+    0
+   ],
+   "gram": [
+    [
+     "1",
+     "0",
+     "0"
+    ],
+    [
+     "0",
+     "2",
+     "0"
+    ],
+    [
+     "0",
+     "0",
+     "2"
+    ]
+   ],
+   "cell": "box, edges NOT in whole-number ratio",
+   "lattice": "P4/mmm (No. 123)",
+   "sites": "P4/mmm (No. 123)",
+   "tiling": "C2/m (No. 12)",
+   "pit_corner_counts": [
+    6,
+    24
+   ],
+   "largest_pit_in_pieces": "1"
+  },
+  {
+   "cut": "(d) 24 cones (centre, face centre, edge)",
+   "kept": "the centre",
+   "mirror_needed": false,
+   "hands": [
+    0
+   ],
+   "gram": [
+    [
+     "1",
+     "1",
+     "1"
+    ],
+    [
+     "1",
+     "3",
+     "1"
+    ],
+    [
+     "1",
+     "1",
+     "3"
+    ]
+   ],
+   "cell": "slanted",
+   "lattice": "P4/mmm (No. 123)",
+   "sites": "P4/mmm (No. 123)",
+   "tiling": "C2/m (No. 12)",
+   "pit_corner_counts": [
+    4,
+    6
+   ],
+   "largest_pit_in_pieces": "1/4"
+  },
+  {
+   "cut": "(d) 24 cones (centre, face centre, edge)",
+   "kept": "a cube corner",
+   "mirror_needed": false,
+   "hands": [
+    -1,
+    1
+   ],
+   "gram": [
+    [
+     "3",
+     "2",
+     "2"
+    ],
+    [
+     "2",
+     "2",
+     "2"
+    ],
+    [
+     "2",
+     "2",
+     "4"
+    ]
+   ],
+   "cell": "slanted",
+   "lattice": "P4/mmm (No. 123)",
+   "sites": "P4/mmm (No. 123)",
+   "tiling": "P-1 (No. 2)",
+   "pit_corner_counts": [
+    3,
+    4,
+    24
+   ],
+   "largest_pit_in_pieces": "1"
+  },
+  {
+   "cut": "48 path tetrahedra (centre, face centre, edge midpoint, corner)",
+   "kept": "a middle point of the path",
+   "mirror_needed": true,
+   "hands": [
+    -1,
+    1
+   ],
+   "gram": [
+    [
+     "1",
+     "0",
+     "0"
+    ],
+    [
+     "0",
+     "1",
+     "1"
+    ],
+    [
+     "0",
+     "1",
+     "2"
+    ]
+   ],
+   "cell": "slanted",
+   "lattice": "Pm-3m (No. 221)",
+   "sites": "point group 4/mmm, lattice tP, not symmorphic",
+   "tiling": "P-1 (No. 2)",
+   "pit_corner_counts": [
+    4,
+    6,
+    48
+   ],
+   "largest_pit_in_pieces": "2"
+  },
+  {
+   "cut": "48 path tetrahedra (centre, face centre, edge midpoint, corner)",
+   "kept": "an end of the path",
+   "mirror_needed": true,
+   "hands": [
+    -1,
+    1
+   ],
+   "gram": [
+    [
+     "1",
+     "1",
+     "1"
+    ],
+    [
+     "1",
+     "2",
+     "2"
+    ],
+    [
+     "1",
+     "2",
+     "3"
+    ]
+   ],
+   "cell": "slanted",
+   "lattice": "Pm-3m (No. 221)",
+   "sites": "point group 4/mmm, lattice tP, not symmorphic",
+   "tiling": "P-1 (No. 2)",
+   "pit_corner_counts": [
+    4,
+    6,
+    8
+   ],
+   "largest_pit_in_pieces": "1/3"
+  }
+ ],
+ "build (c) 12 cones (centre + half a face)": {
+  "pieces_open": [
+   12,
+   48,
+   120,
+   240,
+   420,
+   672
+  ],
+  "corners_open": [
+   45,
+   179,
+   451,
+   909,
+   1601,
+   2575
+  ],
+  "pieces_filled": [
+   12,
+   60,
+   168,
+   360,
+   660,
+   1092
+  ],
+  "corners_filled": [
+   45,
+   191,
+   487,
+   981,
+   1721,
+   2755
+  ],
+  "sites_filled": [
+   53,
+   207,
+   511,
+   1013,
+   1761,
+   2803
+  ],
+  "fits": {
+   "corners_open": "(8) n^3 + (45) n^2 + (81) n^1 + (45) n^0",
+   "corners_filled": "(8) n^3 + (51) n^2 + (87) n^1 + (45) n^0",
+   "sites_filled": "(8) n^3 + (51) n^2 + (95) n^1 + (53) n^0"
+  }
+ },
+ "build (d) 24 cones (centre, face centre, edge)": {
+  "pieces_open": [
+   24,
+   96,
+   240,
+   480,
+   840,
+   1344
+  ],
+  "corners_open": [
+   87,
+   353,
+   895,
+   1809,
+   3191,
+   5137
+  ],
+  "pieces_filled": [
+   24,
+   120,
+   336,
+   720,
+   1320,
+   2184
+  ],
+  "corners_filled": [
+   87,
+   377,
+   967,
+   1953,
+   3431,
+   5497
+  ],
+  "sites_filled": [
+   101,
+   405,
+   1009,
+   2009,
+   3501,
+   5581
+  ],
+  "fits": {
+   "corners_open": "(16) n^3 + (90) n^2 + (160) n^1 + (87) n^0",
+   "corners_filled": "(16) n^3 + (102) n^2 + (172) n^1 + (87) n^0",
+   "sites_filled": "(16) n^3 + (102) n^2 + (186) n^1 + (101) n^0"
+  }
+ },
+ "build 48 path tetrahedra (centre, face centre, edge midpoint, corner)": {
+  "pieces_open": [
+   48,
+   192,
+   480,
+   960,
+   1680,
+   2688
+  ],
+  "corners_open": [
+   171,
+   701,
+   1783,
+   3609,
+   6371,
+   10261
+  ],
+  "pieces_filled": [
+   48,
+   240,
+   672,
+   1440,
+   2640,
+   4368
+  ],
+  "corners_filled": [
+   171,
+   749,
+   1927,
+   3897,
+   6851,
+   10981
+  ],
+  "sites_filled": [
+   197,
+   801,
+   2005,
+   4001,
+   6981,
+   11137
+  ],
+  "fits": {
+   "corners_open": "(32) n^3 + (180) n^2 + (318) n^1 + (171) n^0",
+   "corners_filled": "(32) n^3 + (204) n^2 + (342) n^1 + (171) n^0",
+   "sites_filled": "(32) n^3 + (204) n^2 + (368) n^1 + (197) n^0"
+  }
+ }
+}

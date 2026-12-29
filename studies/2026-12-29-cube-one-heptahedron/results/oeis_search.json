@@ -1,0 +1,758 @@
+{
+ "control: squares A000290 | from the first term": {
+  "terms": [
+   1,
+   4,
+   9,
+   16,
+   25,
+   36,
+   49,
+   64
+  ],
+  "hits": [
+   {
+    "number": "A000290",
+    "name": "The squares: a(n) = n^2.",
+    "offset": "0,3",
+    "data": "0,1,4,9,16,25,36,49,64,81,100,121,144,169,196,225,256,289,324,361,400,441,484,529,576,625,676,729,784,841,900,961,1024,1"
+   },
+   {
+    "number": "A003132",
+    "name": "Sum of squares of digits of n.",
+    "offset": "0,3",
+    "data": "0,1,4,9,16,25,36,49,64,81,1,2,5,10,17,26,37,50,65,82,4,5,8,13,20,29,40,53,68,85,9,10,13,18,25,34,45,58,73,90,16,17,20,25"
+   },
+   {
+    "number": "A057147",
+    "name": "a(n) = n times sum of digits of n.",
+    "offset": "0,3",
+    "data": "0,1,4,9,16,25,36,49,64,81,10,22,36,52,70,90,112,136,162,190,40,63,88,115,144,175,208,243,280,319,90,124,160,198,238,280,"
+   },
+   {
+    "number": "A052041",
+    "name": "Squares lacking the digit zero in their decimal expansion.",
+    "offset": "1,2",
+    "data": "1,4,9,16,25,36,49,64,81,121,144,169,196,225,256,289,324,361,441,484,529,576,625,676,729,784,841,961,1156,1225,1296,1369,"
+   },
+   {
+    "number": "A061205",
+    "name": "a(n) = n times R(n) where R(n) (A004086) is the digit reversal of n.",
+    "offset": "0,3",
+    "data": "0,1,4,9,16,25,36,49,64,81,10,121,252,403,574,765,976,1207,1458,1729,40,252,484,736,1008,1300,1612,1944,2296,2668,90,403,"
+   },
+   {
+    "number": "A048385",
+    "name": "In base-10 notation replace digits of n with their squared values (Version 1).",
+    "offset": "0,3",
+    "data": "0,1,4,9,16,25,36,49,64,81,10,11,14,19,116,125,136,149,164,181,40,41,44,49,416,425,436,449,464,481,90,91,94,99,916,925,93"
+   }
+  ]
+ },
+ "control: squares A000290 | from the second term": {
+  "terms": [
+   4,
+   9,
+   16,
+   25,
+   36,
+   49,
+   64
+  ],
+  "hits": [
+   {
+    "number": "A000290",
+    "name": "The squares: a(n) = n^2.",
+    "offset": "0,3",
+    "data": "0,1,4,9,16,25,36,49,64,81,100,121,144,169,196,225,256,289,324,361,400,441,484,529,576,625,676,729,784,841,900,961,1024,1"
+   },
+   {
+    "number": "A003132",
+    "name": "Sum of squares of digits of n.",
+    "offset": "0,3",
+    "data": "0,1,4,9,16,25,36,49,64,81,1,2,5,10,17,26,37,50,65,82,4,5,8,13,20,29,40,53,68,85,9,10,13,18,25,34,45,58,73,90,16,17,20,25"
+   },
+   {
+    "number": "A057147",
+    "name": "a(n) = n times sum of digits of n.",
+    "offset": "0,3",
+    "data": "0,1,4,9,16,25,36,49,64,81,10,22,36,52,70,90,112,136,162,190,40,63,88,115,144,175,208,243,280,319,90,124,160,198,238,280,"
+   },
+   {
+    "number": "A052041",
+    "name": "Squares lacking the digit zero in their decimal expansion.",
+    "offset": "1,2",
+    "data": "1,4,9,16,25,36,49,64,81,121,144,169,196,225,256,289,324,361,441,484,529,576,625,676,729,784,841,961,1156,1225,1296,1369,"
+   },
+   {
+    "number": "A061205",
+    "name": "a(n) = n times R(n) where R(n) (A004086) is the digit reversal of n.",
+    "offset": "0,3",
+    "data": "0,1,4,9,16,25,36,49,64,81,10,121,252,403,574,765,976,1207,1458,1729,40,252,484,736,1008,1300,1612,1944,2296,2668,90,403,"
+   },
+   {
+    "number": "A048385",
+    "name": "In base-10 notation replace digits of n with their squared values (Version 1).",
+    "offset": "0,3",
+    "data": "0,1,4,9,16,25,36,49,64,81,10,11,14,19,116,125,136,149,164,181,40,41,44,49,416,425,436,449,464,481,90,91,94,99,916,925,93"
+   }
+  ]
+ },
+ "(a) pieces 2n^3 | from the first term": {
+  "terms": [
+   2,
+   16,
+   54,
+   128,
+   250,
+   432,
+   686,
+   1024
+  ],
+  "hits": [
+   {
+    "number": "A033431",
+    "name": "a(n) = 2*n^3.",
+    "offset": "0,2",
+    "data": "0,2,16,54,128,250,432,686,1024,1458,2000,2662,3456,4394,5488,6750,8192,9826,11664,13718,16000,18522,21296,24334,27648,31"
+   },
+   {
+    "number": "A225051",
+    "name": "Numbers of the form x^3 + SumOfCubedDigits(x).",
+    "offset": "0,2",
+    "data": "0,2,16,54,128,250,432,686,1024,1458,1001,1333,1737,2225,2809,3501,4313,5257,6345,7589,8008,9270,10664,12202,13896,15758,"
+   }
+  ]
+ },
+ "(a) pieces 2n^3 | from the second term": {
+  "terms": [
+   16,
+   54,
+   128,
+   250,
+   432,
+   686,
+   1024
+  ],
+  "hits": [
+   {
+    "number": "A033431",
+    "name": "a(n) = 2*n^3.",
+    "offset": "0,2",
+    "data": "0,2,16,54,128,250,432,686,1024,1458,2000,2662,3456,4394,5488,6750,8192,9826,11664,13718,16000,18522,21296,24334,27648,31"
+   },
+   {
+    "number": "A184537",
+    "name": "a(n) = floor(1/{(2+n^4)^(1/4)}), where {} = fractional part.",
+    "offset": "0,1",
+    "data": "5,3,16,54,128,250,432,686,1024,1458,2000,2662,3456,4394,5488,6750,8192,9826,11664,13718,16000,18522,21296,24334,27648,31"
+   },
+   {
+    "number": "A225051",
+    "name": "Numbers of the form x^3 + SumOfCubedDigits(x).",
+    "offset": "0,2",
+    "data": "0,2,16,54,128,250,432,686,1024,1458,1001,1333,1737,2225,2809,3501,4313,5257,6345,7589,8008,9270,10664,12202,13896,15758,"
+   }
+  ]
+ },
+ "(a) sites (n+1)^2 (4n+1) | from the first term": {
+  "terms": [
+   20,
+   81,
+   208,
+   425,
+   756,
+   1225,
+   1856,
+   2673
+  ],
+  "hits": [
+   {
+    "number": "A103532",
+    "name": "Number of divisors of 240^n.",
+    "offset": "0,2",
+    "data": "1,20,81,208,425,756,1225,1856,2673,3700,4961,6480,8281,10388,12825,15616,18785,22356,26353,30800,35721,41140,47081,53568"
+   }
+  ]
+ },
+ "(a) sites (n+1)^2 (4n+1) | from the second term": {
+  "terms": [
+   81,
+   208,
+   425,
+   756,
+   1225,
+   1856,
+   2673
+  ],
+  "hits": [
+   {
+    "number": "A103532",
+    "name": "Number of divisors of 240^n.",
+    "offset": "0,2",
+    "data": "1,20,81,208,425,756,1225,1856,2673,3700,4961,6480,8281,10388,12825,15616,18785,22356,26353,30800,35721,41140,47081,53568"
+   }
+  ]
+ },
+ "(a) division 1, corners 4n^3+9n^2+1 | from the first term": {
+  "terms": [
+   14,
+   69,
+   190,
+   401,
+   726,
+   1189,
+   1814,
+   2625
+  ],
+  "hits": []
+ },
+ "(a) division 1, corners 4n^3+9n^2+1 | from the second term": {
+  "terms": [
+   69,
+   190,
+   401,
+   726,
+   1189,
+   1814,
+   2625
+  ],
+  "hits": []
+ },
+ "(a) division 2 from a corner, corners | from the first term": {
+  "terms": [
+   14,
+   51,
+   136,
+   269,
+   486,
+   775,
+   1184,
+   1689
+  ],
+  "hits": []
+ },
+ "(a) division 2 from a corner, corners | from the second term": {
+  "terms": [
+   51,
+   136,
+   269,
+   486,
+   775,
+   1184,
+   1689
+  ],
+  "hits": []
+ },
+ "(a) division 2, edge 2m, pieces 16m^3 | from the first term": {
+  "terms": [
+   16,
+   128,
+   432,
+   1024,
+   2000,
+   3456
+  ],
+  "hits": []
+ },
+ "(a) division 2, edge 2m, pieces 16m^3 | from the second term": {
+  "terms": [
+   128,
+   432,
+   1024,
+   2000,
+   3456
+  ],
+  "hits": [
+   {
+    "number": "A396280",
+    "name": "a(1) = 2, a(2) = 8, a(3) = 32; a(n) = 16*(n-2)^3 for n >= 4.",
+    "offset": "1,1",
+    "data": "2,8,32,128,432,1024,2000,3456,5488,8192,11664,16000,21296,27648,35152,43904,54000,65536,78608,93312,109744,128000,148176"
+   }
+  ]
+ },
+ "(a) division 2, edge 2m, corners 20m^3+24m^2+6m+1 | from the first term": {
+  "terms": [
+   51,
+   269,
+   775,
+   1689,
+   3131,
+   5221
+  ],
+  "hits": []
+ },
+ "(a) division 2, edge 2m, corners 20m^3+24m^2+6m+1 | from the second term": {
+  "terms": [
+   269,
+   775,
+   1689,
+   3131,
+   5221
+  ],
+  "hits": []
+ },
+ "(a) division 2, edge 2m, sites | from the first term": {
+  "terms": [
+   81,
+   425,
+   1225,
+   2673,
+   4961,
+   8281
+  ],
+  "hits": []
+ },
+ "(a) division 2, edge 2m, sites | from the second term": {
+  "terms": [
+   425,
+   1225,
+   2673,
+   4961,
+   8281
+  ],
+  "hits": []
+ },
+ "(a) pieces in layer m: 16(3m^2-3m+1) | from the first term": {
+  "terms": [
+   16,
+   112,
+   304,
+   592,
+   976,
+   1456,
+   2032,
+   2704
+  ],
+  "hits": []
+ },
+ "(a) pieces in layer m: 16(3m^2-3m+1) | from the second term": {
+  "terms": [
+   112,
+   304,
+   592,
+   976,
+   1456,
+   2032,
+   2704
+  ],
+  "hits": []
+ },
+ "(a) fully symmetric divisions of the cube of edge 2m | from the first term": {
+  "terms": [
+   1,
+   4,
+   256,
+   1048576,
+   1099511627776
+  ],
+  "hits": []
+ },
+ "(a) fully symmetric divisions of the cube of edge 2m | from the second term": {
+  "terms": [
+   4,
+   256,
+   1048576,
+   1099511627776
+  ],
+  "hits": []
+ },
+ "(c) 12 cones (centre + h | pieces_open | from the first term": {
+  "terms": [
+   12,
+   48,
+   120,
+   240,
+   420,
+   672
+  ],
+  "hits": [
+   {
+    "number": "A280058",
+    "name": "Number of 2 X 2 matrices with entries in {0,1,...,n} with determinant = permanent with no entries repeated.",
+    "offset": "0,4",
+    "data": "0,0,0,12,48,120,240,420,672,1008,1440,1980,2640,3432,4368,5460,6720,8160,9792,11628,13680,15960,18480,21252,24288,27600,"
+   }
+  ]
+ },
+ "(c) 12 cones (centre + h | pieces_open | from the second term": {
+  "terms": [
+   48,
+   120,
+   240,
+   420,
+   672
+  ],
+  "hits": [
+   {
+    "number": "A280058",
+    "name": "Number of 2 X 2 matrices with entries in {0,1,...,n} with determinant = permanent with no entries repeated.",
+    "offset": "0,4",
+    "data": "0,0,0,12,48,120,240,420,672,1008,1440,1980,2640,3432,4368,5460,6720,8160,9792,11628,13680,15960,18480,21252,24288,27600,"
+   }
+  ]
+ },
+ "(c) 12 cones (centre + h | pieces_filled | from the first term": {
+  "terms": [
+   12,
+   60,
+   168,
+   360,
+   660,
+   1092
+  ],
+  "hits": [
+   {
+    "number": "A300758",
+    "name": "a(n) = 2n*(n+1)*(2n+1).",
+    "offset": "0,2",
+    "data": "0,12,60,168,360,660,1092,1680,2448,3420,4620,6072,7800,9828,12180,14880,17952,21420,25308,29640,34440,39732,45540,51888,"
+   },
+   {
+    "number": "A337995",
+    "name": "T(n, k) = A337994(n, k) / A099398(n). Triangle read by rows, for 0 <= k <= n.",
+    "offset": "0,3",
+    "data": "1,0,2,0,3,15,0,6,30,84,0,2,10,28,60,0,12,60,168,360,660,0,3,15,42,90,165,273,0,2,10,28,60,110,182,280,0,6,30,84,180,330,"
+   }
+  ]
+ },
+ "(c) 12 cones (centre + h | pieces_filled | from the second term": {
+  "terms": [
+   60,
+   168,
+   360,
+   660,
+   1092
+  ],
+  "hits": [
+   {
+    "number": "A300758",
+    "name": "a(n) = 2n*(n+1)*(2n+1).",
+    "offset": "0,2",
+    "data": "0,12,60,168,360,660,1092,1680,2448,3420,4620,6072,7800,9828,12180,14880,17952,21420,25308,29640,34440,39732,45540,51888,"
+   },
+   {
+    "number": "A337995",
+    "name": "T(n, k) = A337994(n, k) / A099398(n). Triangle read by rows, for 0 <= k <= n.",
+    "offset": "0,3",
+    "data": "1,0,2,0,3,15,0,6,30,84,0,2,10,28,60,0,12,60,168,360,660,0,3,15,42,90,165,273,0,2,10,28,60,110,182,280,0,6,30,84,180,330,"
+   }
+  ]
+ },
+ "(c) 12 cones (centre + h | corners_open | from the first term": {
+  "terms": [
+   45,
+   179,
+   451,
+   909,
+   1601,
+   2575
+  ],
+  "hits": []
+ },
+ "(c) 12 cones (centre + h | corners_open | from the second term": {
+  "terms": [
+   179,
+   451,
+   909,
+   1601,
+   2575
+  ],
+  "hits": []
+ },
+ "(c) 12 cones (centre + h | corners_filled | from the first term": {
+  "terms": [
+   45,
+   191,
+   487,
+   981,
+   1721,
+   2755
+  ],
+  "hits": []
+ },
+ "(c) 12 cones (centre + h | corners_filled | from the second term": {
+  "terms": [
+   191,
+   487,
+   981,
+   1721,
+   2755
+  ],
+  "hits": []
+ },
+ "(c) 12 cones (centre + h | sites_filled | from the first term": {
+  "terms": [
+   53,
+   207,
+   511,
+   1013,
+   1761,
+   2803
+  ],
+  "hits": []
+ },
+ "(c) 12 cones (centre + h | sites_filled | from the second term": {
+  "terms": [
+   207,
+   511,
+   1013,
+   1761,
+   2803
+  ],
+  "hits": []
+ },
+ "(d) 24 cones (centre, fa | pieces_open | from the first term": {
+  "terms": [
+   24,
+   96,
+   240,
+   480,
+   840,
+   1344
+  ],
+  "hits": [
+   {
+    "number": "A272871",
+    "name": "Imaginary part of (n + i)^4.",
+    "offset": "0,3",
+    "data": "0,0,24,96,240,480,840,1344,2016,2880,3960,5280,6864,8736,10920,13440,16320,19584,23256,27360,31920,36960,42504,48576,552"
+   }
+  ]
+ },
+ "(d) 24 cones (centre, fa | pieces_open | from the second term": {
+  "terms": [
+   96,
+   240,
+   480,
+   840,
+   1344
+  ],
+  "hits": [
+   {
+    "number": "A272871",
+    "name": "Imaginary part of (n + i)^4.",
+    "offset": "0,3",
+    "data": "0,0,24,96,240,480,840,1344,2016,2880,3960,5280,6864,8736,10920,13440,16320,19584,23256,27360,31920,36960,42504,48576,552"
+   }
+  ]
+ },
+ "(d) 24 cones (centre, fa | pieces_filled | from the first term": {
+  "terms": [
+   24,
+   120,
+   336,
+   720,
+   1320,
+   2184
+  ],
+  "hits": [
+   {
+    "number": "A069074",
+    "name": "a(n) = (2*n+2)*(2*n+3)*(2*n+4) = 24*A000330(n+1).",
+    "offset": "0,1",
+    "data": "24,120,336,720,1320,2184,3360,4896,6840,9240,12144,15600,19656,24360,29760,35904,42840,50616,59280,68880,79464,91080,103"
+   }
+  ]
+ },
+ "(d) 24 cones (centre, fa | pieces_filled | from the second term": {
+  "terms": [
+   120,
+   336,
+   720,
+   1320,
+   2184
+  ],
+  "hits": [
+   {
+    "number": "A069074",
+    "name": "a(n) = (2*n+2)*(2*n+3)*(2*n+4) = 24*A000330(n+1).",
+    "offset": "0,1",
+    "data": "24,120,336,720,1320,2184,3360,4896,6840,9240,12144,15600,19656,24360,29760,35904,42840,50616,59280,68880,79464,91080,103"
+   }
+  ]
+ },
+ "(d) 24 cones (centre, fa | corners_open | from the first term": {
+  "terms": [
+   87,
+   353,
+   895,
+   1809,
+   3191,
+   5137
+  ],
+  "hits": []
+ },
+ "(d) 24 cones (centre, fa | corners_open | from the second term": {
+  "terms": [
+   353,
+   895,
+   1809,
+   3191,
+   5137
+  ],
+  "hits": []
+ },
+ "(d) 24 cones (centre, fa | corners_filled | from the first term": {
+  "terms": [
+   87,
+   377,
+   967,
+   1953,
+   3431,
+   5497
+  ],
+  "hits": []
+ },
+ "(d) 24 cones (centre, fa | corners_filled | from the second term": {
+  "terms": [
+   377,
+   967,
+   1953,
+   3431,
+   5497
+  ],
+  "hits": []
+ },
+ "(d) 24 cones (centre, fa | sites_filled | from the first term": {
+  "terms": [
+   101,
+   405,
+   1009,
+   2009,
+   3501,
+   5581
+  ],
+  "hits": []
+ },
+ "(d) 24 cones (centre, fa | sites_filled | from the second term": {
+  "terms": [
+   405,
+   1009,
+   2009,
+   3501,
+   5581
+  ],
+  "hits": []
+ },
+ "48 path tetrahedra (cent | pieces_open | from the first term": {
+  "terms": [
+   48,
+   192,
+   480,
+   960,
+   1680,
+   2688
+  ],
+  "hits": []
+ },
+ "48 path tetrahedra (cent | pieces_open | from the second term": {
+  "terms": [
+   192,
+   480,
+   960,
+   1680,
+   2688
+  ],
+  "hits": []
+ },
+ "48 path tetrahedra (cent | pieces_filled | from the first term": {
+  "terms": [
+   48,
+   240,
+   672,
+   1440,
+   2640,
+   4368
+  ],
+  "hits": [
+   {
+    "number": "A181773",
+    "name": "Molecular topological indices of the cocktail party graphs.",
+    "offset": "1,2",
+    "data": "0,48,240,672,1440,2640,4368,6720,9792,13680,18480,24288,31200,39312,48720,59520,71808,85680,101232,118560,137760,158928,"
+   }
+  ]
+ },
+ "48 path tetrahedra (cent | pieces_filled | from the second term": {
+  "terms": [
+   240,
+   672,
+   1440,
+   2640,
+   4368
+  ],
+  "hits": [
+   {
+    "number": "A181773",
+    "name": "Molecular topological indices of the cocktail party graphs.",
+    "offset": "1,2",
+    "data": "0,48,240,672,1440,2640,4368,6720,9792,13680,18480,24288,31200,39312,48720,59520,71808,85680,101232,118560,137760,158928,"
+   }
+  ]
+ },
+ "48 path tetrahedra (cent | corners_open | from the first term": {
+  "terms": [
+   171,
+   701,
+   1783,
+   3609,
+   6371,
+   10261
+  ],
+  "hits": []
+ },
+ "48 path tetrahedra (cent | corners_open | from the second term": {
+  "terms": [
+   701,
+   1783,
+   3609,
+   6371,
+   10261
+  ],
+  "hits": []
+ },
+ "48 path tetrahedra (cent | corners_filled | from the first term": {
+  "terms": [
+   171,
+   749,
+   1927,
+   3897,
+   6851,
+   10981
+  ],
+  "hits": []
+ },
+ "48 path tetrahedra (cent | corners_filled | from the second term": {
+  "terms": [
+   749,
+   1927,
+   3897,
+   6851,
+   10981
+  ],
+  "hits": []
+ },
+ "48 path tetrahedra (cent | sites_filled | from the first term": {
+  "terms": [
+   197,
+   801,
+   2005,
+   4001,
+   6981,
+   11137
+  ],
+  "hits": []
+ },
+ "48 path tetrahedra (cent | sites_filled | from the second term": {
+  "terms": [
+   801,
+   2005,
+   4001,
+   6981,
+   11137
+  ],
+  "hits": []
+ }
+}
