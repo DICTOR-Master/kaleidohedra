@@ -10,3 +10,8 @@ go=${1:-}; for x in $L; do f=${x%%:*}; lib=${x##*:}
 # the members of the 13-I family without an entry solid: Dirichlet and Cell13 again, against the Part VII library, in build7
 for f in Gaps36Dirichlet Gaps36Cell13 Gaps36Cell14a Gaps36Cell14b Gaps36Cell12a Gaps36Cell12b Gaps36Axioms6; do
   BUILD=build7 ./compile.sh $f $A 400 > logs/$f.build7.log 2>&1; echo "$f (build7) $(tail -1 logs/$f.build7.log)"; done
+# the 13-I family, five regions for every (a, h) (29 Dec 2026): hull lemma, near points, the five regions, controls, the 14-VIII shape check
+L13="Gaps36HullLocal Gaps36C13Near"
+for r in 1 2 3 4 5; do L13="$L13 Gaps36C13R${r}A"; for b in 1 2 3 4; do [ -f Gaps36C13R${r}B$b.lean ] && L13="$L13 Gaps36C13R${r}B$b"; done; L13="$L13 Gaps36C13R$r"; done
+for f in $L13 Gaps36C13Regions Gaps36C13Ctrl Gaps36C13Shape14 Gaps36C13Axioms; do
+  BUILD=build7 ./compile.sh $f $A 400 > logs/$f.build7.log 2>&1; echo "$f (build7) $(tail -1 logs/$f.build7.log)"; done

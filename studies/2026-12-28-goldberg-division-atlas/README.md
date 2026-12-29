@@ -653,9 +653,12 @@ Union instance (12-X on a median = four 7-XXIX-1): NOT FINISHED, stopped on inst
 5. 14-VI and 14-VII: (updated 29 Dec) rebuilt exactly as Dirichlet regions of the 13-III honeycomb (study
    2026-12-29-goldberg-14-VI-VII: 14-VI at D = 3/4, G < 1; 14-VII on D = 1/4 + G/2); 14-VI drawing MATCHED (Fig. 3), 14-VII
    undecided. Left: their Lean certificates.
-6. 14-VIII, 13-I-0, 13-I: (updated 29 Dec) 13-I and 13-I-0 are exact Dirichlet cells of the 4_2 orbit (gaps36 Lean scratch;
-   one member each in Lean, region proof under way). 14-VIII: only a candidate (the 14-faced region of the 13-I family, with its
-   row), not yet compared with Goldberg's drawing or the earlier rebuild.
+6. 14-VIII, 13-I-0, 13-I: (updated 29 Dec, Lean (29 Dec 2026): scratch branch, not yet in a Palomar entry) the five regions of
+   the 13-I Dirichlet family are PROVED for every 0 < a < 1/2, h > 0 (c13_region1 to c13_region5: face counts, face rows,
+   corner degrees; hull of symbolic corners), with controls. 14-VIII: the region t < D < 1/4 + t^2 has its row and the face
+   kinds of his text (r3_rhombs, r3_kites, r3_equal_incline); NOT established: congruence or affine equivalence with his
+   drawing (fit B79 not made); the earlier two-layer rebuild does not match his text (vertical kites, unequal inclinations).
+   Detail: goldberg-revisited README, Part V block.
 7. 14-V, 14-V-0, 13-II, 13-II-0 over every layer distance: proved for one layer distance each with all linear images; the
    family is not one theorem because Cert needs rational corners. The symbolic method used for 12-X would apply (parameters:
    the layer distance); not done.

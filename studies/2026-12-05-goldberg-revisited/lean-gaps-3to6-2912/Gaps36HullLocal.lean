@@ -95,7 +95,8 @@ theorem mem_hull_of_local {nv : ℕ} (V : Fin nv → Space) (hnv : 0 < nv) (x : 
       inner ℝ M0 (x - V i) ≤ 0 ∧ inner ℝ M1 (x - V i) ≤ 0 ∧ inner ℝ M2 (x - V i) ≤ 0) :
     x ∈ convexHull ℝ (Set.range V) := by
   by_contra hx
-  have hcl : IsClosed (convexHull ℝ (Set.range V)) := (Set.finite_range V).isCompact_convexHull.isClosed
+  have hcl : IsClosed (convexHull ℝ (Set.range V)) :=
+    ((Set.finite_range V).isCompact_convexHull ℝ).isClosed
   obtain ⟨f, u, hf, hu⟩ := geometric_hahn_banach_closed_point (convex_convexHull ℝ _) hcl hx
   haveI : Nonempty (Fin nv) := ⟨⟨0, hnv⟩⟩
   obtain ⟨i, hi⟩ := Finite.exists_max (fun i => f (V i))
