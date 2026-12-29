@@ -1,0 +1,123 @@
+MODE fan (half-height H = 1; planes stretch with the prism)
+CONTROLS pass: mirror quarters counted as congruent and symmetry-carried: True; float volume of a mirror quarter = 1/4: True; kind: C4, common set segment
+CONTROLS fail: two mirror quarters + two half-height halves (equal volumes, not congruent): congruent 0 (must be 0), equal 1 (must be 1); a piece used twice: equal 0 (must be 0)
+apex centre: rays 38, cones of volume 1/4: 72, fans of four such cones: 12
+SUMMARY fan, apex centre: divisions into four pieces of equal volume 2; with one formula but not congruent at any height 0; congruent only at a special height 0; four congruent pieces 2
+   of the congruent: carried by prism symmetries 2; family Z 0; OTHER 0
+   3113-(12) pieces: in equal-volume divisions 0; in congruent divisions 0
+   congruent: carried by prism symmetries (Theorem G) | F7 E12 V7 34-34 | K4, common set point | x1
+   congruent: carried by prism symmetries (Theorem G) | F8 E16 V10 323-28 | K4, common set point | x1
+apex half-way to a corner: rays 38, cones of volume 1/4: 19, fans of four such cones: 0
+SUMMARY fan, apex half-way to a corner: divisions into four pieces of equal volume 0; with one formula but not congruent at any height 0; congruent only at a special height 0; four congruent pieces 0
+   of the congruent: carried by prism symmetries 0; family Z 0; OTHER 0
+   3113-(12) pieces: in equal-volume divisions 0; in congruent divisions 0
+apex half-way to a vertical edge midpoint: rays 38, cones of volume 1/4: 32, fans of four such cones: 0
+SUMMARY fan, apex half-way to a vertical edge midpoint: divisions into four pieces of equal volume 0; with one formula but not congruent at any height 0; congruent only at a special height 0; four congruent pieces 0
+   of the congruent: carried by prism symmetries 0; family Z 0; OTHER 0
+   3113-(12) pieces: in equal-volume divisions 0; in congruent divisions 0
+apex half-way to an end edge midpoint: rays 38, cones of volume 1/4: 14, fans of four such cones: 0
+SUMMARY fan, apex half-way to an end edge midpoint: divisions into four pieces of equal volume 0; with one formula but not congruent at any height 0; congruent only at a special height 0; four congruent pieces 0
+   of the congruent: carried by prism symmetries 0; family Z 0; OTHER 0
+   3113-(12) pieces: in equal-volume divisions 0; in congruent divisions 0
+apex half-way to a lateral face centre: rays 38, cones of volume 1/4: 8, fans of four such cones: 0
+SUMMARY fan, apex half-way to a lateral face centre: divisions into four pieces of equal volume 0; with one formula but not congruent at any height 0; congruent only at a special height 0; four congruent pieces 0
+   of the congruent: carried by prism symmetries 0; family Z 0; OTHER 0
+   3113-(12) pieces: in equal-volume divisions 0; in congruent divisions 0
+apex half-way to an end face centre: rays 38, cones of volume 1/4: 48, fans of four such cones: 0
+SUMMARY fan, apex half-way to an end face centre: divisions into four pieces of equal volume 0; with one formula but not congruent at any height 0; congruent only at a special height 0; four congruent pieces 0
+   of the congruent: carried by prism symmetries 0; family Z 0; OTHER 0
+   3113-(12) pieces: in equal-volume divisions 0; in congruent divisions 0
+FINAL ok
+
+MODE lune (half-height H = 1; planes stretch with the prism)
+CONTROLS pass: mirror quarters counted as congruent and symmetry-carried: True; float volume of a mirror quarter = 1/4: True; kind: C4, common set segment
+CONTROLS fail: two mirror quarters + two half-height halves (equal volumes, not congruent): congruent 0 (must be 0), equal 1 (must be 1); a piece used twice: equal 0 (must be 0)
+central planes of the pool: 61
+three half-planes from a central chord (1/4, 1/4, 1/2) + a plane across the chord (float candidates): 152
+SUMMARY lune (kind F with two wedge pieces): divisions into four pieces of equal volume 26; with one formula but not congruent at any height 3; congruent only at a special height 0; four congruent pieces 4
+   of the congruent: carried by prism symmetries 4; family Z 0; OTHER 0
+   3113-(12) pieces: in equal-volume divisions 0; in congruent divisions 0
+   congruent: carried by prism symmetries (Theorem G) | F6 E11 V7 42-16 | K4, common set point | x1
+   congruent: carried by prism symmetries (Theorem G) | F6 E12 V8 222-8 | K4, common set point | x1
+   congruent: carried by prism symmetries (Theorem G) | F6 E12 V8 60-8 | K4, common set point | x1
+   congruent: carried by prism symmetries (Theorem G) | F7 E15 V10 250-(10) | K4, common set point | x1
+   equal volumes, different formulas: F6 E11 V7 123-16 | F6 E11 V7 42-16
+   equal volumes, different formulas: F6 E11 V7 123-16 | F6 E11 V7 42-16 | F6 E12 V8 222-8
+   equal volumes, different formulas: F6 E11 V7 42-16 | F6 E12 V8 60-8
+   equal volumes, different formulas: F6 E11 V7 42-16 | F7 E15 V10 1222-(10)
+   equal volumes, different formulas: F6 E12 V8 222-8 | F6 E12 V8 60-8
+   equal volumes, different formulas: F6 E12 V8 222-8 | F7 E15 V10 250-(10)
+   equal volumes, different formulas: F6 E12 V8 222-8 | F7 E15 V10 331-(10)
+   equal volumes, different formulas: F6 E12 V8 60-8 | F7 E15 V10 1222-(10)
+   equal volumes, different formulas: F6 E12 V8 60-8 | F7 E15 V10 250-(10)
+   equal volumes, different formulas: F6 E12 V8 60-8 | F7 E15 V10 331-(10)
+   equal volumes, different formulas: F7 E15 V10 250-(10) | F7 E15 V10 331-(10)
+FINAL ok
+
+MODE delta (half-height H = 1; planes stretch with the prism)
+CONTROLS pass: mirror quarters counted as congruent and symmetry-carried: True; float volume of a mirror quarter = 1/4: True; kind: C4, common set segment
+CONTROLS fail: two mirror quarters + two half-height halves (equal volumes, not congruent): congruent 0 (must be 0), equal 1 (must be 1); a piece used twice: equal 0 (must be 0)
+apex a corner: chords 15, divisions with one cone on three chords and three outer pieces, float volumes 1/4: 0
+SUMMARY delta, apex a corner: divisions into four pieces of equal volume 0; with one formula but not congruent at any height 0; congruent only at a special height 0; four congruent pieces 0
+   of the congruent: carried by prism symmetries 0; family Z 0; OTHER 0
+   3113-(12) pieces: in equal-volume divisions 0; in congruent divisions 0
+apex a vertical edge midpoint: chords 23, divisions with one cone on three chords and three outer pieces, float volumes 1/4: 0
+SUMMARY delta, apex a vertical edge midpoint: divisions into four pieces of equal volume 0; with one formula but not congruent at any height 0; congruent only at a special height 0; four congruent pieces 0
+   of the congruent: carried by prism symmetries 0; family Z 0; OTHER 0
+   3113-(12) pieces: in equal-volume divisions 0; in congruent divisions 0
+apex an end edge midpoint: chords 19, divisions with one cone on three chords and three outer pieces, float volumes 1/4: 0
+SUMMARY delta, apex an end edge midpoint: divisions into four pieces of equal volume 0; with one formula but not congruent at any height 0; congruent only at a special height 0; four congruent pieces 0
+   of the congruent: carried by prism symmetries 0; family Z 0; OTHER 0
+   3113-(12) pieces: in equal-volume divisions 0; in congruent divisions 0
+apex a lateral face centre: chords 29, divisions with one cone on three chords and three outer pieces, float volumes 1/4: 0
+SUMMARY delta, apex a lateral face centre: divisions into four pieces of equal volume 0; with one formula but not congruent at any height 0; congruent only at a special height 0; four congruent pieces 0
+   of the congruent: carried by prism symmetries 0; family Z 0; OTHER 0
+   3113-(12) pieces: in equal-volume divisions 0; in congruent divisions 0
+apex an end face centre: chords 25, divisions with one cone on three chords and three outer pieces, float volumes 1/4: 6
+SUMMARY delta, apex an end face centre: divisions into four pieces of equal volume 1; with one formula but not congruent at any height 0; congruent only at a special height 0; four congruent pieces 0
+   of the congruent: carried by prism symmetries 0; family Z 0; OTHER 0
+   3113-(12) pieces: in equal-volume divisions 0; in congruent divisions 0
+   equal volumes, different formulas: F6 E11 V7 123-16 | F7 E12 V7 34-34 | F8 E15 V9 224-117
+FINAL ok
+
+MODE capfan (half-height H = 1; planes stretch with the prism)
+CONTROLS pass: mirror quarters counted as congruent and symmetry-carried: True; float volume of a mirror quarter = 1/4: True; kind: C4, common set segment
+CONTROLS fail: two mirror quarters + two half-height halves (equal volumes, not congruent): congruent 0 (must be 0), equal 1 (must be 1); a piece used twice: equal 0 (must be 0)
+caps of volume 1/4 (classes under the symmetries): 2: F7 E15 V10 2032-(10), F8 E18 V12 2060-(12)
+cap + three half-planes from a chord, three sectors of volume 1/4 (float candidates): 543
+SUMMARY capfan (kind Y1, and F with a flat piece): divisions into four pieces of equal volume 52; with one formula but not congruent at any height 0; congruent only at a special height 0; four congruent pieces 0
+   of the congruent: carried by prism symmetries 0; family Z 0; OTHER 0
+   3113-(12) pieces: in equal-volume divisions 0; in congruent divisions 0
+   equal volumes, different formulas: F6 E11 V7 123-16 | F6 E11 V7 42-16 | F7 E15 V10 2032-(10)
+   equal volumes, different formulas: F6 E11 V7 123-16 | F7 E15 V10 2032-(10)
+   equal volumes, different formulas: F6 E11 V7 42-16 | F7 E15 V10 2032-(10)
+   equal volumes, different formulas: F6 E12 V8 222-8 | F7 E15 V10 2032-(10)
+   equal volumes, different formulas: F6 E12 V8 60-8 | F7 E14 V9 232-18 | F7 E15 V10 250-(10) | F8 E18 V12 2060-(12)
+   equal volumes, different formulas: F6 E12 V8 60-8 | F7 E15 V10 2032-(10)
+   equal volumes, different formulas: F6 E12 V8 60-8 | F8 E18 V12 2060-(12)
+   equal volumes, different formulas: F7 E13 V8 133-26 | F7 E15 V10 2032-(10)
+   equal volumes, different formulas: F7 E13 V8 133-26 | F8 E18 V12 2060-(12)
+   equal volumes, different formulas: F7 E14 V9 1123-18 | F7 E15 V10 2032-(10)
+   equal volumes, different formulas: F7 E14 V9 151-18 | F7 E15 V10 2032-(10)
+   equal volumes, different formulas: F7 E14 V9 151-18 | F8 E18 V12 2060-(12)
+   equal volumes, different formulas: F7 E14 V9 232-18 | F7 E15 V10 2032-(10)
+   equal volumes, different formulas: F7 E15 V10 2032-(10) | F7 E15 V10 250-(10)
+   equal volumes, different formulas: F7 E15 V10 2032-(10) | F7 E15 V10 250-(10) | F8 E18 V12 2060-(12)
+   equal volumes, different formulas: F7 E15 V10 2032-(10) | F8 E17 V11 2123-1(10)
+   equal volumes, different formulas: F7 E15 V10 2032-(10) | F8 E18 V12 2222-(12)
+   equal volumes, different formulas: F7 E15 V10 2032-(10) | F9 E21 V14 110223-(14)
+   equal volumes, different formulas: F7 E15 V10 250-(10) | F8 E18 V12 2060-(12)
+   equal volumes, different formulas: F8 E17 V11 2123-1(10) | F8 E18 V12 2060-(12)
+   equal volumes, different formulas: F8 E18 V12 2060-(12) | F8 E18 V12 2222-(12)
+   equal volumes, different formulas: F8 E18 V12 2060-(12) | F9 E21 V14 110223-(14)
+FINAL ok
+
+PARTIAL (run stopped by its 285 s limit during assembly A; piece list complete, assemblies A, B, D NOT run to the end; no FINAL line):
+MODE pieces (half-height H = 1; planes stretch with the prism)
+CONTROLS pass: mirror quarters counted as congruent and symmetry-carried: True; float volume of a mirror quarter = 1/4: True; kind: C4, common set segment
+CONTROLS fail: two mirror quarters + two half-height halves (equal volumes, not congruent): congruent 0 (must be 0), equal 1 (must be 1); a piece used twice: equal 0 (must be 0)
+plane pool: 2313 planes that cut the prism, 124 classes under the 24 symmetries
+float candidates of volume 1/4 (one or two half-spaces): 2230
+exact pieces of volume 1/4: 4612 placements ({2: 4598, 1: 14} by number of cut faces)
+   formulas: F5 E9 V6 32-6 x24, F6 E11 V7 123-16 x120, F6 E11 V7 42-16 x312, F6 E12 V8 222-8 x264, F6 E12 V8 60-8 x450, F7 E12 V7 34-34 x48, F7 E13 V8 133-26 x408, F7 E13 V8 214-26 x96, F7 E13 V8 52-26 x24, F7 E14 V9 1123-18 x72, F7 E14 V9 151-18 x576, F7 E14 V9 232-18 x552, F7 E14 V9 313-18 x240, F7 E15 V10 1222-(10) x192, F7 E15 V10 2032-(10) x204, F7 E15 V10 250-(10) x204, F7 E15 V10 331-(10) x96, F8 E14 V8 44-44 x30, F8 E15 V9 224-117 x24, F8 E15 V9 224-36 x72, F8 E16 V10 1133-28 x24, F8 E16
+   3113-(12) pieces of volume 1/4 with one or two cut faces: 0

@@ -790,3 +790,160 @@ two-stage divisions outside the marked planes: no classification; a complete ans
 prism into four congruent convex pieces, which this section does not have; (c) divisions invariant under a group of order 4
 that does not move one piece to all four (pieces with a symmetry of their own): only those inside the lists above are covered.
 Recorded: Goldberg Concordance row 8-XXX (note); concordance.json waiting row; RECHECK-LEDGER 29 Dec.
+
+## Complete quarterings of the hexagonal prism (29 Dec)
+
+DICTO, 29 Dec 2026, asked about "quarterings outside the three kinds" (carried by a group, two planes, two stages) of the
+section above. Purpose: a complete list of the divisions of the regular hexagonal prism (any height) into four congruent
+convex pieces (mirror image allowed), or the named obstacle; and whether any piece has Goldberg's row 3113-(12) (8-XXX).
+
+**Verdict.** Proved: (C) every division of a convex body into four convex pieces is one of SIX kinds, each fixed by at most six
+planes, so "the three kinds" are replaced by a complete list of kinds; (W, G) every division of the prism whose congruences keep
+the prism's surface on the prism's surface has the piece P1, P2, W1, W2 or D of the section above, with no exception, so
+obstacle (c) and the "not carried by one group" part of obstacle (b) are closed. Hence every further quartering must use a
+congruence that turns part of the prism's surface into a cut face (as family Z does, where an end face goes to the mid-height
+cut). Not proved: that Z is the only family of that sort. This is the one obstacle left, named in item 6. The censuses of
+item 5 that ran to the end (kinds F, DELTA with apex on the surface, Y1) found no new quartering and no 3113-(12) piece; among
+all 4612 placed pieces of volume 1/4 with one or two cut faces through marked points none is 3113-(12) (exact). The census of
+kinds S, X, two-stage, star and YY did not finish inside the 5-minute limit and waits for the job queue (item 5). 8-XXX stays
+as built. The theorem "no other quartering exists" is NOT claimed.
+
+No source was used for the classification of the kinds: it is proved here from the separation theorem for convex bodies
+(Minkowski: two convex bodies without common inner points are separated by a plane). Theorems S, T and family Z are those of
+the section above.
+
+**1. Theorem C (the six kinds; any convex body P, any four convex pieces A, B, C, D with inner points, covering P, no two with a
+common inner point).** Each pair is separated by a plane; each piece is P cut by the (at most three) planes that separate it
+from the others (the cut body contains the piece, and what it has more lies in the planes); the common part of two pieces is a
+convex polygon in their plane (a wall) or less; the common part of three pieces is a segment, a point or empty (three pieces
+cannot share a patch of a plane: two of them already fill both sides of it). Inside P the edges of a wall lie on segments
+common to three pieces, so a wall has at most two inner edges. Then exactly one of the following holds.
+- **S (slabs).** No three pieces meet inside P. All walls are whole sections of P, no two crossing inside P: three sections, the
+  pieces in a row (path) or one piece in the middle with three caps (star).
+- **X.** The four pieces share a segment. Then it is a whole chord of P, and the walls are four half-planes from it: four wedges
+  round one chord. (Two crossing planes are the case where opposite half-planes line up.)
+- **Y1.** One chord where three pieces meet: one piece is a cap cut off by a whole section; the rest is cut by three half-planes
+  from a chord that does not meet the section inside P.
+- **YY.** Two chords, no common inner point: they lie in one plane; the strip of that plane between them is the wall between A
+  and B; C is the wedge of P at one chord, D the wedge at the other; C and D have no wall.
+- **DELTA.** Three chords, no common inner point: one piece A has three walls, each a strip between two of the chords; the three
+  wall planes meet in a point outside the inside of P or are parallel to one line (A is P cut by a three-sided cone or by a
+  three-sided prism); B, C, D lie round A, separated by one half-plane from each chord.
+- **F (fan).** The four pieces share exactly one inner point q: four rays from q, the six walls are the flat sectors between
+  two rays, each piece is P cut by the cone on three rays. Two rays may be opposite (then two pieces are wedges), three rays
+  may lie in a plane (then one piece is a cap whose section passes through q).
+Proof. (i) If a segment common to three pieces ends at an inner point x of P that is not in the fourth piece, then near x three
+convex cones fill space; on a sphere three convex regions that fill it are three lunes with common poles (Euler: two corners,
+three arcs), so the segment goes on through x: contradiction. So such a segment ends on the surface of P or at a point of all
+four pieces. (ii) If all four share a segment, every segment common to three pieces lies on its line (it is convex and contains
+it); a wall is a convex polygon with at most one edge on that line and no other inner edge, so it is a whole half-section: X.
+(iii) If all four share exactly one inner point q: near q four convex cones fill space; on the sphere, four convex regions with
+no point common to all four have, by Euler, four corners and six arcs with three arcs at each corner; the only such graph whose
+faces can be convex is the tetrahedron graph (a face with two corners is a lune, its corners opposite; two such faces force the
+other two faces to hold two pairs of opposite corners each, so to be hemispheres, which leaves no room). Walls have their inner
+edges on the rays from q: F. (iv) If no inner point is common to all four, the segments common to three pieces are whole
+chords, pairwise without common inner point; let t be their number. t = 0: every wall is a whole section, each cuts P in two,
+so the neighbour graph is a tree on four pieces: S. t = 1 (chord of A, B, C): the walls of D have no inner edge, so they are
+whole sections; D cannot lie between two of them (then two of A, B, C would have no wall), and a section shared by D with two
+pieces would give a second chord: D is a cap: Y1. t = 2 (chords ABC, ABD): the wall AB has both as edges (the strip), the
+other walls are half-sections, a wall CD would be a whole section with A on both sides: YY. t = 3 (ABC, ABD, ACD): the three
+walls of A are strips; three planes meeting two by two in three different lines pass through one point or are parallel to one
+line; that point is not inside P (else it would be common to all four): DELTA. t = 4: all six planes pass through one point o
+not inside P (or are parallel to one line); seen from o the division is a division of a flat convex region into four convex
+regions with four corners where three meet, and Euler gives seven walls for four regions, more than the six pairs: impossible.
+QED.
+Kinds and the old names: "two planes" is X; "two stages" (a whole section first) covers S, Y1 and the flat cases of the others;
+the group divisions of Theorem S are X (P1, P2, W1, W2) and F (D). YY, DELTA and the general X and F are the kinds that were
+outside the three.
+
+**2. Facts used for the prism.** Frame and names as in the section above; the 24 symmetries of the prism are called the prism
+group. A face of a piece is OUTER if it lies in a face of the prism, CUT if it lies in a wall. By Theorem C a piece has at
+most three cut faces. Volume: a whole section with two pieces on each side passes through the centre (1(b) above); a cap has
+volume 1/4.
+
+**3. Theorem W (surface kept on the surface).** Suppose every two pieces of a quartering are congruent by a motion (or mirror
+motion) that carries the outer faces of the one onto the outer faces of the other. Then every such motion is one of the 24
+symmetries of the prism: the four pieces are images of one piece R under symmetries of the prism.
+Proof. Outer faces have the eight face normals of the prism: +-e_z and six horizontal normals 60 degrees apart. The motion
+x -> Lx + t carries outer normals to outer normals and keeps angles. (a) R touches two lateral faces that are not opposite:
+their normals are at 60 or 120 degrees, the end normals are at 90 degrees to every lateral normal, so both images are lateral;
+L keeps the horizontal plane, carries two hexagon normals to two hexagon normals at the same angle, and carries e_z to +-e_z: L
+is in the prism group. The two faces keep their distance from the axis, so t is vertical. If R touches no end face, no piece
+does (L keeps the kind of face), and the ends are not covered: so R touches an end, whose plane goes to an end plane, t = 0 or
++-2H e_z, and the last would move R out of the prism. So the motion is a symmetry of the prism. (b) R touches no two lateral
+faces that are not opposite: then its outer normals lie in two perpendicular lines, and the same holds for every piece (two
+horizontal normals at 60 degrees do not fit two perpendicular lines). Each of the three pairs of opposite lateral faces needs a
+piece of its own, and a piece serves one pair; with four pieces some pair has exactly one piece, which then contains both
+faces whole, so contains the box between them: volume 2 sqrt3 H against 3 sqrt3 H for the prism, more than a quarter.
+Contradiction. QED.
+
+**4. Theorem G (pieces carried by symmetries of the prism; complete).** If the four pieces of a quartering are images of one
+piece R under symmetries of the prism (any four symmetries; they need not form a group, and R may have symmetries of its own),
+then R is one of P1, P2, W1, W2, D of Theorem S. The arrangements are: the group divisions of Theorem S; and, for P1, W1, W2,
+the same two wedges on each side of a central plane with the two edges turned against each other (four such divisions are in
+the census, "lune" rows of item 5; for P1 they are also in family Z).
+Proof. The centre lies in some piece, so in all (symmetries keep it), so the division is of kind X or F with q the centre.
+X: a symmetry carrying R to another piece carries cut faces to cut faces and the common chord to itself, so the four wedge
+angles are equal, 90 degrees: two perpendicular planes, congruences carrying cut faces to cut faces: Theorem T gives P1, P2, W1,
+W2. F, no two rays opposite: the four spherical triangles are congruent with corners to corners; comparing the three sides of
+the four triangles gives opposite arcs equal, so the four unit ray vectors form a tetrahedron with opposite edges equal and
+circumcentre at the centre; its centroid is the same point, the sum of the four vectors is zero, and the three half-turns about
+the lines through d1+d2, d1+d3, d1+d4 (mutually perpendicular) carry the fan to itself. A symmetry of the prism carrying cone 1
+to cone i carries three rays to three rays, and the fourth (minus their sum) to the fourth: it is a symmetry of the fan. So the
+symmetries of the fan that are symmetries of the prism act on the four cones transitively; a transitive group on four things
+contains the three double swaps unless it is cyclic of order four, and the prism group has no element of order four. So the
+three half-turns are symmetries of the prism, the division is carried by the group D2, and Theorem S gives D. F, two rays
+opposite: a region with a straight corner is a lune, all four regions are lunes of angle 90 degrees, two round one line l1
+and two round another line l2, both in a central plane Q; the pieces are right-angled wedges, two on each side of Q, cut by
+planes s1, s2 through l1, l2 at right angles to Q. The symmetry carrying one wedge to its neighbour on the same side keeps
+its edge and its two cut planes and is the mirror in s1 or the half-turn about the normal of Q (the others have order 4). If
+the normal of Q is a 2-fold axis of the prism, Q is the mid-height plane (R is P1) or a mirror through the axis with s1
+through the 2-fold axis at right angles to it (W1, W2, at the ends of the range P1, P2). If not, s1 is a mirror of the prism and
+Q passes through the 2-fold axis at right angles to it: the same wedges. QED.
+Corollary (W + G). In every quartering whose piece is not P1, P2, W1, W2 or D, some two pieces are congruent only by motions
+that carry part of the prism's surface to a cut face ("surface-to-cut" congruences).
+
+**5. Censuses by kind (scripts/hexquarter_types.py; results/hexquarter_types_2026-12-29.txt).** Any congruence is allowed
+(exact test by a distance-keeping bijection of the corners, mirror image allowed), so surface-to-cut congruences are searched
+too. All cut planes pass through marked points of the prism (12 corners, 18 edge midpoints, 8 face centres, the centre), so
+volumes and formulas hold for every height, and for equal-volume divisions with one formula the heights at which they are
+congruent are solved. Floats only pre-select (volume within 1e-7 of 1/4); every candidate is confirmed in Q(sqrt3). Each run
+under 5 minutes on the compute host. Controls pass: the mirror quarters are found congruent and symmetry-carried, kind X; the fan
+census at the centre finds the two D members that lie on marked points (34-34, 323-28). Controls fail, as they must: two
+mirror quarters with two half-height halves (equal volumes, not congruent); a division using one piece twice.
+
+| census | kind | searched | equal volumes | one formula, congruent at no height | four congruent | of them new | 3113-(12) |
+|---|---|---|---|---|---|---|---|
+| fan | F | apex at the centre: 38 rays, 72 cones of volume 1/4, 12 fans | 2 | 0 | 2 (D: 34-34, 323-28) | 0 | 0 |
+| fan | F | apex half-way from the centre to a corner, a vertical edge midpoint, an end edge midpoint, a lateral face centre, an end face centre: 19, 32, 14, 8, 48 cones of volume 1/4 | 0 | 0 | 0 | 0 | 0 |
+| lune | F, two rays opposite | chord through the centre and a marked point, three half-planes (1/4, 1/4, 1/2), the half cut by one of the 61 central planes: 152 candidates | 26 | 3 | 4 (wedges of P1, W1, W2 re-arranged: 60-8, 250-(10), 222-8, 42-16; Theorem G) | 0 | 0 |
+| delta | DELTA | apex at a corner, a vertical edge midpoint, an end edge midpoint, a lateral face centre, an end face centre; chords and half-planes through marked points: 6 candidates | 1 | 0 | 0 | 0 | 0 |
+| capfan | Y1, and F with a cap | caps of volume 1/4 in the pool: 2 classes (the slab at quarter height 2060-(12); a slanted cap 2032-(10)); then three half-planes from any chord through two marked points: 543 candidates | 52 | 0 | 0 | 0 | 0 |
+| pieces (list only) | S, X, two-stage, star, YY | pool: 2313 planes through three marked points (plus the two quarter-height planes), 124 classes; every piece cut by one or two of them with volume 1/4: 4612 placements (14 caps), 30 formulas | NOT RUN TO THE END | | | | 0 of 4612 pieces |
+
+The last row: the list of pieces is complete and exact; its assembly into divisions (A: four pieces of one formula pairwise
+separated; B: three caps and the middle; D: two wedges on coplanar chords and the strip) was stopped by the 285 s limit and is
+handed to the job queue: `python3 hexquarter_types.py pieces OUT j18` (with hexquarter_lib.py, hexquarter_planes.py
+beside it; the piece list takes about 1 minute, the assembly A is serial and of unknown length; it prints a SUMMARY per
+assembly and FINAL ok). Until it has run, kinds S, X (four different half-planes), star and YY have NOT been searched beyond the
+censuses of the section above (two central planes; two stages with the second half cut by the point image).
+Not searched in any census: DELTA with the apex outside the prism or with parallel wall planes other than vertical; cut planes
+that miss the marked points. Vertical DELTA (pieces = upright prisms over a central triangle and three outer polygons) is
+excluded by proof: congruent upright prisms have equally many faces, so the outer polygons are triangles; each already has two
+corners of the central triangle, so the six corners of the hexagon need the central triangle to stand on three of them, and
+such a triangle has 1/6, 1/3 or 1/2 of the hexagon, never 1/4.
+
+**6. What is proved, what is not, the obstacle.**
+- Proved (possibility): the quarterings P1, P2, W1, W2, D (Theorem S), their re-arrangements (Theorem G) and family Z exist.
+- Proved (impossibility): no other quartering has all its congruences keeping the prism's surface on the surface (Theorems W,
+  G); no division of any convex body into four convex pieces lies outside the six kinds (Theorem C); two planes that quarter
+  pass through the centre; no vertical DELTA. None of P1, P2, W1, W2, D, Z is 3113-(12) (tables of the section above).
+- NOT proved: that every quartering with a surface-to-cut congruence is in family Z. Obstacle, named: for such a congruence the
+  moved copy of the prism is a second prism P' with the piece inside both, and the piece's faces lie partly in P, partly in P',
+  partly in walls; the normal count that proves Theorem W leaves the cases (i) motion = prism symmetry followed by a shift
+  (as in Z, shift H along the axis), (ii) motion that tips the axis into a horizontal direction (possible only for pieces whose
+  kept outer faces lie in the two ends and one pair of opposite lateral faces). For each of the six kinds these cases are
+  families of 5 to 9 real parameters plus the height, and no argument here excludes a coincidence in them. So "Z is the only
+  further family" and "no quartering has a 3113-(12) piece" stay open; items (a) and the rest of (b) of the section above are
+  this same obstacle, item (c) is closed by Theorem G.
+- Waiting: the assembly run of item 5 (job queue).
