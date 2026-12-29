@@ -15460,6 +15460,22 @@
     "why": "needs a full neighbour enumeration across all eight faces of 8-XXX; the column tiling (Cmc2_1) and the no-four-copies-make-a-prism theorem are proved",
     "unpark_when": "a face-neighbour enumeration routine for one tile (also useful for the nine Dehn-zero cap leads)",
     "last_looked": "2026-12-29 (in a candidate tie)"
+   },
+   {
+    "what": "Goldberg drawing sweep, Part V (batch B5): fit each of the 37 drawings with our exact piece against a wrong model",
+    "where": "studies/2026-12-28-goldberg-division-atlas (README 'Drawing sweep (29 Dec)', scripts/dsweep_b5.sh)",
+    "since": "2026-12-29 (Claude)",
+    "why": "pilots failed: 9-VII overlay not line for line; 9-IV no pose (his drawing shows the truncated octahedron dashed, the model file has no parent)",
+    "unpark_when": "parents from p5_inparent.py added to the model file and each pose read from the page (as for 12-VII)",
+    "last_looked": "2026-12-29"
+   },
+   {
+    "what": "Goldberg drawing sweep, Part IV (batch B4): fit each of the 51 drawings with our exact piece against a wrong model",
+    "where": "studies/2026-12-28-goldberg-division-atlas (README 'Drawing sweep (29 Dec)')",
+    "since": "2026-12-29 (Claude)",
+    "why": "both pilots ended at wrong poses by eye (8-XIII 3.50 vs 3.65; 8-XVIII 4.06 vs 4.87); 8-XIII is a plan view down the 4-fold axis",
+    "unpark_when": "each pose read from the page (as for 12-VII), then rerun the pilots",
+    "last_looked": "2026-12-29"
    }
   ]
  },
