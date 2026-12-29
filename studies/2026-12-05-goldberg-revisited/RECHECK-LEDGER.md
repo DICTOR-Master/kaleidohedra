@@ -782,3 +782,7 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
 - Found: famfit 30 Dec (b300a044a) shows Goldberg's 8-XXVII figure has the edge graph of V27, the hexagonal sixth (first clause of his caption). Part IV's Lean `goldberg8XXVII` is one sixth of 14-I (second clause); exact check x27_drawinv.py excludes it as his drawing. The two are not congruent but share the row 341-1(10).
 - Entry 5a080b2 (kit section 2, READY) is not wrong: its comment lists "the reading of each drawing" under Not formalised, and the README says "as rebuilt". Kept READY.
 - Resolution: Part IV version 2 names the reading (texts drafted on local branch v1-x27-note, 3227227: README and yaml line for goldberg8XXVII_fillsSpace, generator special case; CLAIMS unchanged) and adds a theorem that V27 fills space. Goldberg world already draws V27 (6618b109f).
+
+## 30 Dec 2026: board timestamps guessed
+
+- Three board updates (29-30 Dec) showed times written without reading the clock (01:40, 02:10, 03:20 JST; real about 00:00-00:40). Fixed at 00:40 from `date`; rule: every timestamp from `date`.
