@@ -617,7 +617,7 @@ Union instance (12-X on a median = four 7-XXIX-1): NOT FINISHED, stopped on inst
 - Written, not yet compiled through: scripts/area3_gen_union.py, area3_union_lib.py, area3_union_tiling.lean (they write
   Area3Union.lean: the mirror tiling `utiling`, 72 maps and a lattice, by tiling_of_cells; cells of the wall arrangement;
   canonical form of the 72 maps, tables exact, FINAL ok). First compile gave three errors, corrected in the text; the
-  second compile was running when work stopped, so its result is unknown. Area3Union.lean is not in lean/ for that reason.
+  second compile timed out at the 285 s limit (exit 124) with no error shown; likely slow step uMap_canon (72 maps x 3 coordinates in one tactic call), to be split. Area3Union.lean is not in lean/ for that reason.
 - Next step: (1) compile Area3Union.lean (`area3_compile.sh Area3Union`) and repair until `utiling` passes; (2) second
   file: K = ⋃ j, uTau g j '' pin3 f g; hull H of the 14 corners (five roof corners of P, two more of ρP, and their mirror
   images; the eight base corners are midpoints); K ⊆ H by corners; H ⊆ K: H meets every other tile in a null set (tiles in
