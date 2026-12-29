@@ -508,3 +508,4 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
   print (2 from the eight parents). Goldberg: a part of Federico type F25, the number he printed for 7-XXVI (rebuilt F22),
   occurs as 1/24 of the truncated octahedron: a drawing question for Part III, not a claim. STATUS: resolved as stated; open
   items with obstacles in the README section.
+- 29 Dec (golden fill, Q4 framing): I told DICTO golden rhombohedra alone were "likely impossible because rhombohedra have parallel faces in pairs and the gap probably does not". The study (de1f39641) found the gap has equal wall area on both sides in every direction, so that reason gives no obstruction; the impossibility comes from a six-dimensional class count instead. Advice framed on an unchecked reason; corrected on the board.
