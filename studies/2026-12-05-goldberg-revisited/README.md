@@ -942,3 +942,101 @@ half-space certificate with one changed offset or one changed corner is rejected
 (`control_sameQ`); a translation certificate with one changed period vector is rejected (`control_cert_period`); a parent
 fails against another parent's certificate (`control_parent`); five statements that must fail do fail (5-IX at
 a = 3, 5-VIII-1 with W below 3hc, a changed offset claimed true, 6-I and 6-II-1 with a changed parameter).
+
+## Lean gaps Parts III-VI (29 Dec)
+
+Files in `lean-gaps-3to6-2912/` (new files only; no entry repository was changed). Each file was compiled alone, one
+`lean` run under five minutes, against an already built entry library (`compile.sh`; `recompile_all.sh` runs all of
+them in order). Lean v4.35.0-rc2 with Mathlib. No `sorry`, no `native_decide`; `#print axioms` of 49 theorems
+(`Gaps36Axioms1/2/3.lean`, logs in `logs/`) gives `propext`, `Classical.choice`, `Quot.sound` or fewer. Built
+libraries used: the Part VI entry at 5333b06 (Dirichlet, Cell13), the Part VII entry at e7b10ab (it holds the Part III
+and Part IV statements and the face-data lemmas), the Part III entry at 80482ab (Proposition 5 bridge). Scratch branch
+`final-lean-gaps-3to6-2912`, not pushed: gaps project 64ea371, Part III clone 5547d91. With Claude (Anthropic).
+
+**Part V, the other members of 13-I and 13-I-0; Part VI, 10-X and 10-XI: proved for the family as Dirichlet regions.**
+- `dirichlet_isTiling`, `dirichlet_fillsSpace` (`Gaps36Dirichlet.lean`): for a family of isometries closed under
+  products and inverses, with a point whose images are distinct, finitely many in every bounded set and within a fixed
+  distance of every point of space, the Dirichlet region of the point (the points at least as near to it as to any of
+  its images) is a convex body and its copies under the family tile space. `dirichletCell_image_of_symm`: an isometry
+  that is its own inverse, fixes the point and permutes the images maps the region onto itself.
+- `cell13_isTiling`, `cell13_fillsSpace` (`Gaps36Cell13.lean`): for every 0 < a < 1/2 and every h > 0, the Dirichlet
+  region of the point (a, 1/2 − a, 0) under the screw (x, y, z) ↦ (−y, x, z + h) and the unit translations along x and y
+  fills space. This is every member of the family of 13-I (Part V, Section 4), in true coordinates.
+- `cell13_halfAxis`: every half of every member by a plane through its 2-fold axis x + y = 1/2, z = 0 fills space
+  (the family of 10-X and 10-XI, and of the halves 9-XIII to 9-XVI); `cell13_halfHorizontal`, `cell13_halfVertical`
+  are the two mirror positions.
+- Not proved, obstacle: which members have 13 faces with the formula of 13-I and which are 13-I-0 (the region is
+  given by infinitely many half-spaces; its corners for a general member need the finite list of neighbours as a
+  function of a and h, a case analysis not done); the member a = 1/6, h² = 1/20 is not identified with the corner
+  list of the entry (which is in the coordinates (x, y, z/h)); for the same reason the halves are not shown to have
+  10 faces away from the entry's member.
+
+**Part III, Table 2 (Section 5), table check and shape counts: proved for the 56 exact pieces of the study.**
+- `faceData_of_rat` (`Gaps36FaceRat.lean`): face data (corners, faces, edges, faces by number of sides, corners by
+  degree) of the hull of rational corners from one kernel check of rational numbers.
+- `heptaTable_faces` (`Gaps36HeptaTable.lean`, pieces in `Gaps36HeptaFacesA` to `F`): each of the 56 pieces of
+  `gallery56.json` has seven faces and the edges and face-vertex formula of its row. `heptaTable_counts`: 56 shapes in
+  35 classes; Euler's relation in every row; the printed number of edges differs from the solid's in exactly two rows,
+  7-XXV (14 printed, 13) and 7-XXVI (15 printed, 14). `heptaTable_federico`: the counts of printed Federico numbers
+  used in Section 5. `heptaTable_control`: a changed row is rejected.
+- `pentPrism_faces`, `pentPrism_faces_image` (`Gaps36PentPrism.lean`): every right prism over a strictly convex
+  pentagon, and every invertible linear image, is 250-(10) with 15 edges; `goldberg7II_faces`, `goldberg7VI_faces`,
+  `goldberg7VII_faces`, `goldberg7VIII_faces`, `goldberg7IX_faces`: every convex member of these entry definitions.
+- Not proved, obstacle: the 56 study pieces are not proved equal to the entry's definitions `goldberg7…` (other
+  coordinates and, for the families, one member only); 7-I, 7-III, 7-IV, 7-V of the entry are defined by their own
+  corner lists, so the pentagonal-prism theorem is not yet stated for them.
+
+**Part III, ColumnsProp5 into the compared theorems: wired in a scratch clone; the full build and comparator remain.**
+- `part3-prop5-compared.patch` (made by `wire_p3.py`): the definitions `t3S`, `t4S`, `t5S`, `topEig` into
+  `Statement.lean` and `Challenge.lean`, the seven statements `prop5b_7V_type4`, `prop5b_7V_type3`,
+  `prop5b_7IV_type5`, `prop5b_7IV_type5_mirror`, `prop5b_7III_type5`, `prop5b_7III_type5_mirror`,
+  `prop5c_7II_example` into `Challenge.lean` (997 lines, under the cap of 1,000) and `Solution.lean`, the names into
+  `comparator.json`. The entry's `compare_statements.py` ends FINAL ok.
+- `Gaps36P3Bridge.lean`: the same seven statements with the `Statement` definitions, proved from the built library
+  (the lines of `Solution.lean`); compiled. Not done: `lake build` and the comparator on the clone; CLAIMS.md,
+  README.md and formalization.yaml of the entry still describe these seven as outside the compared theorems.
+
+**Part IV, faces of the pieces cut by a free plane, at the stated members: proved at one member on each stretch.**
+- `ratHull_cut` (`Gaps36CutRat.lean`): the hull of rational corners cut by a rational half-space is the hull of the
+  listed corners, from one kernel check.
+- `Gaps36CutsP4.lean` (`gen_cuts.py`), for the entry's own definitions, `…_cut` (the corners) and `…_faces`:
+  `c8IIs` (8-II-s, slope below the critical one: 18 edges, 2060-(12)), `c8IIs0` (8-II-s-0 at the critical slope
+  r/t = 858/625: 17 edges, 2042-1(10)), `c8Is`, `c8Is0` (the same for the prism over the gabled square p = q = 1/2,
+  e1 = e2 = 1, slopes 1/4 and 1/3), `c8VII1`, `c8VII2`, `c8VII3` (plane x + 2y = 0: 15 edges, 143-36), `c8XXVIII`
+  (H = 1, k = 1: 18 edges, 11213-(12)), `c8XXIX` (unstretched bipyramid, plane 2x + z = 0: 15 edges, 1034-36).
+- Found while choosing members: 8-XXVIII as defined has eight faces only for the slope k strictly between 1/2 and 2
+  (at H = 1; seven faces outside), and 8-I-s at this member only below slope 1/3. The stretches are computed, not
+  proved in Lean.
+- Not proved, obstacle: every position of the plane on a stretch (the corners of the cut then depend on the
+  parameters; the certificate has to be written with real parameters and sign conditions, as for the prisms in
+  P4FamFaces); 8-III-s and 8-III-s-0 (corners in Q(√3); `ratHull` is rational); 8-IV (2222-(12)) and 8-XXIX on a
+  stretched bipyramid (not attempted).
+
+**Part IV, Federico numbers: proved from the solid for F54 and F74, by enumeration.**
+- `Gaps36Graph.lean`: `HasIncidence` (the corner-face table of a solid), `hasIncidence_of_rat`, `edgesOf`,
+  `treeCount` (sets of n − 1 edges without a cycle), `autCount` (one-to-one maps of the corners keeping edges and
+  non-edges). `treeCount_controls`, `autCount_controls`: triangular prism 75 and 12, cube 384 and 48.
+  `hexPrism_treeCount`, `hexPrism_autCount`: 8100 and 24.
+- `f8II_incidence`, `f8II_federico` (`Gaps36FedA.lean`): the prism of 8-II-s: 18 edges, symmetry 24, 8100 spanning
+  trees (F54). `f8IIs_…` (`FedB`): its half below the critical slope, the same numbers. `f8IIs0_…` (`FedC`) and
+  `f8Is0_…` (`FedD`): the halves at the critical slope: 17 edges, symmetry 4, 4680 (F74).
+- Not proved, obstacle: that Federico's list has these rows (the list is a printed table, not in Lean); the
+  matrix-tree theorem is not in Mathlib, so the count is by enumeration (about two minutes for 18 edges) and not by
+  a determinant; the Federico numbers of the other rows of Table 1 are quoted in the paper, not recomputed.
+
+**Normal-form completeness (Parts III and IV): proved for the three families given by equal vectors or fixed turns.**
+- `hexFam1_normalForm` (`Gaps36NormalForms.lean`): every strictly convex hexagon with two opposite sides equal and
+  parallel is an invertible affine image of the gabled unit square with 0 < p, q < 1 and e1, e2 > 0, the hypotheses
+  of the entry's theorem for the first hexagon family. `hexFam1_control`: without the parallel sides it fails.
+- `hexFam3_normalForm`: if C is A turned by a third about B, E is C turned about D and A is E turned about F, then
+  B, D, F is an equilateral triangle and in its frame the corners are those of the entry's normal form.
+- `pentType4_normalForm`: a pentagon with two quarter turns with equal arms is a similar image of the type-4 normal
+  form.
+- Not proved, obstacle: pentagon types 1, 2, 6 to 9 and the second hexagon family are defined in the literature by a
+  sum of angles and equal sides; the entries hold no definition of these families by angles, and the passage from the
+  angle conditions to the normal form (a classification up to congruence, with the choice of branch for each type)
+  is a development of its own. Type 3 and type 5 pentagons (turns by 120° and 60°) follow the pattern of
+  `pentType4_normalForm` and are not written.
+
+**Controls** (`Gaps36Controls.lean`, compiles only if each changed proof fails): 7-I with one corner moved; the cut of
+8-XXIX with the plane moved; wrong numbers of spanning trees and symmetries; the hexagonal prism is not the row F74.
