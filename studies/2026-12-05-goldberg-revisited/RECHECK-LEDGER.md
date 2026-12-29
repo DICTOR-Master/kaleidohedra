@@ -654,3 +654,7 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
   by the harness (later compiles split by file); two Python calls were made on the interface machine (one denied, one
   a no-op start of an interpreter path that does not exist there). Resolution: all computation reruns on the compute
   host only; no result here depends on either call.
+
+- 29 Dec 2026 21:16: p1v4comp1 (Part I comparator rerun, d79834c) killed again by global OOM: its NanoDa kernel reached 30.6 GB
+  resident while the Part IV gate's own NanoDa ran. Part I's comparator needs the host to itself. Resolution: run it alone
+  after gp4gate00009 ends, no other Lean job beside it.
