@@ -4521,7 +4521,7 @@
  "14-II": {
   "symbol": "14-II",
   "part": "1979",
-  "construction": "truncated octahedron",
+  "construction": "asymmetric truncated octahedron (Dirichlet region, bcc with one class moved along the axis)",
   "fraction": "built from",
   "parent": "truncated octahedron",
   "printed": null,
@@ -4531,12 +4531,13 @@
    "truncated octahedron",
    "fedorov: truncated octahedron"
   ],
-  "drawing": null
+  "note": " Rebuilt exactly (29 Dec, study 2026-12-29-goldberg-14-VI-VII, g23lib) as the Dirichlet region of the sites (2i,2j,2m), (2i+1,2j+1,2m+1-s), 0 < s < 1, stretched by nu along the 4-fold axis: Goldberg's asymmetry and stretch; s = 0, nu = 1 is 14-I. Row 8060-(24), 36 edges as printed, exact at every member of a grid over 0 < s < 1; tiling: the cell and its flip (x+1, y+1, nu(1-s) - z), lattice (2,0,0), (0,2,0), (0,0,2nu) (world certificate). No parent Lean theorem (s = 0 is truncOct). Drawing (Plate 1, orthographic fit, s and nu free): 1.84 px at s = 9/20, nu = 3/2 (picture turned over) against 6.47 px (14-I stretched) and 10.08 px (bct Voronoi cell); outline and front faces on the ink, two lines and the back hexagon off by 5 to 8 px; a general parallel projection does not improve it (1.84), while Goldberg's own 14-I picture on the same plate fits the truncated octahedron at 0.73 px: CLOSE, not line for line.",
+  "drawing": "close"
  },
  "14-III": {
   "symbol": "14-III",
   "part": "1979",
-  "construction": "triangular prism",
+  "construction": "trigonal orthotetrakaidecahedron (Dirichlet region of compressed hcp)",
   "fraction": "built from",
   "parent": "triangular prism",
   "printed": null,
@@ -4546,7 +4547,8 @@
    "triangular prism",
    "fedorov: parallelepiped"
   ],
-  "drawing": null
+  "note": " Rebuilt exactly (29 Dec, study 2026-12-29-goldberg-14-VI-VII, g23lib) as the Dirichlet region of the hcp sites with layer distance squared c < 1/3 (at c >= 1/3 the end triangles vanish: the double bee-cell), scaled by k along the 3-fold axis. Row 6008-6(12), 30 edges as printed, exact at every member of a grid over 0 < c < 1/3; tiling: the cell and its point reflection about (1/6,1/6,k/2), lattice (1,0,0), (0,1,0), (0,0,2k) (world certificate). No parent Lean theorem. Drawing (Plate 1, orthographic fit, c and k free): 2.11 px at c = 7/40, k = 4/5 against 7.02 px (hcp at c > 1/3) and 9.85 px (rhombohedral 14-faced cell); visible lines on the ink, the hidden back ridge off by about 13 px; a general parallel projection gives 2.02 px against 0.73 px for Goldberg's 14-I on the same plate: CLOSE, not line for line. Without the axial scale k (Dirichlet alone) 12.6 px: the drawn cell is about twice as tall as the Dirichlet region.",
+  "drawing": "close"
  },
  "16-I": {
   "symbol": "16-I",

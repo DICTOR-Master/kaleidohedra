@@ -15476,6 +15476,14 @@
     "why": "both pilots ended at wrong poses by eye (8-XIII 3.50 vs 3.65; 8-XVIII 4.06 vs 4.87); 8-XIII is a plan view down the 4-fold axis",
     "unpark_when": "each pose read from the page (as for 12-VII), then rerun the pilots",
     "last_looked": "2026-12-29"
+   },
+   {
+    "what": "Goldberg 1979 14-II and 14-III drawing match: both rebuilt exactly and proved space-filling (Dirichlet regions; world certificates), drawing CLOSE on Plate 1 (1.84 and 2.11 px; the same plate's 14-I fits at 0.73 px)",
+    "where": "studies/2026-12-29-goldberg-14-VI-VII (README \"14-II and 14-III\"; scripts g23*.py; results/fits23)",
+    "since": "2026-12-29 (Claude)",
+    "why": "the 2-parameter readings (14-II: asymmetry s and axial stretch; 14-III: hcp c and axial scale) draw the outline and front faces but not the back lines line for line; a general parallel projection does not help, so the residual is in the shape (or in his drawing)",
+    "unpark_when": "a source for Wood's constructions (Bulletins 203, 205, Ohio State 1968) or a reading of the wider tiling family (14-II: four shape numbers with the cell's 4-fold axis) that improves the fit without stacking freedoms",
+    "last_looked": "2026-12-29"
    }
   ]
  },

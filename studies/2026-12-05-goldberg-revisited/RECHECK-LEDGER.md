@@ -692,3 +692,25 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
   (30.6, 41.5, 55.9 GB resident on successive runs). The local verify-comparator.sh demands all three kernels; Palomar's gate counts
   a NanoDa out-of-memory as advisory (as for Part V). Decision: no more local comparator runs for Part I; after its Fable review and
   fixes, push and run Palomar's own gate (Lean kernel + con-ron decide), as for Parts II, IV, V.
+
+## 29 Dec 2026: 14-II and 14-III rebuilt (Plate 1; studies/2026-12-29-goldberg-14-VI-VII, scripts g23*.py)
+- No misprint: both table rows (p. 499, read on the page image) agree with the exact cells and with Euler; the text's faces
+  ("eight triangles and six hexagons") agree.
+- The first 14-III fit (hcp Dirichlet region alone, c the only shape number) gave 12.6 px: the drawn cell is about twice as tall
+  as any such region. Resolution: the axial scale k (a linear image, which keeps the tiling) is part of the family, as the
+  stretch nu is for 14-VI; fit 2.11 px. The 12.6 px row stays in the README.
+- 14-II: the first reading (Dirichlet region with metric weight c and shift s) fitted 3.24 px with the top misplaced; the
+  literal reading of Goldberg's words (asymmetry s, then a stretch nu) fits 1.84 px. Both have two shape numbers; their 3-number
+  union (1.74 px) is not used (no margin stacking).
+- The first rhombohedral control was taken at c = 1/6, where that cell is a parallelepiped (6 faces) and the fitter failed on it.
+  Resolution: control at c = 1/10 (14 faces), range c < 1/6.
+- The parallel-projection refit first stayed at its start (Powell's unit first steps). Resolution: first steps scaled to about
+  1 px, restarts; then Goldberg's 14-I reached 0.73 px (calibration of the plate) while 14-II and 14-III stayed at 1.84 and
+  2.02: their residuals are in the shape or the drawing. Verdicts CLOSE, not MATCHED.
+- The window of the exact Dirichlet check was too small at c = 1/100 (layers close together). Resolution: the number of layers
+  grows with 1/c (g23lib.cell); grid from c = 1/50.
+- Breaches of the working rules: (1) the world module's full --controls run (bounded on the host by `timeout 160`) was started
+  with the tool's 120 s default and moved to the background by the harness; it ended by itself at the remote limit with no
+  output, no second copy ran meanwhile; rerun for 14-II and 14-III only (g23world_check.py, 10 s + 38 s), every later call with
+  the tool limit set. (2) One command containing a local interpreter version call was typed by mistake; the permission check
+  refused the whole command before it ran (nothing ran on this machine).
