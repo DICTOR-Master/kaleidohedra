@@ -1,7 +1,7 @@
 # Archimedean stretches, first step: every Platonic and Archimedean solid stretched along every rotation axis (28 Dec 2026)
 
 Concordance gap #49, "Archimedean stretches and caps; prior art for the five-fold stretch" (open). DICTO, 28 Dec 2026: "yes ... try the stretches".
-With Claude (Anthropic). Status: stretches along symmetry axes done (28 Dec, exact); caps in symmetric positions done and the Dehn-zero stretches tested for space-filling (29 Dec, exact; two sections near the end). 29 Dec evening: general directions settled exactly by the angle bound (Lemma 3), one-parameter cap families (17 of 18 solids), tiling tests of the cap leads, snub caps' Dehn invariant proved nonzero, chamfered tetrahedron identity proved by corners, cap figures; draft UNFINISHED-archimedean-stretches-and-caps-2912-2259.pdf (three open items, section "Not done").
+With Claude (Anthropic). Status: stretches along symmetry axes done (28 Dec, exact); caps in symmetric positions done and the Dehn-zero stretches tested for space-filling (29 Dec, exact; two sections near the end). 29 Dec evening: general directions settled exactly by the angle bound (Lemma 3), one-parameter cap families (17 of 18 solids), tiling tests of the cap leads, snub caps' Dehn invariant proved nonzero, chamfered tetrahedron identity proved by corners, cap figures; draft UNFINISHED-archimedean-stretches-and-caps-3012-0212.pdf (three open items, section "Not done").
 
 **Known / new.** Known: the construction (P plus a segment, the Minkowski sum) is classical, and its use as a design tool on Platonic and
 Archimedean seeds is George Hart's *zonish polyhedra* (1998). Hart shows exactly one single-segment case: the icosidodecahedron plus one
@@ -676,6 +676,6 @@ Run: `cd scripts; python sd_find.py; python stretch.py ../results; python dehn_c
 29 Dec evening: `scripts/` angle_lemma.py, families.py, families_summary.py, queue_families.sh (queue job, not run here), tiling_leads.py,
 tile_search_tetoct.py, snub_dehn.py, chamfer.py, render_caps.py; `results/` angle_lemma.*, families/ (one json + log per solid, SUMMARY.*; SD.log is
 the partial first run, two families, until the queue job replaces it), tiling_leads.*, tile_search_tetoct.*, snub_dehn.*, chamfer.*; 30 Dec: `scripts/check_tiling_row50.py`, `results/check_tiling_row50.log/.json`; `figures/` and
-`summary/figures/` caps-platonic, caps-octahedral, caps-icosahedral, caps-leads; `summary/` UNFINISHED-archimedean-stretches-and-caps-2912-2259.pdf.
+`summary/figures/` caps-platonic, caps-octahedral, caps-icosahedral, caps-leads; `summary/` UNFINISHED-archimedean-stretches-and-caps-3012-0212.pdf.
 Run (compute host, scripts/): `python angle_lemma.py ../results; python snub_dehn.py ../results; python chamfer.py ../results;
 python tiling_leads.py ../results; python tile_search_tetoct.py ../results 3; python check_tiling_row50.py ../results; python render_caps.py ../results ../figures` (families: see its section).
