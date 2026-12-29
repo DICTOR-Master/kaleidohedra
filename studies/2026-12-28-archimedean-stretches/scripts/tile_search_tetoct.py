@@ -65,9 +65,9 @@ def hnfs(n):
             if (n // a) % b:
                 continue
             c = n // a // b
-            for d in range(b):
-                for e in range(c):
-                    for f in range(c):
+            for d in range(a):
+                for e in range(a):
+                    for f in range(b):
                         # columns h1 = (a,0,0), h2 = (d,b,0), h3 = (e,f,c)  (upper triangular)
                         yield ((a, 0, 0), (d, b, 0), (e, f, c))
 
