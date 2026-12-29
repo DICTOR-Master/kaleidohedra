@@ -1016,11 +1016,37 @@ and Part IV statements and the face-data lemmas), the Part III entry at 80482ab 
   when 2D + 4a − 1 = 0); the second was found by bracketing. Both were then tested at ten values of a, five values
   of D each (below, on, between, on, above): all fifty rows as stated. The Lean members above lie one in each of
   the five sets (13-I: a = 1/6, D = 1/20 < t = 1/6; 13-I-0: a = 1/8, D = 1/4 = t; and the four of this item).
-- Remaining, no obstacle known: the five regions proved for all real a and h. It needs the chain of cuts of
+- The five regions for all real a and h: STARTED, NOT PROVED (stopped 29 Dec on the token limit; scratch commit after
+  6979a66 on `final-lean-gaps-3to6-2912`). State, exactly:
+  - `reg13.py` (run, exact, sympy): with a and D as symbols and a ≤ 1/4, the corners and
+    the slacks of each region against 34 near orbit points. Found: D < t 21 corners, 13 faces (one corner on four
+    faces); D = t 19 corners, 13 faces (three on four); t < D < 1/4 + t² 24 corners, 14 faces (all on three);
+    D = 1/4 + t² 14 corners, 12 faces (six on four); D > 1/4 + t² 18 corners, 12 faces (two on four). The symbolic
+    signs agree with exact members at three to four sample points per region, a = 1/4 included. Every slack factor is
+    linear in D (degree at most 3 in a). A computation, not a proof.
+  - `Gaps36HullLocal.lean` (written; compiled once, 32 s: ONE ERROR, line 98, the closedness of the hull in
+    `mem_hull_of_local`, a field left implicit; no other error reported; not in `recompile_all.sh`): `hull_of_slack`: from the slack table
+    of `faceData_of_slack` and, per corner, three faces with three edge neighbours (or four and four), the set cut
+    out by the face planes is the hull of the corners. This replaces the chain of cuts: the only facts with a and D
+    in them are then the slacks (corner × plane), each "= 0" or "> 0".
+  - Next steps, in order: (1) repair line 98 of `Gaps36HullLocal.lean` and recompile (`BUILD=build7 ./compile.sh Gaps36HullLocal
+    goldberg-revisited-part7-lean`) and repair. (2) `Gaps36C13Near.lean`: for 0 < a ≤ 1/4 the region is cut out by 26
+    orbit points (six translations; (2, l, m, 0), (1, l, m, n), l, m in {0, 1}; (3, l, m, n), l in {−1, 0}, m in
+    {0, 1}; n in {0, −1}); proof: with u = x − p and G(d) = d(d − 2u), G(δ + j) ≥ G(δ) for δ ≥ 0, j ≥ 0 when
+    |u| ≤ 1/2 (and downwards), coordinate by coordinate; even layers give G ≥ 0, odd layers reduce to ±h. (3) a
+    generator from `reg13.py`: per region the corners, the 26 slacks per corner in factored form (`field_simp; ring`),
+    each factor positive on the region (linear in D: its values at the two ends of the D interval, each a polynomial
+    in a with non-negative Bernstein coefficients on 0 < a ≤ 1/4), then `faceData_of_slack` and `hull_of_slack`;
+    z written as h·ζ with h² = D. (4) the mirror x ↔ y takes `cell13 a h` to `cell13 (1/2 − a) h` (index map k: 0, 1,
+    2, 3 to 0, 3, 2, 1, l and m exchanged), for a > 1/4. No obstacle known; none of (2) to (4) is written.
+- Earlier note: the five regions proved for all real a and h. It needs the chain of cuts of
   `gen_c13id.py` with a and D as real parameters (`hull_cut_le` and `faceData_of_slack` with weights that are
   rational functions of a and D, signs fixed by the two inequalities of each region), and the estimate for the far
   orbit points with a and D free (the present one uses the box and D ≥ 1/100). Not started. An earlier scan
   (`scan_c13.py`, 99 points) agrees with the regions.
+
+- 14-VIII against the earlier rebuild (item of 29 Dec, second agent): NOT DONE; M14a and M14b stay candidates.
+- Part IV free-plane cuts at every position, 8-IV, 8-XXIX stretched, 7-I faces (second agent, 29 Dec): NOT STARTED.
 
 **Part III, Table 2 (Section 5), table check and shape counts: proved for the 56 exact pieces of the study.**
 - `faceData_of_rat` (`Gaps36FaceRat.lean`): face data (corners, faces, edges, faces by number of sides, corners by
