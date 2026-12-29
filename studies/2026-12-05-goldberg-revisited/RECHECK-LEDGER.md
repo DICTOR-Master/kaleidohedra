@@ -446,3 +446,14 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
 - 29 Dec, film (not Goldberg; logged here as the session ledger): the first full jewel render went through the 23 Dec grade (saturation 0.62, gamma 0.714) tuned for the pale colours; the trial stills DICTO approved were ungraded, so the full film came out dark and muddy. Caught by comparing a film frame with the trial before deploy; nothing went live. Fix: grade = sharpening only for the jewel film; re-encoded from the kept frames. Guard: compare a frame of the final encode with the approved trial before any swap.
 
 - 29 Dec, Part VII p7realc3d2: 12-V scored 1.78 px (wrong model 6.93) but the overlay shows the inner edges off; the score is carried by the outline. Not claimed as a match (drawing-first rule); verdict CLOSE. 12-VII undecided (own 7.65, wrong 7.31).
+
+- 29 Dec, Part IV 8-XXX (parked item "prism pairs fitted by other motions", unparked by DICTO): (a) the parked note waited for
+  "his reference for the hexagonal-prism division": Goldberg 1981 gives none (p. 327 list line and p. 334 row only; bibliography
+  read); the wait was ours, and the item stayed parked three days after the 26 Dec build had answered it. (b) OURS: the 26 Dec
+  entry's reason why four copies cannot fill one prism ("every corner of such a prism needs a copy's end corner with a full-length
+  axial edge ... twelve copies") was a sketch, not a proof: for alpha = atan(m) >= 30 degrees the ridge corner also fits a prism
+  corner, and at alpha = 30 a single corner fills the 120-degree edge. Replaced by a proof for every member (corner count at the
+  prism's lateral edges, plus a volume step at alpha = 30), exact check with controls (scripts/x30_noprism.py, FINAL ok). The
+  conclusion stands: a quarter by volume, four per length L of the column. (c) Motions named exactly: mirror, glide and screw
+  half-turn with shift L/2, group Cmc2_1, full group Cmcm. (d) Goldberg Concordance row 8-XXX had "printed": null and "lean": null
+  after the piece was found and proved (stale); filled. RESOLVED. (Part IV README, "Prism pairs by other motions (Fable, 29 Dec)".)

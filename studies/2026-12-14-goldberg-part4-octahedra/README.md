@@ -564,3 +564,80 @@ gate waits for DICTO's kit fixes. The paper's pencil-cube citation now points to
   rhombohedron, so the one-member theorem, its axisMap images and P4Gable.lean (262 near pairs) are removed from the entry.
   Built in the final layout: Statement, P4GableFam (7 s), Challenge; Solution compiled against the existing library build;
   standard axioms. Not run by this job: the full rebuild (Statement.lean changed, so every module rebuilds) and the comparator.
+
+## Prism pairs by other motions (Fable, 29 Dec)
+
+Purpose: close the item parked on 16 Dec (the "fourth reading" above: "Goldberg's four pieces are probably NOT carried onto each
+other by symmetries of the prism (pairs fitted by other motions). PARKED; next: read his reference for the hexagonal-prism division,
+if any"). The item is 8-XXX, "1/4 of regular hexagonal prism". 8-XXXVI was parked with it; it is not a prism piece and is settled
+separately (division atlas README, Division completeness: 2024-28 is no division of 16-I by its own symmetries).
+
+**1. Goldberg's reference: there is none.** Sources read: sources/goldberg-1981-octahedra/goldberg1981o.pdf (all of it, text and
+bibliography) and Goldberg 1978 (heptahedra), DICTO's PDF. The whole of what Goldberg 1981 says about 8-XXX:
+- Section 5, Fragmentation (p. 326), the principle: "If a known space-filler can be fragmented into several congruent parts, then
+  each fragment is also a space-filler. The space-fillers which have a high degree of symmetry or regularity are the most probable
+  candidates for such consideration."
+- p. 327, in the list "Other examples are:" one line: "8-XXX - one-fourth of the regular hexagonal prism;"
+- p. 334, the table row with the drawing: "8-XXX: F50, 18 edges, 3113-(12), 1/4 of regular hexagonal prism".
+No citation is attached to any of the three. The bibliography has eleven entries; the only ones touching hexagons are [9] Kershner,
+"On Paving the Plane" (cited in Section 2 for "three families of hexagons which can fill the plane", i.e. the prisms 8-I to 8-III),
+and his own [7] (1978), whose hexagonal-prism pieces are other solids (7-XI, 7-XII, 7-XII-0 "1/2 of hexagonal prism"; 7-XXVIII
+"1/12 of regular hexagonal prism"; p. 182 "A similar division of the regular hexagonal prism into 12 congruent heptahedra"). No
+division of a hexagonal prism into four is described anywhere in the papers we hold (1976, 1978, 1979, 1981 dodecahedral, 1981
+octahedra, 1982; text search of each). So the
+only source for 8-XXX is the drawing on p. 334, which the 26 Dec build was read from (RECHECK-LEDGER, "8-XXX FOUND from the drawing").
+No solid is rebuilt in this section: everything below is about that build, P(L, z9) = {0 <= x <= L, half-hexagon y >= 0,
+z <= min(m(x - L/4), m(3L/4 - x))}, m = -4 z9/L, -1 < z9 < -1/2, hexagon side 1, alpha = atan m.
+
+**2a. The motions that carry the copies onto each other (exact; scripts/x30_noprism.py, results/x30_noprism_2026-12-29.txt, FINAL
+ok).** In the column tiling (Lean: goldberg8XXX_fillsSpace, member z9 = -3/4, every L) the copies are the images of one piece under: the translations (L,0,0),
+(0,sqrt3,0), (0,sqrt3/2,3/2); the mirror y -> -y; the glide z -> -z with shift L/2 along the axis; and their product, the screw
+half-turn about the axis with shift L/2. These form a group (closed modulo the lattice), one copy per motion (only the identity
+fixes the piece): the space group Cmc2_1 (No. 36; axis c = the column axis, cell sqrt3 x 3 x L, centred in the cross-section).
+The piece has one symmetry of its own, the mirror x -> L - x, which carries the tiling to itself; so the full group of the tiling
+is Cmcm (No. 63), 8 copies per cell, each on a mirror. (Nothing larger: any symmetry of the tiling is one of these motions followed
+by a symmetry of the piece, and the piece has only that mirror, Federico symmetry 2.) Pairs: piece + mirror copy = the full-hexagon
+segment under the tent; piece + glide copy and piece + screw copy are the "pairs fitted by other motions" of the parked note. The
+glide and the screw shift by L/2 and fix no point, so they are symmetries of the column but of no bounded prism. The 16 Dec guess
+was right, and no motion beyond mirror, glide, screw half-turn and translations is needed.
+
+**2b. Theorem: four copies never fill one prism.** For every member (L > 0, -1 < z9 < -1/2), no right prism over a regular hexagon
+(any side s, any height H) is the union of four congruent copies of P (mirror images allowed) with disjoint interiors. So
+"1/4 of regular hexagonal prism" can only mean a quarter by volume (four copies per length L of the column), the wording
+of the 26 Dec ledger entry; this proof replaces the two-line sketch given there.
+Proof. Let Q be such a prism filled by convex copies. (A) Take a corner v of Q and its lateral edge e (direction u, dihedral 120,
+perpendicular to the end). e is a face of Q, so its intersection with a copy is a face of the copy; hence every copy that contains
+points of e near v has a corner at v and an edge along e from v, and the dihedral angles of these copies at that edge add up to
+exactly 120. (B) Such a copy lies in Q, so its other edges r at v point into the end's half-space: r.u >= 0, and its dihedral there
+is at most 120. (C) Table for P (all corners have three edges; the scalar products are polynomials whose signs are fixed for all
+m > 0, 1/2 < k = -z9 < 1, printed in the results file): the only (corner, edge) pairs that pass (B) are
+  V1 = an end of the full bottom edge (two per piece), with dihedral 60 (bottom edge) or 90 (its two end edges);
+  V2 = (0,0,z9) and its mirror (two per piece), edge = end face with tent face, dihedral 90 + alpha, only if alpha <= 30;
+  V6 = (L/2,0,-z9), the ridge end on the middle plane (one per piece), ridge dihedral 180 - 2 alpha, only if alpha >= 30
+  (and its two edges on the middle plane, dihedral 90, only if alpha >= 45).
+(D) alpha < 30: the available angles are 60, 90, 90 + alpha (< 120); the only sum equal to 120 is 60 + 60. Each of the 12 corners
+of Q then needs two V1 corners of different copies: 24 needed, 4 x 2 = 8 exist. alpha > 30: the available angles are 60, 90 and
+180 - 2 alpha, all below 120, so each corner of Q needs at least two copies with a V1 or V6 corner there: 24 needed, 4 x 3 = 12
+exist. alpha = 30: besides 60 + 60, a single V2 or V6 corner has 120. Then its two faces at that edge lie in two lateral faces of
+Q, the edge is perpendicular to the middle-plane face M (y = 0), so M lies in the end of Q and the edge V2V6 of M (length L/sqrt3)
+lies along an end edge: s >= L/sqrt3. The copy is sqrt3/2 thick perpendicular to M: H >= sqrt3/2. Volume: 4 vol(P) = (3 sqrt3/2) L
+= (3 sqrt3/2) s^2 H, so H = L/s^2 <= 3/L, and on alpha = 30 L = 4 sqrt3 |z9| > 2 sqrt3, so H < sqrt3/2: contradiction. So for
+alpha = 30 too every corner of Q needs two V1 corners: 24 against 8. QED. (The counts give more: for alpha != 30 a prism needs at
+least 12 copies if alpha < 30 and at least 8 if alpha > 30.)
+Checks run (exact, sympy): members m = 1/4, 1/2, 3/4, 1, 3/2, 2, sqrt3 (alpha = 60), 2 + sqrt3 (alpha = 75; here 180 - 2 alpha
+= 30 enters five sums of 120): at most 4 or 6 corners of Q can be served, EXCLUDED. Controls that must pass: the true quarter of the
+prism by the mirrors y = 0, z = 0 (12 of 12 served) and the half-hexagon prism of length L/2 (24): ADMITTED. Control showing the
+count alone is not enough: m = 1/sqrt3 (alpha = 30) is ADMITTED by the count (16), and falls only to the volume step, which is
+checked in symbols and at z9 = -3/4, -3/5, -9/10, -51/100.
+
+**2c. Other arrangements.** The columns are bounded by planes, so each column's filling may be slid along its axis by any amount
+and turned about its axis by any multiple of 60 degrees independently of its neighbours (a turn by 180 equals a slide by L/2):
+the tiling is not unique, and between copies in different columns any such slide or turn occurs. These need no proof beyond 2a
+(each column is filled; columns fill space). Not decided here: whether every tiling by 8-XXX is made of such columns, and whether
+a column can be filled in a second way. Obstacle: that needs the complete list of ways copies can meet across each of the eight
+faces (a neighbour enumeration), which this section did not attempt; the parked item does not depend on it.
+
+**3. Root.** 8-XXX: regular hexagonal column -> Fedorov hexagonal prism (regular base): the column cut by the plane through two
+opposite lateral edges and by the tent surface of period L; group Cmc2_1, full group Cmcm. Entered in the Goldberg Concordance row
+(studies/2026-12-28-goldberg-division-atlas/goldberg-concordance.json: printed row, Lean theorem, note; root_chain unchanged and now
+confirmed). The parked row "prism pairs fitted by other motions" is removed from concordance.json.

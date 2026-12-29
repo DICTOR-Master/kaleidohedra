@@ -1,0 +1,130 @@
+== controls that must be admitted (true quarters of the regular hexagonal prism) ==
+control quarter (mirrors y = 0, z = 0), L = 3: corners 8, edges 12, faces [4, 4, 4, 4, 4, 4]; (corner, edge) pairs 24, serving 20 at 8 corners
+   corner (0, 0, 0)  serving edge dihedrals (deg): [90.0]
+   corner (0, 0, 1)  serving edge dihedrals (deg): [60.0, 90.0]
+   corner (0, sqrt(3)/2, 0)  serving edge dihedrals (deg): [90.0]
+   corner (0, sqrt(3)/2, 1/2)  serving edge dihedrals (deg): [120.0]
+   corner (3, 0, 0)  serving edge dihedrals (deg): [90.0]
+   corner (3, 0, 1)  serving edge dihedrals (deg): [60.0, 90.0]
+   corner (3, sqrt(3)/2, 0)  serving edge dihedrals (deg): [90.0]
+   corner (3, sqrt(3)/2, 1/2)  serving edge dihedrals (deg): [120.0]
+   recipe for one prism corner: uses {(120.0,): 1}
+   recipe for one prism corner: uses {(90.0, 60.0): 2}
+   largest number of prism corners that 4 copies can serve: 12 (needed 12) -> ADMITTED by the count
+control half-hexagon prism of length L/2, L = 3: corners 8, edges 12, faces [4, 4, 4, 4, 4, 4]; (corner, edge) pairs 24, serving 16 at 8 corners
+   corner (0, 0, 1)  serving edge dihedrals (deg): [60.0, 90.0]
+   corner (0, 0, -1)  serving edge dihedrals (deg): [60.0, 90.0]
+   corner (0, sqrt(3)/2, 1/2)  serving edge dihedrals (deg): [120.0]
+   corner (0, sqrt(3)/2, -1/2)  serving edge dihedrals (deg): [120.0]
+   corner (3/2, 0, 1)  serving edge dihedrals (deg): [60.0, 90.0]
+   corner (3/2, 0, -1)  serving edge dihedrals (deg): [60.0, 90.0]
+   corner (3/2, sqrt(3)/2, 1/2)  serving edge dihedrals (deg): [120.0]
+   corner (3/2, sqrt(3)/2, -1/2)  serving edge dihedrals (deg): [120.0]
+   recipe for one prism corner: uses {(120.0,): 1}
+   recipe for one prism corner: uses {(90.0, 60.0): 2}
+   largest number of prism corners that 4 copies can serve: 24 (needed 12) -> ADMITTED by the count
+== 8-XXX (z9 = -3/4, L = 3/m): alpha = atan(m) ==
+8-XXX m = 1/4 (alpha = 14.0362 deg), L = 12: corners 12, edges 18, faces [3, 3, 3, 4, 5, 6, 6, 6]; (corner, edge) pairs 36, serving 8 at 4 corners
+   corner (0, 0, -1)  serving edge dihedrals (deg): [60.0, 90.0]
+   corner (0, 0, -3/4)  serving edge dihedrals (deg): [104.036243]
+   corner (12, 0, -1)  serving edge dihedrals (deg): [60.0, 90.0]
+   corner (12, 0, -3/4)  serving edge dihedrals (deg): [104.036243]
+   recipe for one prism corner: uses {(90.0, 60.0): 2}
+   largest number of prism corners that 4 copies can serve: 4 (needed 12) -> EXCLUDED
+8-XXX m = 3/4 (alpha = 36.8699 deg), L = 4: corners 12, edges 18, faces [3, 3, 3, 4, 5, 6, 6, 6]; (corner, edge) pairs 36, serving 7 at 3 corners
+   corner (0, 0, -1)  serving edge dihedrals (deg): [60.0, 90.0]
+   corner (4, 0, -1)  serving edge dihedrals (deg): [60.0, 90.0]
+   corner (2, 0, 3/4)  serving edge dihedrals (deg): [106.260205]
+   recipe for one prism corner: uses {(90.0, 60.0): 2}
+   largest number of prism corners that 4 copies can serve: 4 (needed 12) -> EXCLUDED
+8-XXX m = 1 (alpha = 45.0000 deg), L = 3: corners 12, edges 18, faces [3, 3, 3, 4, 5, 6, 6, 6]; (corner, edge) pairs 36, serving 9 at 3 corners
+   corner (0, 0, -1)  serving edge dihedrals (deg): [60.0, 90.0]
+   corner (3, 0, -1)  serving edge dihedrals (deg): [60.0, 90.0]
+   corner (3/2, 0, 3/4)  serving edge dihedrals (deg): [90.0]
+   recipe for one prism corner: uses {(90.0, 60.0): 2}
+   largest number of prism corners that 4 copies can serve: 4 (needed 12) -> EXCLUDED
+8-XXX m = 2 (alpha = 63.4349 deg), L = 3/2: corners 12, edges 18, faces [3, 3, 3, 4, 5, 6, 6, 6]; (corner, edge) pairs 36, serving 9 at 3 corners
+   corner (0, 0, -1)  serving edge dihedrals (deg): [60.0, 90.0]
+   corner (3/2, 0, -1)  serving edge dihedrals (deg): [60.0, 90.0]
+   corner (3/4, 0, 3/4)  serving edge dihedrals (deg): [53.130102, 90.0]
+   recipe for one prism corner: uses {(90.0, 60.0): 2}
+   largest number of prism corners that 4 copies can serve: 4 (needed 12) -> EXCLUDED
+8-XXX m = sqrt(3)/3 (alpha = 30.0000 deg), L = 3*sqrt(3): corners 12, edges 18, faces [3, 3, 3, 4, 5, 6, 6, 6]; (corner, edge) pairs 36, serving 9 at 5 corners
+   corner (0, 0, -1)  serving edge dihedrals (deg): [60.0, 90.0]
+   corner (0, 0, -3/4)  serving edge dihedrals (deg): [120.0]
+   corner (3*sqrt(3), 0, -1)  serving edge dihedrals (deg): [60.0, 90.0]
+   corner (3*sqrt(3), 0, -3/4)  serving edge dihedrals (deg): [120.0]
+   corner (3*sqrt(3)/2, 0, 3/4)  serving edge dihedrals (deg): [120.0]
+   recipe for one prism corner: uses {(120.0,): 1}
+   recipe for one prism corner: uses {(90.0, 60.0): 2}
+   largest number of prism corners that 4 copies can serve: 16 (needed 12) -> ADMITTED by the count
+== second member z9 = -3/5 (drawing-independent), m = 1/2 and m = 3/2 ==
+8-XXX m = 1/2, z9 = -3/5, L = 24/5: corners 12, edges 18, faces [3, 3, 3, 4, 5, 6, 6, 6]; (corner, edge) pairs 36, serving 8 at 4 corners
+   corner (0, 0, -1)  serving edge dihedrals (deg): [60.0, 90.0]
+   corner (0, 0, -3/5)  serving edge dihedrals (deg): [116.565051]
+   corner (24/5, 0, -1)  serving edge dihedrals (deg): [60.0, 90.0]
+   corner (24/5, 0, -3/5)  serving edge dihedrals (deg): [116.565051]
+   recipe for one prism corner: uses {(90.0, 60.0): 2}
+   largest number of prism corners that 4 copies can serve: 4 (needed 12) -> EXCLUDED
+8-XXX m = 3/2, z9 = -3/5, L = 8/5: corners 12, edges 18, faces [3, 3, 3, 4, 5, 6, 6, 6]; (corner, edge) pairs 36, serving 9 at 3 corners
+   corner (0, 0, -1)  serving edge dihedrals (deg): [60.0, 90.0]
+   corner (8/5, 0, -1)  serving edge dihedrals (deg): [60.0, 90.0]
+   corner (4/5, 0, 3/5)  serving edge dihedrals (deg): [67.380135, 90.0]
+   recipe for one prism corner: uses {(90.0, 60.0): 2}
+   largest number of prism corners that 4 copies can serve: 4 (needed 12) -> EXCLUDED
+== special angles where the ridge dihedral 180 - 2 alpha enters a sum of 120: alpha = 60 (m = sqrt3), alpha = 75 (m = 2 + sqrt3) ==
+8-XXX m = sqrt(3) (alpha = 60.0000 deg), L = sqrt(3): corners 12, edges 18, faces [3, 3, 3, 4, 5, 6, 6, 6]; (corner, edge) pairs 36, serving 9 at 3 corners
+   corner (0, 0, -1)  serving edge dihedrals (deg): [60.0, 90.0]
+   corner (sqrt(3), 0, -1)  serving edge dihedrals (deg): [60.0, 90.0]
+   corner (sqrt(3)/2, 0, 3/4)  serving edge dihedrals (deg): [60.0, 90.0]
+   recipe for one prism corner: uses {(90.0, 60.0): 2}
+   largest number of prism corners that 4 copies can serve: 6 (needed 12) -> EXCLUDED
+8-XXX m = sqrt(3) + 2 (alpha = 75.0000 deg), L = 6 - 3*sqrt(3): corners 12, edges 18, faces [3, 3, 3, 4, 5, 6, 6, 6]; (corner, edge) pairs 36, serving 9 at 3 corners
+   corner (0, 0, -1)  serving edge dihedrals (deg): [60.0, 90.0]
+   corner (6 - 3*sqrt(3), 0, -1)  serving edge dihedrals (deg): [60.0, 90.0]
+   corner (3 - 3*sqrt(3)/2, 0, 3/4)  serving edge dihedrals (deg): [30.0, 90.0]
+   recipe for one prism corner: uses {(90.0, 60.0): 2}
+   recipe for one prism corner: uses {(90.0, 30.0): 1, (90.0, 60.0): 1}
+   recipe for one prism corner: uses {(90.0, 30.0): 2}
+   recipe for one prism corner: uses {(90.0, 30.0): 2, (90.0, 60.0): 1}
+   recipe for one prism corner: uses {(90.0, 30.0): 4}
+   largest number of prism corners that 4 copies can serve: 6 (needed 12) -> EXCLUDED
+== every member: the serving table in symbols (m > 0, z9 = -k, 1/2 < k < 1, L = 4k/m) ==
+   symbolic corners and edges = the built piece: True True
+   corner V1, edge to V1': other edge to V2: dot = 0, sign on the grid [0]; other edge to V3: dot = 0, sign on the grid [0]
+   corner V1, edge to V2: other edge to V1': dot = 0, sign on the grid [0]; other edge to V3: dot = (k - 1)**2, sign on the grid [1]
+   corner V1, edge to V3: other edge to V1': dot = 0, sign on the grid [0]; other edge to V2: dot = (k - 1)**2, sign on the grid [1]
+   corner V2, edge to V1: other edge to V3: dot = 0, sign on the grid [0]; other edge to V6: dot = 2*k*(k - 1), sign on the grid [-1]
+   corner V2, edge to V3: other edge to V1: dot = 0, sign on the grid [0]; other edge to V6: dot = 0, sign on the grid [0]
+   corner V2, edge to V6: other edge to V1: dot = 2*k*(k - 1), sign on the grid [-1]; other edge to V3: dot = 0, sign on the grid [0]
+   corner V3, edge to V1: other edge to V2: dot = 3*(k - 1)**2, sign on the grid [1]; other edge to V4: dot = 2*(k - 1)*(2*k - 1), sign on the grid [-1]
+   corner V3, edge to V2: other edge to V1: dot = 3*(k - 1)**2, sign on the grid [1]; other edge to V4: dot = 3*(k - 1)*(2*k - 1)/2, sign on the grid [-1]
+   corner V3, edge to V4: other edge to V1: dot = 2*(k - 1)*(2*k - 1), sign on the grid [-1]; other edge to V2: dot = 3*(k - 1)*(2*k - 1)/2, sign on the grid [-1]
+   corner V4, edge to V3: other edge to V5: dot = -(2*k - 1)*(m**2 + 1)/(2*m**2), sign on the grid [-1]; other edge to V4': dot = -(2*k - 1)*(2*k + 1)/(2*m**2), sign on the grid [-1]
+   corner V4, edge to V5: other edge to V3: dot = -(2*k - 1)*(m**2 + 1)/(2*m**2), sign on the grid [-1]; other edge to V4': dot = (2*k + 1)/m**2, sign on the grid [1]
+   corner V4, edge to V4': other edge to V3: dot = -(2*k - 1)*(2*k + 1)/(2*m**2), sign on the grid [-1]; other edge to V5: dot = (2*k + 1)/m**2, sign on the grid [1]
+   corner V5, edge to V4: other edge to V7: dot = -(2*k - 1)*(m**2 + 1)/(2*m**2), sign on the grid [-1]; other edge to V5': dot = -(2*k - 1)/m**2, sign on the grid [-1]
+   corner V5, edge to V7: other edge to V4: dot = -(2*k - 1)*(m**2 + 1)/(2*m**2), sign on the grid [-1]; other edge to V5': dot = (2*k - 1)**2/(2*m**2), sign on the grid [1]
+   corner V5, edge to V5': other edge to V4: dot = -(2*k - 1)/m**2, sign on the grid [-1]; other edge to V7: dot = (2*k - 1)**2/(2*m**2), sign on the grid [1]
+   corner V6, edge to V2: other edge to V2': dot = 4*k**2*(m - 1)*(m + 1)/m**2, sign on the grid [-1, 0, 1]; other edge to V7: dot = 0, sign on the grid [0]
+   corner V6, edge to V2': other edge to V2: dot = 4*k**2*(m - 1)*(m + 1)/m**2, sign on the grid [-1, 0, 1]; other edge to V7: dot = 0, sign on the grid [0]
+   corner V6, edge to V7: other edge to V2: dot = 0, sign on the grid [0]; other edge to V2': dot = 0, sign on the grid [0]
+   corner V7, edge to V6: other edge to V5: dot = 3*(k - 1)*(2*k - 1)/2, sign on the grid [-1]; other edge to V5': dot = 3*(k - 1)*(2*k - 1)/2, sign on the grid [-1]
+   corner V7, edge to V5: other edge to V6: dot = 3*(k - 1)*(2*k - 1)/2, sign on the grid [-1]; other edge to V5': dot = (2*k - 1)**2*(2*m - 1)*(2*m + 1)/(4*m**2), sign on the grid [-1, 1]
+   corner V7, edge to V5': other edge to V6: dot = 3*(k - 1)*(2*k - 1)/2, sign on the grid [-1]; other edge to V5: dot = (2*k - 1)**2*(2*m - 1)*(2*m + 1)/(4*m**2), sign on the grid [-1, 1]
+   serving (corner, edge) pairs are exactly V1 (three edges), V2-V3 (edge E0 F1), V6-V7 (ridge), and V6-V2 for m >= 1: True
+   cos dihedral E0 F1 = -m/sqrt(m**2 + 1) = cos(90 + alpha);  cos dihedral ridge = (m**2 - 1)/(m**2 + 1) = cos(180 - 2 alpha)
+== alpha = 30 degrees: the volume step ==
+   |V2V6|^2 - (L/sqrt3)^2 = 0  (so the prism side s >= L/sqrt3)
+   L on alpha = 30: L = -4*sqrt(3)*z9 ; L > 2 sqrt3 for -1 < z9 < -1/2: True
+   H <= 3/L < sqrt3/2 at z9 = -3/4, -3/5, -9/10, -51/100: [True, True, True, True]
+== the column arrangement: motions and group (frame x/L, y/sqrt3, z; lattice of x30_cert.py) ==
+   the four motions with the lattice form a group (closed modulo the lattice): True
+   the lattice is carried to itself by each motion: True
+   glide and screw: axial shift 1/2 (of L), no fixed point: True
+   mirror x -> L - x carries the piece onto itself (corner set): True
+   the mirror normalises the group of the four motions: True
+   motions of the group (lattice reach 2) that fix the piece: 1 (1 = identity only: one copy per motion)
+   group: point group mm2, lattice centred in the cross-section, mirror, glide with axial shift, 2_1 screw: Cmc2_1 (No. 36);
+   with the piece's own mirror: Cmcm (No. 63), 8 copies per cell sqrt3 x 3 x L, site symmetry m.
+FINAL ok [True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True, True]
