@@ -1,0 +1,18 @@
+snub dodecahedron | tri3 on a 5-fold axis  | field degree 12 | genuine walls  210, arcs  210 | classes: arcs   8, walls   7 | maps 30 | persistent zeros 26 | hull checks 0/0 | 24.1 s
+    arc  x 15 theta  -12.5927.. -11.4073: V=82 E=191 F=111 {'triangle (kept face of P)': 80, '8-gon from pentagon and a face of K': 2, 'pentagon (kept face of P)': 10, 'rhombus': 19}
+    arc  x 30 theta  132.5927.. 138.0000: V=81 E=189 F=110 {'triangle (kept face of P)': 80, '8-gon from pentagon and a face of K': 2, 'pentagon (kept face of P)': 10, 'rhombus': 18}
+    arc  x 30 theta  138.0000.. 139.1064: V=82 E=191 F=111 {'triangle (kept face of P)': 80, '8-gon from pentagon and a face of K': 2, 'pentagon (kept face of P)': 10, 'rhombus': 19}
+    arc  x 30 theta  139.1064.. 139.8001: V=82 E=191 F=111 {'triangle (kept face of P)': 80, '8-gon from pentagon and a face of K': 2, 'pentagon (kept face of P)': 10, 'rhombus': 19}
+    arc  x 30 theta  139.8001.. 140.2128: V=83 E=193 F=112 {'triangle (kept face of P)': 80, '8-gon from pentagon and a face of K': 2, 'pentagon (kept face of P)': 10, 'rhombus': 20}
+    arc  x 30 theta  140.2128.. 141.6941: V=84 E=195 F=113 {'triangle (kept face of P)': 80, '8-gon from pentagon and a face of K': 2, 'pentagon (kept face of P)': 10, 'rhombus': 21}
+    arc  x 30 theta  141.6941.. 143.8008: V=85 E=197 F=114 {'triangle (kept face of P)': 80, '8-gon from pentagon and a face of K': 2, 'pentagon (kept face of P)': 10, 'rhombus': 22}
+    arc  x 15 theta  143.8008.. 144.1992: V=84 E=195 F=113 {'triangle (kept face of P)': 80, '8-gon from pentagon and a face of K': 2, 'pentagon (kept face of P)': 10, 'rhombus': 21}
+    wall x 30 theta  132.5927: V=81 E=188 F=109 2e=0 {'face of P parallel to an edge of K': 1} {'triangle (kept face of P)': 79, '5-gon from triangle widened by an edge of K': 1, '8-gon from pentagon and a face of K': 2, 'pentagon (kept face of P)': 10, 'rhombus': 17}
+    wall x 30 theta  138.0000: V=79 E=182 F=105 2e=0 {'face of P parallel to an edge of K': 6} {'triangle (kept face of P)': 78, '5-gon from triangle widened by an edge of K': 2, '8-gon from pentagon and a face of K': 2, '7-gon from pentagon widened by an edge of K': 1, 'pentagon (kept face of P)': 9, 'rhombus': 13}
+    wall x 30 theta  139.1064: V=81 E=189 F=110 2e=1 {'face of P parallel to an edge of K': 1} {'triangle (kept face of P)': 79, '4-gon from triangle widened by an edge of K (1 side 2e)': 1, '8-gon from pentagon and a face of K': 1, 'pentagon (kept face of P)': 10, '7-gon from pentagon and a face of K (1 sides 2e)': 1, 'rhombus': 18}
+    wall x 30 theta  139.8001: V=82 E=190 F=110 2e=0 {'face of P parallel to an edge of K': 1} {'triangle (kept face of P)': 79, '5-gon from triangle widened by an edge of K': 1, '8-gon from pentagon and a face of K': 2, 'pentagon (kept face of P)': 10, 'rhombus': 18}
+    wall x 30 theta  140.2128: V=83 E=192 F=111 2e=0 {'face of P parallel to an edge of K': 1} {'triangle (kept face of P)': 79, '5-gon from triangle widened by an edge of K': 1, '8-gon from pentagon and a face of K': 2, 'pentagon (kept face of P)': 10, 'rhombus': 19}
+    wall x 30 theta  141.6941: V=84 E=194 F=112 2e=0 {'face of P parallel to an edge of K': 1} {'triangle (kept face of P)': 79, '5-gon from triangle widened by an edge of K': 1, '8-gon from pentagon and a face of K': 2, 'pentagon (kept face of P)': 10, 'rhombus': 20}
+    wall x 30 theta  143.8008: V=84 E=194 F=112 2e=0 {'face of P parallel to an edge of K': 1} {'triangle (kept face of P)': 79, '5-gon from triangle widened by an edge of K': 1, '8-gon from pentagon and a face of K': 2, 'pentagon (kept face of P)': 10, 'rhombus': 20}
+snub dodecahedron families 0:1: hull checks 0/0
+FINAL ok

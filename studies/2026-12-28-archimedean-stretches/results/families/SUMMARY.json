@@ -237,14 +237,28 @@
    "regular_classes": 0,
    "hull_checks": "0/0",
    "max_field_degree": 8
+  },
+  {
+   "abbr": "SD",
+   "solid": "snub dodecahedron",
+   "families": 12,
+   "arcs": 2451,
+   "walls": 2451,
+   "arc_classes": 313,
+   "wall_classes": 311,
+   "distinct_VEF": 81,
+   "equal_edged_classes": 612,
+   "regular_classes": 0,
+   "hull_checks": "0/0",
+   "max_field_degree": 24
   }
  ],
  "total": {
-  "fam": 200,
-  "arcs": 8354,
-  "walls": 8354,
-  "acl": 690,
-  "wcl": 820,
+  "fam": 212,
+  "arcs": 10805,
+  "walls": 10805,
+  "acl": 1003,
+  "wcl": 1131,
   "hull": 190,
   "hull_ok": 190
  }
