@@ -1,0 +1,8 @@
+# #139: for the next version (nothing released from this note)
+1. Addition (30 Dec 2026): which 8-XXVII Goldberg drew. Table 1 gives two readings of 8-XXVII with the row 341-1(10), which are not congruent: the sixth of the truncated octahedron 14-I (Section 4.2; the Lean theorem goldberg8XXVII) and the hexagonal sixth of Section 4.3. Source: study 2026-12-14-goldberg-part4-octahedra, README "8-XXVII drawing: which reading did Goldberg draw? (30 Dec)" (scripts/x27_drawinv.py, results/x27_drawinv_2026-12-30.txt, exact, FINAL ok). Lean: version 2 of the entry (branch v2-x27-drawn, commit 9ecbbc2, not public yet; full build and comparator pending) adds `goldberg8XXVIIhex_fillsSpace`.
+
+   Draft sentence, to end the paragraph "8-XXVII and 8-XXVII-0" of Section 4.3 (after "("bottom removed to eliminate two edges")."):
+
+   Goldberg's figure of 8-XXVII (1981, p. 333) shows this hexagonal sixth, in its triangular prism with the hexagonal prism inside, and its seventeen edges are the edge graph of this piece corner for corner; no parallel view of the sixth of the truncated octahedron of Section 4.2 draws five parallel edges on five lines, as he does. His proportions, though, are those of no member: the medium and the long vertical edges together make the height of the prism for every <i>f</i>, and drawn they make 0.72 of it. In Lean the hexagonal sixth fills space: <code>goldberg8XXVIIhex_fillsSpace</code> (entry version 2, pending).
+
+   Check at the version: the followups record of 30 Dec describes the v2 theorem as "8-XXVII-0 at h = H, every f, H"; state the members the theorem covers from the built entry before adding "for every f and every height".
