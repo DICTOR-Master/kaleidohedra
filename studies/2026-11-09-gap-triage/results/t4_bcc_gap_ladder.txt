@@ -1,0 +1,96 @@
+== A. The gap G' (re-derived where this tie needs it)
+  [PASS] envelope RT(3): 32 corners, 30 faces, 60 edges, every dihedral 144 deg
+  [PASS] overlap of two joined envelopes: 8 corners, 6 faces (3 from each envelope)
+  [PASS] overlap: 6 rim edges (a face of one envelope meets a face of the other)
+  [PASS] gap angle at every rim edge = overlap dihedral there (vertical wedge) = 36 deg exactly (cos^2 = phi^2/4, cos > 0)
+  [PASS] rim-edge midpoint lies in the relative interior of one face of each envelope (one tight plane each)
+  [PASS] the rim edge lies strictly outside the other 89 envelopes within 3 lattice steps (a separating face each)
+  [PASS] envelopes beyond 3 lattice steps cannot reach the edge (exact coordinate bound: such a centre has a coordinate >= 4 SC)
+  [PASS] whole-rhombus walls face the cube axes at distance 3 phi^2 from their centre (support of RT(3) along e_x)
+  [PASS] period lattice of G' = Lambda = 2 phi^3 * B exactly (only t = 0 mod Lambda permutes the whole-rhombus walls)
+
+== B. Which rung of the ladder G' sits on
+  [PASS] Th (24: sign changes x cyclic permutations) keeps the six five-fold axes, hence RT(3), and Lambda
+  [PASS] control (fail side): the swap x <-> y (a cube symmetry not in Th) does not keep the axes
+  [PASS] Th is transitive on the 8 octants, so on the 8 half-cubes (O pieces) of the truncated octahedron
+  [PASS] stabiliser of one half-cube in Th: order 3 (the turns about its diagonal; its diagonal mirrors are not in Th)
+  [PASS] each of the 8 half-cubes of the cell of Lambda holds 1/8 of a copy: 33/2 + 9 phi u^3
+  [PASS] T rung: the rhombohedron on SC*d1, SC*d2, SC*d3 (2 T pieces, a primitive cell of Lambda) holds one copy; x -> -x - SC*d4 (centre reflection, -I in Th, SC*d4 in Lambda) swaps its two T halves, so each holds half a copy
+  [PASS] cell of Lambda (truncated octahedron, 8 half-cubes of edge 2 phi^3) = 32 phi^9 = 672 + 1088 phi u^3, as 29 Dec
+  [PASS] of the 15 golden wall normals exactly 3 are rational in the ladder frame (the cube axes)
+  [PASS] every face normal of the O piece and of the T piece, built in the ladder frame, is rational
+  [PASS] wall area in ladder-frame planes: 6 whole rhombi (54 unit rhombi) of 174 = 9/29; the 24 L-hexagons (120) never
+
+== C. Dihedral angles of the DICTO Heptahedra, their pair hulls, the C60 Heptahedron and the kit
+  [PASS] dodecahedron face facing an icosahedron corner has 5 corners
+  D piece (DICTO Dodecahedron Heptahedron): 10 corners, 7 faces, 15 edges; dihedrals [58.2825, 60.0, 72.0, 90.0, 108.0, 120.0, 121.7175]; min 58.2825; above 36 at every edge
+  [PASS] D piece (DICTO Dodecahedron Heptahedron): 7 faces
+  D pair hull (parallelepiped): 8 corners, 6 faces, 12 edges; dihedrals [60.0, 72.0, 108.0, 120.0]; min 60.0000; above 36 at every edge
+  [PASS] D pair hull (parallelepiped): 6 faces
+  I piece (DICTO Icosahedron Heptahedron): 10 corners, 7 faces, 15 edges; dihedrals [69.0948, 72.0, 108.0, 110.9052]; min 69.0948; above 36 at every edge
+  [PASS] I piece (DICTO Icosahedron Heptahedron): 7 faces
+  I pair hull (parallelepiped): 8 corners, 6 faces, 12 edges; dihedrals [72.0, 108.0]; min 72.0000; above 36 at every edge
+  [PASS] I pair hull (parallelepiped): 6 faces
+  C piece (DICTO Cube Heptahedron): 10 corners, 7 faces, 15 edges; dihedrals [45.0, 60.0, 90.0, 120.0, 135.0]; min 45.0000; above 36 at every edge
+  [PASS] C piece (DICTO Cube Heptahedron): 7 faces
+  C pair hull (parallelepiped): 8 corners, 6 faces, 12 edges; dihedrals [60.0, 90.0, 120.0]; min 60.0000; above 36 at every edge
+  [PASS] C pair hull (parallelepiped): 6 faces
+  T piece (DICTO Tetrahedron Heptahedron): 10 corners, 7 faces, 15 edges; dihedrals [35.2644, 60.0, 120.0, 144.7356]; min 35.2644; has an edge below 36
+  [PASS] T piece (DICTO Tetrahedron Heptahedron): 7 faces
+  T pair hull (parallelepiped): 8 corners, 6 faces, 12 edges; dihedrals [60.0, 120.0]; min 60.0000; above 36 at every edge
+  [PASS] T pair hull (parallelepiped): 6 faces
+  O piece (DICTO Octahedron Heptahedron): 10 corners, 7 faces, 15 edges; dihedrals [54.7356, 90.0, 125.2644]; min 54.7356; above 36 at every edge
+  [PASS] O piece (DICTO Octahedron Heptahedron): 7 faces
+  O pair hull (parallelepiped): 8 corners, 6 faces, 12 edges; dihedrals [90.0]; min 90.0000; above 36 at every edge
+  [PASS] O pair hull (parallelepiped): 6 faces
+  C60 Heptahedron: 10 corners, 7 faces, 15 edges; dihedrals [69.0948, 72.0, 90.0, 142.6226]; min 69.0948; above 36 at every edge
+  [PASS] C60 Heptahedron: 7 faces
+  prolate golden rhombohedron (kit): 8 corners, 6 faces, 12 edges; dihedrals [72.0, 108.0]; min 72.0000; above 36 at every edge
+  [PASS] prolate golden rhombohedron (kit): 6 faces
+  oblate golden rhombohedron (kit): 8 corners, 6 faces, 12 edges; dihedrals [36.0, 144.0]; min 36.0000; has a 36-deg edge
+  [PASS] oblate golden rhombohedron (kit): 6 faces
+  Bilinski rhombic dodecahedron (kit): 14 corners, 12 faces, 24 edges; dihedrals [72.0, 108.0, 144.0]; min 72.0000; above 36 at every edge
+  [PASS] Bilinski rhombic dodecahedron (kit): 12 faces
+  rhombic icosahedron (kit): 22 corners, 20 faces, 40 edges; dihedrals [108.0, 144.0]; min 108.0000; above 36 at every edge
+  [PASS] rhombic icosahedron (kit): 20 faces
+  rhombic triacontahedron (kit): 32 corners, 30 faces, 60 edges; dihedrals [144.0]; min 144.0000; above 36 at every edge
+  [PASS] rhombic triacontahedron (kit): 30 faces
+  [PASS] angle tool: Q (O piece) has 90, 54.7356 and 125.2644 deg
+  [PASS] angle tool: prolate 72/108, oblate 36/144, triacontahedron 144
+  [PASS] I pair hull is the prolate golden rhombohedron (dihedrals 72/108)
+
+== D. The sharp-edge test, with controls
+  truncated octahedron dihedrals [109.4712, 125.2644]; rhombic dodecahedron [120.0]
+  O piece [54.7356, 90.0, 125.2644]; T piece [35.2644, 60.0, 120.0, 144.7356]
+  [PASS] control (pass): every edge angle of the truncated octahedron (= 8 O pieces) is an O angle or a sum of two
+  [PASS] control (pass): every edge angle of the rhombic dodecahedron (= 8 T pieces) is a T angle or a sum of two
+  [PASS] control (pass): the cube (= 2 O pieces) 90 deg is an O angle
+  [PASS] control (the exact sum test can fail): 90 deg is not a sum of two O angles 54.74 (cos(2t) = -1/3)
+  [PASS] control (pass): 36 deg is an angle of the oblate golden rhombohedron (the overlap itself fills its own 36-deg edge)
+  [PASS] control (fail, known independently: cubes cannot dissect a regular tetrahedron): its edges (cos = 1/3, 70.53 deg) lie below the cube angle 90, so the test rejects cubes
+  D piece (DICTO Dodecahedron Heptahedron): EXCLUDED
+  D pair hull (parallelepiped): EXCLUDED
+  I piece (DICTO Icosahedron Heptahedron): EXCLUDED
+  I pair hull (parallelepiped): EXCLUDED
+  C piece (DICTO Cube Heptahedron): EXCLUDED
+  C pair hull (parallelepiped): EXCLUDED
+  T piece (DICTO Tetrahedron Heptahedron): EXCLUDED  (angles <= 36: [35.2644])
+  T pair hull (parallelepiped): EXCLUDED
+  O piece (DICTO Octahedron Heptahedron): EXCLUDED
+  O pair hull (parallelepiped): EXCLUDED
+  C60 Heptahedron: EXCLUDED
+  prolate golden rhombohedron (kit): EXCLUDED
+  oblate golden rhombohedron (kit): PASSES (a 36-deg dihedral)  (angles <= 36: [36.0])
+  Bilinski rhombic dodecahedron (kit): EXCLUDED
+  rhombic icosahedron (kit): EXCLUDED
+  rhombic triacontahedron (kit): EXCLUDED
+  [PASS] T piece: its one angle below 36 (cos^2 = 2/3, 35.26 deg) is not 36 and twice it exceeds 36 (cos 2t = 1/3 < phi/2): EXCLUDED
+  any mix of all 15 pieces except the oblate golden rhombohedron: EXCLUDED
+  [PASS] any mix of the five DICTO Heptahedra, their five pair hulls, the C60 Heptahedron and the kit without the oblate: EXCLUDED
+  [PASS] control (pass side): with the oblate golden rhombohedron added the test passes (it has the 36-deg edge)
+  [PASS] kit, any orientation: every kit angle other than the oblate's 36 is above 36, so along each sharp edge exactly one oblate 36-deg edge sits at each generic point
+  no dihedral angle <= 36 at all: D piece (DICTO Dodecahedron Heptahedron); D pair hull (parallelepiped); I piece (DICTO Icosahedron Heptahedron); I pair hull (parallelepiped); C piece (DICTO Cube Heptahedron); C pair hull (parallelepiped); T pair hull (parallelepiped); O piece (DICTO Octahedron Heptahedron); O pair hull (parallelepiped); C60 Heptahedron; prolate golden rhombohedron (kit); Bilinski rhombic dodecahedron (kit); rhombic icosahedron (kit); rhombic triacontahedron (kit)
+  some dihedral <= 36 (each decided exactly above): T piece (DICTO Tetrahedron Heptahedron); oblate golden rhombohedron (kit)
+  [PASS] bookkeeping: every piece is in one of the two lists
+
+FINAL ok: 50 PASS, 0 FAIL

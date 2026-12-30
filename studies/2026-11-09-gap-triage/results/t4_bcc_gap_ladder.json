@@ -1,0 +1,483 @@
+{
+ "checks": [
+  [
+   "envelope RT(3): 32 corners, 30 faces, 60 edges, every dihedral 144 deg",
+   true
+  ],
+  [
+   "overlap of two joined envelopes: 8 corners, 6 faces (3 from each envelope)",
+   true
+  ],
+  [
+   "overlap: 6 rim edges (a face of one envelope meets a face of the other)",
+   true
+  ],
+  [
+   "gap angle at every rim edge = overlap dihedral there (vertical wedge) = 36 deg exactly (cos^2 = phi^2/4, cos > 0)",
+   true
+  ],
+  [
+   "rim-edge midpoint lies in the relative interior of one face of each envelope (one tight plane each)",
+   true
+  ],
+  [
+   "the rim edge lies strictly outside the other 89 envelopes within 3 lattice steps (a separating face each)",
+   true
+  ],
+  [
+   "envelopes beyond 3 lattice steps cannot reach the edge (exact coordinate bound: such a centre has a coordinate >= 4 SC)",
+   true
+  ],
+  [
+   "whole-rhombus walls face the cube axes at distance 3 phi^2 from their centre (support of RT(3) along e_x)",
+   true
+  ],
+  [
+   "period lattice of G' = Lambda = 2 phi^3 * B exactly (only t = 0 mod Lambda permutes the whole-rhombus walls)",
+   true
+  ],
+  [
+   "Th (24: sign changes x cyclic permutations) keeps the six five-fold axes, hence RT(3), and Lambda",
+   true
+  ],
+  [
+   "control (fail side): the swap x <-> y (a cube symmetry not in Th) does not keep the axes",
+   true
+  ],
+  [
+   "Th is transitive on the 8 octants, so on the 8 half-cubes (O pieces) of the truncated octahedron",
+   true
+  ],
+  [
+   "stabiliser of one half-cube in Th: order 3 (the turns about its diagonal; its diagonal mirrors are not in Th)",
+   true
+  ],
+  [
+   "each of the 8 half-cubes of the cell of Lambda holds 1/8 of a copy: 33/2 + 9 phi u^3",
+   true
+  ],
+  [
+   "T rung: the rhombohedron on SC*d1, SC*d2, SC*d3 (2 T pieces, a primitive cell of Lambda) holds one copy; x -> -x - SC*d4 (centre reflection, -I in Th, SC*d4 in Lambda) swaps its two T halves, so each holds half a copy",
+   true
+  ],
+  [
+   "cell of Lambda (truncated octahedron, 8 half-cubes of edge 2 phi^3) = 32 phi^9 = 672 + 1088 phi u^3, as 29 Dec",
+   true
+  ],
+  [
+   "of the 15 golden wall normals exactly 3 are rational in the ladder frame (the cube axes)",
+   true
+  ],
+  [
+   "every face normal of the O piece and of the T piece, built in the ladder frame, is rational",
+   true
+  ],
+  [
+   "wall area in ladder-frame planes: 6 whole rhombi (54 unit rhombi) of 174 = 9/29; the 24 L-hexagons (120) never",
+   true
+  ],
+  [
+   "dodecahedron face facing an icosahedron corner has 5 corners",
+   true
+  ],
+  [
+   "D piece (DICTO Dodecahedron Heptahedron): 7 faces",
+   true
+  ],
+  [
+   "D pair hull (parallelepiped): 6 faces",
+   true
+  ],
+  [
+   "I piece (DICTO Icosahedron Heptahedron): 7 faces",
+   true
+  ],
+  [
+   "I pair hull (parallelepiped): 6 faces",
+   true
+  ],
+  [
+   "C piece (DICTO Cube Heptahedron): 7 faces",
+   true
+  ],
+  [
+   "C pair hull (parallelepiped): 6 faces",
+   true
+  ],
+  [
+   "T piece (DICTO Tetrahedron Heptahedron): 7 faces",
+   true
+  ],
+  [
+   "T pair hull (parallelepiped): 6 faces",
+   true
+  ],
+  [
+   "O piece (DICTO Octahedron Heptahedron): 7 faces",
+   true
+  ],
+  [
+   "O pair hull (parallelepiped): 6 faces",
+   true
+  ],
+  [
+   "C60 Heptahedron: 7 faces",
+   true
+  ],
+  [
+   "prolate golden rhombohedron (kit): 6 faces",
+   true
+  ],
+  [
+   "oblate golden rhombohedron (kit): 6 faces",
+   true
+  ],
+  [
+   "Bilinski rhombic dodecahedron (kit): 12 faces",
+   true
+  ],
+  [
+   "rhombic icosahedron (kit): 20 faces",
+   true
+  ],
+  [
+   "rhombic triacontahedron (kit): 30 faces",
+   true
+  ],
+  [
+   "angle tool: Q (O piece) has 90, 54.7356 and 125.2644 deg",
+   true
+  ],
+  [
+   "angle tool: prolate 72/108, oblate 36/144, triacontahedron 144",
+   true
+  ],
+  [
+   "I pair hull is the prolate golden rhombohedron (dihedrals 72/108)",
+   true
+  ],
+  [
+   "control (pass): every edge angle of the truncated octahedron (= 8 O pieces) is an O angle or a sum of two",
+   true
+  ],
+  [
+   "control (pass): every edge angle of the rhombic dodecahedron (= 8 T pieces) is a T angle or a sum of two",
+   true
+  ],
+  [
+   "control (pass): the cube (= 2 O pieces) 90 deg is an O angle",
+   true
+  ],
+  [
+   "control (the exact sum test can fail): 90 deg is not a sum of two O angles 54.74 (cos(2t) = -1/3)",
+   true
+  ],
+  [
+   "control (pass): 36 deg is an angle of the oblate golden rhombohedron (the overlap itself fills its own 36-deg edge)",
+   true
+  ],
+  [
+   "control (fail, known independently: cubes cannot dissect a regular tetrahedron): its edges (cos = 1/3, 70.53 deg) lie below the cube angle 90, so the test rejects cubes",
+   true
+  ],
+  [
+   "T piece: its one angle below 36 (cos^2 = 2/3, 35.26 deg) is not 36 and twice it exceeds 36 (cos 2t = 1/3 < phi/2): EXCLUDED",
+   true
+  ],
+  [
+   "any mix of the five DICTO Heptahedra, their five pair hulls, the C60 Heptahedron and the kit without the oblate: EXCLUDED",
+   true
+  ],
+  [
+   "control (pass side): with the oblate golden rhombohedron added the test passes (it has the 36-deg edge)",
+   true
+  ],
+  [
+   "kit, any orientation: every kit angle other than the oblate's 36 is above 36, so along each sharp edge exactly one oblate 36-deg edge sits at each generic point",
+   true
+  ],
+  [
+   "bookkeeping: every piece is in one of the two lists",
+   true
+  ]
+ ],
+ "gap": {
+  "per_copy_u3": "132 + 72 phi (29 Dec, not recomputed)",
+  "share": "0.102161",
+  "sharp_edges_per_copy": 24,
+  "sharp_angle": "36 deg, cos = phi/2"
+ },
+ "rung": {
+  "period_lattice": "2 phi^3 B (bcc rung)",
+  "half_cube_share": "33/2 + 9 phi",
+  "cell": "672 + 1088 phi",
+  "rational_wall_area": "9/29"
+ },
+ "dihedrals": {
+  "D piece (DICTO Dodecahedron Heptahedron)": {
+   "faces": 7,
+   "corners": 10,
+   "edges": 15,
+   "dihedrals_deg": [
+    58.2825,
+    60.0,
+    72.0,
+    90.0,
+    108.0,
+    120.0,
+    121.7175
+   ],
+   "min_deg": 58.282526,
+   "verdict": "above 36 at every edge",
+   "below": 0,
+   "equal": 0
+  },
+  "D pair hull (parallelepiped)": {
+   "faces": 6,
+   "corners": 8,
+   "edges": 12,
+   "dihedrals_deg": [
+    60.0,
+    72.0,
+    108.0,
+    120.0
+   ],
+   "min_deg": 60.0,
+   "verdict": "above 36 at every edge",
+   "below": 0,
+   "equal": 0
+  },
+  "I piece (DICTO Icosahedron Heptahedron)": {
+   "faces": 7,
+   "corners": 10,
+   "edges": 15,
+   "dihedrals_deg": [
+    69.0948,
+    72.0,
+    108.0,
+    110.9052
+   ],
+   "min_deg": 69.094843,
+   "verdict": "above 36 at every edge",
+   "below": 0,
+   "equal": 0
+  },
+  "I pair hull (parallelepiped)": {
+   "faces": 6,
+   "corners": 8,
+   "edges": 12,
+   "dihedrals_deg": [
+    72.0,
+    108.0
+   ],
+   "min_deg": 72.0,
+   "verdict": "above 36 at every edge",
+   "below": 0,
+   "equal": 0
+  },
+  "C piece (DICTO Cube Heptahedron)": {
+   "faces": 7,
+   "corners": 10,
+   "edges": 15,
+   "dihedrals_deg": [
+    45.0,
+    60.0,
+    90.0,
+    120.0,
+    135.0
+   ],
+   "min_deg": 45.0,
+   "verdict": "above 36 at every edge",
+   "below": 0,
+   "equal": 0
+  },
+  "C pair hull (parallelepiped)": {
+   "faces": 6,
+   "corners": 8,
+   "edges": 12,
+   "dihedrals_deg": [
+    60.0,
+    90.0,
+    120.0
+   ],
+   "min_deg": 60.0,
+   "verdict": "above 36 at every edge",
+   "below": 0,
+   "equal": 0
+  },
+  "T piece (DICTO Tetrahedron Heptahedron)": {
+   "faces": 7,
+   "corners": 10,
+   "edges": 15,
+   "dihedrals_deg": [
+    35.2644,
+    60.0,
+    120.0,
+    144.7356
+   ],
+   "min_deg": 35.26439,
+   "verdict": "has an edge below 36",
+   "below": 3,
+   "equal": 0
+  },
+  "T pair hull (parallelepiped)": {
+   "faces": 6,
+   "corners": 8,
+   "edges": 12,
+   "dihedrals_deg": [
+    60.0,
+    120.0
+   ],
+   "min_deg": 60.0,
+   "verdict": "above 36 at every edge",
+   "below": 0,
+   "equal": 0
+  },
+  "O piece (DICTO Octahedron Heptahedron)": {
+   "faces": 7,
+   "corners": 10,
+   "edges": 15,
+   "dihedrals_deg": [
+    54.7356,
+    90.0,
+    125.2644
+   ],
+   "min_deg": 54.73561,
+   "verdict": "above 36 at every edge",
+   "below": 0,
+   "equal": 0
+  },
+  "O pair hull (parallelepiped)": {
+   "faces": 6,
+   "corners": 8,
+   "edges": 12,
+   "dihedrals_deg": [
+    90.0
+   ],
+   "min_deg": 90.0,
+   "verdict": "above 36 at every edge",
+   "below": 0,
+   "equal": 0
+  },
+  "C60 Heptahedron": {
+   "faces": 7,
+   "corners": 10,
+   "edges": 15,
+   "dihedrals_deg": [
+    69.0948,
+    72.0,
+    90.0,
+    142.6226
+   ],
+   "min_deg": 69.094843,
+   "verdict": "above 36 at every edge",
+   "below": 0,
+   "equal": 0
+  },
+  "prolate golden rhombohedron (kit)": {
+   "faces": 6,
+   "corners": 8,
+   "edges": 12,
+   "dihedrals_deg": [
+    72.0,
+    108.0
+   ],
+   "min_deg": 72.0,
+   "verdict": "above 36 at every edge",
+   "below": 0,
+   "equal": 0
+  },
+  "oblate golden rhombohedron (kit)": {
+   "faces": 6,
+   "corners": 8,
+   "edges": 12,
+   "dihedrals_deg": [
+    36.0,
+    144.0
+   ],
+   "min_deg": 36.0,
+   "verdict": "has a 36-deg edge",
+   "below": 0,
+   "equal": 6
+  },
+  "Bilinski rhombic dodecahedron (kit)": {
+   "faces": 12,
+   "corners": 14,
+   "edges": 24,
+   "dihedrals_deg": [
+    72.0,
+    108.0,
+    144.0
+   ],
+   "min_deg": 72.0,
+   "verdict": "above 36 at every edge",
+   "below": 0,
+   "equal": 0
+  },
+  "rhombic icosahedron (kit)": {
+   "faces": 20,
+   "corners": 22,
+   "edges": 40,
+   "dihedrals_deg": [
+    108.0,
+    144.0
+   ],
+   "min_deg": 108.0,
+   "verdict": "above 36 at every edge",
+   "below": 0,
+   "equal": 0
+  },
+  "rhombic triacontahedron (kit)": {
+   "faces": 30,
+   "corners": 32,
+   "edges": 60,
+   "dihedrals_deg": [
+    144.0
+   ],
+   "min_deg": 144.0,
+   "verdict": "above 36 at every edge",
+   "below": 0,
+   "equal": 0
+  }
+ },
+ "sharp_edge_single": {
+  "D piece (DICTO Dodecahedron Heptahedron)": "EXCLUDED",
+  "D pair hull (parallelepiped)": "EXCLUDED",
+  "I piece (DICTO Icosahedron Heptahedron)": "EXCLUDED",
+  "I pair hull (parallelepiped)": "EXCLUDED",
+  "C piece (DICTO Cube Heptahedron)": "EXCLUDED",
+  "C pair hull (parallelepiped)": "EXCLUDED",
+  "T piece (DICTO Tetrahedron Heptahedron)": "EXCLUDED",
+  "T pair hull (parallelepiped)": "EXCLUDED",
+  "O piece (DICTO Octahedron Heptahedron)": "EXCLUDED",
+  "O pair hull (parallelepiped)": "EXCLUDED",
+  "C60 Heptahedron": "EXCLUDED",
+  "prolate golden rhombohedron (kit)": "EXCLUDED",
+  "oblate golden rhombohedron (kit)": "PASSES (a 36-deg dihedral)",
+  "Bilinski rhombic dodecahedron (kit)": "EXCLUDED",
+  "rhombic icosahedron (kit)": "EXCLUDED",
+  "rhombic triacontahedron (kit)": "EXCLUDED"
+ },
+ "sharp_edge_mix_without_oblate": "EXCLUDED",
+ "sharp_edge_excluded": [
+  "D piece (DICTO Dodecahedron Heptahedron)",
+  "D pair hull (parallelepiped)",
+  "I piece (DICTO Icosahedron Heptahedron)",
+  "I pair hull (parallelepiped)",
+  "C piece (DICTO Cube Heptahedron)",
+  "C pair hull (parallelepiped)",
+  "T pair hull (parallelepiped)",
+  "O piece (DICTO Octahedron Heptahedron)",
+  "O pair hull (parallelepiped)",
+  "C60 Heptahedron",
+  "prolate golden rhombohedron (kit)",
+  "Bilinski rhombic dodecahedron (kit)",
+  "rhombic icosahedron (kit)",
+  "rhombic triacontahedron (kit)"
+ ],
+ "sharp_edge_passes": [
+  "T piece (DICTO Tetrahedron Heptahedron)",
+  "oblate golden rhombohedron (kit)"
+ ],
+ "final": "ok"
+}

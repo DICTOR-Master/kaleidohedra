@@ -114,3 +114,117 @@ Categories: **A** closable now with existing tools; **B** reduced to one named l
 Skipped as settled: ranked 0 (published #92 v2); ranked 1 (SETTLED 9 Nov); ranked 2 (SETTLED 4 Nov); ranked 4 (PROVED 8 Nov); ranked 7 (SETTLED 4 Nov); ranked 8 (ANSWERED; RT residual kept as R8r); ranked 10 (PROVED; Obs 3 kept as R10r); loose 1 (#38a CLOSED); loose 9 (#42 CLOSED).
 
 LEADS: (1) mark loose 24 CLOSED (#102) and drop the #43 ↔ #80 weak link in the next Concordance version; (2) read the five stale RUNNING/UNDECIDED logs before any new test; (3) boulder B1 is the cheapest first study.
+
+## T4 TIE: BCC GAP AND THE LADDER (30 Dec)
+
+**Purpose.** Tie T4 (Concordance candidate tie n = 12, approved by DICTO 30 Dec, "yes to all ties"): does the lattice
+ladder Z³ ⊃ bcc ⊃ fcc of the draft "From Cube to C60" (Section 3; Lean `HeptahedraLadder/Lattice.lean`; study
+2026-11-30-heptahedron-spacefiller, "FCC AND BCC, ONE PIECE STRETCHED") decide the parked golden fill G′ of the bcc gap
+(loose 4, #36; Concordance parked row "golden fill G' of the bcc gap (10.22%)", unparked 29 Dec with DICTO's Q4 C)?
+
+**Answer.** The two loose ends meet only in the lattice, and the lattice decides nothing about the fill. G′ repeats on the
+bcc rung exactly (its period lattice is Λ = 2φ³·B, B the ladder's bcc lattice), so the O grouping (8 half-cubes = the
+truncated octahedron, the cell of Λ) cuts each copy of the gap into 8 equal shares, and the T pair hull (a primitive cell
+of Λ) into 2 halves. That follows from symmetry alone and says nothing about how to fill the gap. What does decide it is
+not in the ladder: G′ has sharp edges of 36°, and no DICTO Heptahedron, no pair hull, no C60 Heptahedron and no
+golden zonohedron except the oblate golden rhombohedron can sit along such an edge. So G′ is **not** a union of DICTO
+Heptahedra or of their pair hulls, in any sizes, positions or orientations.
+
+Exact in ℚ(φ) throughout (`scripts/t4_bcc_gap_ladder.py` → `results/t4_bcc_gap_ladder.txt`, `.json`; FINAL ok, 50 PASS,
+0 FAIL, 12 s on the compute host). Floats only for the printed degrees.
+
+### What the gap is
+
+DICTO's Ogdoecontahedra (OG), packed body-centred cubic with each joined to eight neighbours hexagon to hexagon, leave
+10.22% of space empty. G′ is the part of that leftover outside the OGs' golden envelopes: space minus the union of the
+rhombic triacontahedra RT(3) circumscribing the OGs (paper #36, §6; re-derived exactly in study
+2026-12-29-golden-fill-bcc-gap: 132 + 72φ unit volumes per copy, 10.2161% of space). Two joined envelopes overlap in an
+oblate golden rhombohedron of edge 2. G′ is one connected region through the whole packing. Its walls lie in the 15 golden
+planes (6 whole rhombi and 24 L-shaped hexagons per copy). It has 24 sharp edges per copy, the rims of the overlaps.
+Rechecked here: each rim edge is a convex edge of G′ opening at exactly 36° (cos² = φ²/4, cos > 0; the gap's wedge there
+is vertically opposite the overlap's own 36° edge). The midpoint of a rim edge lies inside one face of each of the two
+envelopes, and the whole rim edge lies strictly outside the other 89 envelopes within 3 lattice steps (a separating face
+for each, exact), and outside all envelopes farther away (exact coordinate bound).
+
+### Results
+
+| # | Statement | Verdict |
+|---|---|---|
+| 1 | Period lattice of G′ = Λ = 2φ³·B exactly, B = 2Z³ ∪ (2Z³ + (1,1,1)), the ladder's bcc rung (in the frame where the packing's cube axes are the coordinate axes). Translations must permute the 6 whole-rhombus walls per copy; only t ∈ Λ does | **PROVED** |
+| 2 | O rung: the cell of Λ is the truncated octahedron = 8 half-cubes (O pieces) of edge 2φ³, volume 32φ⁹ = 672 + 1088φ. The point group of G′ at a centre contains Th (24), which is transitive on the 8 half-cubes, so each half-cube holds 1/8 of a copy, 33/2 + 9φ. The stabiliser of a half-cube in Th has order 3: the half-cube's diagonal mirrors are not symmetries of G′, so its share of G′ has symmetry C3, not C3v | **PROVED** (symmetry only) |
+| 3 | T rung: the T pair hull on 2φ³·d₁, d₂, d₃ is a primitive cell of Λ (one copy). The centre reflection x ↦ −x − 2φ³d₄ is a symmetry of G′ and swaps its two T halves, so each holds half a copy. The fcc lattice F is a sublattice of B and plays no part in G′ beyond that | **PROVED** (symmetry only) |
+| 4 | Walls against the ladder frame: of the 15 golden wall normals exactly 3 are rational in the ladder frame (the cube axes); every face of the O and T pieces built in that frame has a rational normal. Only the 6 whole rhombi per copy, 54 of 174 unit rhombi of wall (9/29), lie in planes a ladder piece in the ladder frame can use. The 24 L-hexagons never do. So G′ is no union of ladder pieces set in the ladder frame | **EXCLUDED** (in frame; superseded by 5) |
+| 5 | G′ is not a union of convex pieces drawn from the five DICTO Heptahedra (D, I, C, T, O), their five pair hulls, the C60 Heptahedron, the prolate golden rhombohedron, the Bilinski rhombic dodecahedron, the rhombic icosahedron and the rhombic triacontahedron, in any mix, any sizes, any positions and orientations, face to face or not, periodic or not, with finitely many pieces in every bounded region | **EXCLUDED** (sharp-edge lemma below) |
+| 6 | Golden zonohedra kit in any orientation: an exact fill must place an oblate golden rhombohedron along every sharp edge, its 36° edge covering each generic point of the gap's edge (every other kit angle is 72° or more, so no other sum makes 36°) | **PROVED** (a necessary condition) |
+| 7 | An exact fill of G′ by the kit with oblates set out of the packing's frame (study 2026-12-29 covers the frame) | **OPEN**. Obstacle: item 6 only fixes the pieces along the sharp edges; with turned pieces the lift of 2026-12-29 §3 is not available, and the edge test is satisfied |
+| 8 | The ladder decides the bcc gap | **EXCLUDED**: the ladder's statements are about lattices and Voronoi cells (index 4, B = 4F*, the two groupings). G′ meets them only through its period lattice (items 1–3), which repeats the meaning of "bcc packing". The obstruction (item 5) does not depend on the lattice at all |
+
+Dihedral angles found (exact cos², degrees rounded):
+
+| Piece | Dihedral angles (°) | Smallest |
+|---|---|---|
+| D piece / D pair hull | 58.28, 60, 72, 90, 108, 120, 121.72 / 60, 72, 108, 120 | 58.28 / 60 |
+| I piece / I pair hull (= prolate golden rhombohedron) | 69.09, 72, 108, 110.91 / 72, 108 | 69.09 / 72 |
+| C piece / C pair hull | 45, 60, 90, 120, 135 / 60, 90, 120 | 45 / 60 |
+| T piece / T pair hull (109.47° rhombohedron) | 35.26, 60, 120, 144.74 / 60, 120 | **35.26** / 60 |
+| O piece (half-cube) / O pair hull (cube) | 54.74, 90, 125.26 / 90 | 54.74 / 90 |
+| C60 Heptahedron | 69.09, 72, 90, 142.62 | 69.09 |
+| prolate / oblate golden rhombohedron | 72, 108 / 36, 144 | 72 / **36** |
+| Bilinski rhombic dodecahedron; rhombic icosahedron; rhombic triacontahedron | 72, 108, 144; 108, 144; 144 | 72; 108; 144 |
+
+The T piece has one angle below 36° (cos² = 2/3, 35.26°, between its hexagon and a rhombus face). It is not 36°, and
+twice it exceeds 36° (cos 2θ = 1/3 < φ/2, exact), so no sum of angles from the list without the oblate makes 36°.
+
+### The sharp-edge lemma
+
+*Lemma.* Let a region R be cut into convex polyhedra, finitely many in every bounded part, and let e be an edge of R where
+R opens at an angle α < 180°. At a point p of e that is a corner of no piece, every piece containing p has an edge along e,
+and the dihedral angles of these pieces at e add up to α.
+
+*Proof.* Only finitely many pieces meet a neighbourhood of e, so they have finitely many corners near e, and points p
+that are no corner exist. Near p a convex piece containing p is a half-space (p inside a face) or a wedge (p inside an
+edge). A half-space does not fit inside a wedge of angle α < 180°. A piece wedge with edge line ℓ through p, inside R's
+wedge near p, contains ℓ, and the only line through p inside R's wedge is e, so ℓ = e. Small balls about p are covered by
+these wedges without overlap, so their angles add to α. ∎
+
+At the 36° edges of G′: a piece whose dihedral angles are all above 36°, or whose angles below 36° are each more than 18°
+and none equal to 36°, can never touch a sharp edge, and a set of such pieces cannot fill G′. The script decides this
+exactly for every piece in the table and for the mix of all of them without the oblate.
+
+### Controls
+
+- *Pass:* the angle test accepts the known dissections: every edge of the truncated octahedron (109.47°, 125.26°) is an O
+  angle or a sum of two (= 8 O pieces); the rhombic dodecahedron's 120° is a T angle (= 8 T pieces); the cube's 90° is an
+  O angle; the overlap's own 36° edge is an oblate angle; with the oblate added to the list the test passes.
+- *Fail:* the exact sum test rejects 90° = 54.74° + 54.74° (cos 2θ = −1/3). Regular tetrahedron (cos = 1/3, 70.53°) by cubes:
+  rejected, as is known independently.
+- *Fail side of the symmetry:* the swap x ↔ y (a cube symmetry outside Th) does not keep the six five-fold axes, so the
+  O shares of item 2 have symmetry C3, not C3v.
+- *Tool checks:* RT(3) has 144° at all 60 edges; the half-cube has 54.74°, 90°, 125.26°; prolate 72°/108°, oblate 36°/144°;
+  the I pair hull is the prolate golden rhombohedron (as the draft's Section 4); every piece has the face count it should.
+- *Agreement with 2026-12-29:* for kit pieces set along the packing's axes, the class count there excludes all kit fills,
+  the oblate included. The edge test here passes the oblate, so it is a necessary condition only. The two results agree
+  where both apply.
+
+### Prior art
+
+Sources checked: the two studies and the draft named above, paper #36 as quoted in study 2026-12-29. No library or web
+search was made in this tie. The edge-angle condition for dissections is elementary and is probably stated in the
+classical dissection literature; its use on G′ and the angle table of the DICTO Heptahedra: not found in the sources
+checked. No novelty is claimed before a search.
+
+### Mistakes caught on the way
+
+- The first coordinate bound for far envelopes used 6·SC; the nearest centre outside the 3-step box has a coordinate of
+  at least 4·SC. Corrected to 4·SC and made exact.
+- Edge lengths were first picked by floats; replaced by the exact squares (icosahedron 4, dodecahedron 4/φ²).
+- The first rule ("every angle above 36°") left the T piece undecided (35.26°). The second rule, also exact (each angle
+  below 36° more than 18°, none equal), settles it.
+
+### Files
+
+- `scripts/t4_bcc_gap_ladder.py` — the whole computation (self-contained; the frame and RT(3) as study 2026-12-29).
+- `results/t4_bcc_gap_ladder.txt` — run log (50 PASS, 0 FAIL); `results/t4_bcc_gap_ladder.json` — the numbers and the
+  angle table.
+
+Papers, Concordance and app unchanged.
