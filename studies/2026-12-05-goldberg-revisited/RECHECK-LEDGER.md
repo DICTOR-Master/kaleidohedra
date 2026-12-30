@@ -901,3 +901,8 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
 - Resolved: sentence rewritten to say what Part V proves, and that Part VII's v2 branch (774ddf7) now proves 12-X-0 (every height) and 12-X (d/L = 2/3, every height) at f = 1/4 as unions of four that fill space; Table 1 cells carry that scope.
 - Agent rule slips in the same pass: one empty local python3 heredoc (nothing ran); two modules built in one call (16 s + 15 s).
 - Same night, my own slip: ran `python3 -c 1` locally inside a file-listing command (no computation; exit only). Rule: no python3 locally, ever.
+
+## 31 Dec 2026 — my "correction" of the Part V claim was itself wrong
+- Mistake: at 03:47 I rewrote Part VII Section 9 to say Part V's Lean "has no theorem on unions of four". The agent and I had searched the host working copy of Part V (branch part5-dev, e1a67b9), not the version 2 commit ec0a406. At ec0a406, P5Tri30.lean proves union9XXX_fillsSpace and union9XXX_stretch_fillsSpace: the hull of the corners of four 7-XXIX at f = 1/4 fills space at every height (library lemmas; 9-XXX, its half, is the compared statement). The original sentence was right in substance; what Part V does not prove is that the hull is the union of the four pieces.
+- Resolved: Section 9 and Section 4.8 now say exactly that; the 4.8 sentence keeps its claim and adds the v2-branch Lean; abstract "Open" and Known (2) brought in line with the median result (459fe6e).
+- Guard: check a cited entry at the commit cited (clone the public repo at that commit), never a host working copy.
