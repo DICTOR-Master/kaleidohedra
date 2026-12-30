@@ -15449,11 +15449,11 @@
     "last_looked": "2026-12-29 (one-parameter families step)"
    },
    {
-    "what": "Archimedean caps: one Dehn-zero cap solid undecided for space filling: caps.json row 10, the right prism of height e over the hexagon with angles 90, 150, 120, 120, 150, 90 (rectangle e x 2e plus half a regular hexagon). The hexagon does not tile the plane; any tiling needs perpendicular copies along almost every 150 degree edge (proved); that case is being decided. Decided 29-30 Dec: does NOT fill space rows 8, 9, 11, 12, 13, 53, 75 (11: 99f1e93a1, right-angle edge supply count); FILLS SPACE row 50 (known)",
+    "what": "Archimedean caps: one Dehn-zero cap solid undecided for space filling: caps.json row 10, the right prism of height e over the hexagon 90, 150, 120, 120, 150, 90. Proved (99f1e93a1, 3ff7dcc4b): the hexagon does not tile the plane; a tiling, if any, can be taken with every 150 and 120 degree edge partnered by a perpendicular copy (R1-R6). Open branches: 2e side or DE side on the 150 degree edge with sliding DE faces; area and edge counts balance. Decided: rows 8, 9, 11, 12, 13, 53, 75 do not fill space; row 50 fills (known)",
     "where": "studies/2026-12-28-archimedean-stretches (README \"Tiling tests of the cap leads\", \"Not done\")",
     "since": "2026-12-29 (Claude, from the caps step of 29 Dec)",
     "why": "every necessary test passes (edge configurations, length balance, prism sections, angle bound, honeycomb search to period index 40); no general method decides whether one polyhedron tiles space",
-    "unpark_when": "the base-polygon lead is checked, or a sliding-contact enumeration is written",
+    "unpark_when": "an exact placement enumerator with sliding (interval) contacts is written",
     "last_looked": "2026-12-30"
    },
    {
