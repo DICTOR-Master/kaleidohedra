@@ -1,5 +1,5 @@
 import Mathlib
-import DehnCanon.DehnCanon1
+import DehnCanon.Dehn4Words
 
 /-!
 # The Dehn invariant of the C60 Heptahedron is not zero
@@ -28,52 +28,17 @@ Proved here:
 * `dehn_c60Heptahedron_ne_zero`: **it is not zero** (`wordAlpha_not_ratPi`, Niven's theorem);
 * control `dehn_truncatedIcosahedron`: the TI's 90 edges give `20 ⊗ [α]`, twenty times the piece's value.
 
-Not proved here: that this edge list is the edge list of the solid (it is the input, as in the Canon's Dehn
-tables; the set-level reading `IsEdgeData.dehnSet_eq` of the Canon was not applied to this 15-edge solid), and
-the step from `D ≠ 0` to "no tiling of space" (Debrunner 1980), which is not in our Lean for this solid.
+The edge list is joined to the solid in `C60Edges`: the Canon's set-level reading `IsEdgeData.dehnSet_eq` gives
+`dehnSet_c60 : dehnSet c60Set = dehn c60HeptahedronEdges`, and `c60Set_eq_c60Heptahedron` identifies `c60Set` with
+the piece of `C60Cover`. `NoTiling.c60Heptahedron_no_periodicTiling`: no lattice-periodic tiling of space by
+congruent copies. Not formalised: "no tiling of any kind" (Debrunner 1980).
 
-Credits: the Dehn Canon (DICTO, Palomar PALOMAR-2026-11-20-000003): `DehnCanon1` (copied verbatim) and, copied
-below with their proofs unchanged from `DehnCanon/Dehn4Words.lean` (dicto-geometry-lean, commit 37c146f),
+Credits: the Dehn Canon (DICTO, Palomar PALOMAR-2026-11-20-000003): `DehnCanon1` (copied verbatim) and, imported from `DehnCanon/Dehn4Words.lean` (copied byte-for-byte with its imports into `DehnCanon/`),
 `sqrt5_sq`, `one_lt_sqrt5`, `sqrt5_lt_three`, `wordAlpha`, `wordBeta`, `wordAlpha_not_ratPi`; Niven's theorem
 `niven` (Mathlib). With Claude (Anthropic). No `sorry`.
 -/
 
 open Real TensorProduct
-
-namespace DehnCanon.Library
-
-/-! ### Copied from the Dehn Canon, `DehnCanon/Dehn4Words.lean` (unchanged) -/
-
-lemma sqrt5_sq : (√5 : ℝ) ^ 2 = 5 := Real.sq_sqrt (by norm_num)
-
-lemma one_lt_sqrt5 : (1 : ℝ) < √5 := (Real.lt_sqrt (by norm_num)).2 (by norm_num)
-
-lemma sqrt5_lt_three : (√5 : ℝ) < 3 := (Real.sqrt_lt' (by norm_num)).2 (by norm_num)
-
-/-- α = arccos(1/√5) = 63.43…°: the angle at the three long edges of CLEO and at the short edge of AXE. -/
-noncomputable def wordAlpha : ℝ := Real.arccos (√5 / 5)
-
-/-- β = 79.18…°, cos² β = 1/3 − 2√5/15: the angle at the three short edges of CLEO and at four edges of AXE. -/
-noncomputable def wordBeta : ℝ := Real.arccos ((3 - √5) / √(3 * (10 - 2 * √5)))
-
-/-- **α is not a rational multiple of π** (Niven's theorem applied to 2α: cos 2α = −3/5). -/
-theorem wordAlpha_not_ratPi : wordAlpha ∉ ratPi := by
-  rw [mem_ratPi_iff]
-  rintro ⟨r, hr⟩
-  have h1 := one_lt_sqrt5
-  have h3 := sqrt5_lt_three
-  have hcos : Real.cos wordAlpha = √5 / 5 := by
-    unfold wordAlpha; rw [Real.cos_arccos] <;> linarith
-  have h2 : Real.cos (2 * wordAlpha) = -3 / 5 := by
-    rw [Real.cos_two_mul, hcos]
-    linear_combination (2 / 25) * sqrt5_sq
-  have hn := niven (θ := 2 * wordAlpha) ⟨2 * r, by rw [hr]; push_cast; ring⟩
-    ⟨-3 / 5, by rw [h2]; norm_num⟩
-  rw [h2] at hn
-  simp only [Set.mem_insert_iff, Set.mem_singleton_iff] at hn
-  norm_num at hn
-
-end DehnCanon.Library
 
 namespace HeptahedraLadder.C60
 
@@ -121,12 +86,12 @@ lemma sin_alpha : sin wordAlpha = 2 * √5 / 5 := by
   apply sqrt_eq_of_sq (by positivity)
   linear_combination (1 / 5 : ℝ) * sqrt5_sq
 
-lemma ten_sub_pos : (0 : ℝ) < 3 * (10 - 2 * √5) := by nlinarith [sqrt5_lt_three]
+lemma three_ten_sub_pos : (0 : ℝ) < 3 * (10 - 2 * √5) := by nlinarith [sqrt5_lt_three]
 
 /-- `cos β` and its square. -/
 lemma cos_beta_sq : cos wordBeta ^ 2 = 1 / 3 - 2 * √5 / 15 := by
-  have hu : √(3 * (10 - 2 * √5)) ^ 2 = 3 * (10 - 2 * √5) := Real.sq_sqrt ten_sub_pos.le
-  have hupos : 0 < √(3 * (10 - 2 * √5)) := Real.sqrt_pos.mpr ten_sub_pos
+  have hu : √(3 * (10 - 2 * √5)) ^ 2 = 3 * (10 - 2 * √5) := Real.sq_sqrt three_ten_sub_pos.le
+  have hupos : 0 < √(3 * (10 - 2 * √5)) := Real.sqrt_pos.mpr three_ten_sub_pos
   have hc : (3 - √5) / √(3 * (10 - 2 * √5)) ≤ 1 := by
     rw [div_le_one hupos]
     apply le_of_pow_le_pow_left₀ two_ne_zero hupos.le
@@ -135,16 +100,16 @@ lemma cos_beta_sq : cos wordBeta ^ 2 = 1 / 3 - 2 * √5 / 15 := by
     have : 0 ≤ (3 - √5) / √(3 * (10 - 2 * √5)) := div_nonneg (by linarith [sqrt5_lt_three]) hupos.le
     linarith
   unfold wordBeta
-  rw [Real.cos_arccos hc' hc, div_pow, hu, div_eq_iff ten_sub_pos.ne']
+  rw [Real.cos_arccos hc' hc, div_pow, hu, div_eq_iff three_ten_sub_pos.ne']
   linear_combination (1 / 5 : ℝ) * sqrt5_sq
 
 lemma cos_beta_nonneg : 0 ≤ cos wordBeta := by
   unfold wordBeta
-  have hupos : 0 < √(3 * (10 - 2 * √5)) := Real.sqrt_pos.mpr ten_sub_pos
+  have hupos : 0 < √(3 * (10 - 2 * √5)) := Real.sqrt_pos.mpr three_ten_sub_pos
   have h0 : 0 ≤ (3 - √5) / √(3 * (10 - 2 * √5)) := div_nonneg (by linarith [sqrt5_lt_three]) hupos.le
   have hc : (3 - √5) / √(3 * (10 - 2 * √5)) ≤ 1 := by
     have h2 : ((3 - √5) / √(3 * (10 - 2 * √5))) ^ 2 ≤ 1 := by
-      rw [div_pow, Real.sq_sqrt ten_sub_pos.le, div_le_one ten_sub_pos]
+      rw [div_pow, Real.sq_sqrt three_ten_sub_pos.le, div_le_one three_ten_sub_pos]
       nlinarith [sqrt5_sq, one_lt_sqrt5, sqrt5_lt_three]
     nlinarith
   rw [Real.cos_arccos (by linarith) hc]; exact h0

@@ -1,6 +1,6 @@
 name = "HeptahedraLadder"
 version = "0.1.0"
-defaultTargets = ["HeptahedraLadder"]
+defaultTargets = ["HeptahedraLadder", "Challenge", "Solution"]
 
 [[require]]
 name = "mathlib"
@@ -12,3 +12,11 @@ name = "HeptahedraLadder"
 
 [[lean_lib]]
 name = "DehnCanon"
+
+[[lean_lib]]
+name = "Challenge"
+roots = ["Challenge"]
+
+[[lean_lib]]
+name = "Solution"
+roots = ["Solution"]

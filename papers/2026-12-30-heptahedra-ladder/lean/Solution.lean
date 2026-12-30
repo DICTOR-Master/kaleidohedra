@@ -1,0 +1,686 @@
+import Mathlib
+import HeptahedraLadder
+
+/-!
+# From Cube to C60 (DICTO): the statements, with their proofs
+
+The statements of the Lean entry of *From Cube to C60* (DICTO, draft of 30 December 2026), with all the
+definitions they use, stated plainly. Every theorem here is proved in `Solution.lean` (the same definitions and
+statements, word for word), from the library `HeptahedraLadder`.
+
+Paper claims and names (the Lean note of the paper lists what is formalised and what is checked by hand):
+* Theorem 2 and Proposition 4(a), the lattice ladder ℤ³ ⊃ B ⊃ F: `index_B`, `index_F`, `relIndex_F_B`,
+  `quotB_nonempty`, `quotF_nonempty`, `quotients_not_iso`, `B_eq_four_dual_F`, `F_eq_four_dual_B`, `no_ladder_map`,
+  `bain_B_onto_F`, `bain_Z3_not_B`;
+* Proposition 1 (a), (b): `TO_eq_iUnion`, `sQ_interior_disjoint`, `TO_eq_voronoi`; (c): `cube_corners`,
+  `cubeZ_eq_halves`, `halves_interior_disjoint`, `TOat_eq_iUnion`, `TOat_cover`, `TOat_interior_disjoint`;
+  (d): `perm_Q`, `Q_achiral`, `half_directly_congruent`;
+* Corollary 1 (the grand cube): `grandCube_eq_iUnion`, `grand_interior_disjoint`, `inner_eq_sQ`, `outer_eq`,
+  `vS_mem_B`, `outer_subset_TOat`;
+* Theorem 1 (exactly four free-diagonal tilings are face-to-face): `F2F.theorem1_ncard`, `F2F.theorem1_eq`;
+* Theorem 4 (twenty C60 Heptahedra fill the truncated icosahedron): `C60Cover.TI_eq_iUnion`,
+  `C60Cover.interior_disjoint`, `C60Cover.directly_congruent`;
+* Theorems 5 and 6, Dehn invariants from the edge lists: `Dehn.theta1_eq`, `Dehn.theta2_eq`,
+  `Dehn.dehn_c60Heptahedron`, `Dehn.dehn_c60Heptahedron_ne_zero`, `Dehn.dehn_flatT`, `Dehn.dehn_flatT_ne_zero`,
+  `Dehn.dehn_flatC`, `Dehn.dehn_flatC_ne_zero`, `Dehn.dehn_flatD`, `Dehn.dehn_flatD_ne_zero`, `Dehn.theta2_not_ratPi`,
+  `Dehn.dehn_flatCDeep`, `Dehn.dehn_flatCDeep_ne_zero`, `Dehn.dehn_flatDDeep`, `Dehn.dehn_flatDDeep_ne_zero`;
+* Theorems 5 and 6, no lattice-periodic tiling: `Tiling.c60Heptahedron_no_periodicTiling`,
+  `Tiling.flatT_no_periodicTiling`, `Tiling.flatC_no_periodicTiling`, `Tiling.flatD_no_periodicTiling`,
+  `Tiling.flatCDeep_no_periodicTiling`, `Tiling.flatDDeep_no_periodicTiling`.
+-/
+
+open Set Matrix
+
+namespace DictoCubeC60
+
+noncomputable section
+
+/-! ## The lattices (Theorem 2, Proposition 4(a)) -/
+
+abbrev Z3 := Fin 3 → ℤ
+
+/-- The bcc lattice B: all three coordinates of one parity. -/
+def B : AddSubgroup Z3 where
+  carrier := {x | x 0 % 2 = x 1 % 2 ∧ x 1 % 2 = x 2 % 2}
+  zero_mem' := by simp
+  add_mem' := by
+    intro a b ha hb
+    simp only [Set.mem_ofPred_eq, Pi.add_apply] at *
+    omega
+  neg_mem' := by
+    intro a ha
+    simp only [Set.mem_ofPred_eq, Pi.neg_apply] at *
+    omega
+
+/-- The fcc lattice F: even coordinates with sum divisible by 4. -/
+def F : AddSubgroup Z3 where
+  carrier := {x | x 0 % 2 = 0 ∧ x 1 % 2 = 0 ∧ x 2 % 2 = 0 ∧ (x 0 + x 1 + x 2) % 4 = 0}
+  zero_mem' := by simp
+  add_mem' := by
+    intro a b ha hb
+    simp only [Set.mem_ofPred_eq, Pi.add_apply] at *
+    omega
+  neg_mem' := by
+    intro a ha
+    simp only [Set.mem_ofPred_eq, Pi.neg_apply] at *
+    omega
+
+/-- The four body diagonals `(1,1,1), (1,−1,−1), (−1,1,−1), (−1,−1,1)`. -/
+def d : Fin 4 → Z3 := ![![1, 1, 1], ![1, -1, -1], ![-1, 1, -1], ![-1, -1, 1]]
+
+/-- Dot product on ℝ³. -/
+noncomputable def dotR (x y : Fin 3 → ℝ) : ℝ := x 0 * y 0 + x 1 * y 1 + x 2 * y 2
+
+/-- The integer points of ℝ³. -/
+def castZ (x : Z3) : Fin 3 → ℝ := fun i => (x i : ℝ)
+
+/-- The Bain map `M = [[1,1,0],[1,−1,0],[0,0,2]]`. -/
+def bain (x : Z3) : Z3 := ![x 0 + x 1, x 0 - x 1, 2 * x 2]
+
+/-- [ℤ³ : B] = 4. -/
+theorem index_B : B.index = 4 := by apply HeptahedraLadder.index_B <;> assumption
+
+/-- [ℤ³ : F] = 16. -/
+theorem index_F : F.index = 16 := by apply HeptahedraLadder.index_F <;> assumption
+
+/-- [B : F] = 4. -/
+theorem relIndex_F_B : F.relIndex B = 4 := by apply HeptahedraLadder.relIndex_F_B <;> assumption
+
+/-- ℤ³/B ≅ ℤ/2 × ℤ/2. -/
+theorem quotB_nonempty : Nonempty ((Z3 ⧸ B) ≃+ ZMod 2 × ZMod 2) := by exact ⟨HeptahedraLadder.quotB⟩
+
+/-- B/F ≅ ℤ/4. -/
+theorem quotF_nonempty : Nonempty ((B ⧸ F.addSubgroupOf B) ≃+ ZMod 4) := by exact ⟨HeptahedraLadder.quotF⟩
+
+/-- The two steps of the ladder are not isomorphic: ℤ³/B ≇ B/F. -/
+theorem quotients_not_iso : IsEmpty ((Z3 ⧸ B) ≃+ (B ⧸ F.addSubgroupOf B)) := by apply HeptahedraLadder.quotients_not_iso <;> assumption
+
+/-- B = 4F*: the points `y` of ℝ³ with `y · f ∈ 4ℤ` for all `f ∈ F` are the points of B. -/
+theorem B_eq_four_dual_F (y : Fin 3 → ℝ) :
+    (∀ f ∈ F, ∃ k : ℤ, dotR y (castZ f) = 4 * k) ↔ ∃ x ∈ B, y = castZ x := by apply HeptahedraLadder.B_eq_four_dual_F <;> assumption
+
+/-- F = 4B*. -/
+theorem F_eq_four_dual_B (y : Fin 3 → ℝ) :
+    (∀ b ∈ B, ∃ k : ℤ, dotR (castZ b) y = 4 * k) ↔ ∃ f ∈ F, y = castZ f := by apply HeptahedraLadder.F_eq_four_dual_B <;> assumption
+
+/-- **Proposition 4(a)**: no additive map of ℝ³ (in particular no affine or linear map) carries the pair (ℤ³, B)
+onto (B, F); only "`d₁` is the image of an integer point" and "B goes into F" are used. -/
+theorem no_ladder_map (L : (Fin 3 → ℝ) →+ (Fin 3 → ℝ))
+    (hZ : ∃ y : Z3, L (castZ y) = castZ (d 0))
+    (hB : ∀ x ∈ B, ∃ f ∈ F, L (castZ x) = castZ f) : False := by apply HeptahedraLadder.no_ladder_map <;> assumption
+
+/-- The Bain map carries B onto F exactly. -/
+theorem bain_B_onto_F : (∀ x ∈ B, bain x ∈ F) ∧ (∀ f ∈ F, ∃ x ∈ B, bain x = f) := by apply HeptahedraLadder.bain_B_onto_F <;> assumption
+
+/-- The Bain map does not carry ℤ³ into B. -/
+theorem bain_Z3_not_B : bain ![1, 0, 0] ∉ B := by apply HeptahedraLadder.bain_Z3_not_B <;> assumption
+
+/-! ## Half-cubes (Proposition 1, Corollary 1) -/
+
+abbrev R3 := Fin 3 → ℝ
+
+/-- The half-cube `Q = [0,1]³ ∩ {x + y + z ≤ 3/2}`. -/
+def Q : Set R3 := {x | (∀ i, 0 ≤ x i ∧ x i ≤ 1) ∧ x 0 + x 1 + x 2 ≤ 3 / 2}
+
+/-- The truncated octahedron `TO = [−1,1]³ ∩ {|x| + |y| + |z| ≤ 3/2}`. -/
+def TO : Set R3 := {x | (∀ i, |x i| ≤ 1) ∧ |x 0| + |x 1| + |x 2| ≤ 3 / 2}
+
+/-- The sign `−1` (true) or `+1` (false). -/
+def sg (b : Bool) : ℝ := if b then -1 else 1
+
+/-- The mirror `s ∈ {±1}³`, acting coordinatewise. -/
+def sMap (s : Fin 3 → Bool) (x : R3) : R3 := fun i => sg (s i) * x i
+
+/-- The mirror image `s · Q`. -/
+def sQ (s : Fin 3 → Bool) : Set R3 := sMap s '' Q
+
+/-- The unit cube `m + [0,1]³` of the integer point `m`. -/
+def cubeZ (m : Z3) : Set R3 := {x | ∀ i, (m i : ℝ) ≤ x i ∧ x i ≤ m i + 1}
+
+/-- `p` is a corner of the unit cube at `m`. -/
+def IsCorner (m p : Z3) : Prop := ∀ i, p i = m i ∨ p i = m i + 1
+
+/-- The half of the unit cube at `m` that holds its corner `p`: the cube cut by the hexagonal plane between `p` and
+the opposite corner. -/
+def halfZ (m p : Z3) : Set R3 :=
+  cubeZ m ∩ {x | |x 0 - p 0| + |x 1 - p 1| + |x 2 - p 2| ≤ 3 / 2}
+
+/-- The truncated octahedron `p + TO` at the lattice point `p`. -/
+def TOat (p : Z3) : Set R3 := {x | x - castZ p ∈ TO}
+
+/-- The cube of the grand cube `[−1,1]³` at the sign vector `s` (its corner `0`), … -/
+def mS (s : Fin 3 → Bool) : Z3 := fun i => if s i then -1 else 0
+
+/-- … and its outer corner `s ∈ {±1}³`. -/
+def vS (s : Fin 3 → Bool) : Z3 := fun i => if s i then -1 else 1
+
+/-- The sixteen halves: `(false, s)` the inner half of the cube at `s`, `(true, s)` the outer half. -/
+def grandHalf : Bool × (Fin 3 → Bool) → Set R3
+  | (false, s) => halfZ (mS s) 0
+  | (true, s) => halfZ (mS s) (vS s)
+
+/-- **Proposition 1(a)**: the truncated octahedron is the union of the eight mirror images `s · Q` … -/
+theorem TO_eq_iUnion : TO = ⋃ s : Fin 3 → Bool, sQ s := by apply HeptahedraLadder.TO_eq_iUnion <;> assumption
+
+/-- … with disjoint interiors. -/
+theorem sQ_interior_disjoint {s t : Fin 3 → Bool} (hst : s ≠ t) :
+    Disjoint (interior (sQ s)) (interior (sQ t)) := by apply HeptahedraLadder.sQ_interior_disjoint <;> assumption
+
+/-- **Proposition 1(b)**: TO is the Voronoi cell of the bcc lattice B. -/
+theorem TO_eq_voronoi : TO = {x : R3 | ∀ q ∈ B, dotR x x ≤ dotR (x - castZ q) (x - castZ q)} := by apply HeptahedraLadder.TO_eq_voronoi <;> assumption
+
+/-- **Proposition 1(c)**: every unit cube of ℤ³ has exactly one corner in 2ℤ³ and one in 2ℤ³ + (1,1,1), and they
+are opposite. -/
+theorem cube_corners (m : Z3) :
+    (∃! p : Z3, IsCorner m p ∧ ∀ i, p i % 2 = 0) ∧
+    (∃! q : Z3, IsCorner m q ∧ ∀ i, q i % 2 = 1) ∧
+    ∀ p q : Z3, IsCorner m p → (∀ i, p i % 2 = 0) → IsCorner m q → (∀ i, q i % 2 = 1) →
+      ∀ i, p i + q i = 2 * m i + 1 := by apply HeptahedraLadder.cube_corners <;> assumption
+
+/-- Proposition 1(c): the hexagonal plane between two opposite corners cuts the cube into its two halves … -/
+theorem cubeZ_eq_halves {m p q : Z3} (hp : IsCorner m p) (hpq : ∀ i, p i + q i = 2 * m i + 1) :
+    cubeZ m = halfZ m p ∪ halfZ m q := by apply HeptahedraLadder.cubeZ_eq_halves <;> assumption
+
+/-- … with disjoint interiors. -/
+theorem halves_interior_disjoint {m p q : Z3} (hp : IsCorner m p) (hpq : ∀ i, p i + q i = 2 * m i + 1) :
+    Disjoint (interior (halfZ m p)) (interior (halfZ m q)) := by apply HeptahedraLadder.halves_interior_disjoint <;> assumption
+
+/-- Proposition 1(c): each `TO_p` is the union of the eight halves that hold `p`. -/
+theorem TOat_eq_iUnion (p : Z3) : TOat p = ⋃ (m : Z3) (_ : IsCorner m p), halfZ m p := by apply HeptahedraLadder.TOat_eq_iUnion <;> assumption
+
+/-- Proposition 1(c): the truncated octahedra `TO_p`, `p ∈ B`, cover space … -/
+theorem TOat_cover (x : R3) : ∃ p ∈ B, x ∈ TOat p := by apply HeptahedraLadder.TOat_cover <;> assumption
+
+/-- … with disjoint interiors. -/
+theorem TOat_interior_disjoint {p q : Z3} (hp : p ∈ B) (hq : q ∈ B) (hpq : p ≠ q) :
+    Disjoint (interior (TOat p)) (interior (TOat q)) := by apply HeptahedraLadder.TOat_interior_disjoint <;> assumption
+
+/-- Proposition 1(d): every permutation of the coordinates maps `Q` onto itself. -/
+theorem perm_Q (σ : Equiv.Perm (Fin 3)) : (fun x : R3 => x ∘ σ) '' Q = Q := by apply HeptahedraLadder.perm_Q <;> assumption
+
+/-- **Proposition 1(d)**: `Q` is achiral: an orthogonal map of determinant `−1` maps it onto itself. -/
+theorem Q_achiral : ∃ A : Matrix (Fin 3) (Fin 3) ℝ, A.transpose * A = 1 ∧ A.det = -1 ∧
+    (fun x => A *ᵥ x) '' Q = Q := by apply HeptahedraLadder.Q_achiral <;> assumption
+
+/-- **Proposition 1(d)**: every half of every unit cube (each of the four diagonals, each of the two sides) is
+directly congruent to `Q`: a rotation (orthogonal, determinant `1`) and a translation carry `Q` onto it. -/
+theorem half_directly_congruent {m p : Z3} (hp : IsCorner m p) :
+    ∃ A : Matrix (Fin 3) (Fin 3) ℝ, A.transpose * A = 1 ∧ A.det = 1 ∧
+      (fun x => A *ᵥ x + castZ p) '' Q = halfZ m p := by apply HeptahedraLadder.half_directly_congruent <;> assumption
+
+/-- **Corollary 1 (the grand cube)**: the cube `[−1,1]³` is the union of the sixteen halves of its eight unit
+cubes … -/
+theorem grandCube_eq_iUnion : {x : R3 | ∀ i, |x i| ≤ 1} = ⋃ k, grandHalf k := by apply HeptahedraLadder.grandCube_eq_iUnion <;> assumption
+
+/-- … with disjoint interiors. -/
+theorem grand_interior_disjoint :
+    Pairwise fun k l => Disjoint (interior (grandHalf k)) (interior (grandHalf l)) := by apply HeptahedraLadder.grand_interior_disjoint <;> assumption
+
+/-- Corollary 1: the inner half of the cube at `s` is `s · Q` (so the eight inner halves make TO) … -/
+theorem inner_eq_sQ (s : Fin 3 → Bool) : halfZ (mS s) 0 = sQ s := by apply HeptahedraLadder.inner_eq_sQ <;> assumption
+
+/-- … the outer half is `s − s · Q` … -/
+theorem outer_eq (s : Fin 3 → Bool) : halfZ (mS s) (vS s) = (fun y => castZ (vS s) - sMap s y) '' Q := by apply HeptahedraLadder.outer_eq <;> assumption
+
+/-- … its corner `s` is a point of B … -/
+theorem vS_mem_B (s : Fin 3 → Bool) : vS s ∈ B := by apply HeptahedraLadder.vS_mem_B <;> assumption
+
+/-- … and the outer half lies in the neighbouring truncated octahedron `s + TO`. -/
+theorem outer_subset_TOat (s : Fin 3 → Bool) : halfZ (mS s) (vS s) ⊆ TOat (vS s) := by apply HeptahedraLadder.outer_subset_TOat <;> assumption
+
+/-! ## Free-diagonal tilings (Theorem 1) -/
+
+namespace F2F
+
+abbrev Diag := Fin 4
+
+/-- The end `c ∈ {0,1}³` (first coordinate 0) of diagonal `d`; the other end is `1 − c`. -/
+def corner : Diag → Z3 := ![![0, 0, 0], ![0, 1, 0], ![0, 0, 1], ![0, 1, 1]]
+
+/-- `e i`: the unit vector of axis `i`. -/
+def e (i : Fin 3) : Z3 := Pi.single i 1
+
+/-- The forced next diagonal across axis `i`. -/
+def tau : Fin 3 → Diag → Diag := ![![3, 2, 1, 0], ![1, 0, 3, 2], ![2, 3, 0, 1]]
+
+/-- Parity step: `d` if `n` is even, `tau i d` if `n` is odd. -/
+def Tz (i : Fin 3) (n : ℤ) (d : Diag) : Diag := if n % 2 = 0 then d else tau i d
+
+/-- The free-diagonal tiling forced by the diagonal `a` of `C_0`. -/
+def pat (a : Diag) (k : Z3) : Diag := Tz 2 (k 2) (Tz 1 (k 1) (Tz 0 (k 0) a))
+
+/-- The truncated-octahedron tiling of Proposition 1(c). -/
+def toTiling : Z3 → Diag := pat 0
+
+/-- The tiling `σ` translated by `v`: the cube `C_{k}` carries the diagonal of `C_{k−v}`. -/
+def shift (v : Z3) (σ : Z3 → Diag) : Z3 → Diag := fun k => σ (k - v)
+
+/-- The unit cube `C_k = k + [0,1]³`. -/
+def cube (k : Z3) : Set R3 := {x | ∀ j, (k j : ℝ) ≤ x j ∧ x j ≤ k j + 1}
+
+/-- The direction `u = 1 − 2c` of diagonal `d`. -/
+def u (d : Diag) (j : Fin 3) : ℝ := 1 - 2 * (corner d j : ℝ)
+
+/-- The cutting plane of `C_k` for diagonal `d`: `φ(x) = u · (x − centre)`. -/
+def phi (k : Z3) (d : Diag) (x : R3) : ℝ := ∑ j, u d j * (x j - (k j + 1 / 2))
+
+/-- The two halves of `C_k` cut perpendicular to diagonal `d` through the centre. -/
+def piece (k : Z3) (d : Diag) (b : Bool) : Set R3 := {x | x ∈ cube k ∧ 0 ≤ sg b * phi k d x}
+
+/-- The tiles of the free-diagonal tiling `σ`: the two halves of every cube. -/
+def tile (σ : Z3 → Diag) (t : Z3 × Bool) : Set R3 := piece t.1 (σ t.1) t.2
+
+/-- `A ∩ B` is a face (exposed face, possibly empty) of `A` and of `B`. -/
+def MutualFace (A B : Set R3) : Prop := IsExposed ℝ A (A ∩ B) ∧ IsExposed ℝ B (A ∩ B)
+
+/-- **Face-to-face**: any two tiles meet in a common face of both (or not at all). -/
+def IsFaceToFace (σ : Z3 → Diag) : Prop := ∀ t t' : Z3 × Bool, MutualFace (tile σ t) (tile σ t')
+
+/-- **Theorem 1**: exactly four free-diagonal tilings (a choice of diagonal `σ k` in every unit cube, each cube cut
+by the plane square to its diagonal through its centre) are face-to-face … -/
+theorem theorem1_ncard : {σ : Z3 → Diag | IsFaceToFace σ}.ncard = 4 := by apply HeptahedraLadder.F2F.theorem1_ncard <;> assumption
+
+/-- … namely the truncated-octahedron tiling and its three translates by the unit vectors. -/
+theorem theorem1_eq : {σ : Z3 → Diag | IsFaceToFace σ} =
+    {toTiling, shift (e 0) toTiling, shift (e 1) toTiling, shift (e 2) toTiling} := by apply HeptahedraLadder.F2F.theorem1_eq <;> assumption
+
+end F2F
+
+/-! ## The C60 Heptahedron (Theorem 4) -/
+
+namespace C60Cover
+
+/-- The golden ratio. -/
+noncomputable def φ : ℝ := (1 + √5) / 2
+
+
+def dot (x y : R3) : ℝ := x 0 * y 0 + x 1 * y 1 + x 2 * y 2
+
+def cross (x y : R3) : R3 := ![x 1 * y 2 - x 2 * y 1, x 2 * y 0 - x 0 * y 2, x 0 * y 1 - x 1 * y 0]
+
+/-- The triple product `det (a, b, c)`. -/
+def det3 (a b c : R3) : ℝ := dot (cross a b) c
+
+/-- The 12 icosahedron corners: the cyclic permutations of `(0, ±1, ±φ)`. -/
+noncomputable def icoV : Fin 12 → R3 :=
+  ![![0, 1, φ],
+    ![1, φ, 0],
+    ![φ, 0, 1],
+    ![0, 1, -φ],
+    ![1, -φ, 0],
+    ![-φ, 0, 1],
+    ![0, -1, φ],
+    ![-1, φ, 0],
+    ![φ, 0, -1],
+    ![0, -1, -φ],
+    ![-1, -φ, 0],
+    ![-φ, 0, -1]]
+
+/-- The 20 face normals (dodecahedron corners `(±1, ±1, ±1)` and cyclic permutations of `(0, ±φ, ±(φ − 1))`),
+scaled so that `D f · X = φ + 1` on the corners `X` of face `f`. -/
+noncomputable def D : Fin 20 → R3 :=
+  ![![1, 1, 1],
+    ![1, 1, -1],
+    ![1, -1, 1],
+    ![1, -1, -1],
+    ![-1, 1, 1],
+    ![-1, 1, -1],
+    ![-1, -1, 1],
+    ![-1, -1, -1],
+    ![0, φ, φ - 1],
+    ![φ, φ - 1, 0],
+    ![φ - 1, 0, φ],
+    ![0, φ, 1 - φ],
+    ![φ, 1 - φ, 0],
+    ![1 - φ, 0, φ],
+    ![0, -φ, φ - 1],
+    ![-φ, φ - 1, 0],
+    ![φ - 1, 0, -φ],
+    ![0, -φ, 1 - φ],
+    ![-φ, 1 - φ, 0],
+    ![1 - φ, 0, -φ]]
+
+/-- The corners of face `f`, ordered so that `det (X₀, X₁, X₂) > 0`. -/
+def fv : Fin 20 → Fin 3 → Fin 12 :=
+  ![![1, 0, 2], ![3, 1, 8], ![4, 2, 6], ![8, 4, 9], ![5, 0, 7], ![7, 3, 11], ![6, 5, 10], ![9, 10, 11], ![0, 1, 7], ![1, 2, 8], ![2, 0, 6], ![1, 3, 7], ![2, 4, 8], ![0, 5, 6], ![4, 6, 10], ![5, 7, 11], ![3, 8, 9], ![9, 4, 10], ![10, 5, 11], ![3, 9, 11]]
+
+
+/-- Corner `e` of face `f`. -/
+noncomputable def X (f : Fin 20) (e : Fin 3) : R3 := icoV (fv f e)
+
+/-- **The truncated icosahedron.** -/
+def TI : Set R3 := {x | (∀ v, dot (icoV v) x ≤ φ + 4 / 3) ∧ ∀ g, dot (D g) x ≤ φ + 1}
+
+/-- The cone from the centre over face `f`: the side of each plane `(O, X e, X (e+1))` that holds the face. -/
+def cone (f : Fin 20) : Set R3 := {x | ∀ e : Fin 3, 0 ≤ det3 (X f e) (X f (e + 1)) x}
+
+/-- **The C60 Heptahedron of face `f`**: the truncated icosahedron cut by the cone over `f`. -/
+def c60Heptahedron (f : Fin 20) : Set R3 := TI ∩ cone f
+
+
+/-- **Theorem 4**: the twenty C60 Heptahedra (the truncated icosahedron cut by the cones from its centre over the
+twenty faces of the icosahedron) make up the truncated icosahedron … -/
+theorem TI_eq_iUnion : TI = ⋃ f, c60Heptahedron f := by apply HeptahedraLadder.C60Cover.TI_eq_iUnion <;> assumption
+
+/-- … with pairwise disjoint interiors … -/
+theorem interior_disjoint {f g : Fin 20} (hfg : f ≠ g) :
+    Disjoint (interior (c60Heptahedron f)) (interior (c60Heptahedron g)) := by apply HeptahedraLadder.C60Cover.interior_disjoint <;> assumption
+
+/-- … and all are directly congruent (a rotation carries the piece of face 0 onto the piece of face `k`). -/
+theorem directly_congruent (k : Fin 20) :
+    ∃ A : Matrix (Fin 3) (Fin 3) ℝ, A.transpose * A = 1 ∧ A.det = 1 ∧
+      (fun x => A *ᵥ x) '' c60Heptahedron 0 = c60Heptahedron k := by apply HeptahedraLadder.C60Cover.directly_congruent <;> assumption
+
+end C60Cover
+
+/-! ## Dehn invariants from the edge lists (Theorems 5 and 6) -/
+
+namespace Dehn
+
+open Real TensorProduct
+
+/-- The rational multiples of π. -/
+noncomputable def ratPi : Submodule ℚ ℝ := Submodule.span ℚ {π}
+
+/-- Angles modulo ℚπ. -/
+abbrev Angle := ℝ ⧸ ratPi
+
+/-- The Dehn space `ℝ ⊗[ℚ] (ℝ/ℚπ)`. -/
+abbrev DehnSpace := ℝ ⊗[ℚ] Angle
+
+/-- The term `L ⊗ [θ]` of an edge of length `L` and interior dihedral angle `θ`. -/
+noncomputable def edgeTerm (L θ : ℝ) : DehnSpace := L ⊗ₜ[ℚ] (Submodule.Quotient.mk θ : Angle)
+
+/-- The Dehn invariant of an edge list (length, interior dihedral angle). -/
+noncomputable def dehn (E : List (ℝ × ℝ)) : DehnSpace := (E.map fun e => edgeTerm e.1 e.2).sum
+
+/-- The tetrahedron's dihedral angle δ = arccos(1/3). -/
+noncomputable def tetDihedral : ℝ := arccos (1 / 3)
+
+/-- α = arccos(√5/5) = arccos(1/√5). -/
+noncomputable def wordAlpha : ℝ := Real.arccos (√5 / 5)
+
+/-- β, with cos² β = 1/3 − 2√5/15. -/
+noncomputable def wordBeta : ℝ := Real.arccos ((3 - √5) / √(3 * (10 - 2 * √5)))
+
+/-- The TI hexagon–pentagon dihedral angle, 142.62°. -/
+noncomputable def theta1 : ℝ := arccos (-√((5 + 2 * √5) / 15))
+
+/-- The TI hexagon–hexagon dihedral angle (the icosahedron's dihedral angle), 138.19°. -/
+noncomputable def theta2 : ℝ := arccos (-(√5 / 3))
+
+/-- The golden ratio. -/
+noncomputable def φ : ℝ := (1 + √5) / 2
+
+/-- The TI edge for icosahedron corners the cyclic permutations of `(0, ±1, ±φ)`, cut at a third. -/
+noncomputable def tiEdge : ℝ := 2 / 3
+
+/-- **The edge list of the C60 Heptahedron** (length, interior dihedral angle): 15 edges. -/
+noncomputable def c60HeptahedronEdges : List (ℝ × ℝ) :=
+  List.replicate 3 (tiEdge, theta1) ++ List.replicate 3 (tiEdge, theta2 / 2) ++
+    List.replicate 6 (√(2 * (5 + √5) / 45), π / 2) ++ List.replicate 3 ((φ + 4 / 3) / √(φ + 2), 2 * π / 5)
+
+/-- ρ_T: the angle between the tetrahedron's corner axis `(1,1,1)` and the neighbouring face axis `(−1,1,1)`. -/
+noncomputable def rhoT : ℝ :=
+  arccos ((1 * (-1) + 1 * 1 + 1 * 1) / (√(1 ^ 2 + 1 ^ 2 + 1 ^ 2) * √((-1) ^ 2 + 1 ^ 2 + 1 ^ 2)))
+
+/-- ρ_C: the angle between the cube's corner axis `(1,1,1)` and the neighbouring face axis `(0,0,1)`. -/
+noncomputable def rhoC : ℝ :=
+  arccos ((1 * 0 + 1 * 0 + 1 * 1) / (√(1 ^ 2 + 1 ^ 2 + 1 ^ 2) * √(0 ^ 2 + 0 ^ 2 + 1 ^ 2)))
+
+/-- The edge list of the flat T piece (tetrahedron edge `a`; `ℓ₁, ℓ₂` the lengths of the edges at rational angles). -/
+noncomputable def flatTEdges (a ℓ₁ ℓ₂ : ℝ) : List (ℝ × ℝ) :=
+  List.replicate 3 (a / 3, tetDihedral / 2) ++ List.replicate 3 (a / 3, π - rhoT) ++
+    List.replicate 6 (ℓ₁, π / 2) ++ List.replicate 3 (ℓ₂, 2 * π / 3)
+
+/-- The edge list of the flat C piece at 1/3 (cube edge `a`). -/
+noncomputable def flatCEdges (a ℓ₁ ℓ₂ : ℝ) : List (ℝ × ℝ) :=
+  List.replicate 4 (a / 3, π / 4) ++ List.replicate 4 (√2 * a / 3, π - rhoC) ++
+    List.replicate 8 (ℓ₁, π / 2) ++ List.replicate 4 (ℓ₂, 2 * π / 3)
+
+/-- ρ_D: the angle between the dodecahedron's corner axis `(1,1,1)` and the axis `(0,1,φ)` of a face through that
+corner. -/
+noncomputable def rhoD : ℝ :=
+  arccos ((1 * 0 + 1 * 1 + 1 * φ) / (√(1 ^ 2 + 1 ^ 2 + 1 ^ 2) * √(0 ^ 2 + 1 ^ 2 + φ ^ 2)))
+
+/-- The dodecahedron's interior dihedral angle: π minus the angle between the outward normals `(0,1,φ)` and
+`(0,−1,φ)` of two adjacent faces. -/
+noncomputable def dodDihedral : ℝ :=
+  π - arccos ((0 * 0 + 1 * (-1) + φ * φ) / (√(0 ^ 2 + 1 ^ 2 + φ ^ 2) * √(0 ^ 2 + (-1) ^ 2 + φ ^ 2)))
+
+/-- The edge list of the flat D piece at 1/3 (dodecahedron edge `a`). -/
+noncomputable def flatDEdges (a ℓ₁ ℓ₂ : ℝ) : List (ℝ × ℝ) :=
+  List.replicate 5 (a / 3, dodDihedral / 2) ++ List.replicate 5 (φ * a / 3, π - rhoD) ++
+    List.replicate 10 (ℓ₁, π / 2) ++ List.replicate 5 (ℓ₂, 2 * π / 3)
+
+/-- The edge list of the deep flat C piece (cube edge `a`, cut at `1 − √2/2`, the truncated cube). -/
+noncomputable def flatCDeepEdges (a ℓ₁ ℓ₂ : ℝ) : List (ℝ × ℝ) :=
+  List.replicate 4 ((√2 - 1) * a, π / 4) ++ List.replicate 4 ((√2 - 1) * a, π - rhoC) ++
+    List.replicate 8 (ℓ₁, π / 2) ++ List.replicate 4 (ℓ₂, 2 * π / 3)
+
+/-- The edge list of the deep flat D piece (dodecahedron edge `a`, cut at `(5 − √5)/10`, the truncated
+dodecahedron). -/
+noncomputable def flatDDeepEdges (a ℓ₁ ℓ₂ : ℝ) : List (ℝ × ℝ) :=
+  List.replicate 5 (√5 * a / 5, dodDihedral / 2) ++ List.replicate 5 (√5 * a / 5, π - rhoD) ++
+    List.replicate 10 (ℓ₁, π / 2) ++ List.replicate 5 (ℓ₂, 2 * π / 3)
+
+/-- θ₁ = α + β. -/
+theorem theta1_eq : theta1 = wordAlpha + wordBeta := by apply HeptahedraLadder.C60.theta1_eq <;> assumption
+
+/-- θ₂ = 2π − α − 2β. -/
+theorem theta2_eq : theta2 = 2 * π - wordAlpha - 2 * wordBeta := by apply HeptahedraLadder.C60.theta2_eq <;> assumption
+
+/-- **Theorem 5**: the Dehn invariant of the C60 Heptahedron's edge list is `1 ⊗ [α]` (`(3/2) a ⊗ α`, `a = 2/3`) … -/
+theorem dehn_c60Heptahedron :
+    dehn c60HeptahedronEdges = (1 : ℝ) ⊗ₜ[ℚ] (Submodule.Quotient.mk wordAlpha : Angle) := by apply HeptahedraLadder.C60.dehn_c60Heptahedron <;> assumption
+
+/-- … which is not zero. -/
+theorem dehn_c60Heptahedron_ne_zero : dehn c60HeptahedronEdges ≠ 0 := by apply HeptahedraLadder.C60.dehn_c60Heptahedron_ne_zero <;> assumption
+
+/-- **Theorem 6, flat T piece**: `−(1/2) a ⊗ [δ]` … -/
+theorem dehn_flatT (a ℓ₁ ℓ₂ : ℝ) :
+    dehn (flatTEdges a ℓ₁ ℓ₂) = (-(1 / 2) * a) ⊗ₜ[ℚ] (Submodule.Quotient.mk tetDihedral : Angle) := by apply HeptahedraLadder.Flat.dehn_flatT <;> assumption
+
+/-- … not zero for `a ≠ 0`. -/
+theorem dehn_flatT_ne_zero {a : ℝ} (ha : a ≠ 0) (ℓ₁ ℓ₂ : ℝ) : dehn (flatTEdges a ℓ₁ ℓ₂) ≠ 0 := by apply HeptahedraLadder.Flat.dehn_flatT_ne_zero <;> assumption
+
+/-- **Theorem 6, flat C piece**: `(2√2/3) a ⊗ [δ]` … -/
+theorem dehn_flatC (a ℓ₁ ℓ₂ : ℝ) :
+    dehn (flatCEdges a ℓ₁ ℓ₂) = (2 * √2 / 3 * a) ⊗ₜ[ℚ] (Submodule.Quotient.mk tetDihedral : Angle) := by apply HeptahedraLadder.Flat.dehn_flatC <;> assumption
+
+/-- … not zero for `a ≠ 0`. -/
+theorem dehn_flatC_ne_zero {a : ℝ} (ha : a ≠ 0) (ℓ₁ ℓ₂ : ℝ) : dehn (flatCEdges a ℓ₁ ℓ₂) ≠ 0 := by apply HeptahedraLadder.Flat.dehn_flatC_ne_zero <;> assumption
+
+/-- **Theorem 6, flat D piece**: `−(5/6) a ⊗ [α] + (5φ/3) a ⊗ [α + β]` … -/
+theorem dehn_flatD (a ℓ₁ ℓ₂ : ℝ) :
+    dehn (flatDEdges a ℓ₁ ℓ₂) =
+      (-(5 / 6) * a) ⊗ₜ[ℚ] (Submodule.Quotient.mk wordAlpha : Angle) +
+        (5 * φ * a / 3) ⊗ₜ[ℚ] (Submodule.Quotient.mk (wordAlpha + wordBeta) : Angle) := by apply HeptahedraLadder.Flat.dehn_flatD <;> assumption
+
+/-- … not zero for `a ≠ 0`. -/
+theorem dehn_flatD_ne_zero {a : ℝ} (ha : a ≠ 0) (ℓ₁ ℓ₂ : ℝ) : dehn (flatDEdges a ℓ₁ ℓ₂) ≠ 0 := by apply HeptahedraLadder.Flat.dehn_flatD_ne_zero <;> assumption
+
+/-- The icosahedron's dihedral angle θ₂ = arccos(−√5/3) is not a rational multiple of π. -/
+theorem theta2_not_ratPi : theta2 ∉ ratPi := by apply HeptahedraLadder.Flat.theta2_not_ratPi <;> assumption
+
+/-- **Theorem 6, deep flat C piece**: `(2√2 − 2) a ⊗ [δ]` … -/
+theorem dehn_flatCDeep (a ℓ₁ ℓ₂ : ℝ) :
+    dehn (flatCDeepEdges a ℓ₁ ℓ₂) = ((2 * √2 - 2) * a) ⊗ₜ[ℚ] (Submodule.Quotient.mk tetDihedral : Angle) := by
+  apply HeptahedraLadder.Flat.dehn_flatCDeep <;> assumption
+
+/-- … not zero for `a ≠ 0`. -/
+theorem dehn_flatCDeep_ne_zero {a : ℝ} (ha : a ≠ 0) (ℓ₁ ℓ₂ : ℝ) : dehn (flatCDeepEdges a ℓ₁ ℓ₂) ≠ 0 := by apply HeptahedraLadder.Flat.dehn_flatCDeep_ne_zero <;> assumption
+
+/-- **Theorem 6, deep flat D piece**: `−(√5/2) a ⊗ [θ₂]` … -/
+theorem dehn_flatDDeep (a ℓ₁ ℓ₂ : ℝ) :
+    dehn (flatDDeepEdges a ℓ₁ ℓ₂) = (-(√5 / 2) * a) ⊗ₜ[ℚ] (Submodule.Quotient.mk theta2 : Angle) := by apply HeptahedraLadder.Flat.dehn_flatDDeep <;> assumption
+
+/-- … not zero for `a ≠ 0`. -/
+theorem dehn_flatDDeep_ne_zero {a : ℝ} (ha : a ≠ 0) (ℓ₁ ℓ₂ : ℝ) : dehn (flatDDeepEdges a ℓ₁ ℓ₂) ≠ 0 := by apply HeptahedraLadder.Flat.dehn_flatDDeep_ne_zero <;> assumption
+
+end Dehn
+
+/-! ## No lattice-periodic tiling (Theorems 5 and 6) -/
+
+namespace Tiling
+
+open scoped Pointwise
+
+/-- Euclidean 3-space. -/
+abbrev Space := EuclideanSpace ℝ (Fin 3)
+
+/-- `P` is a convex body: compact, convex, with non-empty interior -/
+def IsConvexBody (P : Set Space) : Prop :=
+  IsCompact P ∧ Convex ℝ P ∧ (interior P).Nonempty
+
+/-- **the isometric copies `g i '' P` tile space**: (d) `P` is a convex body (compact, convex, non-empty
+interior), the index type is countable, and the copies (a) cover space, (b) have pairwise disjoint interiors, and
+(c) are locally finite: every bounded set meets only finitely many of them -/
+def IsTiling {ι : Type} (P : Set Space) (g : ι → Space ≃ᵃⁱ[ℝ] Space) : Prop :=
+  IsConvexBody P ∧ Countable ι ∧ (⋃ i, g i '' P) = univ ∧
+    (Pairwise fun i j => Disjoint (interior (g i '' P)) (interior (g j '' P))) ∧
+    ∀ B : Set Space, Bornology.IsBounded B → {i | (g i '' P ∩ B).Nonempty}.Finite
+
+/-! The flat pieces, each the intersection of its face half-spaces `inner ℝ (N i) x ≤ b i`: faces 0 to `k − 1` the
+lateral faces through the centre, then the `k` corner cuts (square to the corner axes, at a third of the edge),
+then the face plane. Flat T on the tetrahedron `(1,1,1), (1,−1,−1), (−1,1,−1), (−1,−1,1)`; flat C on the cube
+`[−1,1]³`; flat D on the dodecahedron with corners `(±1,±1,±1)` and the cyclic permutations of
+`(0, ±φ, ±1/φ)`. -/
+
+noncomputable def fTN : Fin 7 → Space :=
+  ![!₂[0, (-2), 2],
+    !₂[(-2), (-2), 0],
+    !₂[(-2), 0, 2],
+    !₂[1, 1, 1],
+    !₂[1, (-1), (-1)],
+    !₂[(-1), 1, (-1)],
+    !₂[1, 1, (-1)]]
+
+noncomputable def fTB : Fin 7 → ℝ :=
+  ![0, 0, 0, (5 / 3), (5 / 3), (5 / 3), 1]
+
+noncomputable def fCN : Fin 9 → Space :=
+  ![!₂[0, 2, (-2)],
+    !₂[(-2), 0, (-2)],
+    !₂[0, (-2), (-2)],
+    !₂[2, 0, (-2)],
+    !₂[1, 1, 1],
+    !₂[(-1), 1, 1],
+    !₂[(-1), (-1), 1],
+    !₂[1, (-1), 1],
+    !₂[0, 0, 1]]
+
+noncomputable def fCB : Fin 9 → ℝ :=
+  ![0, 0, 0, 0, (7 / 3), (7 / 3), (7 / 3), (7 / 3), 1]
+
+noncomputable def fDN : Fin 11 → Space :=
+  ![!₂[1, ((-1 / 2) + (1 / 2) * √5), ((-1 / 2) + (-1 / 2) * √5)],
+    !₂[(-1), ((-1 / 2) + (1 / 2) * √5), ((-1 / 2) + (-1 / 2) * √5)],
+    !₂[((-1 / 2) + (-1 / 2) * √5), (-1), ((1 / 2) + (-1 / 2) * √5)],
+    !₂[0, (-2), 0],
+    !₂[((1 / 2) + (1 / 2) * √5), (-1), ((1 / 2) + (-1 / 2) * √5)],
+    !₂[1, 1, 1],
+    !₂[0, ((1 / 2) + (1 / 2) * √5), ((-1 / 2) + (1 / 2) * √5)],
+    !₂[(-1), 1, 1],
+    !₂[((1 / 2) + (-1 / 2) * √5), 0, ((1 / 2) + (1 / 2) * √5)],
+    !₂[((-1 / 2) + (1 / 2) * √5), 0, ((1 / 2) + (1 / 2) * √5)],
+    !₂[0, 1, ((1 / 2) + (1 / 2) * √5)]]
+
+noncomputable def fDB : Fin 11 → ℝ :=
+  ![0, 0, 0, 0, 0, (2 + (1 / 3) * √5), (2 + (1 / 3) * √5), (2 + (1 / 3) * √5), (2 + (1 / 3) * √5), (2 + (1 / 3) * √5), ((3 / 2) + (1 / 2) * √5)]
+
+noncomputable def fC2N : Fin 9 → Space :=
+  ![!₂[0, 2, (-2)],
+    !₂[(-2), 0, (-2)],
+    !₂[0, (-2), (-2)],
+    !₂[2, 0, (-2)],
+    !₂[1, 1, 1],
+    !₂[(-1), 1, 1],
+    !₂[(-1), (-1), 1],
+    !₂[1, (-1), 1],
+    !₂[0, 0, 1]]
+
+noncomputable def fC2B : Fin 9 → ℝ :=
+  ![0, 0, 0, 0, (1 + √2), (1 + √2), (1 + √2), (1 + √2), 1]
+
+noncomputable def fD2N : Fin 11 → Space :=
+  ![!₂[1, ((-1 / 2) + (1 / 2) * √5), ((-1 / 2) + (-1 / 2) * √5)],
+    !₂[(-1), ((-1 / 2) + (1 / 2) * √5), ((-1 / 2) + (-1 / 2) * √5)],
+    !₂[((-1 / 2) + (-1 / 2) * √5), (-1), ((1 / 2) + (-1 / 2) * √5)],
+    !₂[0, (-2), 0],
+    !₂[((1 / 2) + (1 / 2) * √5), (-1), ((1 / 2) + (-1 / 2) * √5)],
+    !₂[1, 1, 1],
+    !₂[0, ((1 / 2) + (1 / 2) * √5), ((-1 / 2) + (1 / 2) * √5)],
+    !₂[(-1), 1, 1],
+    !₂[((1 / 2) + (-1 / 2) * √5), 0, ((1 / 2) + (1 / 2) * √5)],
+    !₂[((-1 / 2) + (1 / 2) * √5), 0, ((1 / 2) + (1 / 2) * √5)],
+    !₂[0, 1, ((1 / 2) + (1 / 2) * √5)]]
+
+noncomputable def fD2B : Fin 11 → ℝ :=
+  ![0, 0, 0, 0, 0, (1 + (4 / 5) * √5), (1 + (4 / 5) * √5), (1 + (4 / 5) * √5), (1 + (4 / 5) * √5), (1 + (4 / 5) * √5), ((3 / 2) + (1 / 2) * √5)]
+
+/-- The flat T piece. -/
+def fTSet : Set Space := {x | ∀ i, inner ℝ (fTN i) x ≤ fTB i}
+
+/-- The flat C piece. -/
+def fCSet : Set Space := {x | ∀ i, inner ℝ (fCN i) x ≤ fCB i}
+
+/-- The flat D piece. -/
+def fDSet : Set Space := {x | ∀ i, inner ℝ (fDN i) x ≤ fDB i}
+
+/-- The deep flat C piece (cube `[−1,1]³` cut at `1 − √2/2` of its edges). -/
+def fC2Set : Set Space := {x | ∀ i, inner ℝ (fC2N i) x ≤ fC2B i}
+
+/-- The deep flat D piece (dodecahedron cut at `(5 − √5)/10` of its edges). -/
+def fD2Set : Set Space := {x | ∀ i, inner ℝ (fD2N i) x ≤ fD2B i}
+
+/-- **Theorem 5, periodic case**: the C60 Heptahedron (the piece `C60Cover.c60Heptahedron 0` of Theorem 4), at
+any size `a > 0` and in any position `g`, has no lattice-periodic tiling of space by congruent copies, mirror
+images allowed: for no lattice basis `v` (with dual vectors `d`) and no finitely many isometries `G (k, 0)`,
+`k < m`, do the copies `G (k, x) '' P`, `G (k, x)` = (translation by `∑ x r • v r`) ∘ `G (k, 0)`, tile space. -/
+theorem c60Heptahedron_no_periodicTiling {a : ℝ} (ha : 0 < a) (g : Space ≃ᵃⁱ[ℝ] Space) (v d : Fin 3 → Space)
+    (hvd : ∀ r s, inner ℝ (d r) (v s) = if r = s then (1 : ℝ) else 0) {m : ℕ}
+    (G : Fin m × (Fin 3 → ℤ) → Space ≃ᵃⁱ[ℝ] Space)
+    (hG : ∀ k x z, G (k, x) z = (∑ r, (x r : ℝ) • v r) + G (k, 0) z) :
+    ¬ IsTiling (g '' (a • {x : Space | (fun i => x i) ∈ C60Cover.c60Heptahedron 0})) G := by apply HeptahedraLadder.NoTiling.c60Heptahedron_no_periodicTiling <;> assumption
+
+/-- **Theorem 6, periodic case, flat T piece.** -/
+theorem flatT_no_periodicTiling {a : ℝ} (ha : 0 < a) (g : Space ≃ᵃⁱ[ℝ] Space) (v d : Fin 3 → Space)
+    (hvd : ∀ r s, inner ℝ (d r) (v s) = if r = s then (1 : ℝ) else 0) {m : ℕ}
+    (G : Fin m × (Fin 3 → ℤ) → Space ≃ᵃⁱ[ℝ] Space)
+    (hG : ∀ k x z, G (k, x) z = (∑ r, (x r : ℝ) • v r) + G (k, 0) z) : ¬ IsTiling (g '' (a • fTSet)) G := by
+  apply HeptahedraLadder.NoTiling.flatT_no_periodicTiling <;> assumption
+
+/-- **Theorem 6, periodic case, flat C piece.** -/
+theorem flatC_no_periodicTiling {a : ℝ} (ha : 0 < a) (g : Space ≃ᵃⁱ[ℝ] Space) (v d : Fin 3 → Space)
+    (hvd : ∀ r s, inner ℝ (d r) (v s) = if r = s then (1 : ℝ) else 0) {m : ℕ}
+    (G : Fin m × (Fin 3 → ℤ) → Space ≃ᵃⁱ[ℝ] Space)
+    (hG : ∀ k x z, G (k, x) z = (∑ r, (x r : ℝ) • v r) + G (k, 0) z) : ¬ IsTiling (g '' (a • fCSet)) G := by
+  apply HeptahedraLadder.NoTiling.flatC_no_periodicTiling <;> assumption
+
+/-- **Theorem 6, periodic case, flat D piece.** -/
+theorem flatD_no_periodicTiling {a : ℝ} (ha : 0 < a) (g : Space ≃ᵃⁱ[ℝ] Space) (v d : Fin 3 → Space)
+    (hvd : ∀ r s, inner ℝ (d r) (v s) = if r = s then (1 : ℝ) else 0) {m : ℕ}
+    (G : Fin m × (Fin 3 → ℤ) → Space ≃ᵃⁱ[ℝ] Space)
+    (hG : ∀ k x z, G (k, x) z = (∑ r, (x r : ℝ) • v r) + G (k, 0) z) : ¬ IsTiling (g '' (a • fDSet)) G := by
+  apply HeptahedraLadder.NoTiling.flatD_no_periodicTiling <;> assumption
+
+/-- **Theorem 6, periodic case, deep flat C piece.** -/
+theorem flatCDeep_no_periodicTiling {a : ℝ} (ha : 0 < a) (g : Space ≃ᵃⁱ[ℝ] Space) (v d : Fin 3 → Space)
+    (hvd : ∀ r s, inner ℝ (d r) (v s) = if r = s then (1 : ℝ) else 0) {m : ℕ}
+    (G : Fin m × (Fin 3 → ℤ) → Space ≃ᵃⁱ[ℝ] Space)
+    (hG : ∀ k x z, G (k, x) z = (∑ r, (x r : ℝ) • v r) + G (k, 0) z) : ¬ IsTiling (g '' (a • fC2Set)) G := by
+  apply HeptahedraLadder.NoTiling.flatCDeep_no_periodicTiling <;> assumption
+
+/-- **Theorem 6, periodic case, deep flat D piece.** -/
+theorem flatDDeep_no_periodicTiling {a : ℝ} (ha : 0 < a) (g : Space ≃ᵃⁱ[ℝ] Space) (v d : Fin 3 → Space)
+    (hvd : ∀ r s, inner ℝ (d r) (v s) = if r = s then (1 : ℝ) else 0) {m : ℕ}
+    (G : Fin m × (Fin 3 → ℤ) → Space ≃ᵃⁱ[ℝ] Space)
+    (hG : ∀ k x z, G (k, x) z = (∑ r, (x r : ℝ) • v r) + G (k, 0) z) : ¬ IsTiling (g '' (a • fD2Set)) G := by
+  apply HeptahedraLadder.NoTiling.flatDDeep_no_periodicTiling <;> assumption
+
+end Tiling
+
+end
+
+end DictoCubeC60

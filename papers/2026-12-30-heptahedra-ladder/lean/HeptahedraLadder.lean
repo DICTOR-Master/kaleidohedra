@@ -1,6 +1,13 @@
 import HeptahedraLadder.Lattice
 import HeptahedraLadder.HalfCube
+import HeptahedraLadder.Regroup
 import HeptahedraLadder.C60Dehn
 import HeptahedraLadder.C60Cover
 import HeptahedraLadder.FlatDehn
 import HeptahedraLadder.FaceToFace
+import HeptahedraLadder.FlatEdges
+import HeptahedraLadder.FlatEdgesD
+import HeptahedraLadder.FlatEdgesDeep
+import HeptahedraLadder.C60Edges
+import HeptahedraLadder.DehnPeriodic
+import HeptahedraLadder.NoTiling
