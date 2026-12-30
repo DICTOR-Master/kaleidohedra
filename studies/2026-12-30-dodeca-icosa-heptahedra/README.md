@@ -552,3 +552,82 @@ pp. 8, 9, 14; Papadopolos-Ogievetsky 1999. The corner-cut families and the resul
 Credit for the methods: Mann 1965, Conway-Jones 1976, Niven, Debrunner 1980, Besicovitch 1940.
 
 With Claude (Anthropic).
+
+## CORNER-CUT FAMILY: CLOSING THE CASES (30 Dec)
+
+PURPOSE. Follow-up to tie T3 (section "T3 TIE: CORNER-CUT FAMILY"): close the open cases, so that for every member of each
+corner-cut family either D = 0 only at the DICTO end is proved, or the remaining obstacle is named exactly.
+
+KNOWN (not redone): the explicit Dehn invariants, the reduction to Case A / Case B, Case A for T, I, C (Mann), Case B to
+denominator 5000 (T, I) and 2000 (C), D at rational c to denominator 40 (section T3 TIE). Theorems used: Kronecker (an algebraic
+integer all of whose conjugates have modulus 1 is a root of unity); in a CM field complex conjugation commutes with every
+embedding; ideal norms are multiplicative. The idea of reading angles through prime-ideal factorisations of e^{i theta} is the
+one Conway, Radin and Sadun 1999 use for angles with rational squared trigonometric functions (credit for the method).
+
+METHOD. scripts/t3_close_caseB.py on the compute host, results/t3_close_caseB.out: 18 PASS, 0 FAIL, FINAL ok, 1 s. Exact
+(modular arithmetic and integer inequalities); 50-digit numbers only to check that the closed forms below equal the recorded
+cos formulas at sample members (3 per solid).
+
+1. CLOSED FORMS IN CASE B (checked against the recorded formulas). Write r = p/q in lowest terms.
+- T: E = 27p^2 - q^2 > 0, t = (5 + 2 sqrt2 sqrt(E)/q)/9; e^{i alpha} = w/|w|, w = sqrt2(1 - 2t) + i(1 - t); e^{i beta} = gamma/|gamma|,
+  gamma = sqrt(E) + 3pi; |gamma|^2 = 36p^2 - q^2.
+- I: Delta0 = 18(5 + sqrt5)p^2 - (6 + 2 sqrt5)q^2, t = ((11 + 3 sqrt5) - 2 sqrt(Delta0)/q)/(3(5 + sqrt5)); w = (1 - 2t) + i phi^2 (1 - t);
+  gamma = -sqrt(Delta0)/phi + 6 i phi p; |gamma phi|^2 = 4 phi^2 (36p^2 - q^2) (the same 36p^2 - q^2 as T).
+- C: c = 1 - sqrt(6p^2 - 8q^2)/q; e^{i phi_AS} = w/|w|, w = sqrt2 c + i(3 - c); e^{i phi_CA} = gamma/|gamma|, gamma = sqrt(6p^2 - 8q^2) + i sqrt2 p.
+So X = e^{2i psi} (w/conj(w) times e^{i delta}) and Y = e^{2i beta} = gamma/conj(gamma) lie in K = Q(i, sqrt2, sqrt E) (T),
+Q(i, sqrt5, sqrt Delta0) (I), Q(i, sqrt2, sqrt(6p^2 - 8q^2)) (C): degree <= 8, and CM (the real radicands are totally positive;
+for I, Delta0 and its conjugate are both > 0 on the family's range).
+
+2. CASE B FOR ALL r (PROVED, T, I, C). D = 0 iff Z = X^q' Y^p' is a root of unity (p'/q' = 6p/q in lowest terms for T, I;
+p/q for C). Then q' v_P(X) + p' v_P(Y) = 0 at every prime P of K, so q' divides v_P(Y).
+- If Y is not a root of unity it is not a unit (Kronecker, CM), so some P has P^q' dividing gamma or its conjugate, hence
+  2^q' <= |N_{K/Q}(gamma)|. Bounds: T (36p^2 - q^2)^4 < (q^2/2)^4; I (16 (36p^2 - q^2)^2)^2 < 256 (2.62 q^2)^4; C (8(p^2 - q^2))^4 <
+  (4q^2)^4; and q' >= q/6 (T, I), q' = q (C). This fails for q >= 389 (T), 514 (I), 55 (C).
+- If Y is a root of unity then so is X, so both angles are in Q pi: Case A, whose only member is the DICTO end, where r is
+  irrational. So no member with q at or above those bounds has D = 0.
+- Below the bounds, each member is certified exactly: reduce modulo a prime l = 1 mod 240 holding every square root needed,
+  for both signs of the parameter's root, and check Z^240 != 1 mod l (every root of unity in K has order dividing 240). All 534
+  (T), 2681 (I) and 63 (C) members certified. This is independent of the 60-digit check of section T3 TIE, which covers the
+  same members and agrees.
+- CONTROLS: planted X = Y = i (a root of unity) is never certified; the T DICTO end (X = 1, Y = e^{2 pi i/3}) is not certified;
+  a known non-zero member (T, r = 9/46) is certified.
+
+3. D, TRANSCENDENTAL c (PROVED). The corner K_v has vertices v, A (fixed), S = v + sigma(F - v), C = t v with sigma, t linear in c,
+sigma in [sigma_sq, 1/3] > 0 and t <= t_sq < 1, so its volume sigma(t - 1) det(v' - v, F - v, v)/3 never vanishes: its lengths and
+dihedral angles are real-analytic on (0, 1), and e^{i phi}, the lengths and e^{i theta} are algebraic over Qbar(c). D(c0) = 0
+means finitely many Q-linear relations among the four lengths and finitely many equations prod e^{i n phi} = root of unity. An
+element of a finite extension of Qbar(c) that vanishes at a transcendental c0 vanishes identically (its minimal polynomial's
+constant term, a polynomial over Qbar, would vanish at c0). So the same relations hold on all of (0, 1), and D(c) = 0 there,
+contradicting D(1/2) != 0 (section T3 TIE). Hence D != 0 at every transcendental c. (This uses the T3 TIE formula for D_D,
+built from three disjoint cut corners on the whole family.)
+
+4. D, ALGEBRAIC IRRATIONAL c: OPEN. OBSTACLE: the method of 2 needs one free rational ratio and a CM field of bounded degree.
+For D, c of degree d gives a field of degree growing with d, not CM when c has non-real conjugates, and up to four lengths
+whose Q-relations can take several shapes (rank 1: three rational length ratios, two conditions on c; rank 2 to 4: two or
+more multiplicative conditions on the curve c -> (e^{2i phi_AS}, e^{2i phi_SC}, e^{2i phi_CA})). The natural tool for rank >= 2
+is the finiteness of points of a curve in a torus on algebraic subgroups of codimension >= 2 (Maurin 2008; Bombieri, Masser,
+Zannier), which gives finiteness but not the points; it was not applied here. Rank 1 is a rational-points problem on the
+curve of two rational length ratios. Neither was done.
+
+5. LEAN (not started). Case B needs Kronecker (in Mathlib, as the theorem that an algebraic integer whose conjugates all have
+norm 1 is a root of unity), ideal norms and the closed forms: moderate. Case A needs Mann's theorem on vanishing sums of roots
+of unity, which is not in Mathlib: that is the main cost of formalising T and I, and it should be scoped before any build.
+
+ANSWER.
+| solid | result |
+|---|---|
+| T | PROVED for all members: D = 0 only at t = 2/3 (the DICTO Heptahedron) |
+| I | PROVED for all members: D = 0 only at t = 2/3 |
+| C | PROVED for all members: D = 0 only at c = 0 |
+| D | D = 0 at c = 0; D != 0 at every rational c with denominator <= 40 and every transcendental c; OPEN for algebraic irrational c and for rational c of denominator > 40 |
+| O | one member (the half cube), known |
+
+PRIOR ART. Library (ask-library, 1 query: multiplicatively dependent algebraic numbers on a curve, Kronecker in CM fields,
+unlikely intersections, Dehn invariant in a one-parameter family): Conway-Radin-Sadun 1999 (the ideal-factorisation method,
+credited above); Cuitun Coronado 2022; Cresson-Viu-Sos 2019; Singer 1938 (not relevant). The closure of the corner-cut
+families: not found in the sources checked.
+
+FINAL: T, I, C closed (D = 0 only at the DICTO end), conditional on Case A of section T3 TIE (Mann) and the T3 TIE formulas; D
+open for algebraic irrational c and for rational c with denominator > 40.
+
+With Claude (Anthropic).

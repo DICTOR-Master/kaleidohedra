@@ -1,0 +1,25 @@
+=== 1. closed forms of X and Y against the recorded cos formulas ===
+PASS T r = 9/46: t in (5/9, 2/3), m^2 = 8 r^2, e^(i alpha) = w/|w|, e^(i beta) = gamma/|gamma|
+PASS T r = 19/97: t in (5/9, 2/3), m^2 = 8 r^2, e^(i alpha) = w/|w|, e^(i beta) = gamma/|gamma|
+PASS T r = 1/5: t in (5/9, 2/3), m^2 = 8 r^2, e^(i alpha) = w/|w|, e^(i beta) = gamma/|gamma|
+PASS I r = 3/10: t in (2/3, t_sq), m^2 = 4 r^2, e^(i alpha) = w/|w|, e^(i beta) = gamma/|gamma|, |gamma|^2 = 4 phi^2 (36p^2 - q^2)
+PASS I r = 5/17: t in (2/3, t_sq), m^2 = 4 r^2, e^(i alpha) = w/|w|, e^(i beta) = gamma/|gamma|, |gamma|^2 = 4 phi^2 (36p^2 - q^2)
+PASS I r = 13/42: t in (2/3, t_sq), m^2 = 4 r^2, e^(i alpha) = w/|w|, e^(i beta) = gamma/|gamma|, |gamma|^2 = 4 phi^2 (36p^2 - q^2)
+PASS C r = 6/5: c in (0, 1), |CA| = r |AS|, e^(i phi_AS) = w/|w|, e^(i phi_CA) = gamma/|gamma|
+PASS C r = 7/6: c in (0, 1), |CA| = r |AS|, e^(i phi_AS) = w/|w|, e^(i phi_CA) = gamma/|gamma|
+PASS C r = 13/11: c in (0, 1), |CA| = r |AS|, e^(i phi_AS) = w/|w|, e^(i phi_CA) = gamma/|gamma|
+=== 2. the valuation bound: 2^q' <= |N(gamma)| <= Nbound(q) fails for q >= Q0 ===
+PASS T: 2^(q/6) > Nbound(q) for every q >= Q0 = 389 (scanned to 1e5, increasing gap beyond)
+PASS I: 2^(q/6) > Nbound(q) for every q >= Q0 = 514 (scanned to 1e5, increasing gap beyond)
+PASS C: 2^(q/1) > Nbound(q) for every q >= Q0 = 55 (scanned to 1e5, increasing gap beyond)
+=== 3. controls ===
+PASS CONTROL (planted): X = Y = i, a root of unity, is never certified
+PASS CONTROL (DICTO end, T): Z is a root of unity there and is not certified
+PASS CONTROL: a known non-zero member is certified (T, r = 9/46)
+=== 4. every rational r = p/q in the family's range with q < Q0: exact certificate ===
+  I: r runs over (0.283550269451, 0.317018838765)
+PASS T: all 534 members with q < 389 certified (Z^240 != 1 mod a prime, both signs of the root)
+PASS I: all 2681 members with q < 514 certified (Z^240 != 1 mod a prime, both signs of the root)
+PASS C: all 63 members with q < 55 certified (Z^240 != 1 mod a prime, both signs of the root)
+
+FINAL ok  (1 s)
