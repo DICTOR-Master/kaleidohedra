@@ -1,0 +1,42 @@
+=== T ===
+PASS T: t_square = (2 + cos gamma)/3 = 5/9
+PASS T: tetrahedron angle at an outer edge = delta/2  35.264390
+PASS T: cos beta = -(cos alpha cos(delta/2) + sin alpha sin(delta/2)/2) (spherical triangle, face angle 120)
+  e^2 = 8, R^2 = 3, cos gamma = -1/3, cos delta = 1/3
+  |n_cut|^2 = 8*(9*t**2 - 10*t + 3)/27
+  cos alpha(t) = sqrt(2)*(1 - 2*t)/sqrt(9*t**2 - 10*t + 3)
+  cos beta(t)  = sqrt(3)*(9*t - 5)/(6*sqrt(9*t**2 - 10*t + 3))
+  m(t)^2 = (27*t**2 - 30*t + 11)/9   (m = |A C|, the cut edge in a lateral face)
+  cos beta = -((1/2) cos psi + (sqrt(2)/2) sin psi),  psi = alpha + delta/2
+  DICTO end t = 2/3: alpha 144.7356103  beta 60.0  psi 180.0 deg  m/e 0.204124145232
+  square end t = t_square: alpha 109.4712206  beta 90.0  psi 144.7356103 deg  m/e 0.19245008973
+PASS T: DICTO end psi = pi, beta = pi - 2pi/q
+PASS T: square end beta = pi/2
+=== I ===
+PASS I: t_square = (2 + cos gamma)/3 = sqrt(5)/15 + 2/3
+PASS I: tetrahedron angle at an outer edge = delta/2  69.094843
+PASS I: cos beta = -(cos alpha cos(delta/2) + sin alpha sin(delta/2)/2) (spherical triangle, face angle 120)
+  e^2 = 4, R^2 = sqrt(5)/2 + 5/2, cos gamma = sqrt(5)/5, cos delta = -sqrt(5)/3
+  |n_cut|^2 = 2*(3*sqrt(5)*t**2 + 15*t**2 - 22*t - 6*sqrt(5)*t + 3*sqrt(5) + 9)/27
+  cos alpha(t) = sqrt(2)*(1 - 2*t)/sqrt(3*sqrt(5)*t**2 + 15*t**2 - 22*t - 6*sqrt(5)*t + 3*sqrt(5) + 9)
+  cos beta(t)  = (3*sqrt(30)*t - 2*sqrt(30) - sqrt(6))/(6*sqrt(3*sqrt(5)*t**2 + 15*t**2 - 22*t - 6*sqrt(5)*t + 3*sqrt(5) + 9))
+  m(t)^2 = (9*sqrt(5)*t**2 + 45*t**2 - 66*t - 18*sqrt(5)*t + 9*sqrt(5) + 29)/18   (m = |A C|, the cut edge in a lateral face)
+  cos beta = -((1/4 - sqrt(5)/4) cos psi + (1/2) sin psi),  psi = alpha + delta/2
+  DICTO end t = 2/3: alpha 110.9051574  beta 108.0  psi 180.0 deg  m/e 0.317018838765
+  square end t = t_square: alpha 142.6226319  beta 90.0  psi 148.2825256 deg  m/e 0.283550269451
+PASS I: DICTO end psi = pi, beta = pi - 2pi/q
+PASS I: square end beta = pi/2
+PASS T: t = 2/3: piece from half-spaces has V/E/F = 10/15/7 and its 15 edges are the formula's (length, angle) list (7 faces: 3 tri, 3 pent, 1 hex)
+PASS T: t = 5/9: piece from half-spaces has V/E/F = 10/15/7 and its 15 edges are the formula's (length, angle) list (7 faces: 3 tri, 3 pent, 1 hex)
+PASS T: t = 3/5: piece from half-spaces has V/E/F = 10/15/7 and its 15 edges are the formula's (length, angle) list (7 faces: 3 tri, 3 pent, 1 hex)
+PASS T: t = 11/18: piece from half-spaces has V/E/F = 10/15/7 and its 15 edges are the formula's (length, angle) list (7 faces: 3 tri, 3 pent, 1 hex)
+  T: edge lists matched
+PASS I: t = 2/3: piece from half-spaces has V/E/F = 10/15/7 and its 15 edges are the formula's (length, angle) list (7 faces: 3 tri, 3 pent, 1 hex)
+PASS I: t = sqrt(5)/15 + 2/3: piece from half-spaces has V/E/F = 10/15/7 and its 15 edges are the formula's (length, angle) list (7 faces: 3 tri, 3 pent, 1 hex)
+PASS I: t = 3/4: piece from half-spaces has V/E/F = 10/15/7 and its 15 edges are the formula's (length, angle) list (7 faces: 3 tri, 3 pent, 1 hex)
+PASS I: t = 7/10: piece from half-spaces has V/E/F = 10/15/7 and its 15 edges are the formula's (length, angle) list (7 faces: 3 tri, 3 pent, 1 hex)
+  I: edge lists matched
+PASS T: t = 3/5: m^2 exact
+PASS I: t = 3/4: m^2 exact
+
+FINAL ok  (57 s)

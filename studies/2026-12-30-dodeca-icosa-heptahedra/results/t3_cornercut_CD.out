@@ -1,0 +1,75 @@
+=== C and D: setup ===
+  C: F = (0, 0, 1), v = (1, 1, 1), v' = (-1, 1, 1); t_sq = 7/9 (0.777777777778), sigma_sq = 1/3 (0.333333333333)
+    tetrahedron edge OF (p = v'): angle 90.0 deg
+    tetrahedron edge Ov (p = v'): angle 60.0 deg
+    tetrahedron edge Op (p = v'): angle 60.0 deg
+    tetrahedron edge Fv (p = v'): angle 90.0 deg
+    tetrahedron edge Fp (p = v'): angle 90.0 deg
+    tetrahedron edge vp (p = v'): angle 45.0 deg
+  D: F = (0, (1/2+1/10*sqrt5), (1/2+3/10*sqrt5)), v = ((-1/2+1/2*sqrt5), 0, (1/2+1/2*sqrt5)), v' = ((1/2-1/2*sqrt5), 0, (1/2+1/2*sqrt5)); t_sq = (2/3+1/9*sqrt5) (0.915118664167), sigma_sq = (5/12-1/12*sqrt5) (0.230327668542)
+    tetrahedron edge OF (p = v'): angle 72.0 deg
+    tetrahedron edge Ov (p = v'): angle 60.0 deg
+    tetrahedron edge Op (p = v'): angle 60.0 deg
+    tetrahedron edge Fv (p = v'): angle 90.0 deg
+    tetrahedron edge Fp (p = v'): angle 90.0 deg
+    tetrahedron edge vp (p = v'): angle 58.2825255885 deg
+PASS C: t_sq = 7/9 and sigma_sq = 1/3 (so the C cut turns about the fixed line A S)
+PASS D: sigma_sq < 1/3 (the D cut line A S moves)
+=== piece checks at rational c (exact): faces, and volume = tet - K_F - 2 K_v (the three corners are disjoint) ===
+PASS C: c = 0: V/E/F = 10/15/7, faces [3, 3, 3, 5, 5, 5, 6], volume exact
+PASS C: c = 1/4: V/E/F = 10/15/7, faces [3, 3, 3, 5, 5, 5, 6], volume exact
+PASS C: c = 1/2: V/E/F = 10/15/7, faces [3, 3, 3, 5, 5, 5, 6], volume exact
+PASS C: c = 3/4: V/E/F = 10/15/7, faces [3, 3, 3, 5, 5, 5, 6], volume exact
+PASS C: c = 1: V/E/F = 8/12/6, faces [3, 3, 4, 4, 5, 5], volume exact
+PASS D: c = 0: V/E/F = 10/15/7, faces [3, 3, 3, 5, 5, 5, 6], volume exact
+PASS D: c = 1/4: V/E/F = 10/15/7, faces [3, 3, 3, 5, 5, 5, 6], volume exact
+PASS D: c = 1/2: V/E/F = 10/15/7, faces [3, 3, 3, 5, 5, 5, 6], volume exact
+PASS D: c = 3/4: V/E/F = 10/15/7, faces [3, 3, 3, 5, 5, 5, 6], volume exact
+PASS D: c = 1: V/E/F = 8/12/6, faces [3, 3, 4, 4, 5, 5], volume exact
+=== the dihedral angles of K_v along the family ===
+  C c = 0: AS: l^2 = 2/9 (0.4714045208), angle 90.0  SC: l^2 = 1/9 (0.3333333333), angle 90.0  CA: l^2 = 1/3 (0.5773502692), angle 60.0
+  C c = 1/2: AS: l^2 = 2/9 (0.4714045208), angle 74.2068309517  SC: l^2 = 1/12 (0.2886751346), angle 90.0  CA: l^2 = 11/36 (0.5527707984), angle 73.221345119
+  C c = 1: AS: l^2 = 2/9 (0.4714045208), angle 54.7356103172  SC: l^2 = 2/27 (0.272165527), angle 90.0  CA: l^2 = 8/27 (0.544331054), angle 90.0
+  D c = 0: AS: l^2 = (2/9-2/45*sqrt5) (0.3504874081), angle 90.0  SC: l^2 = (1/9+2/45*sqrt5) (0.4587939735), angle 72.0  CA: l^2 = 1/3 (0.5773502692), angle 60.0
+  D c = 1/2: AS: l^2 = (5/36-1/90*sqrt5) (0.3377035522), angle 75.3055555975  SC: l^2 = (1/18+2/135*sqrt5) (0.2977960519), angle 81.0766766482  CA: l^2 = 7/36 (0.4409585518), angle 63.5029418682
+  D c = 1: AS: l^2 = 1/9 (0.3333333333), angle 37.3773681406  SC: l^2 = 1/27 (0.1924500897), angle 90.0  CA: l^2 = 4/27 (0.3849001795), angle 90.0
+PASS C: the angle at SC is pi/2 for every c tested (AS is perpendicular to the mirror plane O F v, so every plane through AS is)
+PASS C: |AS| = |v'F|/3 for every c tested (fixed line)
+PASS C: cos phi_CA = -(sqrt2/2) cos phi_AS + (1/2) sin phi_AS (spherical triangle at A; face angle 45 deg) at 5 values of c
+  D: K_v angles move on all three cut edges: {'AS': ('90.0', '37.3773681406'), 'SC': ('72.0', '90.0'), 'CA': ('60.0', '90.0')}
+=== C: explicit Dehn invariant ===
+PASS C: cos phi_CA(c) = (sqrt3/2)(1 - c)/sqrt(c^2 - 2c + 3) at 6 values of c (simplified form)
+  cos phi_AS(c) = sqrt(2)*c/sqrt(2*c**2 + (c - 3)**2) = sqrt2 c / sqrt(3c^2 - 6c + 9),  cos phi_CA(c) = (sqrt3/2)(1 - c)/sqrt(c^2 - 2c + 3)
+  |AS|^2 = 2/9,  |CA|^2(c) = (c**2 - 2*c + 9)/27   (cube edge 2)
+  D_C(c) = -2 [ |AS| (x) phi_AS(c) + |CA|(c) (x) phi_CA(c) ]  (mod Q pi; phi_SC = pi/2 and the fixed tetrahedron angles are rational)
+PASS C: symbolic cos phi_AS agrees with the exact construction at c = 1/3, 2/3
+  phi_AS runs from 90.0 (c = 0, DICTO) to 54.7356103172 deg (c = 1); phi_CA from 60 to 90.0
+PASS C: the 8-term sum = 4 cos phi3 + 2 sqrt2 cos phi1 - 2 sin phi1
+PASS C: no partition of rank 0 or 1 gives a one-parameter family
+  C: x, y are L-th roots of unity, L = 3360; all solutions (phi_AS/pi, phi_CA/pi): [('0', '3/4'), ('0', '5/4'), ('1/2', '1/3'), ('1/2', '5/3'), ('1', '1/4'), ('1', '7/4'), ('3/2', '2/3'), ('3/2', '4/3')]
+  C: phi_AS range of the family [54.7356103172, 90.0] deg; Case A members: [('1/2', '1/3')]
+PASS C: CASE A members = the DICTO end only (phi_AS = pi/2, phi_CA = pi/3)
+PASS CONTROL: 3/7 is reported rational, sqrt2 - 1 is not
+  C: r = |CA|/|AS| runs from 1.22474487139159 (c = 0) to 1.15470053837925 (c = 1); r^2 at the ends: 3/2, 4/3
+  C: |CA|^2 = 1/27 c^2 + -2/27 c + 1/3, vertex at c = 1
+PASS C: |CA| monotone on [0, 1] (vertex outside (0, 1))
+  C: rationals r in the open range with denominator <= 2000: 85218
+PASS C: CASE B: D != 0 for all 85218 of them (degree bound 2^8 for the field of e^(i(phi1 + r phi3)); convergents to 2.1e6)
+=== D: explicit Dehn invariant, and every rational c with denominator <= 40 ===
+  D_D(c) = (c/3) |vv'| (x) theta + -2 sum over AS, SC, CA of l(c) (x) phi(c);  |vv'|^2 = (6-2*sqrt5), theta = 58.2825255885 deg (half the dodecahedron's dihedral angle)
+  D: |AS|^2(c) = c**2*(1/9 - 2*sqrt(5)/45) + c*(-2/9 + 4*sqrt(5)/45) - 2*sqrt(5)/45 + 2/9
+  D: cos phi_AS(c) = N(c) / sqrt(R(c)),  N = c**4*(2/10935 - sqrt(5)/10935) + c**3*(-1/10935 + sqrt(5)/10935) - 4*c**2/10935 + 8*c/10935,  R = c**10*(17/23914845 - 38*sqrt(5)/119574225) + c**9*(-8/13286025 + 32*sqrt(5)/119574225) + c**8*(-362/119574225 + 818*sqrt(5)/597871125) + c**7*(26/4782969 - 1504*sqrt(5)/597871125) + c**6*(566/119574225 - 1046*sqrt(5)/597871125) + c**5*(-1852/119574225 + 3412*sqrt(5)/597871125) + c**4*(32*sqrt(5)/119574225 + 752/119574225) + c**3*(128/13286025 - 224*sqrt(5)/22143375) + c**2*(-32/23914845 + 5024*sqrt(5)/597871125) + c*(-512/39858075 - 128*sqrt(5)/199290375) - 128*sqrt(5)/66430125 + 128/13286025
+PASS D: closed form cos^2 phi_AS agrees with the exact construction at c = 1/3, 3/4
+  D: |SC|^2(c) = c**2*(4*sqrt(5)/135 + 2/27) + c*(-2*sqrt(5)/27 - 4/27) + 2*sqrt(5)/45 + 1/9
+  D: cos phi_SC(c) = N(c) / sqrt(R(c)),  N = c**6*(4*sqrt(5)/98415 + 2/19683) + c**5*(-8*sqrt(5)/19683 - 28/32805) + c**4*(232*sqrt(5)/164025 + 107/32805) + c**3*(-449*sqrt(5)/164025 - 598/98415) + c**2*(14/2187 + 19*sqrt(5)/6561) + c*(-8/2187 - 29*sqrt(5)/18225) + 1/1215 + 7*sqrt(5)/18225,  R = c**12*(16*sqrt(5)/1937102445 + 4/215233605) + c**11*(-1472*sqrt(5)/9685512225 - 656/1937102445) + c**10*(4328*sqrt(5)/3228504075 + 29084/9685512225) + c**9*(-368548*sqrt(5)/48427561125 - 164696/9685512225) + c**8*(1470196*sqrt(5)/48427561125 + 365369/5380840125) + c**7*(-1421302*sqrt(5)/16142520375 - 3177908/16142520375) + c**6*(67138*sqrt(5)/358722675 + 20267279/48427561125) + c**5*(-11608*sqrt(5)/39858075 - 10512002/16142520375) + c**4*(1765172*sqrt(5)/5380840125 + 789452/1076168025) + c**3*(-155956*sqrt(5)/597871125 - 1046098/1793613375) + c**2*(83206*sqrt(5)/597871125 + 186074/597871125) + c*(-596*sqrt(5)/13286025 - 19988/199290375) + 88*sqrt(5)/13286025 + 328/22143375
+PASS D: closed form cos^2 phi_SC agrees with the exact construction at c = 1/3, 3/4
+  D: |CA|^2(c) = 5*c**2/27 - 10*c/27 + 1/3
+  D: cos phi_CA(c) = N(c) / sqrt(R(c)),  N = 5*sqrt(5)*c**5/19683 + c**3*(-35*sqrt(5)/19683 - 5/2187) + c**2*(5/729 + 25*sqrt(5)/6561) + c*(-19/2187 - 34*sqrt(5)/10935) + sqrt(5)/1215 + 1/243,  R = 500*c**10/387420489 + c**9*(-1000/129140163 - 400*sqrt(5)/129140163) + c**8*(16700/387420489 + 2800*sqrt(5)/129140163) + c**7*(-1240*sqrt(5)/14348907 - 23600/129140163) + c**6*(30440*sqrt(5)/129140163 + 207380/387420489) + c**5*(-138080/129140163 - 60128*sqrt(5)/129140163) + c**4*(28456*sqrt(5)/43046721 + 64012/43046721) + c**3*(-15752*sqrt(5)/23914845 - 20624/14348907) + c**2*(7528/7971615 + 10376*sqrt(5)/23914845) + c*(-344/885735 - 448*sqrt(5)/2657205) + 8*sqrt(5)/295245 + 8/98415
+PASS D: closed form cos^2 phi_CA agrees with the exact construction at c = 1/3, 3/4
+PASS D: CONTROL c = 0 (DICTO Heptahedron): every component in Q pi (D = 0)
+PASS D: CONTROL c = 1 (flat cut): some component not in Q pi (D != 0)
+PASS D: every rational c in (0, 1] with denominator <= 40 (490 values) has D != 0
+PASS C: cross-check, every rational c in (0, 1] with denominator <= 40 has D != 0
+PASS C: CONTROL c = 0 has D = 0 by the same test
+
+FINAL ok  (26 s)

@@ -1,0 +1,23 @@
+PASS CONTROL: w = 3/7 is reported rational
+PASS CONTROL: w = sqrt(2) - 1 is not reported rational (no convergent with n <= 2.1e6 within 1e-40)
+PASS CONTROL: w = arccos(1/3)/(2 pi) is not reported rational
+=== T (denominators b <= 5000) ===
+PASS T: m^2 = A (t - t_sq)^2 + m_sq^2 exactly (vertex at the square end), A = 3
+PASS T: r^2 at the square end = 1/27: r is irrational (exact)
+PASS T: r^2 at the DICTO end = 1/24: r is irrational (exact)
+  r = m/e runs over [0.192450089729875, 0.204124145231932] (square end 0.192450089729875, DICTO end 0.204124145231932; both irrational)
+PASS T: CONTROL psi(DICTO end)/(2 pi) is reported rational (= 1/2)
+  rationals r = a/b in the open range with b <= 5000: 88718 (smallest denominator 5: r = 1/5)
+PASS T: CASE B: D != 0 for every one of these 88718 members (psi + 6 r beta not in Q pi)
+=== I (denominators b <= 5000) ===
+PASS I: m^2 = A (t - t_sq)^2 + m_sq^2 exactly (vertex at the square end), A = sqrt(5)/2 + 5/2
+PASS I: r^2 at the square end = sqrt(5)/90 + 1/18: r is irrational (exact)
+PASS I: r^2 at the DICTO end = sqrt(5)/72 + 5/72: r is irrational (exact)
+  r = m/e runs over [0.28355026945068, 0.317018838765051] (square end 0.28355026945068, DICTO end 0.317018838765051; both irrational)
+PASS I: CONTROL psi(DICTO end)/(2 pi) is reported rational (= 1/2)
+  rationals r = a/b in the open range with b <= 5000: 254372 (smallest denominator 7: r = 2/7)
+PASS I: CASE B: D != 0 for every one of these 254372 members (psi + 6 r beta not in Q pi)
+
+343090 Case B members decided in all
+
+FINAL ok  (72 s)

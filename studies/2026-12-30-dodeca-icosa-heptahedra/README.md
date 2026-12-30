@@ -438,3 +438,117 @@ is free of rank <= n) is standard.
 With Claude (Anthropic).
 
 **Kabai–Bérczi lead resolved (30 Dec, source notebook downloaded by DICTO; read as text).** "Polyhedra Assembled from 20 Parts" (Wolfram Demonstrations, 2007): each part is the polyhedron with corners 0, A = (1/φ, 1, 0), C = (−1/φ, 1, 0), H = (0, 1/φ, 1) and T (on a radius slider, default 1.0704), faces ATC, CTH, ATH, 0AH, 0CH, 0AC: 5 corners, 6 triangles. Twenty round the centre give the rhombic triacontahedron and other icosahedral solids, including Spikey. Not the C60 Heptahedron, and the truncated icosahedron is not among them (its surface has 60 corners, hexagons and pentagons). Verdict for the flat I piece stays: not found in the sources checked.
+
+## T3 TIE: CORNER-CUT FAMILY (30 Dec)
+
+PURPOSE. Tie T3 (DICTO 30 Dec, "yes to all ties"; Concordance candidate_ties n = 11): which members of the corner-cut family
+between the DICTO cut (t = 2/3, #126) and the flat cut (t = t_square; section "FLAT HEPTAHEDRA FOR ALL FIVE") have Dehn
+invariant zero, and which of those fill space? T and I first, then C and D.
+
+KNOWN (not redone): Dehn = 0 at the DICTO end for all five (#126 Proposition 4, dehn_cut); at the square end non-zero for T, I, C,
+D, and O constant (section "FLAT HEPTAHEDRA FOR ALL FIVE"). Theorems used: Debrunner 1980 (a tile of space has Dehn invariant
+0); Mann 1965, Theorem 1 (also Conway-Jones 1976): in a vanishing sum of k roots of unity with rational coefficients and no
+vanishing proper sub-sum, every ratio of two terms is an m-th root of unity, m = product of the primes <= k; Niven / Kronecker
+(a root of unity of order n has degree phi(n)); Besicovitch 1940 and its Kummer-theory form (square roots of numbers in
+distinct square classes are linearly independent over the base field). The family for T and I is the one of the tie
+(the cut plane turns about the line through the two 1/3 points; t runs from 2/3 to t_square). For C and D it is the app's
+(kaleidohedra branch corner-cut-2026-12-30, src/app/hepta-slider-geometry.js, cutPlanes, read with git show): slider c in
+[0, 1], v-cut through A = v + (v' - v)/3, S = v + sigma(F - v), C = t v with t and sigma linear in c, F-cut parallel to
+O v v' at depth (1 - c)/3.
+
+METHOD. Four scripts on the compute host (scripts/, results/), every decision exact or by a certified finite check:
+t3_cornercut_TI.py (20 PASS, FINAL ok, 57 s), t3_mann_TI.py (9 PASS, 0 s), t3_caseB_TI.py 5000 (13 PASS, 72 s),
+t3_cornercut_CD.py 2000 40 (31 PASS, 26 s). Pilot runs first (seconds each).
+
+1. T AND I: THE DEHN INVARIANT AS AN EXPLICIT FUNCTION OF t (PROVED).
+- Combinatorics constant on the whole family: 10 corners, 15 edges, 3 triangles, 3 pentagons, 1 hexagon (the piece built from
+  its 7 half-spaces at t = 2/3, t_square and two inner values, each exactly; the corner pieces cut off grow or shrink monotonically
+  between the two ends, where they are disjoint).
+- Edges: 3 middle thirds of the outer edges (length e/3, half the solid's dihedral angle delta/2); 3 cut edges in the face
+  (length e/3, angle alpha(t)); 6 cut edges in the lateral faces (length m(t), angle beta(t)); 3 edges O C_i (angle 2pi/q:
+  rational). Hence, with psi = alpha + delta/2 and e the solid's edge,
+      D(t) = e (x) psi(t) + 6 m(t) (x) beta(t)      (mod Q pi).
+- The two moving angles are tied by the spherical triangle at a 1/3 point (face angle 120 deg):
+      cos beta = -(cos alpha cos(delta/2) + (1/2) sin alpha sin(delta/2)).
+- T (coordinates of the README, e = 2 sqrt2, delta = arccos(1/3)): cos alpha = sqrt2 (1 - 2t)/sqrt(9t^2 - 10t + 3),
+  cos beta = sqrt3 (9t - 5)/(6 sqrt(9t^2 - 10t + 3)), m^2 = (27t^2 - 30t + 11)/9; cos beta = -((1/2) cos psi + (sqrt2/2) sin psi).
+  psi runs from 144.74 deg (t = 5/9) to 180 deg (t = 2/3); beta from 90 to 60 deg.
+- I (e = 2, delta = arccos(-sqrt5/3)): with N = (15 + 3 sqrt5)t^2 - (22 + 6 sqrt5)t + 9 + 3 sqrt5,
+  cos alpha = sqrt2 (1 - 2t)/sqrt N, cos beta = (3 sqrt30 t - 2 sqrt30 - sqrt6)/(6 sqrt N),
+  m^2 = ((45 + 9 sqrt5)t^2 - (66 + 18 sqrt5)t + 29 + 9 sqrt5)/18; cos beta = -(((1 - sqrt5)/4) cos psi + (1/2) sin psi).
+  psi runs from 180 deg (t = 2/3) to 211.72 deg (t = t_square; the script prints arccos(cos psi) = 148.28); beta from 108 to 90 deg.
+- Checks: the edge-by-edge list of the piece built from half-spaces equals the formula's list at four values of t per solid;
+  both ends reproduce the recorded values (DICTO end psi = pi, beta = pi - 2pi/q; square end beta = pi/2, exact).
+
+2. THE REDUCTION (PROVED). If m/e is irrational, D = 0 iff psi and beta are both in Q pi (CASE A). If m/e = r is rational,
+D = e (x) (psi + 6 r beta), zero iff psi + 6 r beta is in Q pi (CASE B). (e and m Q-independent: a tensor sum over a Q-basis of
+lengths vanishes iff every angle coefficient is in Q pi.)
+
+3. CASE A, ALL t (PROVED): only the DICTO end. With x = e^{i psi}, y = e^{i beta} the angle relation is a sum of 8 roots-of-unity
+terms with rational coefficients (T: 2y + 2/y + x - z8 x - z8^3 x + 1/x + z8/x + z8^3/x = 0; I: 2y + 2/y - z5 x - z5^-1 x -
+z5/x - z5^-1/x - i x + i/x = 0). Every solution splits the terms into vanishing blocks; Mann bounds the ratios inside each
+block. All 715 set partitions without singletons: 346 (T) and 317 (I) force x and y to be L-th roots of unity (L = 3360, 1680),
+the rest give no one-parameter family (block sums tested exactly modulo the cyclotomic polynomial). All L-th roots x were then
+tested, hits confirmed exactly. Solutions: 8 for each solid; inside the family only (psi, beta) = (pi, pi/3) for T and
+(pi, 3pi/5) for I, the DICTO end. Control: the same partition test reports the family y = x of 2y + 2/y - 2x - 2/x = 0 (must
+be found, is).
+
+4. CASE B (PROVED for every r = m/e with denominator <= 5000; OPEN beyond). m^2 = A (t - t_sq)^2 + m_sq^2 (vertex exactly at the
+square end), so r runs over (1/sqrt27, 1/sqrt24) for T and (0.28355, 0.31702) for I, both ends irrational, and each r gives
+one t. For every rational r there with denominator <= 5000 (88,718 for T, 254,372 for I, 343,090 members in all) psi + 6 r beta
+is not in Q pi: e^{i(v psi + u beta)} (6r = u/v) lies in a field of degree <= 2^10, so a root of unity there has order n with
+phi(n) <= 1024, n <= 2.1 million; w = (v psi + u beta)/(2 pi) to 60 digits has no convergent with such a denominator within
+10^-40. Controls: 3/7 found rational; sqrt2 - 1 and arccos(1/3)/(2 pi) not; psi(DICTO end)/(2 pi) = 1/2 found.
+OBSTACLE for the rest: for each rational r the condition is one equation between psi and beta at an algebraic t whose degree does
+not grow with r, but r ranges over infinitely many rationals; no finiteness theorem for that set was found or proved here.
+
+5. C (the app's family is the T/I picture). For C, sigma_sq = 1/3 exactly, so the cut turns about the fixed line A S, which is
+perpendicular to the mirror plane O F v: the angle at S C is pi/2 for every c, |AS| = |v'F|/3 is fixed, and the tetrahedron's
+own angles (90, 60, 60, 90, 90, 45 deg) are all rational. So (PROVED)
+      D_C(c) = -2 [ |AS| (x) phi_AS(c) + |CA|(c) (x) phi_CA(c) ],
+  cos phi_AS = sqrt2 c / sqrt(3c^2 - 6c + 9), cos phi_CA = (sqrt3/2)(1 - c)/sqrt(c^2 - 2c + 3), |AS|^2 = 2/9,
+  |CA|^2 = (c^2 - 2c + 9)/27 (cube edge 2), cos phi_CA = -(sqrt2/2) cos phi_AS + (1/2) sin phi_AS (spherical triangle at A).
+  At c = 1 (by hand from these values): -2 (sqrt2/3) (x) arccos(1/sqrt3) = (sqrt2/3) (x) arccos(1/3), one quarter of the flat C
+  piece's recorded value (2 sqrt2/3) a (x) arccos(1/3) at a = 2.
+- CASE A (both angles in Q pi), all c, by Mann as in 3 (L = 3360): only the DICTO end (phi_AS, phi_CA) = (pi/2, pi/3). PROVED.
+- CASE B (|CA|/|AS| = r rational, r^2 in (4/3, 3/2)): D != 0 for all 85,218 such r with denominator <= 2000. PROVED for these;
+  OPEN beyond, same obstacle as 4.
+- Every piece checked exactly at c = 0, 1/4, 1/2, 3/4, 1: 7 faces (6 at c = 1), volume = tetrahedron - K_F - 2 K_v exactly
+  (the three cut corners are disjoint).
+
+6. D (the app's family has no fixed line: sigma_sq = (5 - sqrt5)/12 < 1/3, so A S moves).
+- EXPLICIT (PROVED): D_D(c) = (c/3)|vv'| (x) theta - 2 sum over the cut edges AS, SC, CA of K_v of l(c) (x) phi(c), theta =
+  58.28 deg (half the dodecahedron's dihedral angle); the other tetrahedron angles (72, 60, 60, 90, 90 deg) are rational. The
+  three lengths squared are quadratics in c over Q(sqrt5) and each cos phi is N(c)/sqrt(R(c)) with N, R polynomials over Q(sqrt5);
+  all printed in results/t3_cornercut_CD.out and checked against the exact construction.
+- RATIONAL c (PROVED): D != 0 for every rational c in (0, 1] with denominator <= 40 (490 values): lengths split into square
+  classes of Q(sqrt5) (linearly independent), each class's Q-components give one angle combination, and one of them is not in
+  Q pi (degree bound 2^10, convergents as in 4). Controls: c = 0 gives D = 0, c = 1 gives D != 0. The same test on C agrees.
+- OPEN for irrational c. OBSTACLE: three moving lengths and three moving angles, tied only through the curve c -> plane; a
+  complete answer needs a classification of three simultaneous trigonometric conditions along that curve, not done.
+
+7. O: the family is one point (t_square = 2/3), the half cube; it fills space (known).
+
+ANSWER.
+| solid | Dehn-zero members found | proved | open |
+|---|---|---|---|
+| T | t = 2/3 only (the DICTO Heptahedron) | every member with psi, beta in Q pi; every member with m/e rational of denominator <= 5000 | members with m/e rational of larger denominator |
+| I | t = 2/3 only | the same (88,718 + 254,372 rational ratios decided) | the same |
+| C | c = 0 only | Case A for all c; Case B for denominators <= 2000; every rational c with denominator <= 40 | Case B, larger denominators |
+| D | c = 0 only | every rational c with denominator <= 40 | irrational c |
+| O | the single member (half cube) | known | none |
+Which fill space: the only Dehn-zero members found are the DICTO ends, which fill space (#126, half of a parallelepiped). Every
+other member decided here has D != 0 and so tiles space in no way (Debrunner 1980), shells included.
+
+LINK WITH THE CAPS (tie T3, item 2): no cap solid is a member of a corner-cut family. The members have 7 faces (6 at the C and D
+square ends); the eight undecided cap solids have 8 to 14 faces (caps.json V/E/F), so none is combinatorially a member. The common
+thread is the mechanism of Dehn zero: here the homothetic corner cut (dehn_cut), there Minkowski additivity D(P + K) = D(P) + D(K).
+
+PRIOR ART. Library (ask-library, 2 queries: "one-parameter family of tetrahedra truncated at the corners Dehn invariant zero";
+"Dehn invariant of a family of polyhedra as a function of a parameter, rational multiples of pi, vanishing sums of roots of
+unity"): Dehn invariant zero tetrahedra; Dehn invariants of the Bricard octahedra; Duval 2022 (symmetric pyramids with trivial
+Dehn invariant); Dehn invariant of flexible polyhedra; Ptolemy coordinates and the Dehn invariant; Conway-Radin-Sadun 1999
+pp. 8, 9, 14; Papadopolos-Ogievetsky 1999. The corner-cut families and the results above: not found in the sources checked.
+Credit for the methods: Mann 1965, Conway-Jones 1976, Niven, Debrunner 1980, Besicovitch 1940.
+
+With Claude (Anthropic).
