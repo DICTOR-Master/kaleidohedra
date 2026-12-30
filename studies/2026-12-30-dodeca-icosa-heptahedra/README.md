@@ -138,8 +138,8 @@ members are decagons + triangles; above it they are pentagons + hexagons (C60 ty
   3 triangles (the pentagon fifths), 3 pentagons (the lateral planes, each through O, two pentagon centres and a hex-hex
   edge), 1 hexagon. It has 10 vertices, the face vector of the DICTO Heptahedra. 20 copies fill the truncated icosahedron
   exactly: 20 x (25/54 + 43sqrt5/270) = 250/27 + 86sqrt5/27. They are direct copies with no mirror images: the piece has the
-  three mirrors of its face (checked), and the 60 rotations act transitively on the 20 faces. It is the I piece with its pits
-  filled. It contains the I piece, and the difference is exactly 3/5 of a pentagonal pit. Equivalently, it is the
+  three mirrors of its face (checked), and the 60 rotations act transitively on the 20 faces. The I piece has no pits (DICTO 30 Dec: its three corners are cut by triangles, which
+  give the hexagon; the pits belong to the 20-piece body). The flat piece contains the I piece; the difference per piece is 3/5 of one of the body's pentagonal pits. Equivalently, it is the
   icosahedron's face tetrahedron with each outer corner cut by the plane through the 1/3 points of the two outer edges, but
   PERPENDICULAR to the axis (it meets OX at t = (2 + 1/sqrt5)/3 = 0.8157) instead of parallel to the opposite face (t = 2/3).
   The same holds for other C60-type members (checked at pentagon depth x 97/100 and x 103/100: still 7 faces, 20 fill).
