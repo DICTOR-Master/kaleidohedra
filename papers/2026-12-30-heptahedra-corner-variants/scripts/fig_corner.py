@@ -110,22 +110,19 @@ def reg(T):
     return max(L) - min(L) < 1e-9 * max(L)
 oT = [T for T in ob if reg(T)]; assert len(oT) == 1, len(oT)
 tet = lambda T, s: [np.zeros(3)] + [vf(X) * 3 * s for X in T]
-cv = Canvas(1250, 'One piece in two solids; one bottle length',
+cv = Canvas(1250, 'One piece in two solids',
             'The regular tetrahedron cut from a corner is one cone; the same regular cone is the octahedron\'s cone from a face centre over '
-            'the opposite face. Its piece has edges of two lengths, 1 and 2 units, all along the 12 port directions of node A.', MARK, COL['T'])
-Y0 = cv.top + 30; PW = (W - 120) / 3; PH = cv.bottom - Y0
+            'the opposite face.', MARK, COL['T'])
+Y0 = cv.top + 30; PW = (W - 120) / 3; PH = cv.bottom - Y0; X0 = (W - 2 * PW) / 2
 sA = scene_of(build(body, scale, 0), COL['T'], glass=hull_faces(np.array(tet(body[0], scale))))
 sB = scene_of(build(oT, oscale, 0), COL['O'], glass=solid_faces(ob, oscale))
 sB.glass(hull_faces(np.array(tet(oT[0], oscale))), alpha=0.22, lw=1.2)
-sC = scene_of(build(body, scale, 1), COL['T'])
 def ax_view(T, s):
     t = tet(T, s); a = np.mean(t[1:], 0); return view(14, -62, pre=axis_frame(a, t[1]))
 Ra, Rb = ax_view(body[0], scale), ax_view(oT[0], oscale)
-cv.panel(60, Y0, PW, PH, lambda w, h: render(sA, Ra, w, h, pad=0.07), "T: the corner variant",
+cv.panel(X0, Y0, PW, PH, lambda w, h: render(sA, Ra, w, h, pad=0.07), "T: the corner variant",
          'one cone: the regular tetrahedron (glass) from one corner (black dot)', lh=130)
-cv.panel(60 + PW, Y0, PW, PH, lambda w, h: render(sB, Rb, w, h, pad=0.07), "O: the same piece",
+cv.panel(X0 + PW, Y0, PW, PH, lambda w, h: render(sB, Rb, w, h, pad=0.07), "O: the same piece",
          "from a face centre (black dot) of the octahedron (glass), over the opposite face", lh=130)
-cv.panel(60 + 2 * PW, Y0, PW, PH, lambda w, h: render(sC, R0, w, h, pad=0.07), "T: 5 pieces",
-         "body + whole shell 1, one bottle length: the PET build", lh=130)
 E3 = cv.save(os.path.join(OUT, 'fig3-shared-piece.png')); print('fig3 edges touching', E3)
 print('FINAL ok' if not any(E1 + E2 + E3) else 'FINAL FAIL: a panel touches its canvas edge')

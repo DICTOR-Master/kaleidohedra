@@ -2,7 +2,7 @@
 # paper.html -> DRAFT PDF on the print host (PRINT_HOST, the host with pypdf for the Author field): figcheck then print.mjs
 # Figures (run in scripts/, python with matplotlib, scipy, Pillow; S = ../../../studies/2026-12-21-heptahedra-any-apex/scripts):
 #   fig_corner.py $S ../figures ../../dicto-logo.png  (Figures 1, 2, 3; geometry from $S/whole_shells.py). Kit: figkit.py.
-#   exact_screens.py exact_screens.json  (Section 5: shared shapes, node table, one length; exact in Q(sqrt5); log FINAL ok)
+#   exact_screens.py exact_screens.json  (Section 5: shared shapes; exact in Q(sqrt5); log FINAL ok)
 set -e
 cd "$(dirname "$0")"
 D=2026-12-30-heptahedra-corner-variants
