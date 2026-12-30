@@ -818,3 +818,73 @@ front)", Table 2 rows and caption, Figure 5 caption, Figure 6 colours) and the 1
 
 FINAL (conditional on DICTO's read of the overlays): 12-I, 12-II, 12-II-0, 12-IV MATCHED; 12-VI CLOSE; 12-VI-0 NOT MATCHED (top and
 front line for line; the pictorial third view is what fails the rule).
+
+## PICTORIAL THIRD VIEWS (30 Dec)
+
+Purpose: Goldberg's third views of 12-VI and 12-VI-0 (Fig. 7, p. 85) are pictorial views from another direction, not side elevations
+(section above). Score them as what they are, a parallel projection from their own viewing direction; the viewing direction is pose,
+not a quantity of the solid. Script scripts/p7_pictorial.py (execs p7_rescore_old6.py's definitions, hence p7_remaining.py's, unchanged;
+same panels, strip step, Panel score, named-misfit listing, overlay colours). New files only, in the host folder of the rescore. Every
+host call under 110 s. Overlays and logs: results/inner/pict_PANEL_MODEL.png (grey drawing, red model, light blue removed projection
+lines; twice panel size), pict_2angle.log, pict_fairplay.log, pictns.log, pict_roll_diag.log, pict_obl_diag.log.
+
+Method, the same for every own model and every control: (1) top and front views alone (drawing and model blanked right of the front
+view; the *ns rows of p7_rescore_old6.py for 12-VI / 12-VI-0, the same stage in p7_pictorial.py ns for 12-V / 12-VII): the solid's
+own quantities and the plan / front pose are read there. (2) Those LOCKED; the third view alone fitted as an orthographic view with a
+free viewing direction (turn psi about the front's vertical image axis, then tilt eta about the turned view's horizontal axis; the
+projected vertical stays vertical), its own scale and its own offset (5 numbers; eta = 0, same scale, same height = the plain side
+view). Starts: psi on 24 steps, eta on 13 steps in [-1.2, 1.2]; Powell twice on the best 6. (3) All three views scored together on the
+full panel. Method check (p7_pictorial.py check): the third view drawn through the new raster at the plain side pose of each rescore
+result gives that result to 0.001 px (12-VI 2.332, 12-VI-0 2.610, 12-VII 0.801, RDhex on 12-VI 3.315 and 12-VI-0 4.123).
+
+| row | own: locked from top + front | own, 3 views | control (RDhex), 3 views | margin | per view (own) | verdict |
+|---|---|---|---|---|---|---|
+| 12-VI | bee cell L 0.673, d 0.500 (0.40 px); third view: turn -18.7 deg, tilt 8.4 deg, scale 0.927 of the plan's | 1.88 px | 2.99 px | +1.11 | top 0.43, front 0.38, third 4.63 | CLOSE |
+| 12-VI-0 | reduced bee cell L = d = 0.517 (0.40 px); third view: turn -15.9 deg, tilt 6.0 deg, scale 0.895 | 1.44 px | 3.08 px | +1.64 | top 0.35, front 0.45, third 3.61 | CLOSE (score at the matched level; third view not line for line) |
+
+Controls (same freedom, overlays looked at): RDhex on 12-VI, locked from its top + front fit (1.82 px; sweep 0.287), third view
+5.26 px, front 3.07 px (bottom cap off); on 12-VI-0 (2.40 px; sweep 0.012) third view 4.60 px, front 4.10 px. Both clearly off in front
+and third views.
+
+Named misfits (overlays looked at, one by one):
+- 12-VI: top and front line for line. Third view: right and upper outline on his lines; the left part not: model edge with no drawn line
+  at mid-height left, 172 px long, up to 32 px off; drawn lines with no model edge at the lower middle (419 px, up to 14 px; the bottom
+  rhomb's edges), upper middle (194 px, up to 17 px) and lower left (174 px, up to 18 px). Read on the page (3x crop of page 85, by
+  eye): Goldberg does not draw the long lateral edge at the near left corner of this view; without it the region left of the middle
+  short edge is one region with six corners, and every face of the double bee-cell has four, so an edge is left out (as 12-X's front
+  view, 30 Dec). Also by eye: the drawn third view is 177 px wide with its long lateral edge 127 px, ratio 0.72, while for this solid
+  the ratio of long lateral edge (2L) to width across opposite corners (2) is at most L = 0.673 in any orthographic view with upright
+  axis: the third view's heights are drawn at least 6 % taller than the top and front views allow. CLOSE (1.88 px, margin +1.11).
+- 12-VI-0: top and front line for line. Third view: model edge with no drawn line at mid-height left, 130 px, up to 25 px off; drawn
+  lines with no model edge lower middle (243 px, up to 14 px), upper middle (193 px, up to 16 px), lower left (94 px, up to 23 px).
+  The same omitted long lateral edge at the near left corner (the region there has four corners: two lateral triangles of the reduced
+  cell with their shared edge not drawn). The score 1.44 px with margin +1.64 meets the numbers of MATCHED, but the overlay is not line
+  for line in the third view; by the rule (matched needs line for line) and the drawing-first standard (as 12-V at 1.27 to 1.66 px,
+  29 Dec) it is CLOSE, not matched.
+
+Diagnostics, no verdict from them (own model and controls alike; README of record only):
+- With an image-plane turn of the third view added (ROLL=1; the full orthographic view: direction and its turn on the page): 12-VI 1.54
+  px (third 3.44), RDhex 2.90; 12-VI-0 1.24 px (third 2.95), RDhex 2.94. The overlays (pict_12-VI_vir.png, pict_12-VI-0_vi0r.png) put
+  the outline on his lines by turning the solid on the page so that its axis is no longer upright, while the inner lines cross his
+  (12-VI-0: the model's diagonal where his inner Y is; 12-VI: the lower part off by up to 31 px). His lateral edges are upright on the
+  page, so this is not a reading of his drawing. Not adopted.
+- Oblique projection along v = F2 + a F0 + b F1 onto the front's picture plane (OBL=1; cavalier / cabinet type): 12-VI 1.98 px (third
+  4.95), RDhex 3.06; 12-VI-0 1.50 px (third 3.80), RDhex 3.09. No better than the orthographic view. Not adopted.
+
+Fair-play check (the same freedom on the neighbours whose third views are elevations; same two stages, own and control):
+| row | top + front alone (own; control) | 3 views with the pictorial freedom (own; control; margin) | third view found | plain three-view verdict | with the freedom |
+|---|---|---|---|---|---|
+| 12-V | trap 1.23 px; para (12-VII cell) 8.07 px | 1.64 px; 7.48 px; +5.84 | turn 89.8 deg, tilt -1.9 deg, scale 0.992 | CLOSE (1.66 px, control 7.04; 29 Dec) | CLOSE (1.64 > 1.5; inner lines off as before: overlay pict_12-V_trap.png) |
+| 12-VII | para 0.80 px; trap (12-V cell) 4.70 px | 0.91 px; 4.69 px; +3.78 | turn -90.5 deg, tilt 0.0 deg, scale 0.993 | MATCHED (0.80 px, control 5.78) | MATCHED (line for line: pict_12-VII_para.png) |
+The freedom finds the plain side elevation again on both and changes neither verdict. Nothing to report against the change.
+
+Siblings (one study rule): no solid and no quantity changed; 12-VI and 12-VI-0 are parents of Part IV 8-VIII and Part VI 10-XII,
+10-XIV to 10-XVII, whose papers cite no drawing verdict of them (section above). Figure 6 of the Part VII draft (fig_p7_figs.py
+verdict map) shows 12-VI and 12-VI-0 pink, "drawing close".
+
+FINAL (conditional on DICTO's read of the overlays): 12-VI CLOSE (1.88 px, control 2.99); 12-VI-0 CLOSE (1.44 px, control 3.08; matched
+by the numbers, not line for line in the pictorial third view). Fair play: 12-V CLOSE and 12-VII MATCHED unchanged.
+
+Final drawing verdicts, all 16 rows (one method, the fixed rule): MATCHED 9 (12-I, 12-II, 12-II-0, 12-III, 12-III-0, 12-IV, 12-VII,
+12-VII-0, 12-VIII); CLOSE 4 (12-V, 12-V-0, 12-VI, 12-VI-0); NOT MATCHED 2 (12-IX, 12-X; 12-X's unequal caps held for DICTO); NO
+DRAWING 1 (12-X-0).

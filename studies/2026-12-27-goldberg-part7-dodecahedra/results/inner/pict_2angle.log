@@ -1,0 +1,102 @@
+STRIP 12-VI: 891 of 10455 ink px removed; panel 434 x 490
+LOCKED 12-VI:vi: from 12-VI:vins (0.40 px, top and front): shape [0.6731 0.5003], rot [4.189 3.141 3.139], front tilt 0.328, scale 98.1
+BOXES 12-VI: top (np.int64(9), np.int64(17), np.int64(184), np.int64(214)), front (np.int64(9), np.int64(258), np.int64(184), np.int64(477)), third (np.int64(236), np.int64(261), np.int64(418), np.int64(477))
+ROW 12-VI:vi: 312 third-view starts, scores 2.48 to 5.88 px; refining the best 6 (2 s)
+PROGRESS 12-VI:vi: start 0 -> 1.97 px (7 s)
+PROGRESS 12-VI:vi: start 1 -> 2.03 px (9 s)
+PROGRESS 12-VI:vi: start 2 -> 1.88 px (14 s)
+PROGRESS 12-VI:vi: start 3 -> 1.92 px (19 s)
+PROGRESS 12-VI:vi: start 4 -> 2.36 px (22 s)
+PROGRESS 12-VI:vi: start 5 -> 2.54 px (26 s)
+MODEL 12-VI:vi: 1.88 px, all three views; third view: turn psi -0.327 rad (-18.7 deg), tilt eta 0.146 rad (8.4 deg), scale 90.9 (plan / front 98.1, ratio 0.927), offset (332.0, 374.6) (front y 367.4)
+  MISFIT 12-VI:vi: drawn line with no model edge: side view, lower middle, 419 px long, up to 14.3 px off (at 319, 442)
+  MISFIT 12-VI:vi: model edge with no drawn line: side view, mid-height left, 172 px long, up to 32.0 px off (at 270, 383)
+  MISFIT 12-VI:vi: drawn line with no model edge: side view, upper middle, 194 px long, up to 17.0 px off (at 316, 276)
+  MISFIT 12-VI:vi: drawn line with no model edge: side view, lower left, 174 px long, up to 18.4 px off (at 241, 408)
+  MISFIT 12-VI:vi: model edge with no drawn line: side view, lower middle, 181 px long, up to 14.0 px off (at 334, 411)
+  MISFIT 12-VI:vi: drawn line with no model edge: side view, mid-height right, 178 px long, up to 14.0 px off (at 374, 385)
+  MISFIT 12-VI:vi: drawn line with no model edge: side view, mid-height left, 114 px long, up to 13.0 px off (at 258, 352)
+  MISFIT 12-VI:vi: model edge with no drawn line: side view, mid-height left, 111 px long, up to 12.5 px off (at 254, 341)
+  MISFIT 12-VI:vi: model edge with no drawn line: side view, mid-height left, 89 px long, up to 15.6 px off (at 252, 403)
+  MISFIT 12-VI:vi: model edge with no drawn line: side view, mid-height right, 99 px long, up to 11.0 px off (at 423, 342)
+  VIEW 12-VI:vi: top 0.43 px
+  VIEW 12-VI:vi: front 0.38 px
+  VIEW 12-VI:vi: side 4.63 px
+RESULT 12-VI:vi: 1.88 px (refined starts: 1.97, 2.03, 1.88, 1.92, 2.36, 2.54)
+FINAL ok
+STRIP 12-VI-0: 787 of 9171 ink px removed; panel 430 x 454
+LOCKED 12-VI-0:vi0: from 12-VI-0:vi0ns (0.40 px, top and front): shape [0.5165], rot [ 2.071 -0.007  3.155], front tilt 0.297, scale 96.6
+BOXES 12-VI-0: top (np.int64(11), np.int64(11), np.int64(181), np.int64(208)), front (np.int64(11), np.int64(251), np.int64(184), np.int64(442)), third (np.int64(236), np.int64(254), np.int64(417), np.int64(437))
+ROW 12-VI-0:vi0: 312 third-view starts, scores 2.20 to 5.30 px; refining the best 6 (2 s)
+PROGRESS 12-VI-0:vi0: start 0 -> 1.44 px (6 s)
+PROGRESS 12-VI-0:vi0: start 1 -> 1.48 px (9 s)
+PROGRESS 12-VI-0:vi0: start 2 -> 1.46 px (13 s)
+PROGRESS 12-VI-0:vi0: start 3 -> 2.42 px (16 s)
+PROGRESS 12-VI-0:vi0: start 4 -> 1.78 px (20 s)
+PROGRESS 12-VI-0:vi0: start 5 -> 1.79 px (23 s)
+MODEL 12-VI-0:vi0: 1.44 px, all three views; third view: turn psi -0.277 rad (-15.9 deg), tilt eta 0.104 rad (6.0 deg), scale 86.5 (plan / front 96.6, ratio 0.895), offset (333.8, 350.0) (front y 347.4)
+  MISFIT 12-VI-0:vi0: drawn line with no model edge: side view, lower middle, 243 px long, up to 14.3 px off (at 328, 391)
+  MISFIT 12-VI-0:vi0: model edge with no drawn line: side view, mid-height left, 130 px long, up to 24.7 px off (at 273, 360)
+  MISFIT 12-VI-0:vi0: drawn line with no model edge: side view, upper middle, 193 px long, up to 16.4 px off (at 313, 270)
+  MISFIT 12-VI-0:vi0: drawn line with no model edge: side view, lower left, 94 px long, up to 23.4 px off (at 249, 384)
+  MISFIT 12-VI-0:vi0: model edge with no drawn line: side view, lower middle, 105 px long, up to 12.0 px off (at 316, 383)
+  MISFIT 12-VI-0:vi0: model edge with no drawn line: side view, upper middle, 87 px long, up to 13.0 px off (at 317, 281)
+  MISFIT 12-VI-0:vi0: drawn line with no model edge: side view, mid-height left, 53 px long, up to 21.2 px off (at 244, 364)
+  MISFIT 12-VI-0:vi0: model edge with no drawn line: side view, mid-height left, 66 px long, up to 15.8 px off (at 261, 374)
+  MISFIT 12-VI-0:vi0: drawn line with no model edge: side view, mid-height right, 86 px long, up to 11.3 px off (at 382, 358)
+  MISFIT 12-VI-0:vi0: model edge with no drawn line: side view, mid-height right, 58 px long, up to 10.6 px off (at 374, 352)
+  VIEW 12-VI-0:vi0: top 0.35 px
+  VIEW 12-VI-0:vi0: front 0.45 px
+  VIEW 12-VI-0:vi0: side 3.61 px
+RESULT 12-VI-0:vi0: 1.44 px (refined starts: 1.44, 1.48, 1.46, 2.42, 1.78, 1.79)
+STRIP 12-VI: 891 of 10455 ink px removed; panel 434 x 490
+LOCKED 12-VI:RDhex: from 12-VI:RDhexns (1.82 px, top and front): shape [0.2871], rot [0.783 0.013 3.142], front tilt 0.444, scale 59.8
+BOXES 12-VI: top (np.int64(9), np.int64(17), np.int64(184), np.int64(214)), front (np.int64(9), np.int64(258), np.int64(184), np.int64(477)), third (np.int64(236), np.int64(261), np.int64(418), np.int64(477))
+ROW 12-VI:RDhex: 312 third-view starts, scores 3.55 to 5.96 px; refining the best 6 (25 s)
+PROGRESS 12-VI:RDhex: start 0 -> 2.99 px (31 s)
+PROGRESS 12-VI:RDhex: start 1 -> 3.31 px (38 s)
+PROGRESS 12-VI:RDhex: start 2 -> 3.09 px (42 s)
+PROGRESS 12-VI:RDhex: start 3 -> 3.17 px (47 s)
+PROGRESS 12-VI:RDhex: start 4 -> 3.17 px (52 s)
+PROGRESS 12-VI:RDhex: start 5 -> 3.24 px (58 s)
+MODEL 12-VI:RDhex: 2.99 px, all three views; third view: turn psi -0.242 rad (-13.9 deg), tilt eta 0.019 rad (1.1 deg), scale 57.0 (plan / front 59.8, ratio 0.953), offset (333.9, 364.5) (front y 366.2)
+  MISFIT 12-VI:RDhex: drawn line with no model edge: side view, mid-height right, 393 px long, up to 26.6 px off (at 376, 399)
+  MISFIT 12-VI:RDhex: drawn line with no model edge: front view, lower left, 224 px long, up to 32.2 px off (at 61, 428)
+  MISFIT 12-VI:RDhex: drawn line with no model edge: front view, lower right, 220 px long, up to 32.4 px off (at 133, 427)
+  MISFIT 12-VI:RDhex: model edge with no drawn line: side view, upper left, 239 px long, up to 29.2 px off (at 264, 315)
+  MISFIT 12-VI:RDhex: drawn line with no model edge: side view, lower middle, 173 px long, up to 26.8 px off (at 321, 433)
+  MISFIT 12-VI:RDhex: model edge with no drawn line: side view, mid-height left, 166 px long, up to 27.7 px off (at 266, 384)
+  MISFIT 12-VI:RDhex: model edge with no drawn line: front view, upper middle, 309 px long, up to 10.0 px off (at 108, 292)
+  MISFIT 12-VI:RDhex: drawn line with no model edge: side view, lower right, 187 px long, up to 15.3 px off (at 402, 450)
+  MISFIT 12-VI:RDhex: model edge with no drawn line: front view, lower middle, 93 px long, up to 26.2 px off (at 96, 445)
+  MISFIT 12-VI:RDhex: model edge with no drawn line: side view, mid-height right, 153 px long, up to 14.0 px off (at 425, 348)
+  VIEW 12-VI:RDhex: top 0.34 px
+  VIEW 12-VI:RDhex: front 3.07 px
+  VIEW 12-VI:RDhex: side 5.26 px
+RESULT 12-VI:RDhex: 2.99 px (refined starts: 2.99, 3.31, 3.09, 3.17, 3.17, 3.24)
+STRIP 12-VI-0: 787 of 9171 ink px removed; panel 430 x 454
+LOCKED 12-VI-0:RDhex: from 12-VI-0:RDhexns (2.40 px, top and front): shape [0.0116], rot [3.938 3.153 3.149], front tilt -2.712, scale 58.5
+BOXES 12-VI-0: top (np.int64(11), np.int64(11), np.int64(181), np.int64(208)), front (np.int64(11), np.int64(251), np.int64(184), np.int64(442)), third (np.int64(236), np.int64(254), np.int64(417), np.int64(437))
+ROW 12-VI-0:RDhex: 312 third-view starts, scores 4.23 to 6.62 px; refining the best 6 (59 s)
+PROGRESS 12-VI-0:RDhex: start 0 -> 3.08 px (63 s)
+PROGRESS 12-VI-0:RDhex: start 1 -> 3.16 px (65 s)
+PROGRESS 12-VI-0:RDhex: start 2 -> 3.32 px (69 s)
+PROGRESS 12-VI-0:RDhex: start 3 -> 3.32 px (74 s)
+PROGRESS 12-VI-0:RDhex: start 4 -> 3.31 px (77 s)
+PROGRESS 12-VI-0:RDhex: start 5 -> 3.10 px (83 s)
+MODEL 12-VI-0:RDhex: 3.08 px, all three views; third view: turn psi 2.927 rad (167.7 deg), tilt eta 1.033 rad (59.2 deg), scale 52.7 (plan / front 58.5, ratio 0.900), offset (336.2, 351.6) (front y 355.9)
+  MISFIT 12-VI-0:RDhex: drawn line with no model edge: front view, lower left, 250 px long, up to 36.2 px off (at 57, 393)
+  MISFIT 12-VI-0:RDhex: drawn line with no model edge: front view, lower right, 234 px long, up to 38.0 px off (at 138, 390)
+  MISFIT 12-VI-0:RDhex: model edge with no drawn line: side view, upper left, 180 px long, up to 20.1 px off (at 272, 304)
+  MISFIT 12-VI-0:RDhex: drawn line with no model edge: side view, lower right, 106 px long, up to 28.9 px off (at 387, 385)
+  MISFIT 12-VI-0:RDhex: drawn line with no model edge: side view, lower middle, 126 px long, up to 23.8 px off (at 312, 397)
+  MISFIT 12-VI-0:RDhex: drawn line with no model edge: side view, mid-height right, 134 px long, up to 19.7 px off (at 373, 363)
+  MISFIT 12-VI-0:RDhex: model edge with no drawn line: front view, lower middle, 97 px long, up to 26.9 px off (at 97, 408)
+  MISFIT 12-VI-0:RDhex: model edge with no drawn line: side view, mid-height left, 137 px long, up to 15.8 px off (at 258, 366)
+  MISFIT 12-VI-0:RDhex: drawn line with no model edge: front view, lower middle, 158 px long, up to 13.6 px off (at 72, 430)
+  MISFIT 12-VI-0:RDhex: drawn line with no model edge: side view, lower middle, 83 px long, up to 23.1 px off (at 355, 381)
+  VIEW 12-VI-0:RDhex: top 0.45 px
+  VIEW 12-VI-0:RDhex: front 4.10 px
+  VIEW 12-VI-0:RDhex: side 4.60 px
+RESULT 12-VI-0:RDhex: 3.08 px (refined starts: 3.08, 3.16, 3.32, 3.32, 3.31, 3.10)
+FINAL ok

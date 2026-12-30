@@ -1,0 +1,104 @@
+STRIP 12-VII: 799 of 9520 ink px removed; panel 404 x 320
+LOCKED 12-VII:para: from 12-VII:parans (0.80 px, top and front): shape [0.2623 0.4995 0.1994 0.2872 0.2903], rot [-1.000e-03  3.140e+00  3.141e+00], front tilt 0.095, scale 91.5
+BOXES 12-VII: top (np.int64(10), np.int64(16), np.int64(244), np.int64(111)), front (np.int64(10), np.int64(174), np.int64(247), np.int64(314)), third (np.int64(292), np.int64(175), np.int64(390), np.int64(317))
+ROW 12-VII:para: 312 third-view starts, scores 0.99 to 4.39 px; refining the best 6 (1 s)
+PROGRESS 12-VII:para: start 0 -> 0.94 px (3 s)
+PROGRESS 12-VII:para: start 1 -> 0.92 px (5 s)
+PROGRESS 12-VII:para: start 2 -> 0.92 px (7 s)
+PROGRESS 12-VII:para: start 3 -> 0.92 px (9 s)
+PROGRESS 12-VII:para: start 4 -> 0.92 px (11 s)
+PROGRESS 12-VII:para: start 5 -> 0.91 px (15 s)
+MODEL 12-VII:para: 0.91 px, all three views; third view: turn psi -1.579 rad (-90.5 deg), tilt eta 0.001 rad (0.0 deg), scale 90.8 (plan / front 91.5, ratio 0.993), offset (340.9, 247.4) (front y 244.7)
+  MISFIT 12-VII:para: drawn line with no model edge: front view, lower right, 50 px long, up to 7.1 px off (at 240, 270)
+  MISFIT 12-VII:para: drawn line with no model edge: top view, lower middle, 54 px long, up to 5.8 px off (at 105, 92)
+  MISFIT 12-VII:para: drawn line with no model edge: front view, upper middle, 40 px long, up to 5.7 px off (at 104, 193)
+  MISFIT 12-VII:para: drawn line with no model edge: side view, lower right, 21 px long, up to 6.0 px off (at 389, 290)
+  MISFIT 12-VII:para: model edge with no drawn line: front view, mid-height right, 20 px long, up to 5.8 px off (at 236, 266)
+  VIEW 12-VII:para: top 0.58 px
+  VIEW 12-VII:para: front 0.98 px
+  VIEW 12-VII:para: side 1.24 px
+RESULT 12-VII:para: 0.91 px (refined starts: 0.94, 0.92, 0.92, 0.92, 0.92, 0.91)
+STRIP 12-VII: 799 of 9520 ink px removed; panel 404 x 320
+8-XIII = 1/4 rhombic dodecahedron: 4 parts; volumes sum to the cell exactly: True (16 of 16); every part onto the first by a cell symmetry: True; part F8 E15 143-36 (Goldberg 143-36): ok
+8-XVIII = 1/6 truncated octahedron: 6 parts; volumes sum to the cell exactly: True (32 of 32); every part onto the first by a cell symmetry: True; part F8 E16 1214-28 (Goldberg 1214-28): ok
+8-XIX = 1/6 truncated octahedron: 6 parts; volumes sum to the cell exactly: True (32 of 32); every part onto the first by a cell symmetry: True; part F8 E18 440-(12) (Goldberg 440-(12)): ok
+8-XXVII = 1/6 truncated octahedron: 6 parts; volumes sum to the cell exactly: True (32 of 32); every part onto the first by a cell symmetry: True; part F8 E17 341-1(10) (Goldberg 341-1(10)): ok
+8-XV = 1/4 square honeycomb cell (H = t = 1/2): 4 parts; volumes sum to the cell exactly: True (8 of 8); every part onto the first by a cell symmetry: True; part F8 E17 1232-1(10) (Goldberg 1232-1(10)): ok
+8-XVI = 1/4 square honeycomb cell: 4 parts; volumes sum to the cell exactly: True (8 of 8); every part onto the first by a cell symmetry: True; part F8 E16 1214-28 (Goldberg 1214-28): ok
+8-XVII = 1/4 square honeycomb cell: 4 parts; volumes sum to the cell exactly: True (8 of 8); every part onto the first by a cell symmetry: True; part F8 E18 1412-(12) (Goldberg 1412-(12)): ok
+FINAL ok
+LOCKED 12-VII:trap: from 12-VII:trapns (4.70 px, top and front): shape [1.4724 0.3022 0.2379 0.3177 0.2563], rot [5.268 0.033 3.137], front tilt 0.053, scale 77.9
+BOXES 12-VII: top (np.int64(10), np.int64(16), np.int64(244), np.int64(111)), front (np.int64(10), np.int64(174), np.int64(247), np.int64(314)), third (np.int64(292), np.int64(175), np.int64(390), np.int64(317))
+ROW 12-VII:trap: 312 third-view starts, scores 5.31 to 8.31 px; refining the best 6 (17 s)
+PROGRESS 12-VII:trap: start 0 -> 4.70 px (19 s)
+PROGRESS 12-VII:trap: start 1 -> 4.69 px (22 s)
+PROGRESS 12-VII:trap: start 2 -> 5.11 px (24 s)
+PROGRESS 12-VII:trap: start 3 -> 5.12 px (26 s)
+PROGRESS 12-VII:trap: start 4 -> 5.10 px (30 s)
+PROGRESS 12-VII:trap: start 5 -> 5.12 px (32 s)
+MODEL 12-VII:trap: 4.69 px, all three views; third view: turn psi 1.423 rad (81.5 deg), tilt eta 0.049 rad (2.8 deg), scale 82.7 (plan / front 77.9, ratio 1.062), offset (374.1, 242.5) (front y 241.8)
+  MISFIT 12-VII:trap: drawn line with no model edge: front view, mid-height right, 683 px long, up to 17.0 px off (at 220, 243)
+  MISFIT 12-VII:trap: drawn line with no model edge: top view, upper middle, 283 px long, up to 30.6 px off (at 164, 19)
+  MISFIT 12-VII:trap: drawn line with no model edge: top view, mid-height middle, 320 px long, up to 25.0 px off (at 134, 64)
+  MISFIT 12-VII:trap: drawn line with no model edge: top view, mid-height left, 183 px long, up to 31.1 px off (at 74, 65)
+  MISFIT 12-VII:trap: drawn line with no model edge: top view, upper right, 146 px long, up to 26.1 px off (at 234, 23)
+  MISFIT 12-VII:trap: model edge with no drawn line: side view, upper right, 114 px long, up to 32.2 px off (at 379, 176)
+  MISFIT 12-VII:trap: model edge with no drawn line: front view, mid-height right, 188 px long, up to 15.0 px off (at 225, 246)
+  MISFIT 12-VII:trap: drawn line with no model edge: side view, lower middle, 161 px long, up to 16.3 px off (at 335, 290)
+  MISFIT 12-VII:trap: drawn line with no model edge: side view, lower right, 112 px long, up to 21.5 px off (at 385, 291)
+  MISFIT 12-VII:trap: drawn line with no model edge: side view, upper middle, 167 px long, up to 13.9 px off (at 331, 206)
+  VIEW 12-VII:trap: top 5.22 px
+  VIEW 12-VII:trap: front 4.04 px
+  VIEW 12-VII:trap: side 4.60 px
+RESULT 12-VII:trap: 4.69 px (refined starts: 4.70, 4.69, 5.11, 5.12, 5.10, 5.12)
+STRIP 12-V: 1187 of 10229 ink px removed; panel 446 x 386
+LOCKED 12-V:trap: from 12-V:trapns (1.23 px, top and front): shape [1.3887 0.4126 0.2768 0.2377 0.2875], rot [ 3.000e-03 -1.100e-02  3.135e+00], front tilt -0.013, scale 75.5
+BOXES 12-V: top (np.int64(14), np.int64(10), np.int64(223), np.int64(164)), front (np.int64(15), np.int64(218), np.int64(227), np.int64(373)), third (np.int64(279), np.int64(215), np.int64(432), np.int64(373))
+ROW 12-V:trap: 312 third-view starts, scores 1.85 to 6.43 px; refining the best 6 (34 s)
+PROGRESS 12-V:trap: start 0 -> 1.64 px (38 s)
+PROGRESS 12-V:trap: start 1 -> 1.67 px (41 s)
+PROGRESS 12-V:trap: start 2 -> 1.66 px (44 s)
+PROGRESS 12-V:trap: start 3 -> 1.66 px (47 s)
+PROGRESS 12-V:trap: start 4 -> 1.67 px (49 s)
+PROGRESS 12-V:trap: start 5 -> 1.66 px (52 s)
+MODEL 12-V:trap: 1.64 px, all three views; third view: turn psi 1.568 rad (89.8 deg), tilt eta -0.033 rad (-1.9 deg), scale 74.9 (plan / front 75.5, ratio 0.992), offset (356.2, 296.9) (front y 296.3)
+  MISFIT 12-V:trap: drawn line with no model edge: side view, mid-height middle, 303 px long, up to 16.0 px off (at 351, 270)
+  MISFIT 12-V:trap: drawn line with no model edge: top view, mid-height left, 235 px long, up to 14.3 px off (at 83, 63)
+  MISFIT 12-V:trap: drawn line with no model edge: side view, upper right, 184 px long, up to 13.0 px off (at 407, 220)
+  MISFIT 12-V:trap: drawn line with no model edge: side view, lower middle, 180 px long, up to 9.1 px off (at 363, 338)
+  MISFIT 12-V:trap: model edge with no drawn line: side view, upper middle, 115 px long, up to 12.8 px off (at 346, 254)
+  MISFIT 12-V:trap: drawn line with no model edge: top view, upper middle, 99 px long, up to 10.0 px off (at 139, 57)
+  MISFIT 12-V:trap: model edge with no drawn line: top view, mid-height middle, 68 px long, up to 11.4 px off (at 86, 72)
+  MISFIT 12-V:trap: drawn line with no model edge: front view, upper right, 79 px long, up to 8.6 px off (at 188, 263)
+  MISFIT 12-V:trap: drawn line with no model edge: front view, upper middle, 78 px long, up to 7.6 px off (at 116, 222)
+  MISFIT 12-V:trap: drawn line with no model edge: side view, lower middle, 68 px long, up to 8.6 px off (at 380, 357)
+  VIEW 12-V:trap: top 0.96 px
+  VIEW 12-V:trap: front 1.49 px
+  VIEW 12-V:trap: side 2.68 px
+RESULT 12-V:trap: 1.64 px (refined starts: 1.64, 1.67, 1.66, 1.66, 1.67, 1.66)
+STRIP 12-V: 1187 of 10229 ink px removed; panel 446 x 386
+LOCKED 12-V:para: from 12-V:parans (8.07 px, top and front): shape [0.6584 0.5132 0.0442 0.2525 0.2928], rot [1.751 3.234 3.142], front tilt -0.015, scale 133.2
+BOXES 12-V: top (np.int64(14), np.int64(10), np.int64(223), np.int64(164)), front (np.int64(15), np.int64(218), np.int64(227), np.int64(373)), third (np.int64(279), np.int64(215), np.int64(432), np.int64(373))
+ROW 12-V:para: 312 third-view starts, scores 7.69 to 14.01 px; refining the best 6 (54 s)
+PROGRESS 12-V:para: start 0 -> 7.48 px (57 s)
+PROGRESS 12-V:para: start 1 -> 7.57 px (61 s)
+PROGRESS 12-V:para: start 2 -> 7.51 px (63 s)
+PROGRESS 12-V:para: start 3 -> 7.96 px (66 s)
+PROGRESS 12-V:para: start 4 -> 7.85 px (71 s)
+PROGRESS 12-V:para: start 5 -> 7.88 px (76 s)
+MODEL 12-V:para: 7.48 px, all three views; third view: turn psi -2.353 rad (-134.8 deg), tilt eta -0.175 rad (-10.0 deg), scale 129.8 (plan / front 133.2, ratio 0.974), offset (358.4, 291.1) (front y 295.7)
+  MISFIT 12-V:para: model edge with no drawn line: top view, lower right, 374 px long, up to 55.9 px off (at 205, 179)
+  MISFIT 12-V:para: drawn line with no model edge: top view, upper right, 430 px long, up to 46.8 px off (at 204, 35)
+  MISFIT 12-V:para: model edge with no drawn line: front view, upper middle, 483 px long, up to 30.0 px off (at 127, 199)
+  MISFIT 12-V:para: drawn line with no model edge: side view, lower right, 298 px long, up to 35.8 px off (at 412, 359)
+  MISFIT 12-V:para: model edge with no drawn line: top view, lower middle, 270 px long, up to 30.0 px off (at 140, 116)
+  MISFIT 12-V:para: drawn line with no model edge: front view, lower middle, 323 px long, up to 22.5 px off (at 87, 332)
+  MISFIT 12-V:para: drawn line with no model edge: front view, mid-height right, 268 px long, up to 26.8 px off (at 159, 284)
+  MISFIT 12-V:para: drawn line with no model edge: top view, lower middle, 350 px long, up to 19.4 px off (at 118, 138)
+  MISFIT 12-V:para: drawn line with no model edge: top view, mid-height right, 219 px long, up to 30.3 px off (at 154, 66)
+  MISFIT 12-V:para: model edge with no drawn line: front view, mid-height left, 232 px long, up to 27.9 px off (at 48, 303)
+  VIEW 12-V:para: top 9.57 px
+  VIEW 12-V:para: front 5.52 px
+  VIEW 12-V:para: side 5.90 px
+RESULT 12-V:para: 7.48 px (refined starts: 7.48, 7.57, 7.51, 7.96, 7.85, 7.88)
+FINAL ok

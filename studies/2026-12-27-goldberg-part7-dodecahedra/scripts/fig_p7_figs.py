@@ -99,11 +99,11 @@ GAL = [('12-I', 'pencil cube', lambda: solidP(PENCIL), None),
        ('12-X-0', 'reduced modified type-3 prism', lambda: solidP(x_solid((F(1, 4), q, F(1, 4)), 1, 1)), trimetric(3))]
 CORRECTED = {'12-I': (10, 0), '12-VII-0': (6, 8)}     # Section 5: printed 2, 8 and 2, 12 are impossible
 VIEW = {'12-VI': (0.5, -0.7, 0.5), '12-VI-0': (0.9, 0.1, 0.4), '12-IX': (0.3, 0.8, 0.35)}   # chosen by eye (30 Dec); others best_view
-# Table 2 drawing verdicts (30 Dec 2026; README "REMAINING DRAWINGS BY THE PLAIN THREE VIEWS" and "12-V and 12-VII drawings"):
-# matched = overlay agrees line for line (12-VI, 12-VI-0: top and front); close = outline on his lines, inner lines not;
+# Table 2 drawing verdicts (30 Dec 2026; README "REMAINING DRAWINGS BY THE PLAIN THREE VIEWS", "12-V and 12-VII drawings", "OLD SIX
+# ROWS UNDER THE FIXED RULE" and "PICTORIAL THIRD VIEWS"): matched = overlay agrees line for line; close = outline on his lines, inner lines not;
 # not matched; none = Goldberg gives no drawing
 MATCH = {'12-I': 'matched', '12-II': 'matched', '12-II-0': 'matched', '12-III': 'matched', '12-III-0': 'matched',
-         '12-IV': 'matched', '12-V': 'close', '12-V-0': 'close', '12-VI': 'matched', '12-VI-0': 'matched',
+         '12-IV': 'matched', '12-V': 'close', '12-V-0': 'close', '12-VI': 'close', '12-VI-0': 'close',
          '12-VII': 'matched', '12-VII-0': 'matched', '12-VIII': 'matched', '12-IX': 'not matched',
          '12-X': 'not matched', '12-X-0': 'none'}
 def fmt_printed(f, v):
