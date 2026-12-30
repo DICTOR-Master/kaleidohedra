@@ -26,7 +26,18 @@ Paper claims and names (the Lean note of the paper lists what is formalised and 
   `Dehn.dehn_flatCDeep`, `Dehn.dehn_flatCDeep_ne_zero`, `Dehn.dehn_flatDDeep`, `Dehn.dehn_flatDDeep_ne_zero`;
 * Theorems 5 and 6, no lattice-periodic tiling: `Tiling.c60Heptahedron_no_periodicTiling`,
   `Tiling.flatT_no_periodicTiling`, `Tiling.flatC_no_periodicTiling`, `Tiling.flatD_no_periodicTiling`,
-  `Tiling.flatCDeep_no_periodicTiling`, `Tiling.flatDDeep_no_periodicTiling`.
+  `Tiling.flatCDeep_no_periodicTiling`, `Tiling.flatDDeep_no_periodicTiling`;
+* Proposition 1(d), all the symmetries of Q: `symm_Q_eq_perm`, `card_symm_Q`;
+* Proposition 2, the count: `F2F.four_choices`, `F2F.tilings_uncountable`, `F2F.uncountable_up_to_congruence`;
+* Proposition 3, the boxes: `box_eq_iUnion`, `box_halves_TO`, `box_eq_image`, `boxShift_eq`, `box_cover`,
+  `box_interior_disjoint`, `box_ne_TOat`, `F2F.TO_cluster_forces`; Corollary 1: `box_lower`;
+* Theorem 2, the T part: `R4_eq_union`, `R4_half2_eq_refl`, `d_basis_B`, `R4_cover`, `R4_interior_disjoint`,
+  `RD_eq_iUnion`, `tHalf_interior_disjoint`, `RD_eq_voronoi`; Proposition 4(b), (c): `rd_not_regrouping`,
+  `Bstar_eq`, `Z3_ne_smul_Bstar`;
+* the volumes (Corollary 1, Theorem 2): `volume_Q`, `volume_halfZ`, `volume_TO`, `volume_TOat`,
+  `outer_one_eighth`, `volume_box`, `volume_grandCube`, `volume_grand_sum`, `volume_tHalf`, `volume_R4`,
+  `volume_RD`;
+* Proposition 5, zonotope route: `no_fourth_C`, `no_fourth_I`, `no_fourth_D`, with the control `fourth_T`.
 -/
 
 open Set Matrix
@@ -680,6 +691,311 @@ theorem flatDDeep_no_periodicTiling {a : ℝ} (ha : 0 < a) (g : Space ≃ᵃⁱ[
   apply HeptahedraLadder.NoTiling.flatDDeep_no_periodicTiling <;> assumption
 
 end Tiling
+
+/-! ## The symmetries of Q (Proposition 1(d)) -/
+
+/-- **Proposition 1(d): the six permutations are all the symmetries of `Q`.** If `A` is orthogonal and
+`x ↦ A x + t` maps `Q` onto `Q`, it is `x ↦ x ∘ σ` for a permutation `σ` of the coordinates. -/
+theorem symm_Q_eq_perm (A : Matrix (Fin 3) (Fin 3) ℝ) (t : R3) (hA : A.transpose * A = 1)
+    (h : (fun x => A *ᵥ x + t) '' Q = Q) : ∃ σ : Equiv.Perm (Fin 3), ∀ x, A *ᵥ x + t = x ∘ σ := by
+  apply HeptahedraLadder.symm_Q_eq_perm <;> assumption
+
+/-- **… and there are six of them.** -/
+theorem card_symm_Q : Fintype.card (Equiv.Perm (Fin 3)) = 6 := by
+  apply HeptahedraLadder.card_symm_Q <;> assumption
+
+/-! ## Free-diagonal tilings: the count (Proposition 2) and the TO clusters (Proposition 3) -/
+
+namespace F2F
+
+/-- The corner `(1,1,1)`. -/
+def one3 : Z3 := fun _ => 1
+
+/-- The two ends of the diagonal `d` of the unit cube at `k`. -/
+def ends (k : Z3) (d : Diag) : Set Z3 := {k + corner d, k + (one3 - corner d)}
+
+/-- The tiling with diagonal choice `σ`, as its set of tiles. -/
+def tiles (σ : Z3 → Diag) : Set (Set R3) := Set.range (tile σ)
+
+/-- Congruent tilings: an isometry `x ↦ A x + t` (`A` orthogonal) maps the tiles of `σ` onto those of `σ'`. -/
+def Congruent (σ σ' : Z3 → Diag) : Prop :=
+  ∃ (A : Matrix (Fin 3) (Fin 3) ℝ) (t : R3), A.transpose * A = 1 ∧
+    (fun T => (fun x => A *ᵥ x + t) '' T) '' tiles σ = tiles σ'
+
+/-- **Proposition 2: four choices per cube** (the four diagonals give four different halves). -/
+theorem four_choices (k : Z3) : Function.Injective fun d : Diag => piece k d true := by
+  apply HeptahedraLadder.F2F.four_choices <;> assumption
+
+/-- **Proposition 2: uncountably many free-diagonal tilings.** -/
+theorem tilings_uncountable : ¬ (Set.range tiles).Countable := by
+  apply HeptahedraLadder.F2F.tilings_uncountable <;> assumption
+
+/-- **Proposition 2: uncountably many up to congruence**: no countable set of free-diagonal tilings holds a
+congruent copy of every free-diagonal tiling. -/
+theorem uncountable_up_to_congruence (S : Set (Z3 → Diag)) (hS : S.Countable) :
+    ∃ σ, ∀ σ' ∈ S, ¬ Congruent σ' σ := by
+  apply HeptahedraLadder.F2F.uncountable_up_to_congruence <;> assumption
+
+/-- **Proposition 3, last part: a TO cluster `p + TO` made of tiles of a free-diagonal tiling forces every unit
+cube with corner `p` to be cut on a diagonal through `p`.** -/
+theorem TO_cluster_forces (σ : Z3 → Diag) (p : Z3) (S : Set (Z3 × Bool))
+    (hS : TOat p = ⋃ τ ∈ S, tile σ τ) (k : Z3) (hk : IsCorner k p) : p ∈ ends k (σ k) := by
+  apply HeptahedraLadder.F2F.TO_cluster_forces <;> assumption
+
+end F2F
+
+/-! ## The boxes (Proposition 3, Corollary 1) -/
+
+/-- The box `[2i + k, 2i + k + 2] × [2j + k, 2j + k + 2] × [k, k + 1]`. -/
+def box (i j k : ℤ) : Set R3 :=
+  {x | ((2 * i + k : ℤ) : ℝ) ≤ x 0 ∧ x 0 ≤ ((2 * i + k + 2 : ℤ) : ℝ) ∧
+    ((2 * j + k : ℤ) : ℝ) ≤ x 1 ∧ x 1 ≤ ((2 * j + k + 2 : ℤ) : ℝ) ∧ (k : ℝ) ≤ x 2 ∧ x 2 ≤ ((k + 1 : ℤ) : ℝ)}
+
+/-- The unit cubes of the eight halves of the box at the origin (each cube twice). -/
+def boxCube : Fin 8 → Z3 :=
+  ![![0, 0, 0], ![0, 0, 0], ![1, 0, 0], ![1, 0, 0], ![0, 1, 0], ![0, 1, 0], ![1, 1, 0], ![1, 1, 0]]
+
+/-- The corners in `B` at which the eight halves are taken. -/
+def boxCorner : Fin 8 → Z3 :=
+  ![![0, 0, 0], ![1, 1, 1], ![2, 0, 0], ![1, 1, 1], ![0, 2, 0], ![1, 1, 1], ![2, 2, 0], ![1, 1, 1]]
+
+/-- The translation taking the box at the origin to the box at `(i, j, k)`. -/
+def boxShift (i j k : ℤ) : Z3 := ![2 * i + k, 2 * j + k, k]
+
+/-- **Proposition 3: every box is the union of eight halves** … -/
+theorem box_eq_iUnion (i j k : ℤ) :
+    box i j k = ⋃ n, halfZ (boxCube n + boxShift i j k) (boxCorner n + boxShift i j k) := by
+  apply HeptahedraLadder.box_eq_iUnion <;> assumption
+
+/-- … **each a half of the TO tiling** (a half of a unit cube, at a corner in `B`). -/
+theorem box_halves_TO (i j k : ℤ) (n : Fin 8) :
+    IsCorner (boxCube n + boxShift i j k) (boxCorner n + boxShift i j k) ∧
+      boxCorner n + boxShift i j k ∈ B := by
+  apply HeptahedraLadder.box_halves_TO <;> assumption
+
+/-- **Proposition 3: every box is the image of the dissected box at the origin under a translation** … -/
+theorem box_eq_image (i j k : ℤ) : box i j k = (fun x => x + castZ (boxShift i j k)) '' box 0 0 0 := by
+  apply HeptahedraLadder.box_eq_image <;> assumption
+
+/-- … **by `2ℤ³` and `(1,1,1)`.** -/
+theorem boxShift_eq (i j k : ℤ) : boxShift i j k = (2 : ℤ) • ![i, j, 0] + k • ![1, 1, 1] := by
+  apply HeptahedraLadder.boxShift_eq <;> assumption
+
+/-- **Proposition 3: the boxes cover space** … -/
+theorem box_cover (x : R3) : ∃ i j k : ℤ, x ∈ box i j k := by
+  apply HeptahedraLadder.box_cover <;> assumption
+
+/-- … **with disjoint interiors.** -/
+theorem box_interior_disjoint {i j k i' j' k' : ℤ} (h : (i, j, k) ≠ (i', j', k')) :
+    Disjoint (interior (box i j k)) (interior (box i' j' k')) := by
+  apply HeptahedraLadder.box_interior_disjoint <;> assumption
+
+/-- **Proposition 3: the box grouping is not the TO grouping.** -/
+theorem box_ne_TOat (p : Z3) : box 0 0 0 ≠ TOat p := by
+  apply HeptahedraLadder.box_ne_TOat <;> assumption
+
+/-- **Corollary 1: `[−1,1]² × [−1,0]` is a box of Proposition 3.** -/
+theorem box_lower : box 0 0 (-1) = {x : R3 | |x 0| ≤ 1 ∧ |x 1| ≤ 1 ∧ -1 ≤ x 2 ∧ x 2 ≤ 0} := by
+  apply HeptahedraLadder.box_lower <;> assumption
+
+/-! ## The T part of Theorem 2, Proposition 4(b), (c) -/
+
+section Halves
+
+variable {V : Type*} [AddCommGroup V] [Module ℝ V]
+
+/-- The point with parameters `s, t, r`. -/
+def pt (o a b c : V) (s t r : ℝ) : V := o + s • a + t • b + r • c
+
+/-- The parallelepiped with corner `o` and edges `a, b, c`. -/
+def par (o a b c : V) : Set V := {x | ∃ s t r : ℝ, 0 ≤ s ∧ s ≤ 1 ∧ 0 ≤ t ∧ t ≤ 1 ∧ 0 ≤ r ∧ r ≤ 1 ∧ x = pt o a b c s t r}
+
+/-- Its half at the corner `o`: `s + t + r ≤ 3/2`. -/
+def half1 (o a b c : V) : Set V :=
+  {x | ∃ s t r : ℝ, 0 ≤ s ∧ 0 ≤ t ∧ 0 ≤ r ∧ s + t + r ≤ 3 / 2 ∧ s ≤ 1 ∧ t ≤ 1 ∧ r ≤ 1 ∧ x = pt o a b c s t r}
+
+/-- Its other half: `s + t + r ≥ 3/2`. -/
+def half2 (o a b c : V) : Set V :=
+  {x | ∃ s t r : ℝ, 0 ≤ s ∧ s ≤ 1 ∧ 0 ≤ t ∧ t ≤ 1 ∧ 0 ≤ r ∧ r ≤ 1 ∧ 3 / 2 ≤ s + t + r ∧ x = pt o a b c s t r}
+
+/-- The point reflection through the centre `o + (a + b + c) / 2`. -/
+def refl (o a b c : V) (x : V) : V := (2 : ℝ) • (o + (1 / 2 : ℝ) • (a + b + c)) - x
+
+end Halves
+
+/-- The body diagonals as points of `ℝ³`. -/
+def dR (i : Fin 4) : R3 := castZ (d i)
+
+/-- The three diagonals other than `d_i`, in increasing order. -/
+def others : Fin 4 → Fin 3 → Fin 4 := ![![1, 2, 3], ![0, 2, 3], ![0, 1, 3], ![0, 1, 2]]
+
+/-- The rhombohedron `R_i` on the `d_j`, `j ≠ i`, with corner `0`. -/
+def Rh (i : Fin 4) : Set R3 := par 0 (dR (others i 0)) (dR (others i 1)) (dR (others i 2))
+
+/-- `R4`: the rhombohedron on `d₁, d₂, d₃`. -/
+abbrev R4 : Set R3 := Rh 3
+
+/-- The two halves of `R_i`: `false` at the corner `0`, `true` at the three-valent corner `−d_i`. -/
+def tHalf (i : Fin 4) (b : Bool) : Set R3 :=
+  if b then half2 0 (dR (others i 0)) (dR (others i 1)) (dR (others i 2))
+  else half1 0 (dR (others i 0)) (dR (others i 1)) (dR (others i 2))
+
+/-- The rhombic dodecahedron `{|x_a ± x_b| ≤ 2}`. -/
+def RD : Set R3 := {x | ∀ a b : Fin 3, a ≠ b → |x a + x b| ≤ 2 ∧ |x a - x b| ≤ 2}
+
+/-- The translate `b + R4`. -/
+def R4at (b : Z3) : Set R3 := {x | x - castZ b ∈ R4}
+
+/-- The pieces of the rhombic-dodecahedron tiling, placed at `c + F`. -/
+def rdPieces (c : R3) : Set (Set R3) :=
+  {P | ∃ f ∈ F, ∃ (i : Fin 4) (b : Bool), P = (fun z => z + (c + castZ f)) '' tHalf i b}
+
+/-- The pieces of T's pair-hull tiling: the halves of `b + R4`, `b ∈ B`. -/
+def hullPieces : Set (Set R3) :=
+  {P | ∃ q ∈ B, ∃ b : Bool, P = (fun z => z + castZ q) '' tHalf 3 b}
+
+/-- The dual lattice `B* = {y : y · b ∈ ℤ for all b ∈ B}`. -/
+def Bstar : Set R3 := {y | ∀ b ∈ B, ∃ k : ℤ, dotR (castZ b) y = k}
+
+/-- **Theorem 2 (T): two pieces make `R4`** … -/
+theorem R4_eq_union : R4 = tHalf 3 false ∪ tHalf 3 true := by
+  apply HeptahedraLadder.R4_eq_union <;> assumption
+
+/-- … **the second the point reflection of the first** … -/
+theorem R4_half2_eq_refl : tHalf 3 true = refl 0 (dR 0) (dR 1) (dR 2) '' tHalf 3 false := by
+  apply HeptahedraLadder.R4_half2_eq_refl <;> assumption
+
+/-- … **`R4` is a primitive cell of `B`: its edges `d₀, d₁, d₂` are a basis of `B`** … -/
+theorem d_basis_B (x : Z3) (hx : x ∈ B) : ∃! c : Fin 3 → ℤ, x = c 0 • d 0 + c 1 • d 1 + c 2 • d 2 := by
+  apply HeptahedraLadder.d_basis_B <;> assumption
+
+/-- … **its translates by `B` cover space** … -/
+theorem R4_cover (x : R3) : ∃ b ∈ B, x ∈ R4at b := by
+  apply HeptahedraLadder.R4_cover <;> assumption
+
+/-- … **with disjoint interiors.** -/
+theorem R4_interior_disjoint {b b' : Z3} (hb : b ∈ B) (hb' : b' ∈ B) (hne : b ≠ b') :
+    Disjoint (interior (R4at b)) (interior (R4at b')) := by
+  apply HeptahedraLadder.R4_interior_disjoint <;> assumption
+
+/-- **Theorem 2 (T): the eight halves make the rhombic dodecahedron** … -/
+theorem RD_eq_iUnion : RD = ⋃ (i : Fin 4) (b : Bool), tHalf i b := by
+  apply HeptahedraLadder.RD_eq_iUnion <;> assumption
+
+/-- … **with disjoint interiors** … -/
+theorem tHalf_interior_disjoint {i i' : Fin 4} {b b' : Bool} (h : (i, b) ≠ (i', b')) :
+    Disjoint (interior (tHalf i b)) (interior (tHalf i' b')) := by
+  apply HeptahedraLadder.tHalf_interior_disjoint <;> assumption
+
+/-- … **and RD is the Voronoi cell of `F`.** -/
+theorem RD_eq_voronoi : RD = {x : R3 | ∀ q ∈ F, dotR x x ≤ dotR (x - castZ q) (x - castZ q)} := by
+  apply HeptahedraLadder.RD_eq_voronoi <;> assumption
+
+/-- **Proposition 4(b): the rhombic-dodecahedron tiling by T pieces is not a regrouping of T's pair-hull
+tiling**: wherever it is placed, some of its pieces are not pieces of the pair-hull tiling. -/
+theorem rd_not_regrouping (c : R3) : ¬ rdPieces c ⊆ hullPieces := by
+  apply HeptahedraLadder.rd_not_regrouping <;> assumption
+
+/-- **Proposition 4(c): `B* = F/4`** … -/
+theorem Bstar_eq (y : R3) : y ∈ Bstar ↔ ∃ f ∈ F, (4 : ℝ) • y = castZ f := by
+  apply HeptahedraLadder.Bstar_eq <;> assumption
+
+/-- … **and `ℤ³` is no multiple of `B*`.** -/
+theorem Z3_ne_smul_Bstar (lam : ℝ) : Set.range castZ ≠ (fun y => lam • y) '' Bstar := by
+  apply HeptahedraLadder.Z3_ne_smul_Bstar <;> assumption
+
+/-! ## The volumes (Corollary 1, Theorem 2) -/
+
+/-- **Every half-cube has volume `1/2`**: `Q` … -/
+theorem volume_Q : MeasureTheory.volume Q = ENNReal.ofReal (1 / 2) := by
+  apply HeptahedraLadder.volume_Q <;> assumption
+
+/-- … and every half of every unit cube. -/
+theorem volume_halfZ {m p : Z3} (hp : IsCorner m p) :
+    MeasureTheory.volume (halfZ m p) = ENNReal.ofReal (1 / 2) := by
+  apply HeptahedraLadder.volume_halfZ <;> assumption
+
+/-- **Corollary 1: the truncated octahedron has volume `4`** … -/
+theorem volume_TO : MeasureTheory.volume TO = ENNReal.ofReal 4 := by
+  apply HeptahedraLadder.volume_TO <;> assumption
+
+/-- … and so has every `p + TO`. -/
+theorem volume_TOat (p : Z3) : MeasureTheory.volume (TOat p) = ENNReal.ofReal 4 := by
+  apply HeptahedraLadder.volume_TOat <;> assumption
+
+/-- **Corollary 1: each outer half is one eighth of the neighbouring truncated octahedron.** -/
+theorem outer_one_eighth (s : Fin 3 → Bool) :
+    8 * MeasureTheory.volume (halfZ (mS s) (vS s)) = MeasureTheory.volume (TOat (vS s)) := by
+  apply HeptahedraLadder.outer_one_eighth <;> assumption
+
+/-- **Corollary 1: every box of Proposition 3 (four cubes) has volume `4`.** -/
+theorem volume_box (i j k : ℤ) : MeasureTheory.volume (box i j k) = ENNReal.ofReal 4 := by
+  apply HeptahedraLadder.volume_box <;> assumption
+
+/-- **Corollary 1: the cube `[−1,1]³` has volume `8`** … -/
+theorem volume_grandCube : MeasureTheory.volume {x : R3 | ∀ i, |x i| ≤ 1} = ENNReal.ofReal 8 := by
+  apply HeptahedraLadder.volume_grandCube <;> assumption
+
+/-- … **the sum of the volumes of its sixteen halves, `1/2` each.** -/
+theorem volume_grand_sum :
+    MeasureTheory.volume {x : R3 | ∀ i, |x i| ≤ 1} = ∑ k, MeasureTheory.volume (grandHalf k) ∧
+      ∀ k, MeasureTheory.volume (grandHalf k) = ENNReal.ofReal (1 / 2) := by
+  apply HeptahedraLadder.volume_grand_sum <;> assumption
+
+/-- **Theorem 2: every T piece has volume `2`** … -/
+theorem volume_tHalf (i : Fin 4) (b : Bool) : MeasureTheory.volume (tHalf i b) = ENNReal.ofReal 2 := by
+  apply HeptahedraLadder.volume_tHalf <;> assumption
+
+/-- … **`R4` has volume `4`, the covolume (index) of `B`** … -/
+theorem volume_R4 : MeasureTheory.volume R4 = ENNReal.ofReal 4 ∧ (B.index : ℝ) = 4 := by
+  apply HeptahedraLadder.volume_R4 <;> assumption
+
+/-- … **and RD has volume `16 = 8 × 2`.** -/
+theorem volume_RD : MeasureTheory.volume RD = ENNReal.ofReal 16 := by
+  apply HeptahedraLadder.volume_RD <;> assumption
+
+/-! ## Proposition 5, zonotope route -/
+
+/-- `u` is congruent to `e` edge for edge: an orthogonal map carries `u i` to `± e (σ i)`. -/
+def EdgeCongr (u e : Fin 3 → R3) : Prop :=
+  ∃ A : Matrix (Fin 3) (Fin 3) ℝ, A.transpose * A = 1 ∧ ∃ σ : Equiv.Perm (Fin 3), ∃ ε : Fin 3 → ℝ,
+    (∀ i, ε i = 1 ∨ ε i = -1) ∧ ∀ i, A *ᵥ u i = ε i • e (σ i)
+
+/-- `w` is a fourth vector for `e`: the three triples containing `w` are congruent to `e`. -/
+def FourthVector (e : Fin 3 → R3) (w : R3) : Prop :=
+  EdgeCongr ![e 0, e 1, w] e ∧ EdgeCongr ![e 0, e 2, w] e ∧ EdgeCongr ![e 1, e 2, w] e
+
+/-- The golden ratio. -/
+def phiG : ℝ := (1 + √5) / 2
+
+/-- The C parallelepiped: face centre `(1,0,0)`, `(1,1,1)`, `(1,1,−1)`. -/
+def cPar : Fin 3 → R3 := ![![1, 0, 0], ![1, 1, 1], ![1, 1, -1]]
+
+/-- The I parallelepiped, the prolate golden rhombohedron on the icosahedron face `(0,1,φ)`, `(0,−1,φ)`, `(φ,0,1)`. -/
+def iPar : Fin 3 → R3 := ![![0, 1, phiG], ![0, -1, phiG], ![phiG, 0, 1]]
+
+/-- The D parallelepiped of Proposition 6: `λX₁`, `μ(X₁+X₂+X₃)`, `μ(X₁+X₂+X₄)`, `λ = (2+φ)/5`, `μ = 2−φ`. -/
+def dPar : Fin 3 → R3 :=
+  ![((2 + phiG) / 5) • ![0, 1, phiG], (2 - phiG) • ![phiG, 0, 2 * phiG + 1], (2 - phiG) • ![-phiG, 0, 2 * phiG + 1]]
+
+/-- The T parallelepiped, on three body diagonals of the cube. -/
+def tPar : Fin 3 → R3 := ![![1, 1, 1], ![1, -1, -1], ![-1, 1, -1]]
+
+/-- **Proposition 5 (zonotope route), C: no fourth vector.** -/
+theorem no_fourth_C (w : R3) : ¬ FourthVector cPar w := by
+  apply HeptahedraLadder.no_fourth_C <;> assumption
+
+/-- **Proposition 5 (zonotope route), I: no fourth vector.** -/
+theorem no_fourth_I (w : R3) : ¬ FourthVector iPar w := by
+  apply HeptahedraLadder.no_fourth_I <;> assumption
+
+/-- **Proposition 5 (zonotope route), D: no fourth vector.** -/
+theorem no_fourth_D (w : R3) : ¬ FourthVector dPar w := by
+  apply HeptahedraLadder.no_fourth_D <;> assumption
+
+/-- **Control: the T parallelepiped has the fourth vector `d₃ = (−1,−1,1)` (Theorem 2).** -/
+theorem fourth_T : FourthVector tPar ![-1, -1, 1] := by
+  apply HeptahedraLadder.fourth_T <;> assumption
 
 end
 

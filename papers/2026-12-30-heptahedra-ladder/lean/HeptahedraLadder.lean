@@ -11,3 +11,10 @@ import HeptahedraLadder.FlatEdgesDeep
 import HeptahedraLadder.C60Edges
 import HeptahedraLadder.DehnPeriodic
 import HeptahedraLadder.NoTiling
+import HeptahedraLadder.QSymm
+import HeptahedraLadder.FreeDiag
+import HeptahedraLadder.Boxes
+import HeptahedraLadder.TLadder
+import HeptahedraLadder.Volumes
+import HeptahedraLadder.Prop5
+import HeptahedraLadder.Controls
