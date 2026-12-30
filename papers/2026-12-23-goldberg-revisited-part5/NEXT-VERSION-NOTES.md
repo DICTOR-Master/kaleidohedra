@@ -22,3 +22,6 @@ Sentences to change:
 - §4.9, replace "Not in Lean: the members with another pinwheel fraction, and the joins of parts of different heights, are not linear images of this member" by "Not in Lean: for 9-XVII and 9-XVIII, the members with another pinwheel fraction, and the joins of parts of different heights, are not linear images of this member" (rest of the sentence unchanged).
 - Table 1, row 9-XXX: "§4.9; Lean" becomes "§4.9; Lean, every fraction 0 < f < 1/2 and every stretch".
 - The count "48 compared theorems" (and the entry's count) becomes that of the version-3 entry: 53 theorems.
+
+### Before this version is gated (my note, 31 Dec 2026)
+Branch v3-ninexxx (04d3f55) puts union9XXXf and goldberg9XXXf in Statement5f.lean, which uses a `run_cmd` to seed Lean's auxiliary-theorem cache from Statement.lean so the constants match Challenge. That works, but a reviewer may read metaprogramming in the library as a trick. Before the gate: move the two definitions into Statement.lean (where the other definitions live), drop Statement5f.lean and the run_cmd, and rebuild the library in full through the job queue; then the all-constants check and the comparator.
