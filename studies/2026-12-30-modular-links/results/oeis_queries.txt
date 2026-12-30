@@ -1,0 +1,9 @@
+tetrahedron (centre) | 4,0,32,36,404,1068,6704,25068,130560,567924 | hits: none | null
+octahedron (centre) | 6,0,66,72,1020,2568,19266,70176,413196,1794696 | hits: none | null
+cube (centre) | 14,0,282,216,6572,11736,166138,461760,4457292,16150488 | hits: none | null
+truncated_octahedron (centre) | 38,0,1698,648,78524,66888,3674914,4917696,173240172,315374280 | hits: none | null
+rhombic_dodecahedron (centre) | 26,0,846,432,29348,34416,1047982,1949760,38174172,96419568 | hits: none | null
+half_cube_TO_tiling B_point_(0,0,0) | 6,0,66,72,1044,2832,22002,89136,554892,2677944 | hits: none | null
+half_cube_TO_tiling Z3_not_B_(1,0,0) | 6,8,74,208,1324,5208,29274,135440,732908,3677072 | hits: none | null
+half_cube_TO_tiling edge_midpoint_(1,1/2,0) | 6,8,82,224,1508,5744,33210,149768,820524,4044408 | hits: none | null
+"number": 2895

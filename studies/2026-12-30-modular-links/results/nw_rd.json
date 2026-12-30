@@ -1,0 +1,45 @@
+{
+ "LMAX": 25,
+ "graph": "corner graph: piece edges split at corners; heptahedra and windows",
+ "networks": {
+  "rhombic_dodecahedron": {
+   "cones": 48,
+   "S": 17,
+   "vertices": 231661,
+   "degree_at_centre": 26,
+   "max_sigma_in_ball": 13.0,
+   "complete": true,
+   "closed_walks_at_centre": [
+    1,
+    0,
+    26,
+    0,
+    846,
+    432,
+    29348,
+    34416,
+    1047982,
+    1949760,
+    38174172,
+    96419568,
+    1413547980,
+    4442337696,
+    53086536792,
+    196224953760,
+    2018038455102,
+    8435055665232,
+    77508021845996,
+    355957572269664,
+    3002631172156420,
+    14827305380225376,
+    117148994885105784,
+    611862106889120640,
+    4597102974211496860,
+    25075790312832257280
+   ]
+  },
+  "half_cube_TO_tiling": {}
+ },
+ "seconds": 13.1,
+ "FINAL": "ok"
+}
