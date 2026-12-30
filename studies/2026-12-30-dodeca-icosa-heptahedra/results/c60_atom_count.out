@@ -1,0 +1,5 @@
+atoms per piece: [6]
+pieces per atom: [2]
+bonds (kind, pieces containing it): count {('pent-hex', 1): 60, ('hex-hex', 2): 30}
+per piece: atoms 6/2 = 3, bonds 3 + 3/2 = 9/2; totals 20*3 = 60 atoms, 20*9/2 = 90 bonds
+FINAL ok
