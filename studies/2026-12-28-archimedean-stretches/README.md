@@ -803,6 +803,8 @@ With Claude (Anthropic).
 
 ## CAPS 9-13, 53 BY FORCED NEIGHBOURS (30 Dec)
 
+> Superseded for row 9 (30 Dec, later): row 9 DOES NOT FILL SPACE, see "ROW 9 BY COLUMNS (30 Dec)" below. Rows 10, 11, 13, 53 stay OPEN.
+
 PURPOSE. Try the exact local method that decided row 75 on the six Dehn-zero cap leads still open: rows 9-13 (cube, three caps)
 and 53 (truncated tetrahedron, four caps, C3v). Controls: row 50 (fills space, known) must not be excluded; row 8 (fills space in
 no arrangement, 29 Dec) must be excluded; and two tilers whose faces are all anchors (below), the truncated octahedron and the
