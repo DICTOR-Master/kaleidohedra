@@ -1,0 +1,193 @@
+
+=================== dodecahedron (D x = 1/3) ===================
+PASS D: face is a regular 5-gon (consecutive corners at the edge length)
+  flat piece: 16 vertices, 25 edges, 11 faces, face sizes [3, 3, 3, 3, 3, 5, 5, 5, 5, 5, 10]
+PASS D: flat piece has 2k+1 = 11 faces (5 triangles, 5 pentagons, one 10-gon), 3k+1 = 16 vertices, 5k = 25 edges
+PASS D: cut meets OX at t = 1 - x(1 - cos gamma) = (2/3+1/9*sqrt5) (0.915119); cos gamma = (0+1/3*sqrt5)
+PASS D: flat piece = face cone cap truncated solid (same vertex set)
+PASS D: 12 x vol(piece) = vol(truncated solid) = (250/27+182/81*sqrt5)  vol(piece) = (125/162+91/486*sqrt5)
+  truncated solid: 60 vertices, 90 edges, 32 faces, face sizes [3, 10], edge length^2 classes [(2/3-2/9*sqrt5), 4/9]
+PASS D: truncated solid is NOT Archimedean (edge lengths unequal, so its 10-gons are irregular)
+  --- Dehn invariant of the flat piece (a = edge of the dodecahedron) ---
+   10 edges  length = sqrt((1/18+1/54*sqrt5)) a (0.311391 a)  faces (3, 5)  angle 90.0000 deg: in Q pi (primitive 4-th root of unity)
+    5 edges  length = a*1/3 (0.333333 a)  faces (5, 10)  angle 58.2825 deg: NOT in Q pi (minimal polynomial of e^(i theta) not cyclotomic)
+    5 edges  length = a*(1/6+1/6*sqrt5) (0.539345 a)  faces (3, 10)  angle 142.6226 deg: NOT in Q pi (minimal polynomial of e^(i theta) not cyclotomic)
+    5 edges  length = sqrt((61/72+77/216*sqrt5)) a (1.282318 a)  faces (5, 5)  angle 120.0000 deg: in Q pi (primitive 3-th root of unity)
+  --- Dehn invariant of the truncated solid ---
+   30 edges  length = a*1/3 (0.333333 a)  faces (10, 10)  angle 116.5651 deg: NOT in Q pi (minimal polynomial of e^(i theta) not cyclotomic)
+   60 edges  length = a*(1/6+1/6*sqrt5) (0.539345 a)  faces (3, 10)  angle 142.6226 deg: NOT in Q pi (minimal polynomial of e^(i theta) not cyclotomic)
+PASS D: cross-check n x D(piece) = D(truncated solid), n = 12
+PASS D: parallel face pairs of the flat piece: 0 []
+  Dehn of the flat piece: NON-ZERO
+
+=================== icosahedron (I x = 1/3) ===================
+PASS I: face is a regular 3-gon (consecutive corners at the edge length)
+  flat piece: 10 vertices, 15 edges, 7 faces, face sizes [3, 3, 3, 5, 5, 5, 6]
+PASS I: flat piece has 2k+1 = 7 faces (3 triangles, 3 pentagons, one 6-gon), 3k+1 = 10 vertices, 5k = 15 edges
+PASS I: cut meets OX at t = 1 - x(1 - cos gamma) = (2/3+1/15*sqrt5) (0.815738); cos gamma = (0+1/5*sqrt5)
+PASS I: flat piece = face cone cap truncated solid (same vertex set)
+PASS I: 20 x vol(piece) = vol(truncated solid) = (250/27+86/27*sqrt5)  vol(piece) = (25/54+43/270*sqrt5)
+  truncated solid: 60 vertices, 90 edges, 32 faces, face sizes [5, 6], edge length^2 classes [4/9]
+PASS I: truncated solid IS Archimedean (edge lengths all equal)
+  --- Dehn invariant of the flat piece (a = edge of the icosahedron) ---
+    6 edges  length = sqrt((1/18+1/90*sqrt5)) a (0.283550 a)  faces (3, 5)  angle 90.0000 deg: in Q pi (primitive 4-th root of unity)
+    3 edges  length = a*1/3 (0.333333 a)  faces (3, 6)  angle 142.6226 deg: NOT in Q pi (minimal polynomial of e^(i theta) not cyclotomic)
+    3 edges  length = a*1/3 (0.333333 a)  faces (5, 6)  angle 69.0948 deg: NOT in Q pi (minimal polynomial of e^(i theta) not cyclotomic)
+    3 edges  length = sqrt((25/72+41/360*sqrt5)) a (0.775813 a)  faces (5, 5)  angle 72.0000 deg: in Q pi (primitive 5-th root of unity)
+  --- Dehn invariant of the truncated solid ---
+   60 edges  length = a*1/3 (0.333333 a)  faces (5, 6)  angle 142.6226 deg: NOT in Q pi (minimal polynomial of e^(i theta) not cyclotomic)
+   30 edges  length = a*1/3 (0.333333 a)  faces (6, 6)  angle 138.1897 deg: NOT in Q pi (minimal polynomial of e^(i theta) not cyclotomic)
+PASS I: cross-check n x D(piece) = D(truncated solid), n = 20
+PASS I: parallel face pairs of the flat piece: 0 []
+  Dehn of the flat piece: NON-ZERO
+
+=================== cube (C x = 1/3) ===================
+PASS C: face is a regular 4-gon (consecutive corners at the edge length)
+  flat piece: 13 vertices, 20 edges, 9 faces, face sizes [3, 3, 3, 3, 5, 5, 5, 5, 8]
+PASS C: flat piece has 2k+1 = 9 faces (4 triangles, 4 pentagons, one 8-gon), 3k+1 = 13 vertices, 5k = 20 edges
+PASS C: cut meets OX at t = 1 - x(1 - cos gamma) = 7/9 (0.777778); cos gamma = 1/3
+PASS C: flat piece = face cone cap truncated solid (same vertex set)
+PASS C: 6 x vol(piece) = vol(truncated solid) = 616/81  vol(piece) = 308/243
+  truncated solid: 24 vertices, 36 edges, 14 faces, face sizes [3, 8], edge length^2 classes [4/9, 8/9]
+PASS C: truncated solid is NOT Archimedean (edge lengths unequal, so its 8-gons are irregular)
+  --- Dehn invariant of the flat piece (a = edge of the cube) ---
+    8 edges  length = sqrt(2/27) a (0.272166 a)  faces (3, 5)  angle 90.0000 deg: in Q pi (primitive 4-th root of unity)
+    4 edges  length = a*1/3 (0.333333 a)  faces (5, 8)  angle 45.0000 deg: in Q pi (primitive 8-th root of unity)
+    4 edges  length = a*(0+1/3*sqrt2) (0.471405 a)  faces (3, 8)  angle 125.2644 deg: NOT in Q pi (minimal polynomial of e^(i theta) not cyclotomic)
+    4 edges  length = sqrt(49/108) a (0.673575 a)  faces (5, 5)  angle 120.0000 deg: in Q pi (primitive 3-th root of unity)
+  --- Dehn invariant of the truncated solid ---
+   12 edges  length = a*1/3 (0.333333 a)  faces (8, 8)  angle 90.0000 deg: in Q pi (primitive 4-th root of unity)
+   24 edges  length = a*(0+1/3*sqrt2) (0.471405 a)  faces (3, 8)  angle 125.2644 deg: NOT in Q pi (minimal polynomial of e^(i theta) not cyclotomic)
+PASS C: cross-check n x D(piece) = D(truncated solid), n = 6
+PASS C: parallel face pairs of the flat piece: 0 []
+  Dehn of the flat piece: NON-ZERO
+
+=================== tetrahedron (T x = 1/3) ===================
+PASS T: face is a regular 3-gon (consecutive corners at the edge length)
+  flat piece: 10 vertices, 15 edges, 7 faces, face sizes [3, 3, 3, 5, 5, 5, 6]
+PASS T: flat piece has 2k+1 = 7 faces (3 triangles, 3 pentagons, one 6-gon), 3k+1 = 10 vertices, 5k = 15 edges
+PASS T: cut meets OX at t = 1 - x(1 - cos gamma) = 5/9 (0.555556); cos gamma = -1/3
+PASS T: flat piece = face cone cap truncated solid (same vertex set)
+PASS T: 4 x vol(piece) = vol(truncated solid) = 184/81  vol(piece) = 46/81
+  truncated solid: 12 vertices, 18 edges, 8 faces, face sizes [3, 6], edge length^2 classes [8/9]
+PASS T: truncated solid IS Archimedean (edge lengths all equal)
+  --- Dehn invariant of the flat piece (a = edge of the tetrahedron) ---
+    6 edges  length = sqrt(1/27) a (0.192450 a)  faces (3, 5)  angle 90.0000 deg: in Q pi (primitive 4-th root of unity)
+    3 edges  length = a*1/3 (0.333333 a)  faces (3, 6)  angle 109.4712 deg: NOT in Q pi (minimal polynomial of e^(i theta) not cyclotomic)
+    3 edges  length = a*1/3 (0.333333 a)  faces (5, 6)  angle 35.2644 deg: NOT in Q pi (minimal polynomial of e^(i theta) not cyclotomic)
+    3 edges  length = sqrt(25/216) a (0.340207 a)  faces (5, 5)  angle 120.0000 deg: in Q pi (primitive 3-th root of unity)
+  --- Dehn invariant of the truncated solid ---
+   12 edges  length = a*1/3 (0.333333 a)  faces (3, 6)  angle 109.4712 deg: NOT in Q pi (minimal polynomial of e^(i theta) not cyclotomic)
+    6 edges  length = a*1/3 (0.333333 a)  faces (6, 6)  angle 70.5288 deg: NOT in Q pi (minimal polynomial of e^(i theta) not cyclotomic)
+PASS T: cross-check n x D(piece) = D(truncated solid), n = 4
+PASS T: parallel face pairs of the flat piece: 0 []
+  Dehn of the flat piece: NON-ZERO
+
+=================== octahedron (O x = 1/3) ===================
+PASS O: face is a regular 3-gon (consecutive corners at the edge length)
+  flat piece: 10 vertices, 15 edges, 7 faces, face sizes [3, 3, 3, 5, 5, 5, 6]
+PASS O: flat piece has 2k+1 = 7 faces (3 triangles, 3 pentagons, one 6-gon), 3k+1 = 10 vertices, 5k = 15 edges
+PASS O: cut meets OX at t = 1 - x(1 - cos gamma) = 2/3 (0.666667); cos gamma = 0
+PASS O: flat piece = face cone cap truncated solid (same vertex set)
+PASS O: 8 x vol(piece) = vol(truncated solid) = 32/27  vol(piece) = 4/27
+  truncated solid: 24 vertices, 36 edges, 14 faces, face sizes [4, 6], edge length^2 classes [2/9]
+PASS O: truncated solid IS Archimedean (edge lengths all equal)
+  --- Dehn invariant of the flat piece (a = edge of the octahedron) ---
+    6 edges  length = a*(0+1/6*sqrt2) (0.235702 a)  faces (3, 5)  angle 90.0000 deg: in Q pi (primitive 4-th root of unity)
+    3 edges  length = a*1/3 (0.333333 a)  faces (3, 6)  angle 125.2644 deg: NOT in Q pi (minimal polynomial of e^(i theta) not cyclotomic)
+    3 edges  length = a*1/3 (0.333333 a)  faces (5, 6)  angle 54.7356 deg: NOT in Q pi (minimal polynomial of e^(i theta) not cyclotomic)
+    3 edges  length = a*(0+1/3*sqrt2) (0.471405 a)  faces (5, 5)  angle 90.0000 deg: in Q pi (primitive 4-th root of unity)
+  --- Dehn invariant of the truncated solid ---
+   24 edges  length = a*1/3 (0.333333 a)  faces (4, 6)  angle 125.2644 deg: NOT in Q pi (minimal polynomial of e^(i theta) not cyclotomic)
+   12 edges  length = a*1/3 (0.333333 a)  faces (6, 6)  angle 109.4712 deg: NOT in Q pi (minimal polynomial of e^(i theta) not cyclotomic)
+PASS O: cross-check n x D(piece) = D(truncated solid), n = 8
+PASS O: parallel face pairs of the flat piece: 3 [(5, 3), (5, 3), (5, 3)]
+  Dehn of the flat piece: ZERO
+
+=================== cube (C x = (1-1/2*sqrt2) (Archimedean depth)) ===================
+PASS C: Archimedean depth x solves the regular-2k-gon condition  (1-1/2*sqrt2)
+PASS C: face is a regular 4-gon (consecutive corners at the edge length)
+  flat piece: 13 vertices, 20 edges, 9 faces, face sizes [3, 3, 3, 3, 5, 5, 5, 5, 8]
+PASS C: flat piece has 2k+1 = 9 faces (4 triangles, 4 pentagons, one 8-gon), 3k+1 = 13 vertices, 5k = 20 edges
+PASS C: cut meets OX at t = 1 - x(1 - cos gamma) = (1/3+1/3*sqrt2) (0.804738); cos gamma = 1/3
+PASS C: flat piece = face cone cap truncated solid (same vertex set)
+PASS C: 6 x vol(piece) = vol(truncated solid) = (-56/3+56/3*sqrt2)  vol(piece) = (-28/9+28/9*sqrt2)
+  truncated solid: 24 vertices, 36 edges, 14 faces, face sizes [3, 8], edge length^2 classes [(12-8*sqrt2)]
+PASS C: truncated solid IS Archimedean (edge lengths all equal)
+  --- Dehn invariant of the flat piece (a = edge of the cube) ---
+    8 edges  length = sqrt((1-2/3*sqrt2)) a (0.239146 a)  faces (3, 5)  angle 90.0000 deg: in Q pi (primitive 4-th root of unity)
+    4 edges  length = a*(-1+1*sqrt2) (0.414214 a)  faces (3, 8)  angle 125.2644 deg: NOT in Q pi (minimal polynomial of e^(i theta) not cyclotomic)
+    4 edges  length = a*(-1+1*sqrt2) (0.414214 a)  faces (5, 8)  angle 45.0000 deg: in Q pi (primitive 8-th root of unity)
+    4 edges  length = sqrt((1/4+1/6*sqrt2)) a (0.696923 a)  faces (5, 5)  angle 120.0000 deg: in Q pi (primitive 3-th root of unity)
+  --- Dehn invariant of the truncated solid ---
+   24 edges  length = a*(-1+1*sqrt2) (0.414214 a)  faces (3, 8)  angle 125.2644 deg: NOT in Q pi (minimal polynomial of e^(i theta) not cyclotomic)
+   12 edges  length = a*(-1+1*sqrt2) (0.414214 a)  faces (8, 8)  angle 90.0000 deg: in Q pi (primitive 4-th root of unity)
+PASS C: cross-check n x D(piece) = D(truncated solid), n = 6
+PASS C: parallel face pairs of the flat piece: 0 []
+  Dehn of the flat piece: NON-ZERO
+
+=================== dodecahedron (D x = (1/2-1/10*sqrt5) (Archimedean depth)) ===================
+PASS D: Archimedean depth x solves the regular-2k-gon condition  (1/2-1/10*sqrt5)
+PASS D: face is a regular 5-gon (consecutive corners at the edge length)
+  flat piece: 16 vertices, 25 edges, 11 faces, face sizes [3, 3, 3, 3, 3, 5, 5, 5, 5, 5, 10]
+PASS D: flat piece has 2k+1 = 11 faces (5 triangles, 5 pentagons, one 10-gon), 3k+1 = 16 vertices, 5k = 25 edges
+PASS D: cut meets OX at t = 1 - x(1 - cos gamma) = (1/3+4/15*sqrt5) (0.929618); cos gamma = (0+1/3*sqrt5)
+PASS D: flat piece = face cone cap truncated solid (same vertex set)
+PASS D: 12 x vol(piece) = vol(truncated solid) = (10/3+74/15*sqrt5)  vol(piece) = (5/18+37/90*sqrt5)
+  truncated solid: 60 vertices, 90 edges, 32 faces, face sizes [3, 10], edge length^2 classes [(6/5-2/5*sqrt5)]
+PASS D: truncated solid IS Archimedean (edge lengths all equal)
+  --- Dehn invariant of the flat piece (a = edge of the dodecahedron) ---
+   10 edges  length = sqrt(1/15) a (0.258199 a)  faces (3, 5)  angle 90.0000 deg: in Q pi (primitive 4-th root of unity)
+    5 edges  length = a*(0+1/5*sqrt5) (0.447214 a)  faces (3, 10)  angle 142.6226 deg: NOT in Q pi (minimal polynomial of e^(i theta) not cyclotomic)
+    5 edges  length = a*(0+1/5*sqrt5) (0.447214 a)  faces (5, 10)  angle 58.2825 deg: NOT in Q pi (minimal polynomial of e^(i theta) not cyclotomic)
+    5 edges  length = sqrt((103/120+3/8*sqrt5)) a (1.302635 a)  faces (5, 5)  angle 120.0000 deg: in Q pi (primitive 3-th root of unity)
+  --- Dehn invariant of the truncated solid ---
+   60 edges  length = a*(0+1/5*sqrt5) (0.447214 a)  faces (3, 10)  angle 142.6226 deg: NOT in Q pi (minimal polynomial of e^(i theta) not cyclotomic)
+   30 edges  length = a*(0+1/5*sqrt5) (0.447214 a)  faces (10, 10)  angle 116.5651 deg: NOT in Q pi (minimal polynomial of e^(i theta) not cyclotomic)
+PASS D: cross-check n x D(piece) = D(truncated solid), n = 12
+PASS D: parallel face pairs of the flat piece: 0 []
+  Dehn of the flat piece: NON-ZERO
+
+=================== closed forms (a = edge of the Platonic solid; components on lengths a and a*sqrt d) ===================
+PASS T x = 1/3: D(flat piece) = -(1/2) a (x) arccos(1/3)
+PASS O x = 1/3: D(flat piece) = 0
+PASS C x = 1/3: D(flat piece) = (2 sqrt2 / 3) a (x) arccos(1/3)
+PASS C x = (1-1/2*sqrt2) (Archimedean depth): D(flat piece) = (2 sqrt2 - 2) a (x) arccos(1/3)
+PASS I x = 1/3: D(flat piece) = (1/2) a (x) arccos(1/sqrt5) = (3/2) a_TI (x) arccos(1/sqrt5), as recorded
+PASS D x = 1/3: D(flat piece) = (5/12) a (x) ( -(alpha + delta_I) ) + (5 sqrt5 / 12) a (x) (alpha - delta_I),  alpha = arccos(1/sqrt5), delta_I = arccos(-sqrt5/3)
+PASS D x = (1/2-1/10*sqrt5) (Archimedean depth): D(flat piece) = -(sqrt5/2) a (x) arccos(-sqrt5/3)
+PASS arccos(1/3) not in Q pi: 2cos has minimal polynomial 3*x - 2 (not monic in Z[x]); root-of-unity test agrees
+PASS arccos(1/sqrt5) not in Q pi: 2cos has minimal polynomial 5*x**2 - 4 (not monic in Z[x]); root-of-unity test agrees
+PASS arccos(-sqrt5/3) not in Q pi: 2cos has minimal polynomial 9*x**2 - 20 (not monic in Z[x]); root-of-unity test agrees
+PASS D x = 1/3: alpha + delta_I and alpha - delta_I cannot both be in Q pi (else 2 alpha would be): D != 0
+
+=================== verdicts ===================
+  D x = 1/3: 11 faces [3, 3, 3, 3, 3, 5, 5, 5, 5, 5, 10], body dodecahedron truncated at 1/3 (not Archimedean), Dehn NON-ZERO -> EXCLUDED as a space-filler, parallel face pairs 0
+  I x = 1/3: 7 faces [3, 3, 3, 5, 5, 5, 6], body truncated icosahedron (Archimedean), Dehn NON-ZERO -> EXCLUDED as a space-filler, parallel face pairs 0
+  C x = 1/3: 9 faces [3, 3, 3, 3, 5, 5, 5, 5, 8], body cube truncated at 1/3 (not Archimedean), Dehn NON-ZERO -> EXCLUDED as a space-filler, parallel face pairs 0
+  T x = 1/3: 7 faces [3, 3, 3, 5, 5, 5, 6], body truncated tetrahedron (Archimedean), Dehn NON-ZERO -> EXCLUDED as a space-filler, parallel face pairs 0
+  O x = 1/3: 7 faces [3, 3, 3, 5, 5, 5, 6], body truncated octahedron (Archimedean), Dehn 0, parallel face pairs 3
+  C x = (1-1/2*sqrt2) (Archimedean depth): 9 faces [3, 3, 3, 3, 5, 5, 5, 5, 8], body truncated cube (Archimedean), Dehn NON-ZERO -> EXCLUDED as a space-filler, parallel face pairs 0
+  D x = (1/2-1/10*sqrt5) (Archimedean depth): 11 faces [3, 3, 3, 3, 3, 5, 5, 5, 5, 5, 10], body truncated dodecahedron (Archimedean), Dehn NON-ZERO -> EXCLUDED as a space-filler, parallel face pairs 0
+PASS only the O flat piece has Dehn 0
+PASS only the O flat piece has three parallel face pairs (shell rule)
+
+=================== O: flat piece vs DICTO Octahedron Heptahedron ===================
+PASS O: flat piece and DICTO Octahedron Heptahedron have the same 10 vertices
+PASS O: piece + its point reflection in (1/3,1/3,1/3) = cube [0,2/3]^3 (hull vertices are the cube's 8 corners)
+PASS T: corner axis OX_i NOT parallel to the opposite-face normal (cos gamma = -1/3 != 0); cuts meet OX at 5/9 vs 2/3
+PASS C: face cone is a 4-sided pyramid, not a tetrahedron; the DICTO Heptahedron uses O, face centre, v, v' instead
+PASS D: face cone is a 5-sided pyramid, not a tetrahedron; the DICTO Heptahedron uses O, face centre, v, v' instead
+PASS I: corner axis OX_i NOT parallel to the opposite-face normal (cos gamma = (0+1/5*sqrt5) != 0); cuts meet OX at (2/3+1/15*sqrt5) vs 2/3
+PASS O: cos gamma = 0, the corner axis OX_i IS the opposite-face normal (X_j x X_k parallel to X_i), so both cut rules pass through t = 2/3
+
+=================== controls: DICTO Heptahedra (Dehn 0 expected) ===================
+PASS CONTROL DICTO Dodecahedron Heptahedron: 7 faces, 10 vertices, Dehn 0, 3 parallel face pairs
+PASS CONTROL DICTO Icosahedron Heptahedron: 7 faces, 10 vertices, Dehn 0, 3 parallel face pairs
+PASS CONTROL DICTO Cube Heptahedron: 7 faces, 10 vertices, Dehn 0, 3 parallel face pairs
+PASS CONTROL DICTO Tetrahedron Heptahedron: 7 faces, 10 vertices, Dehn 0, 3 parallel face pairs
+PASS CONTROL DICTO Octahedron Heptahedron: 7 faces, 10 vertices, Dehn 0, 3 parallel face pairs
+PASS C: the sub-cone (O, face centre, v, v') cap the 1/3-truncated solid has 6 faces (1/4 of the flat piece)  [3, 3, 4, 4, 5, 5]
+PASS D: the sub-cone (O, face centre, v, v') cap the 1/3-truncated solid has 6 faces (1/5 of the flat piece)  [3, 3, 4, 4, 5, 5]
+
+0 FAIL; FINAL ok  (39.4 s)

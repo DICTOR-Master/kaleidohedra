@@ -240,6 +240,128 @@ SHELLS (DICTO: "does it still fill space infinitely in shells?"): NO.
   summing to 1) is what makes its Dehn invariant vanish (#126 Proposition 4, dehn_cut). Cleo-IcosF's square cut closes the pits of
   the body but brings back a non-zero Dehn invariant, so its C60 is a closed body and cannot be grown into space.
 
+## FLAT HEPTAHEDRA FOR ALL FIVE (30 Dec, DICTO "so are there flat equivalent heptahedra for the Platonic solids too?")
+
+PURPOSE. The C60 Heptahedron (the flat I piece of Q6(e), DICTO's name, decision 1a) is the icosahedron's face cone with its
+three outer corners cut square to their axes. Does the same rule give flat pieces for D, C, T and O, and do they fill space?
+The flat T, O, C and D pieces are described here, not named. I is the control (it reproduces the recorded values).
+
+KNOWN (not redone): the C60 Heptahedron and its Dehn invariant (section above); the DICTO Heptahedra (30 Nov study, Lean M2a).
+Dehn invariants of the unit-edge Archimedean solids: Conway, Radin and Sadun 1999, Table 3 (used below as an independent check).
+
+METHOD. scripts/flat_five.py on the compute host, results/flat_five.out: 85 PASS, 0 FAIL, FINAL ok, 39 s. Exact: coordinates in
+Q(sqrt2) (T, O, C) or Q(sqrt5) (I, D) with an exact field class; vertices from all triples of bounding planes; angles tested
+in sympy (theta is a rational multiple of pi iff e^{i theta} is a root of unity iff its minimal polynomial is cyclotomic). No
+floating point enters any decision. Coordinates as in this README (T: (1,1,1) and its three even sign changes).
+
+THE RULE. Face cone = centre O + one face X_1 ... X_k (k = 3, 4, 5). Each outer corner X is cut by the plane square to OX
+through the points at 1/3 of the two outer edges from X. This plane is exactly the plane that truncates the Platonic solid
+at X at depth 1/3, so (PROVED, same vertex set checked) the flat piece = (solid truncated at 1/3) cap (face cone). Hence
+n copies (n = 4, 8, 6, 20, 12) fill the truncated solid flush, with no pits and no gaps, because the n face cones tile the
+solid (volume check exact for every case). The copies are direct (the rotations act transitively on the faces; the piece
+keeps the face's mirrors). The cut meets OX at t = 1 - x(1 - cos gamma), gamma = angle X_i O X_{i+1}.
+
+1. THE FLAT PIECES (exact, all PASS).
+- Combinatorics, every solid: k triangles (the corner cuts), k pentagons (the lateral planes O X_i X_{i+1}, each with two
+  corners cut), one 2k-gon (the face, corners cut); 3k + 1 vertices, 5k edges. So:
+  - T, O, I (k = 3): 7 faces (3 triangles, 3 pentagons, 1 hexagon), 10 vertices, 15 edges: heptahedra, the face vector of
+    the DICTO Heptahedra.
+  - C (k = 4): 9 faces (4 triangles, 4 pentagons, 1 octagon), 13 vertices, 20 edges: an enneahedron, NOT a heptahedron.
+  - D (k = 5): 11 faces (5 triangles, 5 pentagons, 1 decagon), 16 vertices, 25 edges: a hendecahedron, NOT a heptahedron.
+- Cut depth on OX: T 5/9 (cos gamma = -1/3); O 2/3 (0); C 7/9 (1/3); I (2 + 1/sqrt5)/3 = 0.8157 (1/sqrt5); D (6 + sqrt5)/9 =
+  0.9151 (sqrt5/3).
+- Bodies at 1/3: T the truncated tetrahedron, O the truncated octahedron, I the truncated icosahedron: all Archimedean (one
+  edge length, checked). C: the cube cut at 1/3, edges a/3 and a sqrt2/3, irregular octagons, not Archimedean. D: the
+  dodecahedron cut at 1/3, edges a/3 and a phi/3, irregular decagons, not Archimedean.
+- Volumes (exact, n x piece = body): T 4 x 46/81 = 184/81; O 8 x 4/27 = 32/27; C 6 x 308/243 = 616/81;
+  I 20 x (25/54 + 43sqrt5/270) (as recorded); D 12 x (125/162 + 91sqrt5/486).
+- In the (O, face centre, v, v') cone that the C and D DICTO Heptahedra use, the same cut gives 1/4 (C) or 1/5 (D) of the
+  flat piece: 6 faces (2 triangles, 2 quadrilaterals, 2 pentagons), not a heptahedron either.
+
+2. ARCHIMEDEAN DEPTH, C AND D. Cut square to the axis at edge fraction x = 1/(2 + sqrt2) = 1 - sqrt2/2 (C) and x = 1/(2 + phi)
+= (5 - sqrt5)/10 (D), the depths that make the 2k-gon regular (checked: 1 - 2x = sqrt2 x, resp. phi x). The pieces have the
+same faces as at 1/3 (C: 4 triangles, 4 pentagons, 1 regular octagon, 13 vertices; D: 5 triangles, 5 pentagons, 1 regular
+decagon, 16 vertices), cut depth on OX (1 + sqrt2)/3 = 0.8047 (C) and (5 + 4sqrt5)/15 = 0.9296 (D). 6 and 12 copies fill the
+Archimedean truncated cube and truncated dodecahedron flush (same checks). Still 9 and 11 faces, so still not heptahedra.
+
+3. O COINCIDES, AND ONLY O (PROVED). The flat O piece and the DICTO Octahedron Heptahedron have the same 10 vertices (checked);
+with its point reflection in (1/3, 1/3, 1/3) it makes the cube [0, 2/3]^3: it is the half cube. Why only O: both cut planes
+contain the two 1/3 points of the outer edges X_iX_j and X_iX_k, so they are the same plane iff they also meet OX_i at the same
+place. The DICTO cut (parallel to the opposite face O X_j X_k) meets OX_i at t = 2/3; the flat cut at t = (2 + cos gamma)/3.
+These agree iff cos gamma = 0, i.e. iff the corner axis OX_i is perpendicular to OX_j and OX_k, i.e. iff the opposite-face normal
+X_j x X_k is parallel to the corner axis. Among the three-sided face cones this holds only for the octahedron (cos gamma = 0;
+T -1/3, I 1/sqrt5, checked: axis not parallel to the normal). For C and D the face cone is a 4- or 5-sided pyramid and the
+DICTO Heptahedron lives in a different tetrahedron (O, face centre, v, v'), so there is nothing to coincide with.
+
+4. SPACE FILLING (exact Dehn invariants; a = edge of the Platonic solid; angles mod Q pi).
+Every flat piece has four kinds of edge: the triangle-pentagon edges (pi/2) and the lateral O-to-axis edges (2 pi/q: 2pi/3 for
+T, C, D; pi/2 for O; 2pi/5 for I) drop out. Left: k middle face edges (length a(1 - 2x), half the solid's dihedral angle,
+since the lateral plane is a mirror) and k corner-cut edges in the face (pi - rho, rho = angle between a vertex axis and an
+adjacent face axis). So D(piece) = k [a(1 - 2x) (x) delta/2 - c (x) rho], c = corner-cut edge.
+- T: D = -(1/2) a (x) arccos(1/3) != 0. EXCLUDED. (delta = rho = arccos(1/3).)
+- O: D = 0 (delta/2 = rho = arccos(1/sqrt3) on equal edges a/3). It is the half cube, which tiles space (cube lattice, piece +
+  point reflection per cell). FILLS SPACE.
+- C at 1/3: D = (2 sqrt2/3) a (x) arccos(1/3) != 0. EXCLUDED. (delta/2 = pi/4 drops; rho = arccos(1/sqrt3) = -(1/2)arccos(1/3)
+  mod pi.)
+- C Archimedean: D = (2 sqrt2 - 2) a (x) arccos(1/3) != 0. EXCLUDED.
+- I (control): D = (1/2) a (x) arccos(1/sqrt5) = (3/2) a_TI (x) arccos(1/sqrt5), as recorded above. EXCLUDED.
+- D at 1/3: lengths a/3 and a phi/3 are Q-independent. With alpha = arccos(1/sqrt5), delta_I = arccos(-sqrt5/3):
+  D = -(5/12) a (x) (alpha + delta_I) + (5 sqrt5/12) a (x) (alpha - delta_I). If both brackets were in Q pi, so would 2 alpha be;
+  it is not, so D != 0. EXCLUDED.
+- D Archimedean: D = -(sqrt5/2) a (x) arccos(-sqrt5/3) != 0. EXCLUDED.
+- The angles are not rational multiples of pi: 2cos has minimal polynomial 3x - 2 (arccos(1/3)), 5x^2 - 4 (arccos(1/sqrt5)),
+  9x^2 - 20 (arccos(-sqrt5/3)); none is monic in Z[x], so 2cos is not an algebraic integer (Niven; Dehn 1901). The root-of-unity
+  test agrees for each. A tensor b (x) A with b != 0 and A != 0 in R/Q pi is non-zero; for D at 1/3 the Q-independence of 1
+  and sqrt5 splits D into two such tensors.
+- Each closed form is checked exactly against the edge-by-edge sum (the difference has every length component in Q pi).
+- Cross-check, all seven cases PASS: n x D(piece) = D(truncated solid), as it must be since n congruent copies fill it.
+  Independent check against Conway-Radin-Sadun 1999 Table 3 (unit edge): our values give truncated tetrahedron : truncated cube
+  = -6 : 12 times arccos(1/3), theirs 12<3>_2 : -24<3>_2 with <3>_2 = arctan sqrt2 = -(1/2)arccos(1/3) mod pi: the same; truncated
+  dodecahedron -30 (x) delta_I = -60<3>_5 (their <3>_5 = (1/2)arctan(sqrt5/2)), the same; truncated octahedron 0, the same.
+- Theorem used: a polytope that tiles space by congruent copies has Dehn invariant zero (Debrunner 1980). So the flat T, C (both
+  depths), I and D (both depths) pieces tile space in no way, periodic or not, shells included. Only the flat O piece fills space.
+- CONTROLS: the five DICTO Heptahedra (D, I, C, T, O), built by the same code: 7 faces, 10 vertices, Dehn 0, three parallel
+  face pairs each (PASS).
+
+5. THE 30 NOV SHELL RULE. It needs piece + point reflection = parallelepiped, so three pairs of parallel faces. Exact count of
+parallel face pairs: flat O 3 (each corner triangle parallel to the opposite lateral pentagon); flat T, C (both depths), I, D
+(both depths) 0. So only the flat O piece meets the rule, as the half cube. (The 9- and 11-faced pieces could not be halves of a
+parallelepiped anyway.) Together with 4: the flat rule gives a flush Archimedean body for T, O, I, a flush body for C and D at
+either depth, but space filling only for O, where it gives back the DICTO Octahedron Heptahedron.
+
+TABLE.
+
+| solid | flat piece faces | body (n copies, flush) | Archimedean? | Dehn | fills space? | shell rule? |
+|---|---|---|---|---|---|---|
+| D, x = 1/3 | 11: 5 tri, 5 pent, 1 decagon | 12 -> dodecahedron cut at 1/3 | no | -(5/12)a(x)(alpha+delta_I) + (5sqrt5/12)a(x)(alpha-delta_I) != 0 | no | no (0 pairs) |
+| D, Archimedean x | 11: 5 tri, 5 pent, 1 regular decagon | 12 -> truncated dodecahedron | yes | -(sqrt5/2) a (x) arccos(-sqrt5/3) != 0 | no | no (0) |
+| I (C60 Heptahedron) | 7: 3 tri, 3 pent, 1 hexagon | 20 -> truncated icosahedron | yes | (1/2) a (x) arccos(1/sqrt5) != 0 | no | no (0) |
+| C, x = 1/3 | 9: 4 tri, 4 pent, 1 octagon | 6 -> cube cut at 1/3 | no | (2sqrt2/3) a (x) arccos(1/3) != 0 | no | no (0) |
+| C, Archimedean x | 9: 4 tri, 4 pent, 1 regular octagon | 6 -> truncated cube | yes | (2sqrt2 - 2) a (x) arccos(1/3) != 0 | no | no (0) |
+| T | 7: 3 tri, 3 pent, 1 hexagon | 4 -> truncated tetrahedron | yes | -(1/2) a (x) arccos(1/3) != 0 | no | no (0) |
+| O (= DICTO Octahedron Heptahedron) | 7: 3 tri, 3 pent, 1 hexagon | 8 -> truncated octahedron | yes | 0 | yes (half cube) | yes (3 pairs) |
+
+ANSWER. Yes for T and O, in part: the same square cut gives flat heptahedra for T and O as for I, each filling its Archimedean
+truncated solid flush (4 and 8 copies). For C and D the face has 4 or 5 corners, so the flat pieces have 9 and 11 faces, not 7;
+they fill the 1/3-truncated cube and dodecahedron (not Archimedean) or, cut at the Archimedean depth, the truncated cube and
+truncated dodecahedron. Only the flat O piece fills space: it is the DICTO Octahedron Heptahedron itself (the half cube), because
+only for O is the corner axis perpendicular to the other two. Every other flat piece has a non-zero Dehn invariant.
+
+FIGURE (scripts/render_flat_five.py on the compute host, results/render_flat_five.out; figures/flat-five-pieces.png; see-through,
+element colours D violet, I blue, C green, T red, O yellow; DICTO mark in D violet; no panel touches its canvas edge, checked).
+Looked at before these lines. Top row, D I C T O: each piece alone, face axis vertical, the centre dot at the bottom; the
+corner triangles show at the rim, the pentagons run down to the centre (five for D, four for C, three for I, T, O). T and O are
+squat (cuts at t = 5/9 and 2/3), D and I tall and pointed (0.915, 0.816). Bottom row: each piece solid in its body as faint
+glass: decagons and triangles (D), pentagons and hexagons (I), octagons and triangles (C), hexagons and triangles (T),
+hexagons and squares (O).
+
+PRIOR ART. Library (ask-library, two queries on centre-cone dissections of truncated Platonic solids and Dehn invariants; a
+third call was spent on a mistyped help flag): Conway-Radin-Sadun 1999 (Dehn invariants of the Archimedean solids, used above);
+Duval 2022 (symmetric pyramids with trivial Dehn invariant); Chentouf-Sun 2023 (Dehn-zero tetrahedra); Senechal 1981,
+Goldberg 1974, Sommerville 1922 (space-filling tetrahedra); Kabai (demonstrations). The dissection of the truncated Platonic
+solids into n flat face-cone pieces with corners cut square to the axes: not found in the sources checked. Credit: the half
+cube and the truncated octahedron (Goldberg 1978; Steinhaus lead), Debrunner 1980, Dehn 1901, Niven.
+
 ## Sources checked
 
 Library (ask-library, three queries): Grunbaum 2010 (Bilinski dodecahedron, zonohedra); Senechal 2004 (golden rhombohedra,
