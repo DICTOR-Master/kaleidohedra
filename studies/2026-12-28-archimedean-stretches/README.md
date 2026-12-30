@@ -1137,7 +1137,7 @@ With Claude (Anthropic).
 PURPOSE. Decide caps.json rows 10 and 11, the cube with three caps in a mirror plane perpendicular to a 4-fold axis. Both are right
 prisms of height e (cube Q plus a flat triangle K in the plane z = 0: (square + K) × [-e/2, e/2]), both Dehn zero, and the forced-neighbour
 and forced-patch methods force nothing for them (sections above). Script `scripts/prism_caps.py` (exact: sympy algebraic numbers, zero iff
-the minimal polynomial is x); log `results/prism_caps.log`, `results/prism_caps.json`; compute host, under 110 s, 33 PASS, 0 FAIL, FINAL ok.
+the minimal polynomial is x); log `results/prism_caps.log`, `results/prism_caps.json`; compute host, under 110 s, 39 PASS, 0 FAIL, FINAL ok.
 
 **VERDICTS.**
 | row | solid | verdict |
@@ -1215,6 +1215,36 @@ ROW 10, NARROWED (proof of the reduction; not a decision). Per tile: lateral 90�
   of B_W along l (which side s of the hexagon lies on l, and the slide of s against T*'s edge), continued to T*'s 2e face, is what would
   settle it; not written.
 
+
+ROW 10: THE CASE ANALYSIS (30 Dec, later; checks [7] of `prism_caps.log`). Followed as far as it stays exact; **no verdict reached.**
+- (R1) EXACT TIGHTNESS. If row 10 tiles space, it has a tiling in which the density-0 sets above are EMPTY (at generic points): take a
+  translation-invariant probability measure on the closure of the translates of a tiling (compact; Krylov-Bogolyubov). Every tiling
+  there obeys the same count, λ_P(ball of radius ρ) ≤ Cρ², so the expected λ_P in a unit cube is at most C'/ρ for every ρ, hence 0,
+  and almost every tiling in the support has no parallel-type point; likewise no 3×120. Configurations are constant on open pieces of
+  edge, so "length 0" means "none". In such a tiling, at every generic height: (E1) every 150° and 120° point has a perpendicular
+  partner W; (E2) every lateral 90° point lies in face + 90 + 90, the face being the base face of its own 150° edge's partner; (E3)
+  every BC and FA face (from a 150° edge to a 90° edge) is covered by base faces of perpendicular copies; (E4) every CD and EF face
+  (from a 150° to a 120° edge) lies against a CD or EF face of a parallel copy, far edges collinear (120 with 150); (E5) every DE
+  face (between the 120° edges) is covered by a lateral face of the partner W.
+- (R2) CORNER LEMMA (pointwise). Let s be the side of B_W on the 150° edge line l of T*. A corner of B_W of angle θ at an inner point of
+  T*'s edge is a right angle: just beyond it, the copy beside T*'s face on l has a face in the same plane whose corner there is at most
+  180 − θ (it must miss B_W), and every face angle of the prism is at least 90 (local finiteness gives that copy).
+- (R3) s is the side AB (2e) or DE (e): if it is BC or FA, W's face over s (lying on the 120° copy's DE face) breaks E3; if CD or EF,
+  it breaks E4.
+- (R4) ONE PARTNER per 150° edge: s = DE has 120° corners, so by R2 its range equals T*'s edge; if s = AB ends inside T*'s edge, the next
+  partner is again an AB copy sitting on it, and W's FA face would lie on that copy's lateral face (breaks E3).
+- (R5) s = DE: W, the 120° copy T° (its DE face exactly on W's DE face) and T* have the same height range; the y-copies U, U' at W's two
+  120° edges have exactly W's thickness range; W's far side AB lies at 1 + √3/2 from l and the copies under W's sides BC and FA are
+  z-copies Z, Z' (E3). At W's far right-angle edge (B, on Z's top face) the third copy G is: not a y-copy (E2 would need Z's top face
+  to reach 1 + √3/2 + 1, it reaches at most 1 + √3); not a z-copy with its DE face on W's AB face (then the 150° copy Q at G's 120°
+  edge overlaps T*: the point (9/10, 1) is inside both bases and the height ranges overlap by at least e/2). Left open: G a z-copy
+  with its AB face on W's AB face, or an x-copy (base face on W's AB face).
+- (R6) At T*'s right-angle edge M the third copy V is never a z-copy (E2 would force W to have vertical sides at distances 0 and 2e
+  from l, i.e. s = BC or FA, against R3); it is an x- or y-copy.
+- Not done (the exact gap, narrower than before): the branches left after R1-R6. These are s = AB (W's AB face carries one or two
+  stacked DE faces; slides of the stacked copies within W's range), and for s = DE the two branches for G and the corresponding ones
+  for V at T*'s right-angle edges. Each branch is a finite list of placements with one or two continuous slides. Whether they close
+  needs a program that enumerates placements with sliding contacts (intervals of the slides), as the T3 sections named; not written.
 THE GENERAL QUESTION (can a right prism over a convex polygon that does not tile the plane fill space?). Not settled in general here; row
 11 shows it cannot for its heptagon, by the edge lemma alone, and row 10 is the case left. Sources: the local sources (Goldberg 1976-1982,
 Mann 2015, Mann-McLoud-Von Derau 2018) contain no such statement. Web, 2 searches: Greenfeld-Lev (cited in arXiv 1602.08854) show that
@@ -1237,6 +1267,6 @@ FILES. `scripts/prism_caps.py`; `results/prism_caps.log`, `results/prism_caps.js
 FINAL: row 11 DOES NOT FILL SPACE, conditional on the edge lemma of the T3 sections, the exact configuration list and angles above, Lemma W
 with its exact chord check, and the length count (all checks of `prism_caps.log` PASS, FINAL ok). Row 10 stays OPEN: its hexagon does not
 tile the plane (Reinhardt-Bollobás, checked exactly, and the local proof), so tilings with all axes parallel are excluded, and in any tiling
-density-almost every 150° edge point has a perpendicular partner; tilings of that kind are neither excluded nor found.
+density-almost every 150° edge point has a perpendicular partner; the case analysis (R1-R6, "Row 10: the case analysis") makes this exact and closes some branches, but tilings of that kind are neither excluded nor found.
 
 With Claude (Anthropic).

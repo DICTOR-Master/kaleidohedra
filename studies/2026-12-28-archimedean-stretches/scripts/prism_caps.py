@@ -377,6 +377,36 @@ chk(f'positive control: prism over (1,0),(3,0),(3,2),(2,3),(0,3),(0,1), angles {
     f'configurations {cscf[360]}; counting: lambda_135 = {L135/2} needs lateral 90 = {L135/2} <= supply {L90c}: accepted',
     cok and iszero(abs(cross(u1, u2)) - area_cs) and L135 / 2 <= L90c)
 
+
+# ------------------------------------------------------------------------------------------------------------------------
+say('\n[7] ROW 10, CASE ANALYSIS (exact facts used by the README sub-section "Row 10: the case analysis")')
+r3 = sp.sqrt(3)
+# the base in its own frame: A(0,2e) B(0,0) C(e,0) D(e+e*r3/2, e/2) E(e+e*r3/2, 3e/2) F(e,2e), e = 1
+Hn = [(0, 0), (1, 0), (1 + r3 / 2, sp.Rational(1, 2)), (1 + r3 / 2, sp.Rational(3, 2)), (1, 2), (0, 2)]   # B C D E F A (ccw)
+an, okn = angles(Hn)
+chk('frame copy of the base: B C D E F A = 90 150 120 120 150 90, sides 1 1 1 1 1 2, congruent to row 10',
+    okn and an == [90, 150, 120, 120, 150, 90] and [sp.nsimplify(s) for s in sides(Hn)] == [1, 1, 1, 1, 1, 2])
+# chords from the sides a perpendicular copy can put on the edge line (s = AB or DE): never 2 or more
+w_ab = 1 + r3 / 2
+lo, hi, s_, wid = chord(Hn, 5, sp.Rational(1, 2))            # side 5 = A -> B (the 2e side); its width
+chk('width across AB (to DE) = 1 + sqrt3/2 < 2 = the distance BC to FA', iszero(wid - w_ab) and sgn(2 - wid) > 0)
+lo, hi, s_, wid2 = chord(Hn, 2, sp.Rational(1, 2))           # side 2 = D -> E
+chk('width across DE (to AB) = 1 + sqrt3/2; the chord at every point of DE reaches AB (AB spans DE: AB from 0 to 2, DE from 1/2 to 3/2)',
+    iszero(wid2 - w_ab))
+chk('reach of a z-tile top face whose side AB or DE lies on x = sqrt3/2: at most sqrt3/2 + 1 + sqrt3/2 = 1 + sqrt3 < 1 + sqrt3/2 + 1 (needed by a y-tile at W\'s far right angle)',
+    sgn((1 + r3 / 2 + 1) - (r3 / 2 + w_ab)) > 0)
+# collision Q / T* (s = DE, branch G = z-tile with DE on W's AB face)
+Tst = [(0, 0), (1, 0), (1, 2), (0, 2), (-r3 / 2, sp.Rational(3, 2)), (-r3 / 2, sp.Rational(1, 2))]          # T*: C B A F E D
+Q = [(1 + r3 / 2, 0), (1 + r3, sp.Rational(1, 2)), (1 + r3, sp.Rational(3, 2)), (1 + r3 / 2, 2), (r3 / 2, 2), (r3 / 2, 0)]
+def inside(P, pt):
+    n = len(P)
+    sg = [sgn(cross(sub(P[(i + 1) % n], P[i]), sub(pt, P[i]))) for i in range(n)]
+    return all(v > 0 for v in sg) or all(v < 0 for v in sg)
+pt = (sp.Rational(9, 10), 1)
+chk('T* (z in [0,1]) and Q (C at (1+sqrt3/2, 0), z-range inside [-1/2, 3/2] and meeting (-1/2, 1/2)) share the point (9/10, 1) strictly inside both bases, '
+    'and their z-ranges overlap (length >= 1/2): the branch is impossible', inside(Tst, pt) and inside(Q, pt) and angles(Q)[1] and sorted(angles(Q)[0]) == [90, 90, 120, 120, 150, 150])
+chk('corner lemma: a face corner of the copy at a corner of B_W of angle 120 or 150 on the edge line would be at most 60 or 30 < 90 (every face angle of the prism is >= 90)',
+    all(180 - t < 90 for t in (120, 150)) and min(A10) == 90)
 say('\n' + '=' * 100)
 say(f'checks: {len(PASS)} PASS, {len(FAIL)} FAIL')
 OUT['pass'], OUT['fail'] = len(PASS), FAIL

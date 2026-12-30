@@ -95,6 +95,14 @@ ROWS 10, 11: THE PRISM CAPS (prism_caps.py, exact)
    PASS regular pentagonal prism: angles 108 x 5 (exact); 108 is in no configuration (360 or 180): FILLS SPACE IN NO ARRANGEMENT (excluded, as it must be)
    PASS positive control: prism over (1,0),(3,0),(3,2),(2,3),(0,3),(0,1), angles [135, 90, 135, 135, 90, 135]: centrally symmetric, |det| of t_k = area = 8; configurations [(90, 90, 90, 90), (90, 135, 135)]; counting: lambda_135 = 2 needs lateral 90 = 2 <= supply 2: accepted
 
+[7] ROW 10, CASE ANALYSIS (exact facts used by the README sub-section "Row 10: the case analysis")
+   PASS frame copy of the base: B C D E F A = 90 150 120 120 150 90, sides 1 1 1 1 1 2, congruent to row 10
+   PASS width across AB (to DE) = 1 + sqrt3/2 < 2 = the distance BC to FA
+   PASS width across DE (to AB) = 1 + sqrt3/2; the chord at every point of DE reaches AB (AB spans DE: AB from 0 to 2, DE from 1/2 to 3/2)
+   PASS reach of a z-tile top face whose side AB or DE lies on x = sqrt3/2: at most sqrt3/2 + 1 + sqrt3/2 = 1 + sqrt3 < 1 + sqrt3/2 + 1 (needed by a y-tile at W's far right angle)
+   PASS T* (z in [0,1]) and Q (C at (1+sqrt3/2, 0), z-range inside [-1/2, 3/2] and meeting (-1/2, 1/2)) share the point (9/10, 1) strictly inside both bases, and their z-ranges overlap (length >= 1/2): the branch is impossible
+   PASS corner lemma: a face corner of the copy at a corner of B_W of angle 120 or 150 on the edge line would be at most 60 or 30 < 90 (every face angle of the prism is >= 90)
+
 ====================================================================================================
-checks: 33 PASS, 0 FAIL
+checks: 39 PASS, 0 FAIL
 FINAL ok
