@@ -229,6 +229,9 @@ the compute host against an existing Mathlib build, v4.35.0-rc2): the four count
 a theorem about finite sets (DeltahedraHeptahedra/Counts.lean, Assembly.lean), the Dehn invariant zero of the piece of every
 tetrahedron and the equal-cut statement, from #126's `dehn_cut` (PieceDehn.lean), and the Dehn invariant of the triangular
 bipyramid, twice that of the regular tetrahedron and not zero, with the three Platonic deltahedra from the Dehn Canon
-(Bipyramid.lean). axioms.log: 36 theorems, standard axioms only; controls.log: six changed statements, all rejected.
+(Bipyramid.lean), and the Dehn invariant of the triaugmented triangular prism, -3 times that of the regular tetrahedron of
+the same edge and not zero at any size and position: a right triangular prism with equal edges (invariant zero, half a
+parallelepiped cut through its centre) and three half-octahedra, summed by the Dehn Canon union theorem (J51.lean).
+axioms.log: 48 theorems, standard axioms only; controls.log: ten changed statements, all rejected.
 Rerun 30 December 2026 on the compute host: geometry.py 133 checks and counts.py 88 checks, FINAL ok; results/geometry.json and
 results/counts.json byte-identical to the stored ones.

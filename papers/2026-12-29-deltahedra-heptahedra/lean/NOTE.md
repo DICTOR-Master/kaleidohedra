@@ -1,8 +1,8 @@
 # Lean note: The DICTO Heptahedra of the Deltahedra (30 December 2026)
 
 Lake project (Lean 4 / Mathlib, toolchain v4.35.0-rc2). Build module by module: `lake build DeltahedraHeptahedra.Assembly`
-`DeltahedraHeptahedra.PieceDehn` `DeltahedraHeptahedra.Bipyramid` (`step.sh` builds the vendored modules one at a time);
-axioms: `lake env lean Axioms.lean` (axioms.log: 36 theorems, `propext`, `Classical.choice`, `Quot.sound` only; no `sorry`,
+`DeltahedraHeptahedra.PieceDehn` `DeltahedraHeptahedra.Bipyramid` `DeltahedraHeptahedra.J51` (`step.sh` builds the vendored modules one at a time);
+axioms: `lake env lean Axioms.lean` (axioms.log: 48 theorems, `propext`, `Classical.choice`, `Quot.sound` only; no `sorry`,
 no axiom declared); controls: `controls.sh` (controls.log) and `check.sh` (check-part1..3.log, 29 Dec).
 
 | Paper claim | Lean name | Status |
@@ -18,7 +18,8 @@ no axiom declared); controls: `controls.sh` (controls.log) and `check.sh` (check
 | Prop 6 (d) equal cuts: (1 − 3c) D(T); zero only at 1/3 | `equal_cut_dehn`, `equal_cut_zero_iff` | formalised |
 | Prop 5, J12: two regular tetrahedra on a face; D = 2 D(T) ≠ 0 | `Bipyramid.bip_eq_union`, `dehnSet_bip`, `dehnSet_bip_ne_zero`, `bip_copy_ne_zero` | formalised |
 | Prop 5, tetrahedron, octahedron, icosahedron | `Bipyramid.tetra_ne_zero`, `oct_ne_zero`, `ico_ne_zero` | formalised (Dehn Canon) |
-| Prop 5, J13, J84, J51, J17 | none | by hand / exact computer algebra (paper, Section 7: obstacles) |
+| Prop 5, J51: the prism with equal edges has D = 0 (half a parallelepiped cut through its centre); J51 = prism + three half-octahedra with disjoint interiors; D(J51) = (3/2) D(octahedron) = −3 D(regular tetrahedron of the same edge) ≠ 0, every size and position | `TriPrism.dehnSet_prism`, `dehnSet_H`, `pyrA_corners`..`pyrC_corners`, `piece_disj`, `dehnLocal_J51`, `dehnLocal_J51_tetra`, `dehnLocal_J51_ne_zero`, `J51_copy_ne_zero` | formalised (invariant of the union, `dehnLocal`, Dehn Canon paper #113's union theorem) |
+| Prop 5, J13, J84, J17 | none | by hand / exact computer algebra (paper, Section 7: obstacles) |
 | Lemma 3, Prop 4, Table 1, Thm 1 (c) | none | by hand / exact computer algebra |
 
 By hand: the corners of a build are the union of the F closed cones' corner sets, each in bijection with the Lean triples,
@@ -28,5 +29,5 @@ many cones as walls, 1 ray; O in all); 2E = 3F and F − E + V = 2.
 Vendored, with credit: `DictoHeptahedra/` = #126's Lean (DICTOR-Master/heptahedra-carbon-cages-lean, commit 91f9b8f; Halves,
 Corollary, Tiling, Stars, DehnCut; only the imports `DictoHeptahedra.Canon.*` renamed to `DehnCanon.*`); `DehnCanon/` = the
 Dehn Canon (DICTOR-Master/dehn-canon-lean, PALOMAR-2026-11-20-000003); `DehnTable/` = DICTO's Dehn table modules (Bridges,
-Periodic, Heptahedra). `DeltahedraHeptahedra/Counts.lean` = the study file DeltahedraCounts.lean of 29 Dec (comments reworded,
+Periodic, Heptahedra). `DehnCanon/Dehn10Edges.lean`, `Dehn11Union.lean` from the public Dehn Canon (commit 5839a82). `DeltahedraHeptahedra/Counts.lean` = the study file DeltahedraCounts.lean of 29 Dec (comments reworded,
 #print lines moved to Axioms.lean). With Claude (Anthropic).

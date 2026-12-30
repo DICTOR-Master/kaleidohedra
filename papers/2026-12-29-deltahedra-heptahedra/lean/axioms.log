@@ -1,4 +1,4 @@
-2026-12-30 22:39 JST
+2026-12-30 22:54 JST
 'DeltaHepta.shell_pieces_count' depends on axioms: [propext, Classical.choice, Quot.sound]
 'DeltaHepta.filled_pieces_count' depends on axioms: [propext, Classical.choice, Quot.sound]
 'DeltaHepta.filled_corners_count' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -35,3 +35,15 @@
 'DeltaHepta.Bipyramid.tetra_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
 'DeltaHepta.Bipyramid.oct_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
 'DeltaHepta.Bipyramid.ico_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaHepta.TriPrism.dehnSet_prism' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaHepta.TriPrism.dehnSet_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaHepta.TriPrism.pyrA_corners' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaHepta.TriPrism.pyrB_corners' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaHepta.TriPrism.pyrC_corners' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaHepta.TriPrism.piece_disj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaHepta.TriPrism.dehnLocal_J51' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaHepta.TriPrism.dehnSet_oct_tetra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaHepta.TriPrism.dehnLocal_J51_tetra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaHepta.TriPrism.dehnLocal_J51_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaHepta.TriPrism.dehnLocal_J51_copy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeltaHepta.TriPrism.J51_copy_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

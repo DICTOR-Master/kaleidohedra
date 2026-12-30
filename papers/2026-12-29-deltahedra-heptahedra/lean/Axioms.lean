@@ -1,6 +1,7 @@
 import DeltahedraHeptahedra.Assembly
 import DeltahedraHeptahedra.PieceDehn
 import DeltahedraHeptahedra.Bipyramid
+import DeltahedraHeptahedra.J51
 import DehnTable.Heptahedra
 -- (a) counts
 #print axioms DeltaHepta.shell_pieces_count
@@ -42,3 +43,16 @@ import DehnTable.Heptahedra
 #print axioms DeltaHepta.Bipyramid.tetra_ne_zero
 #print axioms DeltaHepta.Bipyramid.oct_ne_zero
 #print axioms DeltaHepta.Bipyramid.ico_ne_zero
+-- (d) the triaugmented triangular prism J51
+#print axioms DeltaHepta.TriPrism.dehnSet_prism
+#print axioms DeltaHepta.TriPrism.dehnSet_H
+#print axioms DeltaHepta.TriPrism.pyrA_corners
+#print axioms DeltaHepta.TriPrism.pyrB_corners
+#print axioms DeltaHepta.TriPrism.pyrC_corners
+#print axioms DeltaHepta.TriPrism.piece_disj
+#print axioms DeltaHepta.TriPrism.dehnLocal_J51
+#print axioms DeltaHepta.TriPrism.dehnSet_oct_tetra
+#print axioms DeltaHepta.TriPrism.dehnLocal_J51_tetra
+#print axioms DeltaHepta.TriPrism.dehnLocal_J51_ne_zero
+#print axioms DeltaHepta.TriPrism.dehnLocal_J51_copy
+#print axioms DeltaHepta.TriPrism.J51_copy_ne_zero
