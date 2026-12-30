@@ -841,3 +841,13 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
 
 - Division atlas README, "Division completeness (Fable, 29 Dec)", Lemma 3 · said a tiling of the sphere by congruent lunes is a pencil or "two hemispheres each cut into two lunes with the poles turned (k = 4)" · OURS · found by the T1 tie (30 Dec) while machine-enumerating the lune classes · six lunes of 60 degrees, three in each of two complementary hemispheres with the pencils turned, tile the sphere, so "k = 4" holds only under STRICT (the stabiliser of a hemisphere acts on its half-circle by at most a reflection) · every earlier use was under STRICT or at k = 4 (RUNNER k <= 4), so no list or theorem changes · Lemma 3' (general even k, proof) written in the atlas README section "T1 TIE: DIVISION COMPLETENESS (30 Dec)" and used by scripts/dc_lunes.py · RESOLVED.
 - 30 Dec, process (agent, T1 tie): a local inspection command carried a `python3 --version`; the auto-mode guard refused the command, nothing ran. Rule kept: no python3 on the interface machine at all.
+
+## 30 Dec 2026: caps 9-13, 53 by forced neighbours (studies/2026-12-28-archimedean-stretches, scripts/t3_caps_forced.py)
+- tiling_leads.py (29 Dec) listed the edge configurations with a bound int(2π/θ) computed at 60 digits; for θ = π/2 and θ = 2π/3 it
+  gave one copy too few, so 4×90 (rows 8-13) and 3×120 (row 10) were missing. Resolution: t3_caps_forced.py bounds by
+  floor(target/θ + 1e-9) and proves each configuration exactly; no 29 Dec verdict changes (row 8's length balance stays infeasible,
+  since every non-right edge still needs a right angle per two units; rows 9-13 stay feasible). README section "CAPS 9-13, 53".
+- Working practice: one host `find` over the home folder ran past the 2-minute call limit and was moved to the background by
+  the harness; stopped at once (no result used). Two foreground host runs (about 3.5 min, under `timeout 300`) were likewise moved
+  to the background by the harness after 3 min and waited for; nothing else ran meanwhile. One `pkill -f` pattern matched its own
+  ssh shell again (exit 255; no process of the study was running); later checks used bracketed `pgrep` patterns.

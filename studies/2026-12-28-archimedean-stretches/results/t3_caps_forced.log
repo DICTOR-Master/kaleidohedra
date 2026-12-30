@@ -1,0 +1,382 @@
+=== row TO (positive control: truncated octahedron (tiles, all faces anchors)); field of the true solid: [1]
+  V/E/F 24/36/14
+  angle class 0: 109.4712 deg, cos^2 1/9, sign of cos -1, 12 edges, length 12 e
+  angle class 1: 125.2644 deg, cos^2 1/3, sign of cos -1, 24 edges, length 24 e
+  configuration 1 x 109.47 + 2 x 125.26  exact True
+PASS row TO: every configuration proved exactly  1 configurations
+  face-capable classes (may lie inside a face of another tile): none
+  face 0: normal (-2.0, 0.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [125.26, 125.26, 125.26, 125.26]  ANCHOR
+  face 1: normal (-1.0, -1.0, -1.0), 6 sides ['1', '1', '1', '1', '1', '1'] (e), edge angles [109.47, 125.26, 109.47, 125.26, 109.47, 125.26]  ANCHOR
+  face 2: normal (-1.0, -1.0, 1.0), 6 sides ['1', '1', '1', '1', '1', '1'] (e), edge angles [125.26, 109.47, 125.26, 109.47, 125.26, 109.47]  ANCHOR
+  face 3: normal (-1.0, 1.0, -1.0), 6 sides ['1', '1', '1', '1', '1', '1'] (e), edge angles [109.47, 125.26, 109.47, 125.26, 109.47, 125.26]  ANCHOR
+  face 4: normal (-1.0, 1.0, 1.0), 6 sides ['1', '1', '1', '1', '1', '1'] (e), edge angles [125.26, 109.47, 125.26, 109.47, 125.26, 109.47]  ANCHOR
+  face 5: normal (0.0, -2.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [125.26, 125.26, 125.26, 125.26]  ANCHOR
+  face 6: normal (0.0, 0.0, -2.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [125.26, 125.26, 125.26, 125.26]  ANCHOR
+  face 7: normal (0.0, 0.0, 2.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [125.26, 125.26, 125.26, 125.26]  ANCHOR
+  face 8: normal (0.0, 2.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [125.26, 125.26, 125.26, 125.26]  ANCHOR
+  face 9: normal (1.0, -1.0, -1.0), 6 sides ['1', '1', '1', '1', '1', '1'] (e), edge angles [125.26, 109.47, 125.26, 109.47, 125.26, 109.47]  ANCHOR
+  face 10: normal (1.0, -1.0, 1.0), 6 sides ['1', '1', '1', '1', '1', '1'] (e), edge angles [109.47, 125.26, 109.47, 125.26, 109.47, 125.26]  ANCHOR
+  face 11: normal (1.0, 1.0, -1.0), 6 sides ['1', '1', '1', '1', '1', '1'] (e), edge angles [125.26, 109.47, 125.26, 109.47, 125.26, 109.47]  ANCHOR
+  face 12: normal (1.0, 1.0, 1.0), 6 sides ['1', '1', '1', '1', '1', '1'] (e), edge angles [109.47, 125.26, 109.47, 125.26, 109.47, 125.26]  ANCHOR
+  face 13: normal (2.0, 0.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [125.26, 125.26, 125.26, 125.26]  ANCHOR
+  anchor faces: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  TO anchor face 0: faces that fit inside it (area, width; anchors only if congruent) [0, 5, 6, 7, 8, 13]; exact area decompositions [{'13': 1}, {'8': 1}, {'7': 1}, {'6': 1}, {'5': 1}, {'0': 1}]
+  TO anchor face 0: congruent anchor-face maps 48, removed by (E) 0, by (O) with S 0; distinct candidates 1
+  TO anchor face 1: faces that fit inside it (area, width; anchors only if congruent) [1, 2, 3, 4, 9, 10, 11, 12]; exact area decompositions [{'12': 1}, {'11': 1}, {'10': 1}, {'9': 1}, {'4': 1}, {'3': 1}, {'2': 1}, {'1': 1}]
+  TO anchor face 1: congruent anchor-face maps 96, removed by (E) 48, by (O) with S 0; distinct candidates 1
+  TO anchor face 2: faces that fit inside it (area, width; anchors only if congruent) [1, 2, 3, 4, 9, 10, 11, 12]; exact area decompositions [{'12': 1}, {'11': 1}, {'10': 1}, {'9': 1}, {'4': 1}, {'3': 1}, {'2': 1}, {'1': 1}]
+  TO anchor face 2: congruent anchor-face maps 96, removed by (E) 48, by (O) with S 0; distinct candidates 1
+  TO anchor face 3: faces that fit inside it (area, width; anchors only if congruent) [1, 2, 3, 4, 9, 10, 11, 12]; exact area decompositions [{'12': 1}, {'11': 1}, {'10': 1}, {'9': 1}, {'4': 1}, {'3': 1}, {'2': 1}, {'1': 1}]
+  TO anchor face 3: congruent anchor-face maps 96, removed by (E) 48, by (O) with S 0; distinct candidates 1
+  TO anchor face 4: faces that fit inside it (area, width; anchors only if congruent) [1, 2, 3, 4, 9, 10, 11, 12]; exact area decompositions [{'12': 1}, {'11': 1}, {'10': 1}, {'9': 1}, {'4': 1}, {'3': 1}, {'2': 1}, {'1': 1}]
+  TO anchor face 4: congruent anchor-face maps 96, removed by (E) 48, by (O) with S 0; distinct candidates 1
+  TO anchor face 5: faces that fit inside it (area, width; anchors only if congruent) [0, 5, 6, 7, 8, 13]; exact area decompositions [{'13': 1}, {'8': 1}, {'7': 1}, {'6': 1}, {'5': 1}, {'0': 1}]
+  TO anchor face 5: congruent anchor-face maps 48, removed by (E) 0, by (O) with S 0; distinct candidates 1
+  TO anchor face 6: faces that fit inside it (area, width; anchors only if congruent) [0, 5, 6, 7, 8, 13]; exact area decompositions [{'13': 1}, {'8': 1}, {'7': 1}, {'6': 1}, {'5': 1}, {'0': 1}]
+  TO anchor face 6: congruent anchor-face maps 48, removed by (E) 0, by (O) with S 0; distinct candidates 1
+  TO anchor face 7: faces that fit inside it (area, width; anchors only if congruent) [0, 5, 6, 7, 8, 13]; exact area decompositions [{'13': 1}, {'8': 1}, {'7': 1}, {'6': 1}, {'5': 1}, {'0': 1}]
+  TO anchor face 7: congruent anchor-face maps 48, removed by (E) 0, by (O) with S 0; distinct candidates 1
+  TO anchor face 8: faces that fit inside it (area, width; anchors only if congruent) [0, 5, 6, 7, 8, 13]; exact area decompositions [{'13': 1}, {'8': 1}, {'7': 1}, {'6': 1}, {'5': 1}, {'0': 1}]
+  TO anchor face 8: congruent anchor-face maps 48, removed by (E) 0, by (O) with S 0; distinct candidates 1
+  TO anchor face 9: faces that fit inside it (area, width; anchors only if congruent) [1, 2, 3, 4, 9, 10, 11, 12]; exact area decompositions [{'12': 1}, {'11': 1}, {'10': 1}, {'9': 1}, {'4': 1}, {'3': 1}, {'2': 1}, {'1': 1}]
+  TO anchor face 9: congruent anchor-face maps 96, removed by (E) 48, by (O) with S 0; distinct candidates 1
+  TO anchor face 10: faces that fit inside it (area, width; anchors only if congruent) [1, 2, 3, 4, 9, 10, 11, 12]; exact area decompositions [{'12': 1}, {'11': 1}, {'10': 1}, {'9': 1}, {'4': 1}, {'3': 1}, {'2': 1}, {'1': 1}]
+  TO anchor face 10: congruent anchor-face maps 96, removed by (E) 48, by (O) with S 0; distinct candidates 1
+  TO anchor face 11: faces that fit inside it (area, width; anchors only if congruent) [1, 2, 3, 4, 9, 10, 11, 12]; exact area decompositions [{'12': 1}, {'11': 1}, {'10': 1}, {'9': 1}, {'4': 1}, {'3': 1}, {'2': 1}, {'1': 1}]
+  TO anchor face 11: congruent anchor-face maps 96, removed by (E) 48, by (O) with S 0; distinct candidates 1
+  TO anchor face 12: faces that fit inside it (area, width; anchors only if congruent) [1, 2, 3, 4, 9, 10, 11, 12]; exact area decompositions [{'12': 1}, {'11': 1}, {'10': 1}, {'9': 1}, {'4': 1}, {'3': 1}, {'2': 1}, {'1': 1}]
+  TO anchor face 12: congruent anchor-face maps 96, removed by (E) 48, by (O) with S 0; distinct candidates 1
+  TO anchor face 13: faces that fit inside it (area, width; anchors only if congruent) [0, 5, 6, 7, 8, 13]; exact area decompositions [{'13': 1}, {'8': 1}, {'7': 1}, {'6': 1}, {'5': 1}, {'0': 1}]
+  TO anchor face 13: congruent anchor-face maps 48, removed by (E) 0, by (O) with S 0; distinct candidates 1
+  TO round 1: rules for faces [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]; forced patch 113 tiles
+PASS TO (must tile): not excluded, every anchor face keeps a candidate  not excluded
+=== row RD (positive control: rhombic dodecahedron (tiles, all faces anchors)); field of the true solid: [1]
+  V/E/F 14/24/12
+  angle class 0: 120.0000 deg, cos^2 1/4, sign of cos -1, 24 edges, length 24 e
+  configuration 3 x 120.00  exact True
+PASS row RD: every configuration proved exactly  1 configurations
+  face-capable classes (may lie inside a face of another tile): none
+  face 0: normal (-2.0, -2.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [120.0, 120.0, 120.0, 120.0]  ANCHOR
+  face 1: normal (-2.0, 0.0, -2.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [120.0, 120.0, 120.0, 120.0]  ANCHOR
+  face 2: normal (-2.0, 0.0, 2.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [120.0, 120.0, 120.0, 120.0]  ANCHOR
+  face 3: normal (-2.0, 2.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [120.0, 120.0, 120.0, 120.0]  ANCHOR
+  face 4: normal (0.0, -2.0, -2.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [120.0, 120.0, 120.0, 120.0]  ANCHOR
+  face 5: normal (0.0, -2.0, 2.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [120.0, 120.0, 120.0, 120.0]  ANCHOR
+  face 6: normal (0.0, 2.0, -2.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [120.0, 120.0, 120.0, 120.0]  ANCHOR
+  face 7: normal (0.0, 2.0, 2.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [120.0, 120.0, 120.0, 120.0]  ANCHOR
+  face 8: normal (2.0, -2.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [120.0, 120.0, 120.0, 120.0]  ANCHOR
+  face 9: normal (2.0, 0.0, -2.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [120.0, 120.0, 120.0, 120.0]  ANCHOR
+  face 10: normal (2.0, 0.0, 2.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [120.0, 120.0, 120.0, 120.0]  ANCHOR
+  face 11: normal (2.0, 2.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [120.0, 120.0, 120.0, 120.0]  ANCHOR
+  anchor faces: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  RD anchor face 0: faces that fit inside it (area, width; anchors only if congruent) [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]; exact area decompositions [{'11': 1}, {'10': 1}, {'9': 1}, {'8': 1}, {'7': 1}, {'6': 1}, {'5': 1}, {'4': 1}, {'3': 1}, {'2': 1}, {'1': 1}, {'0': 1}]
+  RD anchor face 0: congruent anchor-face maps 48, removed by (E) 0, by (O) with S 0; distinct candidates 1
+  RD anchor face 1: faces that fit inside it (area, width; anchors only if congruent) [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]; exact area decompositions [{'11': 1}, {'10': 1}, {'9': 1}, {'8': 1}, {'7': 1}, {'6': 1}, {'5': 1}, {'4': 1}, {'3': 1}, {'2': 1}, {'1': 1}, {'0': 1}]
+  RD anchor face 1: congruent anchor-face maps 48, removed by (E) 0, by (O) with S 0; distinct candidates 1
+  RD anchor face 2: faces that fit inside it (area, width; anchors only if congruent) [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]; exact area decompositions [{'11': 1}, {'10': 1}, {'9': 1}, {'8': 1}, {'7': 1}, {'6': 1}, {'5': 1}, {'4': 1}, {'3': 1}, {'2': 1}, {'1': 1}, {'0': 1}]
+  RD anchor face 2: congruent anchor-face maps 48, removed by (E) 0, by (O) with S 0; distinct candidates 1
+  RD anchor face 3: faces that fit inside it (area, width; anchors only if congruent) [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]; exact area decompositions [{'11': 1}, {'10': 1}, {'9': 1}, {'8': 1}, {'7': 1}, {'6': 1}, {'5': 1}, {'4': 1}, {'3': 1}, {'2': 1}, {'1': 1}, {'0': 1}]
+  RD anchor face 3: congruent anchor-face maps 48, removed by (E) 0, by (O) with S 0; distinct candidates 1
+  RD anchor face 4: faces that fit inside it (area, width; anchors only if congruent) [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]; exact area decompositions [{'11': 1}, {'10': 1}, {'9': 1}, {'8': 1}, {'7': 1}, {'6': 1}, {'5': 1}, {'4': 1}, {'3': 1}, {'2': 1}, {'1': 1}, {'0': 1}]
+  RD anchor face 4: congruent anchor-face maps 48, removed by (E) 0, by (O) with S 0; distinct candidates 1
+  RD anchor face 5: faces that fit inside it (area, width; anchors only if congruent) [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]; exact area decompositions [{'11': 1}, {'10': 1}, {'9': 1}, {'8': 1}, {'7': 1}, {'6': 1}, {'5': 1}, {'4': 1}, {'3': 1}, {'2': 1}, {'1': 1}, {'0': 1}]
+  RD anchor face 5: congruent anchor-face maps 48, removed by (E) 0, by (O) with S 0; distinct candidates 1
+  RD anchor face 6: faces that fit inside it (area, width; anchors only if congruent) [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]; exact area decompositions [{'11': 1}, {'10': 1}, {'9': 1}, {'8': 1}, {'7': 1}, {'6': 1}, {'5': 1}, {'4': 1}, {'3': 1}, {'2': 1}, {'1': 1}, {'0': 1}]
+  RD anchor face 6: congruent anchor-face maps 48, removed by (E) 0, by (O) with S 0; distinct candidates 1
+  RD anchor face 7: faces that fit inside it (area, width; anchors only if congruent) [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]; exact area decompositions [{'11': 1}, {'10': 1}, {'9': 1}, {'8': 1}, {'7': 1}, {'6': 1}, {'5': 1}, {'4': 1}, {'3': 1}, {'2': 1}, {'1': 1}, {'0': 1}]
+  RD anchor face 7: congruent anchor-face maps 48, removed by (E) 0, by (O) with S 0; distinct candidates 1
+  RD anchor face 8: faces that fit inside it (area, width; anchors only if congruent) [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]; exact area decompositions [{'11': 1}, {'10': 1}, {'9': 1}, {'8': 1}, {'7': 1}, {'6': 1}, {'5': 1}, {'4': 1}, {'3': 1}, {'2': 1}, {'1': 1}, {'0': 1}]
+  RD anchor face 8: congruent anchor-face maps 48, removed by (E) 0, by (O) with S 0; distinct candidates 1
+  RD anchor face 9: faces that fit inside it (area, width; anchors only if congruent) [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]; exact area decompositions [{'11': 1}, {'10': 1}, {'9': 1}, {'8': 1}, {'7': 1}, {'6': 1}, {'5': 1}, {'4': 1}, {'3': 1}, {'2': 1}, {'1': 1}, {'0': 1}]
+  RD anchor face 9: congruent anchor-face maps 48, removed by (E) 0, by (O) with S 0; distinct candidates 1
+  RD anchor face 10: faces that fit inside it (area, width; anchors only if congruent) [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]; exact area decompositions [{'11': 1}, {'10': 1}, {'9': 1}, {'8': 1}, {'7': 1}, {'6': 1}, {'5': 1}, {'4': 1}, {'3': 1}, {'2': 1}, {'1': 1}, {'0': 1}]
+  RD anchor face 10: congruent anchor-face maps 48, removed by (E) 0, by (O) with S 0; distinct candidates 1
+  RD anchor face 11: faces that fit inside it (area, width; anchors only if congruent) [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]; exact area decompositions [{'11': 1}, {'10': 1}, {'9': 1}, {'8': 1}, {'7': 1}, {'6': 1}, {'5': 1}, {'4': 1}, {'3': 1}, {'2': 1}, {'1': 1}, {'0': 1}]
+  RD anchor face 11: congruent anchor-face maps 48, removed by (E) 0, by (O) with S 0; distinct candidates 1
+  RD round 1: rules for faces [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]; forced patch 141 tiles
+PASS RD (must tile): not excluded, every anchor face keeps a candidate  not excluded
+=== row 50 (control, fills space): truncated tetrahedron, 4 caps, Td; field of the true solid: [1]
+PASS row 50: V/E/F 12/18/8 = caps.json 12/18/8
+PASS row 50: the exact corners equal caps.json corners_float (6 digits)
+  angle class 0: 70.5288 deg, cos^2 1/9, sign of cos +1, 6 edges, length 12 e
+  angle class 1: 109.4712 deg, cos^2 1/9, sign of cos -1, 12 edges, length 12 e
+  configuration 2 x 70.53 + 2 x 109.47  exact True
+  configuration face + 1 x 70.53 + 1 x 109.47  exact True
+PASS row 50: every configuration proved exactly  2 configurations
+  face-capable classes (may lie inside a face of another tile): 70.53, 109.47
+  face 0: normal (-4.0, -4.0, -4.0), 6 sides ['1', '2', '1', '2', '1', '2'] (e), edge angles [109.47, 70.53, 109.47, 70.53, 109.47, 70.53]
+  face 1: normal (-4.0, 4.0, 4.0), 6 sides ['2', '1', '2', '1', '2', '1'] (e), edge angles [70.53, 109.47, 70.53, 109.47, 70.53, 109.47]
+  face 2: normal (-4.0, -4.0, 4.0), 3 sides ['1', '1', '1'] (e), edge angles [109.47, 109.47, 109.47]
+  face 3: normal (-4.0, 4.0, -4.0), 3 sides ['1', '1', '1'] (e), edge angles [109.47, 109.47, 109.47]
+  face 4: normal (4.0, -4.0, 4.0), 6 sides ['1', '2', '1', '2', '1', '2'] (e), edge angles [109.47, 70.53, 109.47, 70.53, 109.47, 70.53]
+  face 5: normal (4.0, 4.0, -4.0), 6 sides ['2', '1', '2', '1', '2', '1'] (e), edge angles [70.53, 109.47, 70.53, 109.47, 70.53, 109.47]
+  face 6: normal (4.0, -4.0, -4.0), 3 sides ['1', '1', '1'] (e), edge angles [109.47, 109.47, 109.47]
+  face 7: normal (4.0, 4.0, 4.0), 3 sides ['1', '1', '1'] (e), edge angles [109.47, 109.47, 109.47]
+  anchor faces: []
+  row 50: no anchor faces: stage 2 forces nothing (every face may meet several faces of other tiles)
+PASS row 50 (fills space): not excluded by stage 2  no anchors
+=== row 8 (control, fills space in no arrangement): cube, 3 caps, D3; field of the true solid: [1, 6]
+PASS row 8: V/E/F 18/33/17 = caps.json 18/33/17
+PASS row 8: the exact corners equal caps.json corners_float (6 digits)
+  angle class 0: 90.0000 deg, cos^2 0, sign of cos +0, 3 edges, length 3 e
+  angle class 1: 116.5651 deg, cos^2 1/5, sign of cos -1, 6 edges, length 6 e
+  angle class 2: 129.2315 deg, cos^2 2/5, sign of cos -1, 6 edges, length 6 e
+  angle class 3: 135.0000 deg, cos^2 1/2, sign of cos -1, 6 edges, length 6 e
+  angle class 4: 140.7685 deg, cos^2 3/5, sign of cos -1, 6 edges, length 6 e
+  angle class 5: 153.4349 deg, cos^2 4/5, sign of cos -1, 6 edges, length 6 e
+  configuration 1 x 90.00 + 2 x 135.00  exact True
+  configuration 1 x 90.00 + 1 x 129.23 + 1 x 140.77  exact True
+  configuration 1 x 90.00 + 1 x 116.57 + 1 x 153.43  exact True
+  configuration 4 x 90.00  exact True
+  configuration face + 2 x 90.00  exact True
+PASS row 8: every configuration proved exactly  5 configurations
+  face-capable classes (may lie inside a face of another tile): 90.00
+  face 0: normal (-4.0, 0.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [116.57, 90.0, 135.0, 153.43]
+  face 1: normal (-1.6329931618554518, -3.2659863237109037, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [153.43, 129.23, 116.57, 140.77]  ANCHOR
+  face 2: normal (-3.2659863237109037, 0.0, -1.6329931618554518), 4 sides ['1', '1', '1', '1'] (e), edge angles [153.43, 129.23, 116.57, 140.77]  ANCHOR
+  face 3: normal (-2.0, -2.0, -2.0), 3 sides ['1', '1', '1'] (e), edge angles [140.77, 140.77, 140.77]  ANCHOR
+  face 4: normal (0.0, 0.0, 4.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [153.43, 116.57, 90.0, 135.0]
+  face 5: normal (0.0, -1.6329931618554518, 1.6329931618554518), 4 sides ['1', '1', '1', '1'] (e), edge angles [129.23, 135.0, 129.23, 135.0]  ANCHOR
+  face 6: normal (-1.6329931618554518, 1.6329931618554518, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [129.23, 135.0, 129.23, 135.0]  ANCHOR
+  face 7: normal (0.0, 3.2659863237109037, 1.6329931618554518), 4 sides ['1', '1', '1', '1'] (e), edge angles [116.57, 140.77, 153.43, 129.23]  ANCHOR
+  face 8: normal (0.0, 0.0, -4.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [116.57, 90.0, 135.0, 153.43]
+  face 9: normal (0.0, -1.6329931618554518, -3.2659863237109037), 4 sides ['1', '1', '1', '1'] (e), edge angles [153.43, 129.23, 116.57, 140.77]  ANCHOR
+  face 10: normal (0.0, 4.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [135.0, 153.43, 116.57, 90.0]
+  face 11: normal (0.0, -4.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [90.0, 135.0, 153.43, 116.57]
+  face 12: normal (1.6329931618554518, 0.0, 3.2659863237109037), 4 sides ['1', '1', '1', '1'] (e), edge angles [116.57, 140.77, 153.43, 129.23]  ANCHOR
+  face 13: normal (2.0, 2.0, 2.0), 3 sides ['1', '1', '1'] (e), edge angles [140.77, 140.77, 140.77]  ANCHOR
+  face 14: normal (1.6329931618554518, 0.0, -1.6329931618554518), 4 sides ['1', '1', '1', '1'] (e), edge angles [129.23, 135.0, 129.23, 135.0]  ANCHOR
+  face 15: normal (3.2659863237109037, 1.6329931618554518, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [116.57, 140.77, 153.43, 129.23]  ANCHOR
+  face 16: normal (4.0, 0.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [153.43, 116.57, 90.0, 135.0]
+  anchor faces: [1, 2, 3, 5, 6, 7, 9, 12, 13, 14, 15]
+  row 8 anchor face 1: faces that fit inside it (area, width; anchors only if congruent) [1, 2, 7, 9, 12, 15]; exact area decompositions [{'15': 1}, {'12': 1}, {'9': 1}, {'7': 1}, {'2': 1}, {'1': 1}]
+  row 8 anchor face 1: congruent anchor-face maps 24, removed by (E) 18, by (O) with S 0; distinct candidates 1
+  row 8 anchor face 2: faces that fit inside it (area, width; anchors only if congruent) [1, 2, 7, 9, 12, 15]; exact area decompositions [{'15': 1}, {'12': 1}, {'9': 1}, {'7': 1}, {'2': 1}, {'1': 1}]
+  row 8 anchor face 2: congruent anchor-face maps 24, removed by (E) 18, by (O) with S 0; distinct candidates 1
+  row 8 anchor face 3: faces that fit inside it (area, width; anchors only if congruent) [3, 13]; exact area decompositions [{'13': 1}, {'3': 1}]
+  row 8 anchor face 3: congruent anchor-face maps 12, removed by (E) 12, by (O) with S 0; distinct candidates 0
+  row 8 anchor face 5: faces that fit inside it (area, width; anchors only if congruent) [5, 6, 14]; exact area decompositions [{'14': 1}, {'6': 1}, {'5': 1}]
+  row 8 anchor face 5: congruent anchor-face maps 12, removed by (E) 12, by (O) with S 0; distinct candidates 0
+  row 8 anchor face 6: faces that fit inside it (area, width; anchors only if congruent) [5, 6, 14]; exact area decompositions [{'14': 1}, {'6': 1}, {'5': 1}]
+  row 8 anchor face 6: congruent anchor-face maps 12, removed by (E) 12, by (O) with S 0; distinct candidates 0
+  row 8 anchor face 7: faces that fit inside it (area, width; anchors only if congruent) [1, 2, 7, 9, 12, 15]; exact area decompositions [{'15': 1}, {'12': 1}, {'9': 1}, {'7': 1}, {'2': 1}, {'1': 1}]
+  row 8 anchor face 7: congruent anchor-face maps 24, removed by (E) 18, by (O) with S 0; distinct candidates 1
+  row 8 anchor face 9: faces that fit inside it (area, width; anchors only if congruent) [1, 2, 7, 9, 12, 15]; exact area decompositions [{'15': 1}, {'12': 1}, {'9': 1}, {'7': 1}, {'2': 1}, {'1': 1}]
+  row 8 anchor face 9: congruent anchor-face maps 24, removed by (E) 18, by (O) with S 0; distinct candidates 1
+  row 8 anchor face 12: faces that fit inside it (area, width; anchors only if congruent) [1, 2, 7, 9, 12, 15]; exact area decompositions [{'15': 1}, {'12': 1}, {'9': 1}, {'7': 1}, {'2': 1}, {'1': 1}]
+  row 8 anchor face 12: congruent anchor-face maps 24, removed by (E) 18, by (O) with S 0; distinct candidates 1
+  row 8 anchor face 13: faces that fit inside it (area, width; anchors only if congruent) [3, 13]; exact area decompositions [{'13': 1}, {'3': 1}]
+  row 8 anchor face 13: congruent anchor-face maps 12, removed by (E) 12, by (O) with S 0; distinct candidates 0
+  row 8 anchor face 14: faces that fit inside it (area, width; anchors only if congruent) [5, 6, 14]; exact area decompositions [{'14': 1}, {'6': 1}, {'5': 1}]
+  row 8 anchor face 14: congruent anchor-face maps 12, removed by (E) 12, by (O) with S 0; distinct candidates 0
+  row 8 anchor face 15: faces that fit inside it (area, width; anchors only if congruent) [1, 2, 7, 9, 12, 15]; exact area decompositions [{'15': 1}, {'12': 1}, {'9': 1}, {'7': 1}, {'2': 1}, {'1': 1}]
+  row 8 anchor face 15: congruent anchor-face maps 24, removed by (E) 18, by (O) with S 0; distinct candidates 1
+PASS row 8 (fills space in no arrangement): excluded by stage 2  excluded
+=== row 9 (lead): cube, 3 caps, C3v; field of the true solid: [1, 2]
+PASS row 9: V/E/F 15/24/11 = caps.json 15/24/11
+PASS row 9: the exact corners equal caps.json corners_float (6 digits)
+  angle class 0: 90.0000 deg, cos^2 0, sign of cos +0, 12 edges, length 12 e
+  angle class 1: 125.2644 deg, cos^2 1/3, sign of cos -1, 3 edges, length 3 e
+  angle class 2: 135.0000 deg, cos^2 1/2, sign of cos -1, 6 edges, length 6 e
+  angle class 3: 144.7356 deg, cos^2 2/3, sign of cos -1, 3 edges, length 3 e
+  configuration 1 x 90.00 + 2 x 135.00  exact True
+  configuration 1 x 90.00 + 1 x 125.26 + 1 x 144.74  exact True
+  configuration 4 x 90.00  exact True
+  configuration face + 2 x 90.00  exact True
+PASS row 9: every configuration proved exactly  4 configurations
+  face-capable classes (may lie inside a face of another tile): 90.00
+  face 0: normal (-4.0, 0.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [135.0, 90.0, 90.0, 135.0]
+  face 1: normal (-2.8284271247461903, -2.8284271247461903, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [135.0, 90.0, 135.0, 144.74]
+  face 2: normal (-2.8284271247461903, 0.0, -2.8284271247461903), 4 sides ['1', '1', '1', '1'] (e), edge angles [135.0, 90.0, 135.0, 144.74]
+  face 3: normal (-2.0, -2.0, -2.0), 3 sides ['1', '1', '1'] (e), edge angles [144.74, 144.74, 144.74]  ANCHOR
+  face 4: normal (0.0, 0.0, 2.8284271247461903), 6 sides ['1', '1', '1', '1', '1', '1'] (e), edge angles [90.0, 125.26, 90.0, 90.0, 90.0, 90.0]
+  face 5: normal (0.0, 2.8284271247461903, 0.0), 6 sides ['1', '1', '1', '1', '1', '1'] (e), edge angles [90.0, 90.0, 90.0, 125.26, 90.0, 90.0]
+  face 6: normal (0.0, -4.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [90.0, 90.0, 135.0, 135.0]
+  face 7: normal (0.0, -2.8284271247461903, -2.8284271247461903), 4 sides ['1', '1', '1', '1'] (e), edge angles [144.74, 135.0, 90.0, 135.0]
+  face 8: normal (0.0, 0.0, -4.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [135.0, 90.0, 90.0, 135.0]
+  face 9: normal (2.0, 2.0, 2.0), 3 sides ['1', '1', '1'] (e), edge angles [125.26, 125.26, 125.26]  ANCHOR
+  face 10: normal (2.8284271247461903, 0.0, 0.0), 6 sides ['1', '1', '1', '1', '1', '1'] (e), edge angles [90.0, 125.26, 90.0, 90.0, 90.0, 90.0]
+  anchor faces: [3, 9]
+  row 9 anchor face 3: faces that fit inside it (area, width; anchors only if congruent) [3, 9]; exact area decompositions [{'9': 1}, {'3': 1}]
+  row 9 anchor face 3: congruent anchor-face maps 12, removed by (E) 6, by (O) with S 0; distinct candidates 1
+  row 9 anchor face 9: faces that fit inside it (area, width; anchors only if congruent) [3, 9]; exact area decompositions [{'9': 1}, {'3': 1}]
+  row 9 anchor face 9: congruent anchor-face maps 12, removed by (E) 6, by (O) with S 0; distinct candidates 1
+  row 9 round 1: rules for faces [3, 9]; forced patch 6 tiles
+=== row 10 (lead): cube, 3 caps, C2v; field of the true solid: [1, 3]
+PASS row 10: V/E/F 12/18/8 = caps.json 12/18/8
+PASS row 10: the exact corners equal caps.json corners_float (6 digits)
+  angle class 0: 90.0000 deg, cos^2 0, sign of cos +0, 14 edges, length 16 e
+  angle class 1: 120.0000 deg, cos^2 1/4, sign of cos -1, 2 edges, length 2 e
+  angle class 2: 150.0000 deg, cos^2 3/4, sign of cos -1, 2 edges, length 2 e
+  configuration 3 x 120.00  exact True
+  configuration 1 x 90.00 + 1 x 120.00 + 1 x 150.00  exact True
+  configuration 4 x 90.00  exact True
+  configuration face + 2 x 90.00  exact True
+PASS row 10: every configuration proved exactly  4 configurations
+  face-capable classes (may lie inside a face of another tile): 90.00
+  face 0: normal (-4.0, 0.0, 0.0), 4 sides ['1', '2', '1', '2'] (e), edge angles [90.0, 90.0, 90.0, 90.0]
+  face 1: normal (0.0, -4.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [150.0, 90.0, 90.0, 90.0]
+  face 2: normal (0.0, 0.0, -3.4641016151377544), 6 sides ['2', '1', '1', '1', '1', '1'] (e), edge angles [90.0, 90.0, 90.0, 90.0, 90.0, 90.0]
+  face 3: normal (0.0, 0.0, 3.4641016151377544), 6 sides ['1', '1', '1', '1', '2', '1'] (e), edge angles [90.0, 90.0, 90.0, 90.0, 90.0, 90.0]
+  face 4: normal (0.0, 4.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [90.0, 90.0, 150.0, 90.0]
+  face 5: normal (2.0, -3.4641016151377544, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [120.0, 90.0, 150.0, 90.0]
+  face 6: normal (2.0, 3.4641016151377544, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [150.0, 90.0, 120.0, 90.0]
+  face 7: normal (4.0, 0.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [120.0, 90.0, 120.0, 90.0]
+  anchor faces: []
+  row 10: no anchor faces: stage 2 forces nothing (every face may meet several faces of other tiles)
+=== row 11 (lead): cube, 3 caps, C2v; field of the true solid: [1, 2, 6]
+PASS row 11: V/E/F 14/21/9 = caps.json 14/21/9
+PASS row 11: the exact corners equal caps.json corners_float (6 digits)
+  angle class 0: 90.0000 deg, cos^2 0, sign of cos +0, 15 edges, length 15 e
+  angle class 1: 105.0000 deg, cos^2 1/2 + -1/4*sqrt3, sign of cos -1, 2 edges, length 2 e
+  angle class 2: 135.0000 deg, cos^2 1/2, sign of cos -1, 2 edges, length 2 e
+  angle class 3: 165.0000 deg, cos^2 1/2 + 1/4*sqrt3, sign of cos -1, 2 edges, length 2 e
+  configuration 1 x 90.00 + 2 x 135.00  exact True
+  configuration 1 x 90.00 + 1 x 105.00 + 1 x 165.00  exact True
+  configuration 4 x 90.00  exact True
+  configuration face + 2 x 90.00  exact True
+PASS row 11: every configuration proved exactly  4 configurations
+  face-capable classes (may lie inside a face of another tile): 90.00
+  face 0: normal (-4.0, 0.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [135.0, 90.0, 105.0, 90.0]
+  face 1: normal (-2.8284271247461903, -2.8284271247461903, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [135.0, 90.0, 135.0, 90.0]
+  face 2: normal (0.0, 0.0, -2.8284271247461903), 7 sides ['1', '1', '1', '1', '1', '1', '1'] (e), edge angles [90.0, 90.0, 90.0, 90.0, 90.0, 90.0, 90.0]
+  face 3: normal (0.0, 0.0, 2.8284271247461903), 7 sides ['1', '1', '1', '1', '1', '1', '1'] (e), edge angles [90.0, 90.0, 90.0, 90.0, 90.0, 90.0, 90.0]
+  face 4: normal (-1.0352761804100827, 3.863703305156273, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [105.0, 90.0, 165.0, 90.0]
+  face 5: normal (0.0, -4.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [105.0, 90.0, 135.0, 90.0]
+  face 6: normal (0.0, 4.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [165.0, 90.0, 90.0, 90.0]
+  face 7: normal (3.863703305156273, -1.0352761804100827, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [165.0, 90.0, 105.0, 90.0]
+  face 8: normal (4.0, 0.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [90.0, 90.0, 165.0, 90.0]
+  anchor faces: []
+  row 11: no anchor faces: stage 2 forces nothing (every face may meet several faces of other tiles)
+=== row 12 (lead): cube, 3 caps, C2v; field of the true solid: [1, 2, 3]
+PASS row 12: V/E/F 16/26/12 = caps.json 16/26/12
+PASS row 12: the exact corners equal caps.json corners_float (6 digits)
+  angle class 0: 90.0000 deg, cos^2 0, sign of cos +0, 8 edges, length 8 e
+  angle class 1: 98.2132 deg, cos^2 1/49, sign of cos -1, 2 edges, length 2 e
+  angle class 2: 112.2077 deg, cos^2 1/7, sign of cos -1, 4 edges, length 4 e
+  angle class 3: 130.8934 deg, cos^2 3/7, sign of cos -1, 4 edges, length 4 e
+  angle class 4: 135.0000 deg, cos^2 1/2, sign of cos -1, 4 edges, length 4 e
+  angle class 5: 157.7923 deg, cos^2 6/7, sign of cos -1, 4 edges, length 4 e
+  configuration 1 x 98.21 + 2 x 130.89  exact True
+  configuration 1 x 90.00 + 2 x 135.00  exact True
+  configuration 1 x 90.00 + 1 x 112.21 + 1 x 157.79  exact True
+  configuration 4 x 90.00  exact True
+  configuration face + 2 x 90.00  exact True
+PASS row 12: every configuration proved exactly  5 configurations
+  face-capable classes (may lie inside a face of another tile): 90.00
+  face 0: normal (-2.8284271247461903, 0.0, 0.0), 6 sides ['1', '1', '1', '1', '1', '1'] (e), edge angles [90.0, 90.0, 90.0, 90.0, 90.0, 90.0]
+  face 1: normal (0.0, -4.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [157.79, 135.0, 90.0, 90.0]
+  face 2: normal (0.0, 0.0, -4.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [90.0, 135.0, 157.79, 90.0]
+  face 3: normal (0.0, -2.449489742783178, 2.449489742783178), 5 sides ['1', '1', '1', '1', '1'] (e), edge angles [130.89, 130.89, 135.0, 90.0, 135.0]
+  face 4: normal (0.0, 0.0, 4.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [157.79, 90.0, 90.0, 135.0]
+  face 5: normal (0.0, 2.449489742783178, -2.449489742783178), 5 sides ['1', '1', '1', '1', '1'] (e), edge angles [90.0, 135.0, 130.89, 130.89, 135.0]
+  face 6: normal (0.0, 4.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [90.0, 90.0, 157.79, 135.0]
+  face 7: normal (1.4142135623730951, -3.4641016151377544, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [98.21, 112.21, 130.89, 157.79]  ANCHOR
+  face 8: normal (1.4142135623730951, 0.0, -3.4641016151377544), 4 sides ['1', '1', '1', '1'] (e), edge angles [157.79, 130.89, 112.21, 98.21]  ANCHOR
+  face 9: normal (1.4142135623730951, 0.0, 3.4641016151377544), 4 sides ['1', '1', '1', '1'] (e), edge angles [112.21, 98.21, 157.79, 130.89]  ANCHOR
+  face 10: normal (1.4142135623730951, 3.4641016151377544, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [130.89, 157.79, 98.21, 112.21]  ANCHOR
+  face 11: normal (4.0, 0.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [112.21, 112.21, 112.21, 112.21]  ANCHOR
+  anchor faces: [7, 8, 9, 10, 11]
+  row 12 anchor face 7: faces that fit inside it (area, width; anchors only if congruent) [7, 8, 9, 10]; exact area decompositions [{'10': 1}, {'9': 1}, {'8': 1}, {'7': 1}]
+  row 12 anchor face 7: congruent anchor-face maps 16, removed by (E) 12, by (O) with S 0; distinct candidates 1
+  row 12 anchor face 8: faces that fit inside it (area, width; anchors only if congruent) [7, 8, 9, 10]; exact area decompositions [{'10': 1}, {'9': 1}, {'8': 1}, {'7': 1}]
+  row 12 anchor face 8: congruent anchor-face maps 16, removed by (E) 12, by (O) with S 0; distinct candidates 1
+  row 12 anchor face 9: faces that fit inside it (area, width; anchors only if congruent) [7, 8, 9, 10]; exact area decompositions [{'10': 1}, {'9': 1}, {'8': 1}, {'7': 1}]
+  row 12 anchor face 9: congruent anchor-face maps 16, removed by (E) 12, by (O) with S 0; distinct candidates 1
+  row 12 anchor face 10: faces that fit inside it (area, width; anchors only if congruent) [7, 8, 9, 10]; exact area decompositions [{'10': 1}, {'9': 1}, {'8': 1}, {'7': 1}]
+  row 12 anchor face 10: congruent anchor-face maps 16, removed by (E) 12, by (O) with S 0; distinct candidates 1
+  row 12 anchor face 11: faces that fit inside it (area, width; anchors only if congruent) [1, 2, 4, 6, 11]; exact area decompositions [{'11': 1}, {'6': 1}, {'4': 1}, {'2': 1}, {'1': 1}]
+  row 12 anchor face 11: congruent anchor-face maps 40, removed by (E) 40, by (O) with S 0; distinct candidates 0
+=== row 13 (lead): cube, 3 caps, C2v; field of the true solid: [1, 6]
+PASS row 13: V/E/F 14/24/12 = caps.json 14/24/12
+PASS row 13: the exact corners equal caps.json corners_float (6 digits)
+  angle class 0: 90.0000 deg, cos^2 0, sign of cos +0, 6 edges, length 7 e
+  angle class 1: 116.5651 deg, cos^2 1/5, sign of cos -1, 4 edges, length 4 e
+  angle class 2: 126.8699 deg, cos^2 9/25, sign of cos -1, 2 edges, length 2 e
+  angle class 3: 129.2315 deg, cos^2 2/5, sign of cos -1, 4 edges, length 4 e
+  angle class 4: 135.0000 deg, cos^2 1/2, sign of cos -1, 4 edges, length 6 e
+  angle class 5: 140.7685 deg, cos^2 3/5, sign of cos -1, 4 edges, length 4 e
+  configuration 2 x 116.57 + 1 x 126.87  exact True
+  configuration 1 x 90.00 + 2 x 135.00  exact True
+  configuration 1 x 90.00 + 1 x 129.23 + 1 x 140.77  exact True
+  configuration 4 x 90.00  exact True
+  configuration face + 2 x 90.00  exact True
+PASS row 13: every configuration proved exactly  5 configurations
+  face-capable classes (may lie inside a face of another tile): 90.00
+  face 0: normal (-4.0, 0.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [90.0, 140.77, 140.77, 90.0]
+  face 1: normal (0.0, -4.0, 0.0), 4 sides ['1', '2', '1', '2'] (e), edge angles [90.0, 135.0, 90.0, 90.0]
+  face 2: normal (0.0, 0.0, -4.0), 4 sides ['1', '2', '1', '2'] (e), edge angles [90.0, 135.0, 90.0, 90.0]
+  face 3: normal (-2.449489742783178, 0.0, 2.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [116.57, 129.23, 126.87, 140.77]  ANCHOR
+  face 4: normal (0.0, -2.449489742783178, 2.449489742783178), 4 sides ['2', '1', '1', '1'] (e), edge angles [135.0, 116.57, 135.0, 116.57]  ANCHOR
+  face 5: normal (-2.449489742783178, 2.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [140.77, 126.87, 129.23, 116.57]  ANCHOR
+  face 6: normal (0.0, 2.449489742783178, -2.449489742783178), 4 sides ['1', '1', '1', '2'] (e), edge angles [116.57, 135.0, 116.57, 135.0]  ANCHOR
+  face 7: normal (0.0, 0.0, 4.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [129.23, 90.0, 129.23, 135.0]
+  face 8: normal (0.0, 4.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [129.23, 90.0, 129.23, 135.0]
+  face 9: normal (2.449489742783178, 0.0, 2.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [140.77, 126.87, 129.23, 116.57]  ANCHOR
+  face 10: normal (2.449489742783178, 2.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [116.57, 129.23, 126.87, 140.77]  ANCHOR
+  face 11: normal (4.0, 0.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [140.77, 140.77, 90.0, 90.0]
+  anchor faces: [3, 4, 5, 6, 9, 10]
+  row 13 anchor face 3: faces that fit inside it (area, width; anchors only if congruent) [3, 5, 9, 10]; exact area decompositions [{'10': 1}, {'9': 1}, {'5': 1}, {'3': 1}]
+  row 13 anchor face 3: congruent anchor-face maps 16, removed by (E) 12, by (O) with S 0; distinct candidates 1
+  row 13 anchor face 4: faces that fit inside it (area, width; anchors only if congruent) [4, 6]; exact area decompositions [{'6': 1}, {'4': 1}]
+  row 13 anchor face 4: congruent anchor-face maps 4, removed by (E) 0, by (O) with S 0; distinct candidates 1
+  row 13 anchor face 5: faces that fit inside it (area, width; anchors only if congruent) [3, 5, 9, 10]; exact area decompositions [{'10': 1}, {'9': 1}, {'5': 1}, {'3': 1}]
+  row 13 anchor face 5: congruent anchor-face maps 16, removed by (E) 12, by (O) with S 0; distinct candidates 1
+  row 13 anchor face 6: faces that fit inside it (area, width; anchors only if congruent) [4, 6]; exact area decompositions [{'6': 1}, {'4': 1}]
+  row 13 anchor face 6: congruent anchor-face maps 4, removed by (E) 0, by (O) with S 0; distinct candidates 1
+  row 13 anchor face 9: faces that fit inside it (area, width; anchors only if congruent) [3, 5, 9, 10]; exact area decompositions [{'10': 1}, {'9': 1}, {'5': 1}, {'3': 1}]
+  row 13 anchor face 9: congruent anchor-face maps 16, removed by (E) 12, by (O) with S 0; distinct candidates 1
+  row 13 anchor face 10: faces that fit inside it (area, width; anchors only if congruent) [3, 5, 9, 10]; exact area decompositions [{'10': 1}, {'9': 1}, {'5': 1}, {'3': 1}]
+  row 13 anchor face 10: congruent anchor-face maps 16, removed by (E) 12, by (O) with S 0; distinct candidates 1
+  row 13 round 1: rules for faces [3, 4, 5, 6, 9, 10]; forced patch 45 tiles
+=== row 53 (lead): truncated tetrahedron, 4 caps, C3v; field of the true solid: [1]
+PASS row 53: V/E/F 18/30/14 = caps.json 18/30/14
+PASS row 53: the exact corners equal caps.json corners_float (6 digits)
+  angle class 0: 70.5288 deg, cos^2 1/9, sign of cos +1, 3 edges, length 3 e
+  angle class 1: 109.4712 deg, cos^2 1/9, sign of cos -1, 12 edges, length 15 e
+  angle class 2: 125.2644 deg, cos^2 1/3, sign of cos -1, 9 edges, length 9 e
+  angle class 3: 141.0576 deg, cos^2 49/81, sign of cos -1, 3 edges, length 6 e
+  angle class 4: 164.2068 deg, cos^2 25/27, sign of cos -1, 3 edges, length 3 e
+  configuration 1 x 109.47 + 2 x 125.26  exact True
+  configuration 2 x 109.47 + 1 x 141.06  exact True
+  configuration 1 x 70.53 + 1 x 125.26 + 1 x 164.21  exact True
+  configuration 2 x 70.53 + 2 x 109.47  exact True
+  configuration face + 1 x 70.53 + 1 x 109.47  exact True
+PASS row 53: every configuration proved exactly  5 configurations
+  face-capable classes (may lie inside a face of another tile): 70.53, 109.47
+  face 0: normal (-6.666666666666667, 1.3333333333333333, 1.3333333333333333), 4 sides ['2', '1', '1', '1'] (e), edge angles [141.06, 125.26, 109.47, 125.26]
+  face 1: normal (-4.0, -4.0, -4.0), 6 sides ['1', '1', '1', '1', '1', '1'] (e), edge angles [125.26, 109.47, 125.26, 109.47, 125.26, 109.47]
+  face 2: normal (-5.333333333333333, -5.333333333333333, 2.6666666666666665), 4 sides ['1', '1', '1', '1'] (e), edge angles [125.26, 164.21, 125.26, 125.26]  ANCHOR
+  face 3: normal (-5.333333333333333, 2.6666666666666665, -5.333333333333333), 4 sides ['1', '1', '1', '1'] (e), edge angles [125.26, 164.21, 125.26, 125.26]  ANCHOR
+  face 4: normal (-4.0, 4.0, 4.0), 6 sides ['1', '2', '1', '1', '2', '1'] (e), edge angles [70.53, 109.47, 70.53, 109.47, 141.06, 109.47]
+  face 5: normal (-4.0, -4.0, 4.0), 3 sides ['1', '1', '1'] (e), edge angles [164.21, 109.47, 109.47]
+  face 6: normal (-4.0, 4.0, -4.0), 3 sides ['1', '1', '1'] (e), edge angles [109.47, 109.47, 164.21]
+  face 7: normal (1.3333333333333333, -6.666666666666667, 1.3333333333333333), 4 sides ['1', '2', '1', '1'] (e), edge angles [125.26, 141.06, 125.26, 109.47]
+  face 8: normal (1.3333333333333333, 1.3333333333333333, -6.666666666666667), 4 sides ['1', '1', '2', '1'] (e), edge angles [109.47, 125.26, 141.06, 125.26]
+  face 9: normal (4.0, -4.0, 4.0), 6 sides ['1', '1', '2', '1', '1', '2'] (e), edge angles [109.47, 70.53, 109.47, 70.53, 109.47, 141.06]
+  face 10: normal (4.0, 4.0, -4.0), 6 sides ['2', '1', '1', '2', '1', '1'] (e), edge angles [141.06, 109.47, 70.53, 109.47, 70.53, 109.47]
+  face 11: normal (2.6666666666666665, -5.333333333333333, -5.333333333333333), 4 sides ['1', '1', '1', '1'] (e), edge angles [125.26, 125.26, 164.21, 125.26]  ANCHOR
+  face 12: normal (4.0, 4.0, 4.0), 3 sides ['2', '2', '2'] (e), edge angles [109.47, 109.47, 109.47]
+  face 13: normal (4.0, -4.0, -4.0), 3 sides ['1', '1', '1'] (e), edge angles [164.21, 109.47, 109.47]
+  anchor faces: [2, 3, 11]
+  row 53 anchor face 2: faces that fit inside it (area, width; anchors only if congruent) [2, 3, 5, 6, 11, 13]; exact area decompositions [{'11': 1}, {'3': 1}, {'2': 1}]
+  row 53 anchor face 2: congruent anchor-face maps 24, removed by (E) 6, by (O) with S 0; distinct candidates 3
+  row 53 anchor face 3: faces that fit inside it (area, width; anchors only if congruent) [2, 3, 5, 6, 11, 13]; exact area decompositions [{'11': 1}, {'3': 1}, {'2': 1}]
+  row 53 anchor face 3: congruent anchor-face maps 24, removed by (E) 6, by (O) with S 0; distinct candidates 3
+  row 53 anchor face 11: faces that fit inside it (area, width; anchors only if congruent) [2, 3, 5, 6, 11, 13]; exact area decompositions [{'11': 1}, {'3': 1}, {'2': 1}]
+  row 53 anchor face 11: congruent anchor-face maps 24, removed by (E) 6, by (O) with S 0; distinct candidates 3
+  row 53 round 1: rules for faces []; forced patch 1 tiles
+  row 53 anchor face 2: candidates left after the forced patch 3
+  row 53 anchor face 3: candidates left after the forced patch 3
+  row 53 anchor face 11: candidates left after the forced patch 3
+  row 53 (C) joint choices across faces [2, 3, 11]: 27, overlapping pairs (exact) 0, choices left 27
+  row 53 (D) exhaustive search of anchor neighbours within the radius: found (644 nodes, consistent patch of 33 tiles)
+VERDICT row 9: OPEN (anchor rules for faces [3, 9] give a consistent forced patch; the other faces have face-capable edges and partial contacts)
+VERDICT row 10: OPEN (no anchor face: every face has a 90-degree edge, so neighbours may touch faces partially and slide)
+VERDICT row 11: OPEN (no anchor face: every face has a 90-degree edge, so neighbours may touch faces partially and slide)
+VERDICT row 12: DOES NOT FILL SPACE (no tile can lie across anchor face(s) [11])
+VERDICT row 13: OPEN (anchor rules for faces [3, 4, 5, 6, 9, 10] give a consistent forced patch; the other faces have face-capable edges and partial contacts)
+VERDICT row 53: OPEN (anchor rules for faces [] give a consistent forced patch, search found; the other faces have face-capable edges and partial contacts)
+PASS row 12: excluded (anchor face 11 has no possible neighbour)
+SUMMARY {"TO": {"rules": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], "unresolved": [], "dead": [], "forced_overlap": null, "status": "not excluded", "cand": {"0": 1, "1": 1, "2": 1, "3": 1, "4": 1, "5": 1, "6": 1, "7": 1, "8": 1, "9": 1, "10": 1, "11": 1, "12": 1, "13": 1}, "patch": 113, "rule_maps": 14}, "RD": {"rules": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], "unresolved": [], "dead": [], "forced_overlap": null, "status": "not excluded", "cand": {"0": 1, "1": 1, "2": 1, "3": 1, "4": 1, "5": 1, "6": 1, "7": 1, "8": 1, "9": 1, "10": 1, "11": 1}, "patch": 141, "rule_maps": 12}, "50": {"rules": [], "unresolved": [], "dead": [], "forced_overlap": null, "status": "no anchors"}, "8": {"rules": [], "unresolved": [], "dead": [[3, "no candidate"], [5, "no candidate"], [6, "no candidate"], [13, "no candidate"], [14, "no candidate"]], "forced_overlap": null, "status": "excluded"}, "9": {"rules": [3, 9], "unresolved": [], "dead": [], "forced_overlap": null, "status": "not excluded", "cand": {"3": 1, "9": 1}, "patch": 6, "rule_maps": 2}, "10": {"rules": [], "unresolved": [], "dead": [], "forced_overlap": null, "status": "no anchors"}, "11": {"rules": [], "unresolved": [], "dead": [], "forced_overlap": null, "status": "no anchors"}, "12": {"rules": [], "unresolved": [], "dead": [[11, "no candidate"]], "forced_overlap": null, "status": "excluded"}, "13": {"rules": [3, 4, 5, 6, 9, 10], "unresolved": [], "dead": [], "forced_overlap": null, "status": "not excluded", "cand": {"3": 1, "4": 1, "5": 1, "6": 1, "9": 1, "10": 1}, "patch": 45, "rule_maps": 6}, "53": {"rules": [], "unresolved": [], "dead": [], "forced_overlap": null, "joint": {"faces": [2, 3, 11], "total": 27, "left": 27, "bad_pairs": 0}, "status": "not excluded", "search": {"result": "found", "nodes": 644, "tiles": 33}, "cand": {"2": 3, "3": 3, "11": 3}, "patch": 1, "rule_maps": 0}}
+FINAL ok

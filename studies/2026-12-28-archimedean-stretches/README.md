@@ -800,3 +800,97 @@ ROW 75 VERDICT. Does not fill space, PROVED (impossibility). The other cap rows 
 tilings by this solid, or a proof that it does not tile, not found in the sources checked (library queries above).
 
 With Claude (Anthropic).
+
+## CAPS 9-13, 53 BY FORCED NEIGHBOURS (30 Dec)
+
+PURPOSE. Try the exact local method that decided row 75 on the six Dehn-zero cap leads still open: rows 9-13 (cube, three caps)
+and 53 (truncated tetrahedron, four caps, C3v). Controls: row 50 (fills space, known) must not be excluded; row 8 (fills space in
+no arrangement, 29 Dec) must be excluded; and two tilers whose faces are all anchors (below), the truncated octahedron and the
+rhombic dodecahedron, must keep a neighbour across every face.
+
+VERDICTS.
+| row | solid | verdict |
+|---|---|---|
+| 9 | cube, three caps, C3v (#49) | OPEN. Forced: across each triangle exactly one neighbour, the translate by the cube edge along the 3-fold axis (columns S + k(1,1,1)); the other 9 faces have a 90° edge |
+| 10 | cube, three caps, C2v, prism over the hexagon 2,1,1,1,1,1 | OPEN. No anchor face (every face has a 90° edge) |
+| 11 | cube, three caps, C2v, prism over an equilateral heptagon | OPEN. No anchor face |
+| 12 | cube, three caps, C2v, 16/26/12 | **DOES NOT FILL SPACE, PROVED** (obstruction below) |
+| 13 | cube, three caps, C2v, 14/24/12 | OPEN. Forced: one neighbour across each of the 6 anchor faces; the forced patch (45 tiles) has no overlap; the other 6 faces have a 90° edge |
+| 53 | truncated tetrahedron, four caps, C3v | OPEN. Across each of the 3 anchor squares 3 candidates; an exhaustive search finds a consistent patch (33 tiles); the other faces have 70.53° or 109.47° edges |
+
+ANGLES AND CONFIGURATIONS (exact; `results/t3_caps_forced.log`). Dihedral angles by exact cos² and sign; every multiset with sum
+360° (an edge in no face) or 180° (the edge inside a face of another tile), proved by minimal polynomials:
+- row 9: 90 (12 edges), 125.26 (3), 135 (6), 144.74 (3); 360 = 90+135+135 = 90+125.26+144.74 = 4×90; 180 = face + 2×90.
+- row 10: 90 (14), 120 (2), 150 (2); 360 = 3×120 = 90+120+150 = 4×90; 180 = face + 2×90.
+- row 11: 90 (15), 105 (2), 135 (2), 165 (2); 360 = 90+135+135 = 90+105+165 = 4×90; 180 = face + 2×90.
+- row 12: 90 (8), 98.21 (2), 112.21 (4), 130.89 (4), 135 (4), 157.79 (4); 360 = 98.21+2×130.89 = 90+2×135 = 90+112.21+157.79 = 4×90; 180 = face + 2×90.
+- row 13: 90 (6), 116.57 (4), 126.87 (2), 129.23 (4), 135 (4), 140.77 (4); 360 = 2×116.57+126.87 = 90+2×135 = 90+129.23+140.77 = 4×90; 180 = face + 2×90.
+- row 53: 70.53 (3), 109.47 (12), 125.26 (9), 141.06 (3), 164.21 (3); 360 = 109.47+2×125.26 = 2×109.47+141.06 = 70.53+125.26+164.21 = 2×70.53+2×109.47; 180 = face + 70.53 + 109.47.
+- controls: row 50: 70.53, 109.47; 360 = 2×70.53+2×109.47; 180 = face + 70.53 + 109.47. Row 8: 90, 116.57, 129.23, 135, 140.77, 153.43;
+  360 = 90+2×135 = 90+129.23+140.77 = 90+116.57+153.43 = 4×90; 180 = face + 2×90.
+**Correction to 29 Dec (`tiling_leads.py`):** its bound on the number of copies of an angle, int(2π/θ) at 60 digits, fell one short
+when θ divides 2π exactly, so 4×90 (rows 8-13) and 3×120 (row 10) were missing from its lists. No verdict changes: in row 8 every
+non-right edge still needs one right angle per two units of length (4×90 only uses more right angles), so its length balance stays
+infeasible; rows 9-13 stay feasible. (RECHECK-LEDGER, 30 Dec.)
+
+FACE TO FACE IS NOT FORCED for any of the six leads, nor for row 50: each has an angle that occurs in a 180° configuration (90° for
+the cube rows, 70.53° and 109.47° for rows 50 and 53), so an edge of one tile may run inside a face of another. The row 75 method
+is therefore extended only where it stays exact, by anchor faces:
+
+METHOD (`scripts/t3_caps_forced.py`, `scripts/mq.py`; compute host, 233 s, 31 PASS, 0 FAIL, FINAL ok).
+1. Edge lemma (as for row 75): at a generic point of an edge line of a tiling every tile there has an edge along the line or a face
+   containing it; the angles sum to 360°, or to 180° beside such a face. An angle class is FACE-CAPABLE if it occurs in a 180°
+   configuration. A face of S is an ANCHOR if none of its edges is face-capable.
+2. (A1) No face of another tile reaches across an edge of an anchor face f (it would put that edge inside a face), so every face
+   touching f from the other side lies inside f, and these faces cover f with disjoint interiors. A touching face that is itself an
+   anchor contains f by the same argument, so equals f.
+3. (A2) Faces that can lie inside f: area and minimal width at most those of f (exact), anchors only if congruent to f. Every
+   multiset of them whose areas add up to the area of f is listed (floats propose, minimal polynomials prove). If every such
+   multiset is a single face congruent to f, f is covered by exactly one face of one neighbour X = gS + t, which lies exactly on f:
+   all such g (proper and improper) are enumerated exactly. Otherwise f is reported not resolved.
+4. (E) Along each edge of f the angles of S and X occur together in one 360° configuration. (O) X has no interior point in common
+   with S (an overlap only with an exact rational point inside both; floats only propose the point).
+5. (R) A unique candidate is a RULE, valid at every tile (isometry invariant); the rules give a forced patch; candidates meeting a
+   forced tile (exact point) are removed, which may give new rules, until nothing changes. (C) one candidate per remaining anchor
+   face, chosen jointly, pairwise without overlap. (D) where candidates remain, an exhaustive depth-first search: every tile within
+   two diameters of S needs, across each anchor face, one of that face's candidates, already placed or overlapping no placed tile.
+6. Exclusion: an anchor face with no candidate, two forced tiles overlapping, or (D) finding no consistent patch.
+Exact arithmetic: corners in Q, Q(√2), Q(√3), Q(√6) or Q(√2, √3) as the solid needs (mq.py: sign of a + b√p decided by
+recursion on the primes); each solid's corners equal caps.json corners_float, V/E/F equal caps.json.
+
+ROW 12 DOES NOT FILL SPACE (proof; checkable by hand from the log). Face 11 of S is the cube face x = 1 itself (the triangle K has
+one corner on the +x axis), a square of side e whose four edges all have dihedral angle 112.21° (cos² 1/7). 112.21° is not
+face-capable, so face 11 is an anchor. The only 360° configuration containing 112.21° is 90 + 112.21 + 157.79, with one 112.21°.
+- Faces that could lie inside face 11: the squares 1, 2, 4, 6 (the other cube faces, side e) and face 11 itself; the four rhombi
+  (69.30°) are anchors not congruent to a square, so they cannot touch face 11 (step 2). By area and width (exact) no other face fits, and the only exact area
+  decomposition is one square: face 11 is covered by exactly one of these squares, lying exactly on it.
+- Each of the squares 1, 2, 4, 6 has a 135° edge (edge angles 157.79, 135, 90, 90), and 135° + 112.21° is in no configuration;
+  face 11 has four 112.21° edges, and two 112.21° are in no configuration. So all 40 placements fail (E): no tile can lie across
+  face 11 of S, and S does not tile space in any arrangement (any number of orbits, mirror copies allowed).
+
+CONTROLS (all pass).
+- Truncated octahedron and rhombic dodecahedron (every face an anchor; both tile): one candidate across every face (the lattice
+  neighbour), forced patches of 113 and 141 tiles, nothing excluded.
+- Row 8 (must be excluded; is): its triangles (three 140.77° edges) must be covered by one congruent triangle (area), and two
+  140.77° are in no configuration, so every placement fails (E); likewise every placement across the anchor faces 5, 6, 14 (rhombi, edges 129.23, 135, 129.23, 135) fails (E). A second proof of 29 Dec's
+  verdict, independent of the length balance.
+- Row 50 (fills space; must not be excluded; is not): it has no anchor face, so the method forces nothing. This control shows the
+  method does not exclude a tiler; it cannot show that the method would find row 50's tiling, which is not face to face here.
+
+OBSTACLE for rows 9, 10, 11, 13, 53 (the exact step where the method stops): step 2 needs an anchor face, and propagation needs
+anchor faces on the forced tiles. Every face of row 10 and row 11, and every non-anchor face of rows 9, 13 and 53, has a
+face-capable edge (90°; for row 53 70.53° or 109.47°). Across such a face a neighbour's face may reach over the edge and stop
+anywhere: its contact with S is a partial face contact with continuous parameters (a shift along the edge line, and in the face
+plane a shift and a turn), so the neighbours are not a finite list. What would finish them: a corona enumeration with sliding
+contacts, i.e. for each face the exact set of positions, as intervals of the shift, allowed by the configurations along its edges
+and by non-overlap with the forced tiles; not written. Rows 10 and 11 also keep the 29 Dec result (no tiling with all axes
+parallel) and all rows the T3 result (no isohedral face-to-face tiling with trivial or mirror stabiliser).
+
+PRIOR ART. Library and web checks of the T3 sections stand (tilings by these solids, or proofs that they do not tile: not found in
+the sources checked). The anchor-face argument is the face-matching step of corona (Heesch-type) enumerations and of Delone's
+method, here made exact; it is not claimed as new.
+
+FILES. `scripts/t3_caps_forced.py`, `scripts/mq.py`; `results/t3_caps_forced.log`, `results/t3_caps_forced.json`. Run (compute host,
+scripts/, 233 s): `python t3_caps_forced.py ../results`.
+
+With Claude (Anthropic).
