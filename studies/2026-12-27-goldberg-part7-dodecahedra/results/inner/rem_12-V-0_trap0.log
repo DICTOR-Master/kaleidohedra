@@ -1,0 +1,33 @@
+STRIP 12-V-0: 904 of 8530 ink px removed; panel 446 x 340
+BOXES 12-V-0: top (np.int64(12), np.int64(8), np.int64(223), np.int64(164)), front (np.int64(8), np.int64(218), np.int64(218), np.int64(320)), side (np.int64(272), np.int64(221), np.int64(426), np.int64(328))
+8-XIII = 1/4 rhombic dodecahedron: 4 parts; volumes sum to the cell exactly: True (16 of 16); every part onto the first by a cell symmetry: True; part F8 E15 143-36 (Goldberg 143-36): ok
+8-XVIII = 1/6 truncated octahedron: 6 parts; volumes sum to the cell exactly: True (32 of 32); every part onto the first by a cell symmetry: True; part F8 E16 1214-28 (Goldberg 1214-28): ok
+8-XIX = 1/6 truncated octahedron: 6 parts; volumes sum to the cell exactly: True (32 of 32); every part onto the first by a cell symmetry: True; part F8 E18 440-(12) (Goldberg 440-(12)): ok
+8-XXVII = 1/6 truncated octahedron: 6 parts; volumes sum to the cell exactly: True (32 of 32); every part onto the first by a cell symmetry: True; part F8 E17 341-1(10) (Goldberg 341-1(10)): ok
+8-XV = 1/4 square honeycomb cell (H = t = 1/2): 4 parts; volumes sum to the cell exactly: True (8 of 8); every part onto the first by a cell symmetry: True; part F8 E17 1232-1(10) (Goldberg 1232-1(10)): ok
+8-XVI = 1/4 square honeycomb cell: 4 parts; volumes sum to the cell exactly: True (8 of 8); every part onto the first by a cell symmetry: True; part F8 E16 1214-28 (Goldberg 1214-28): ok
+8-XVII = 1/4 square honeycomb cell: 4 parts; volumes sum to the cell exactly: True (8 of 8); every part onto the first by a cell symmetry: True; part F8 E18 1412-(12) (Goldberg 1412-(12)): ok
+FINAL ok
+ROW 12-V-0:trap0: 32 starts in the read pose, start scores 4.20 to 12.78 px; refining the best 6 (1 s)
+PROGRESS 12-V-0:trap0: start 0 -> 2.31 px (11 s)
+PROGRESS 12-V-0:trap0: start 1 -> 2.10 px (26 s)
+PROGRESS 12-V-0:trap0: start 2 -> 2.08 px (40 s)
+PROGRESS 12-V-0:trap0: start 3 -> 2.09 px (50 s)
+PROGRESS 12-V-0:trap0: start 4 -> 2.09 px (63 s)
+PROGRESS 12-V-0:trap0: start 5 -> 2.07 px (79 s)
+MODEL 12-V-0:trap0: 2.07 px; shape [1.392  0.2706 0.2608]; rot [-2.000e-03 -1.500e-02  3.141e+00], tilt 0.031, turn 1.577, scale 75.4; 14 corners, faces [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]
+  MISFIT 12-V-0:trap0: drawn line with no model edge: side view, mid-height middle, 281 px long, up to 21.0 px off (at 348, 271)
+  MISFIT 12-V-0:trap0: drawn line with no model edge: top view, upper middle, 173 px long, up to 13.9 px off (at 86, 59)
+  MISFIT 12-V-0:trap0: drawn line with no model edge: front view, mid-height left, 205 px long, up to 10.8 px off (at 47, 274)
+  MISFIT 12-V-0:trap0: drawn line with no model edge: side view, lower right, 154 px long, up to 13.6 px off (at 404, 323)
+  MISFIT 12-V-0:trap0: drawn line with no model edge: side view, lower left, 177 px long, up to 8.2 px off (at 304, 299)
+  MISFIT 12-V-0:trap0: drawn line with no model edge: top view, upper middle, 111 px long, up to 11.7 px off (at 137, 55)
+  MISFIT 12-V-0:trap0: drawn line with no model edge: front view, mid-height right, 128 px long, up to 9.9 px off (at 196, 263)
+  MISFIT 12-V-0:trap0: drawn line with no model edge: side view, mid-height right, 110 px long, up to 9.8 px off (at 405, 282)
+  MISFIT 12-V-0:trap0: model edge with no drawn line: side view, upper middle, 101 px long, up to 9.8 px off (at 334, 252)
+  MISFIT 12-V-0:trap0: model edge with no drawn line: side view, mid-height right, 58 px long, up to 15.5 px off (at 395, 260)
+  VIEW 12-V-0:trap0: top 0.92 px
+  VIEW 12-V-0:trap0: front 2.30 px
+  VIEW 12-V-0:trap0: side 3.42 px
+RESULT 12-V-0:trap0: 2.07 px (refined starts: 2.31, 2.10, 2.08, 2.09, 2.09, 2.07)
+FINAL ok

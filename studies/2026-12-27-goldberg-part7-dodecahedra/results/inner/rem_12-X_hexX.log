@@ -1,0 +1,37 @@
+STRIP 12-X: 1398 of 16113 ink px removed; panel 740 x 744
+BOXES 12-X: top (np.int64(19), np.int64(13), np.int64(324), np.int64(253)), front (np.int64(13), np.int64(395), np.int64(320), np.int64(724)), side (np.int64(485), np.int64(398), np.int64(718), np.int64(727))
+ROW 12-X:hexX: 192 starts in the read pose, start scores 16.42 to 44.60 px; refining the best 6 (3 s)
+PROGRESS 12-X:hexX: start 0 -> 4.10 px (54 s)
+PARTIAL 12-X:hexX: deadline at start 1 (best so far there 3.88 px); state saved, run again
+FINAL PARTIAL (run again to continue)
+STRIP 12-X: 1398 of 16113 ink px removed; panel 740 x 744
+BOXES 12-X: top (np.int64(19), np.int64(13), np.int64(324), np.int64(253)), front (np.int64(13), np.int64(395), np.int64(320), np.int64(724)), side (np.int64(485), np.int64(398), np.int64(718), np.int64(727))
+ROW 12-X:hexX: resumed at start 1 of 6
+PROGRESS 12-X:hexX: start 1 -> 3.88 px (18 s)
+PROGRESS 12-X:hexX: start 2 -> 5.89 px (53 s)
+PROGRESS 12-X:hexX: start 3 -> 5.92 px (89 s)
+PARTIAL 12-X:hexX: deadline at start 4 (best so far there 8.78 px); state saved, run again
+FINAL PARTIAL (run again to continue)
+STRIP 12-X: 1398 of 16113 ink px removed; panel 740 x 744
+BOXES 12-X: top (np.int64(19), np.int64(13), np.int64(324), np.int64(253)), front (np.int64(13), np.int64(395), np.int64(320), np.int64(724)), side (np.int64(485), np.int64(398), np.int64(718), np.int64(727))
+ROW 12-X:hexX: resumed at start 4 of 6
+PROGRESS 12-X:hexX: start 4 -> 8.63 px (23 s)
+PROGRESS 12-X:hexX: start 5 -> 8.99 px (62 s)
+MODEL 12-X:hexX: 3.88 px; shape [0.253  0.2376 0.4714 0.2826]; rot [1.587 0.015 3.14 ], tilt 0.020, turn 1.562, scale 232.1; 14 corners, faces [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]
+  MISFIT 12-X:hexX: model edge with no drawn line: front view, mid-height middle, 393 px long, up to 80.2 px off (at 117, 580)
+  MISFIT 12-X:hexX: drawn line with no model edge: front view, lower right, 561 px long, up to 29.0 px off (at 222, 706)
+  MISFIT 12-X:hexX: drawn line with no model edge: side view, lower left, 356 px long, up to 22.0 px off (at 554, 708)
+  MISFIT 12-X:hexX: drawn line with no model edge: front view, lower right, 396 px long, up to 18.4 px off (at 240, 657)
+  MISFIT 12-X:hexX: drawn line with no model edge: side view, lower right, 322 px long, up to 22.2 px off (at 662, 703)
+  MISFIT 12-X:hexX: drawn line with no model edge: front view, lower left, 252 px long, up to 22.0 px off (at 38, 653)
+  MISFIT 12-X:hexX: model edge with no drawn line: side view, lower right, 218 px long, up to 23.4 px off (at 675, 714)
+  MISFIT 12-X:hexX: model edge with no drawn line: front view, lower middle, 192 px long, up to 25.5 px off (at 156, 717)
+  MISFIT 12-X:hexX: drawn line with no model edge: front view, upper right, 435 px long, up to 10.8 px off (at 221, 416)
+  MISFIT 12-X:hexX: model edge with no drawn line: front view, lower right, 185 px long, up to 24.0 px off (at 279, 717)
+  VIEW 12-X:hexX: top 0.85 px
+  VIEW 12-X:hexX: front 6.55 px
+  VIEW 12-X:hexX: side 3.35 px
+RESULT 12-X:hexX: 3.88 px (refined starts: 4.10, 3.88, 5.89, 5.92, 8.63, 8.99)
+FINAL ok
+ROW 12-X:hexX: done before (res file); skipped
+FINAL ok

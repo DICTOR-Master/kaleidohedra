@@ -663,3 +663,80 @@ our pose search, not the drawing: the 3D corner starts never held the plain pose
 
 Siblings (one study): no model changed, so Part IV 8-XX and Part VI 10-XX (children of 12-V) and the 12-II / 12-III / 12-VII-0 cells
 stand as they were. 12-V-0 not refitted here (same plan as 12-V; same reading expected, not claimed).
+
+## REMAINING DRAWINGS BY THE PLAIN THREE VIEWS (30 Dec)
+
+Purpose: refit every Part VII drawing still UNDECIDED (draft status box item 1, README above: 12-III, 12-III-0, 12-V-0, 12-VII-0,
+12-VIII, 12-IX, 12-X, 12-X-0) with the pose read from the page as on 29 Dec: top = plan, front = true elevation seen along the
+plan's vertical, side = that elevation turned 90 degrees. Script scripts/p7_remaining.py (reuses p7_fig6_fit.py, p7_views.py,
+p7_strip.py, p7_honeycomb.py unchanged; same Panel6 score, same start rule as p7_vii_pose.py: main axis upright, spins about it,
+both side senses, also upside down; Powell twice on the best 6 starts). Pages rendered at 300 dpi from the source PDF (pages 84 and
+85 identical to the earlier p6-06 / p7-07). Every host call under 110 s, the row's state carried to the next call. Overlays (grey =
+drawing, red = model, light blue = ink removed as projection lines; twice panel size) and logs: results/inner/rem_PANEL_MODEL.png / .log.
+Method check: 12-VII rerun with this script gives 0.80 px (29 Dec: 0.80 px). Fixed rule: matched <= 1.5 px and >= 1.5 px better than
+the control, line for line; close <= 2.5 px and >= 0.5 px better, outline on his lines; otherwise not matched. Pen-width yardstick
+12-I 0.73 px. No quantity added to any model; every control is a solid never congruent to the own model.
+
+Input: the strip step (p7_strip.py) on Figs. 6, 7 and 11 (masks checked by eye: only the projection lines go). On Figs. 8 and 9 it
+removed drawn edges of the solid on these crops (12-VIII: the two edges at the left corner of the front view; 12-IX: the lower half
+of the top view), because the projection line runs into a view corner without a junction. There it is not used: the two projection
+lines of each figure are erased along segments read from gridded panels (ink within 4 px, the last 6 px at each end kept), page 86
+read at 600 dpi and pooled to 300 dpi as in p7_realcorner.py, view boxes read by hand. Goldberg draws the PARENT's outline with the
+part (Fig. 8 top view: the whole truncated octahedron, the removed half broken; Fig. 9 top and side views: 16-I, the rest broken or
+dashed), so on these two panels the model draws the parent's outline too (fixed by the model: truncated octahedron; 16-I with the
+model's own cap c), and so does each control (same parent).
+
+| row | own model (parameters it already had) | own | control (wrong model) | control | margin | verdict |
+|---|---|---|---|---|---|---|
+| 12-III | rhomb cell: B 0.558, H 0.229, rises 0.535 / 0.309, ridge point offset (-0.080, -0.040) | 0.95 px | 12-V cell | 5.37 px | +4.42 | MATCHED |
+| 12-III-0 | rhomb cell, H = 0: B 0.550, rises 0.489 / 0.300, offset (0.041, 0.066) | 0.69 px | 12-V-0 | 4.46 px | +3.77 | MATCHED |
+| 12-V-0 | text's trapezoid cell, T = B = 0: c 1.392, k 0.271, k' 0.261 | 2.07 px | 12-VII-0 | 6.89 px | +4.82 | CLOSE |
+| 12-VII-0 | parallelogram cell, H = 0: v = (0.254, 0.510), rises 0.270 / 0.305 | 1.08 px | 12-V-0 | 5.37 px | +4.29 | MATCHED |
+| 12-VIII | truncated octahedron halved through the upright 4-fold axis: plane at 0.255 rad (14.6 deg; Step 3 read 14.2 deg) | 1.49 px | half by a plane through a 3-fold axis (another row) | 3.59 px | +2.10 | MATCHED |
+| 12-IX | third of 16-I: t 0.575, cap c 0.227 | 3.03 px | 9-VIII third (breakpoint, 9 faces) | 9.41 px | +6.38 | NOT MATCHED |
+| 12-X | type-3 prism, bottom cap the mirror image: P = (0.253, 0.238, 0.509), L 0.471, d 0.283 | 3.88 px | RDhex (hexagonal prism, three-rhomb caps) | 9.14 px | +5.26 | NOT MATCHED |
+| 12-X-0 | no drawing in the paper (Fig. 11 is 12-X, "the most general case"; Fig. 10 a layer of 12-X; the table on p. 88 has no pictures) | - | - | - | - | NO DRAWING |
+
+Per view (own model): 12-III top 0.80, front 1.20, side 0.75 px; 12-III-0 0.57, 0.90, 0.54; 12-V-0 0.92, 2.30, 3.42; 12-VII-0 0.84,
+1.19, 1.27; 12-VIII 0.86, 1.36, 2.39; 12-IX 1.07, 3.97, 2.17; 12-X 0.85, 6.55, 3.35.
+
+Named misfits (overlays looked at, one by one):
+- 12-III: every edge of the three views on his lines except the right flank of the front view, drawn 5 to 8 px right of the model
+  over its whole length (the drawn front is a little wider on the right than the plan allows), and one upper ridge of the side view
+  (5 px). MATCHED.
+- 12-III-0: line for line; the bottom corner of the front view drawn about 6 px lower. MATCHED.
+- 12-V-0: the plan's outline on the lines; the apex drawn nearer the long side (about 14 px), as in 12-V (the same plan drawn twice,
+  29 Dec); front view: inner ridge lines 5 to 11 px off; side view: the inner lines off by up to 21 px (the drawn ridge from the apex
+  runs to another place), lower outline 8 to 14 px off. Outline on his lines, inner edges not: CLOSE, as 12-V.
+- 12-VII-0: line for line; the plan's upper left corner drawn 6 to 9 px right of the model (his parallelogram less sheared there),
+  front lower edges 5 to 8 px. MATCHED. (Step 1 above had read the front as a general parallel projection, 2.7 px: it is the plain
+  elevation; see the recheck ledger.)
+- 12-VIII: the top view (with the truncated octahedron's outline) and the front view line for line, except the front's top edge
+  drawn about 6 px higher; side view: the dashed hidden edges are not drawn by the model (no model draws hidden edges; the dashes lie up to
+  53 px from any model edge), and its top edge is about 7 px higher. MATCHED, at 1.49 px against a 1.5 px bar: a narrow pass, with the hand-read
+  input cleaning stated above.
+- 12-IX: the top view line for line (1.07 px, with the 16-I outline). Front and side views: the apex drawn about 20 px (1.7 % of the
+  panel height) higher than the exact third with the fitted cap; the front's lower right corner region (the model shows a short corner edge
+  pair there, up to 38 px from any drawn line); the side view's lower right (16-I outline) off by up to 40 px; the dashed hidden
+  edges of the front view are not drawn by the model. Same finding as Step 10 (front heights 20 to 25 px off at one corner), now with
+  the pose read from the page. NOT MATCHED by the rule. The mirror form of the third was not run: the top view, which fixes the
+  hand, is already line for line.
+- 12-X: the top view line for line (P = (1/4, 1/4, 1/2) up to labelling, as Step 6 measured); the bottom cap is not: in his front
+  view the bottom cap's corners lie 70 to 80 px apart in height where the top cap's lie 130 to 150 px apart, and the side view the
+  same. His text on this family (p. 86): "The two end caps of a prism may have the same height, or they may have different heights."
+  Our model (p7_x.py) has the mirror-image bottom only. DIAGNOSTIC, NOT a verdict (that would add a quantity to the model as built):
+  12-X with the bottom cap's own height gives 1.83 px (top 0.80, front 3.70, side 1.05; top d 0.163, bottom 0.310: the fit turned the
+  solid over); every line of all three views is then on his lines except one: the lateral edge at the near corner of the hexagon,
+  a visible edge, is not drawn in his front view (a drafting omission, as 12-IX's axis edge, Step 10; it alone costs about 394 px of
+  model edge up to 80 px from ink). Control 9.14 px. With the unequal caps adopted, 12-X would be CLOSE (1.83 px, +7.31), held from
+  matched only by the omitted edge.
+
+Siblings (one study rule): no model changed, so Part IV 8-XX and Part VI 10-XX (children of 12-V), the honeycomb cells 12-II / 12-III /
+12-VII and their -0 forms, the 12-VIII halves (Part IV 8-XVIII, 8-XIX, 8-XXXI; Part VI 10-XVIII, 10-XIX) and the 16-I thirds (Part V
+9-VIII; Part IV 7-XXXVI, 8-XXXII) stand as they were. If DICTO adopts unequal caps for 12-X (Goldberg's text): 12-X has no child in
+Parts IV or VI (Part VI cites only 12-X-0 as a source); its other connections are Part III's 7-XXIX-1 (four of them make 12-X, Step 8)
+and the 12-X layer argument (p7_x_tiling.py), both written for the mirror-image bottom and to be rechecked for unequal caps.
+
+FINAL (conditional on DICTO's read of the overlays): 12-III, 12-III-0, 12-VII-0, 12-VIII MATCHED; 12-V-0 CLOSE; 12-IX NOT MATCHED
+(top view matched; front and side heights off); 12-X NOT MATCHED with the model as built (CLOSE at 1.83 px if Goldberg's unequal caps
+are adopted, his decision); 12-X-0 NO DRAWING. No row is UNDECIDED any more.

@@ -1,0 +1,26 @@
+STRIP 12-III: 1080 of 10567 ink px removed; panel 468 x 406
+BOXES 12-III: top (np.int64(39), np.int64(21), np.int64(244), np.int64(129)), front (np.int64(37), np.int64(174), np.int64(252), np.int64(391)), side (np.int64(328), np.int64(174), np.int64(447), np.int64(396))
+ROW 12-III:rhomb: 32 starts in the read pose, start scores 5.28 to 14.10 px; refining the best 6 (0 s)
+PROGRESS 12-III:rhomb: start 0 -> 1.21 px (35 s)
+PROGRESS 12-III:rhomb: start 1 -> 1.03 px (61 s)
+PROGRESS 12-III:rhomb: start 2 -> 0.95 px (85 s)
+PARTIAL 12-III:rhomb: deadline at start 3 (best so far there 1.11 px); state saved, run again
+FINAL PARTIAL (run again to continue)
+STRIP 12-III: 1080 of 10567 ink px removed; panel 468 x 406
+BOXES 12-III: top (np.int64(39), np.int64(21), np.int64(244), np.int64(129)), front (np.int64(37), np.int64(174), np.int64(252), np.int64(391)), side (np.int64(328), np.int64(174), np.int64(447), np.int64(396))
+ROW 12-III:rhomb: resumed at start 3 of 6
+PROGRESS 12-III:rhomb: start 3 -> 1.11 px (5 s)
+PROGRESS 12-III:rhomb: start 4 -> 1.68 px (33 s)
+PROGRESS 12-III:rhomb: start 5 -> 1.11 px (63 s)
+MODEL 12-III:rhomb: 0.95 px; shape [ 0.5577  0.2291  0.5346  0.3092 -0.0804 -0.0402]; rot [3.135 3.132 3.116], tilt -0.016, turn 1.585, scale 102.1; 18 corners, faces [6, 6, 6, 6, 4, 4, 4, 4, 4, 4, 4, 4]
+  MISFIT 12-III:rhomb: drawn line with no model edge: front view, mid-height right, 239 px long, up to 7.8 px off (at 244, 290)
+  MISFIT 12-III:rhomb: drawn line with no model edge: side view, mid-height middle, 110 px long, up to 6.7 px off (at 406, 258)
+  MISFIT 12-III:rhomb: drawn line with no model edge: front view, lower middle, 82 px long, up to 6.3 px off (at 134, 378)
+  MISFIT 12-III:rhomb: model edge with no drawn line: front view, mid-height right, 34 px long, up to 5.8 px off (at 237, 275)
+  MISFIT 12-III:rhomb: drawn line with no model edge: top view, lower middle, 31 px long, up to 5.4 px off (at 148, 123)
+  MISFIT 12-III:rhomb: model edge with no drawn line: side view, upper right, 24 px long, up to 5.0 px off (at 408, 241)
+  VIEW 12-III:rhomb: top 0.80 px
+  VIEW 12-III:rhomb: front 1.20 px
+  VIEW 12-III:rhomb: side 0.75 px
+RESULT 12-III:rhomb: 0.95 px (refined starts: 1.21, 1.03, 0.95, 1.11, 1.68, 1.11)
+FINAL ok

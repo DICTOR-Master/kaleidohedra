@@ -1,0 +1,60 @@
+ERASE 12-IX: 1432 of 21709 ink px removed (projection lines, by hand); panel 1014 x 1190
+BOXES 12-IX: top (72, 280, 466, 483), front (68, 727, 467, 1172), side (527, 730, 727, 1170)
+ROW 12-IX:third: 192 starts in the read pose, start scores 13.79 to 61.82 px; refining the best 6 (7 s)
+PARTIAL 12-IX:third: deadline at start 0 (best so far there 3.28 px); state saved, run again
+FINAL PARTIAL (run again to continue)
+ERASE 12-IX: 1432 of 21709 ink px removed (projection lines, by hand); panel 1014 x 1190
+BOXES 12-IX: top (72, 280, 466, 483), front (68, 727, 467, 1172), side (527, 730, 727, 1170)
+ROW 12-IX:third: resumed at start 0 of 6
+PROGRESS 12-IX:third: start 0 -> 3.28 px (30 s)
+PARTIAL 12-IX:third: deadline at start 1 (best so far there 3.10 px); state saved, run again
+FINAL PARTIAL (run again to continue)
+ERASE 12-IX: 1432 of 21709 ink px removed (projection lines, by hand); panel 1014 x 1190
+BOXES 12-IX: top (72, 280, 466, 483), front (68, 727, 467, 1172), side (527, 730, 727, 1170)
+ROW 12-IX:third: resumed at start 1 of 6
+PROGRESS 12-IX:third: start 1 -> 3.10 px (63 s)
+PARTIAL 12-IX:third: deadline at start 2 (best so far there 3.17 px); state saved, run again
+FINAL PARTIAL (run again to continue)
+ERASE 12-IX: 1432 of 21709 ink px removed (projection lines, by hand); panel 1014 x 1190
+BOXES 12-IX: top (72, 280, 466, 483), front (68, 727, 467, 1172), side (527, 730, 727, 1170)
+ROW 12-IX:third: resumed at start 2 of 6
+PROGRESS 12-IX:third: start 2 -> 3.17 px (75 s)
+PARTIAL 12-IX:third: deadline at start 3 (best so far there 5.94 px); state saved, run again
+FINAL PARTIAL (run again to continue)
+ERASE 12-IX: 1432 of 21709 ink px removed (projection lines, by hand); panel 1014 x 1190
+BOXES 12-IX: top (72, 280, 466, 483), front (68, 727, 467, 1172), side (527, 730, 727, 1170)
+ROW 12-IX:third: resumed at start 3 of 6
+PARTIAL 12-IX:third: deadline at start 3 (best so far there 3.07 px); state saved, run again
+FINAL PARTIAL (run again to continue)
+ERASE 12-IX: 1432 of 21709 ink px removed (projection lines, by hand); panel 1014 x 1190
+BOXES 12-IX: top (72, 280, 466, 483), front (68, 727, 467, 1172), side (527, 730, 727, 1170)
+ROW 12-IX:third: resumed at start 3 of 6
+PROGRESS 12-IX:third: start 3 -> 3.07 px (30 s)
+PARTIAL 12-IX:third: deadline at start 4 (best so far there 3.25 px); state saved, run again
+FINAL PARTIAL (run again to continue)
+ERASE 12-IX: 1432 of 21709 ink px removed (projection lines, by hand); panel 1014 x 1190
+BOXES 12-IX: top (72, 280, 466, 483), front (68, 727, 467, 1172), side (527, 730, 727, 1170)
+ROW 12-IX:third: resumed at start 4 of 6
+PROGRESS 12-IX:third: start 4 -> 3.25 px (40 s)
+PARTIAL 12-IX:third: deadline at start 5 (best so far there 3.03 px); state saved, run again
+FINAL PARTIAL (run again to continue)
+ERASE 12-IX: 1432 of 21709 ink px removed (projection lines, by hand); panel 1014 x 1190
+BOXES 12-IX: top (72, 280, 466, 483), front (68, 727, 467, 1172), side (527, 730, 727, 1170)
+ROW 12-IX:third: resumed at start 5 of 6
+PROGRESS 12-IX:third: start 5 -> 3.03 px (33 s)
+MODEL 12-IX:third: 3.03 px; shape [0.575  0.2271]; rot [-0.204  3.145  3.205], tilt 0.016, turn 1.560, scale 80.5; 15 corners, faces [6, 6, 6, 5, 4, 4, 4, 3, 3, 3, 3, 3]
+  MISFIT 12-IX:third: model edge with no drawn line: side view, lower right, 367 px long, up to 40.3 px off (at 978, 1084)
+  MISFIT 12-IX:third: model edge with no drawn line: front view, lower right, 327 px long, up to 37.7 px off (at 443, 1139)
+  MISFIT 12-IX:third: drawn line with no model edge: side view, lower right, 328 px long, up to 37.0 px off (at 967, 1044)
+  MISFIT 12-IX:third: drawn line with no model edge: front view, upper middle, 548 px long, up to 21.0 px off (at 266, 751)
+  MISFIT 12-IX:third: drawn line with no model edge: side view, lower right, 171 px long, up to 30.5 px off (at 938, 1128)
+  MISFIT 12-IX:third: drawn line with no model edge: side view, lower middle, 372 px long, up to 12.1 px off (at 643, 1110)
+  MISFIT 12-IX:third: drawn line with no model edge: side view, upper right, 257 px long, up to 17.5 px off (at 709, 747)
+  MISFIT 12-IX:third: drawn line with no model edge: front view, lower middle, 485 px long, up to 7.0 px off (at 214, 1171)
+  MISFIT 12-IX:third: drawn line with no model edge: side view, lower left, 232 px long, up to 14.4 px off (at 571, 1126)
+  MISFIT 12-IX:third: model edge with no drawn line: side view, lower right, 272 px long, up to 12.0 px off (at 670, 1073)
+  VIEW 12-IX:third: top 1.07 px
+  VIEW 12-IX:third: front 3.97 px
+  VIEW 12-IX:third: side 2.17 px
+RESULT 12-IX:third: 3.03 px (refined starts: 3.28, 3.10, 3.17, 3.07, 3.25, 3.03)
+FINAL ok

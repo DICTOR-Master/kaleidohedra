@@ -1,0 +1,30 @@
+ERASE 12-VIII: 766 of 8660 ink px removed (projection lines, by hand); panel 470 x 540
+BOXES 12-VIII: top (10, 70, 222, 247), front (8, 298, 222, 530), side (276, 298, 448, 530)
+ROW 12-VIII:half: 192 starts in the read pose, start scores 2.28 to 30.43 px; refining the best 6 (2 s)
+PROGRESS 12-VIII:half: start 0 -> 1.49 px (16 s)
+PROGRESS 12-VIII:half: start 1 -> 1.52 px (30 s)
+PROGRESS 12-VIII:half: start 2 -> 1.79 px (47 s)
+PROGRESS 12-VIII:half: start 3 -> 1.55 px (65 s)
+PROGRESS 12-VIII:half: start 4 -> 1.67 px (79 s)
+PARTIAL 12-VIII:half: deadline at start 5 (best so far there 1.82 px); state saved, run again
+FINAL PARTIAL (run again to continue)
+ERASE 12-VIII: 766 of 8660 ink px removed (projection lines, by hand); panel 470 x 540
+BOXES 12-VIII: top (10, 70, 222, 247), front (8, 298, 222, 530), side (276, 298, 448, 530)
+ROW 12-VIII:half: resumed at start 5 of 6
+PROGRESS 12-VIII:half: start 5 -> 1.82 px (9 s)
+MODEL 12-VIII:half: 1.49 px; shape [0.2554]; rot [0.781 3.142 3.14 ], tilt 0.002, turn 1.541, scale 54.1; 20 corners, faces [8, 6, 6, 6, 6, 5, 4, 4, 4, 4, 4, 3]
+  MISFIT 12-VIII:half: drawn line with no model edge: side view, mid-height middle, 27 px long, up to 53.0 px off (at 389, 418)
+  MISFIT 12-VIII:half: drawn line with no model edge: side view, upper middle, 137 px long, up to 8.0 px off (at 383, 302)
+  MISFIT 12-VIII:half: drawn line with no model edge: side view, mid-height middle, 24 px long, up to 39.0 px off (at 373, 418)
+  MISFIT 12-VIII:half: drawn line with no model edge: front view, upper middle, 122 px long, up to 6.0 px off (at 120, 302)
+  MISFIT 12-VIII:half: drawn line with no model edge: side view, mid-height right, 21 px long, up to 30.0 px off (at 419, 419)
+  MISFIT 12-VIII:half: drawn line with no model edge: side view, lower middle, 85 px long, up to 7.0 px off (at 391, 530)
+  MISFIT 12-VIII:half: model edge with no drawn line: front view, upper middle, 87 px long, up to 6.0 px off (at 115, 308)
+  MISFIT 12-VIII:half: model edge with no drawn line: side view, upper right, 65 px long, up to 7.0 px off (at 391, 309)
+  MISFIT 12-VIII:half: drawn line with no model edge: side view, mid-height right, 30 px long, up to 13.0 px off (at 435, 427)
+  MISFIT 12-VIII:half: model edge with no drawn line: top view, mid-height middle, 42 px long, up to 5.0 px off (at 85, 134)
+  VIEW 12-VIII:half: top 0.86 px
+  VIEW 12-VIII:half: front 1.36 px
+  VIEW 12-VIII:half: side 2.39 px
+RESULT 12-VIII:half: 1.49 px (refined starts: 1.49, 1.52, 1.79, 1.55, 1.67, 1.82)
+FINAL ok

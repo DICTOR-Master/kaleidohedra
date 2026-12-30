@@ -1,0 +1,25 @@
+STRIP 12-VII-0: 752 of 7882 ink px removed; panel 394 x 300
+BOXES 12-VII-0: top (np.int64(11), np.int64(11), np.int64(237), np.int64(111)), front (np.int64(8), np.int64(170), np.int64(238), np.int64(276)), side (np.int64(289), np.int64(174), np.int64(381), np.int64(281))
+ROW 12-VII-0:para0: 48 starts in the read pose, start scores 2.16 to 13.55 px; refining the best 6 (0 s)
+PROGRESS 12-VII-0:para0: start 0 -> 1.08 px (6 s)
+PROGRESS 12-VII-0:para0: start 1 -> 1.14 px (17 s)
+PROGRESS 12-VII-0:para0: start 2 -> 1.08 px (25 s)
+PROGRESS 12-VII-0:para0: start 3 -> 1.20 px (35 s)
+PROGRESS 12-VII-0:para0: start 4 -> 1.19 px (43 s)
+PROGRESS 12-VII-0:para0: start 5 -> 1.11 px (51 s)
+MODEL 12-VII-0:para0: 1.08 px; shape [0.2535 0.5103 0.2695 0.3045]; rot [-1.000e-03  3.116e+00  3.140e+00], tilt 0.044, turn -1.556, scale 92.3; 14 corners, faces [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]
+  MISFIT 12-VII-0:para0: drawn line with no model edge: top view, upper left, 126 px long, up to 8.9 px off (at 50, 38)
+  MISFIT 12-VII-0:para0: drawn line with no model edge: front view, lower middle, 118 px long, up to 7.8 px off (at 142, 266)
+  MISFIT 12-VII-0:para0: drawn line with no model edge: top view, lower left, 85 px long, up to 6.7 px off (at 24, 84)
+  MISFIT 12-VII-0:para0: model edge with no drawn line: top view, upper left, 73 px long, up to 7.3 px off (at 44, 34)
+  MISFIT 12-VII-0:para0: model edge with no drawn line: front view, lower middle, 48 px long, up to 7.0 px off (at 134, 275)
+  MISFIT 12-VII-0:para0: model edge with no drawn line: top view, mid-height left, 37 px long, up to 5.7 px off (at 24, 72)
+  MISFIT 12-VII-0:para0: drawn line with no model edge: front view, lower middle, 33 px long, up to 5.7 px off (at 102, 265)
+  MISFIT 12-VII-0:para0: drawn line with no model edge: side view, upper right, 27 px long, up to 5.7 px off (at 371, 200)
+  MISFIT 12-VII-0:para0: drawn line with no model edge: front view, mid-height right, 22 px long, up to 5.7 px off (at 234, 231)
+  MISFIT 12-VII-0:para0: drawn line with no model edge: front view, upper left, 21 px long, up to 5.1 px off (at 41, 193)
+  VIEW 12-VII-0:para0: top 0.84 px
+  VIEW 12-VII-0:para0: front 1.19 px
+  VIEW 12-VII-0:para0: side 1.27 px
+RESULT 12-VII-0:para0: 1.08 px (refined starts: 1.08, 1.14, 1.08, 1.20, 1.19, 1.11)
+FINAL ok
