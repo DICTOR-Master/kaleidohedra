@@ -1,0 +1,46 @@
+faces of the piece 8
+== strip
+corners 12
+faces 8
+delta 3/2
+reach 1
+sep ok True
+tets 12 vol 3/8 total 3/2
+tetsep ok True normals 55
+corners [('0', '0', '-1'), ('1', '0', '-1'), ('0', '0', '-3/4'), ('1', '0', '-3/4'), ('1/2', '0', '3/4'), ('0', '1/4', '-3/4'), ('1', '1/4', '-3/4'), ('1/12', '1/2', '-1/2'), ('11/12', '1/2', '-1/2'), ('1/2', '1/4', '3/4'), ('5/12', '1/2', '1/2'), ('7/12', '1/2', '1/2')]
+== slid
+corners 12
+faces 8
+delta 3/2
+reach 1
+sep ok True
+tets 12 vol 3/8 total 3/2
+tetsep ok True normals 55
+corners [('0', '0', '-1'), ('1', '0', '-1'), ('0', '0', '-3/4'), ('1', '0', '-3/4'), ('1/2', '0', '3/4'), ('0', '1/4', '-3/4'), ('1', '1/4', '-3/4'), ('1/12', '1/2', '-1/2'), ('11/12', '1/2', '-1/2'), ('1/2', '1/4', '3/4'), ('5/12', '1/2', '1/2'), ('7/12', '1/2', '1/2')]
+corners 12
+faces 8
+delta 3/2
+reach 1
+NOSEP 0 2 0 0 -1
+NOSEP 0 2 0 0 0
+NOSEP 0 3 -1 0 -1
+NOSEP 0 3 0 0 -1
+NOSEP 1 2 0 0 0
+NOSEP 1 2 1 0 0
+NOSEP 1 3 0 0 -1
+NOSEP 1 3 0 0 0
+NOSEP 2 0 0 0 0
+NOSEP 2 0 0 0 1
+NOSEP 2 1 -1 0 0
+NOSEP 2 1 0 0 0
+NOSEP 3 0 0 0 1
+NOSEP 3 0 1 0 1
+NOSEP 3 1 0 0 0
+NOSEP 3 1 0 0 1
+sep ok False
+tets 12 vol 3/8 total 3/2
+tetsep ok True normals 34
+CONTROL bad arrangement (T moved instead of turned): rejected by the certificate core, as it must be
+STRIPS cross-section: trapezoids in the patch 98 ; long sides shared by two trapezoids: 0
+CONTROL column tiling: long sides shared by two trapezoids (regular hexagons): 49 (must be > 0)
+FINAL ok

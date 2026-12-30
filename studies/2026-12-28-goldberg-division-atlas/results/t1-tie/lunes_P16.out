@@ -1,0 +1,37 @@
+== parent P16: F16 E30 400(12)-(12)4; group of order 24, 30 subgroups; control: none
+(H) union of the (-1)-eigenspaces: normals in 3 planes [(0, 0, 1), (0, 1, 0), (1, 0, 0)] and 0 further lines
+(P) strata of lines: 9 special circles, 13 special lines (x2 ends), 5 open arcs
+(P) image groups on a-perp over the strata: D1: 6, D3: 2, D4: 1
+(P) free-turn wedge families (L-A): 3; reflective wedges at special lines: 40; reflective quarter families on open arcs: 0
+(T) twisted quarter families/cones: 11
+(R) RUNNER, twisted quarters (k = 4) in G itself: 112 configurations where a runner twisted tiling exists; not a STRICT cone: 0
+== sampled members 234; members that do not tile under the family group (boundary members, skipped): 0
+== machine pairs from cones with fewer than three corners: 19; by fraction: 1/2: 4, 1/3: 4, 1/4: 9, 1/6: 1, 1/8: 1
+   1/2   F11 E20 1127-155             [H normal in the plane perpendicular to (0, 0, 1)] p = (-1/4, 3/4, 0)
+   1/2   F11 E21 2036-66              [H normal in the plane perpendicular to (0, 0, 1)] p = (0, 1, 0)
+   1/2   F11 E22 11207-58             [H normal in the plane perpendicular to (0, 0, 1)] p = (-1/2, 1/2, 0)
+   1/2   F13 E27 110227-6(10)         [H normal in the plane perpendicular to (0, 0, 1)] p = (-3/8, 5/8, 0)
+   1/3   F10 E18 145-145              [L-A 3 wedges about (1, -1, -1), any turn] p = (-1, -1, 0)
+   1/3   F10 E19 325-56               [L-A 3 wedges about (1, -1, -1), any turn] p = (-5/6, -2/3, -1/6)
+   1/3   F12 E25 3135-5(10)           [L-A 3 wedges about (1, -1, -1), any turn] p = (-5/12, 1/6, -7/12)
+   1/3   F9 E19 3105-2(10)            [L-A 3 wedges about (1, -1, -1), any turn] p = (-1/3, 1/3, -2/3)
+   1/4   F10 E20 424-48               [L-A 4 wedges about (0, 0, 1), any turn] p = (-3/8, 5/8, 0)
+   1/4   F11 E24 1010054-3(12)        [L-C twisted quarter: half n = (1, 0, 0) (2-fold axis), any m] p = (0, 2/3, -1)
+   1/4   F8 E13 26-133                [L-A 4 wedges about (0, 0, 1), any turn] p = (-1/4, 3/4, 0)
+   1/4   F8 E14 125-44                [L-A 4 wedges about (0, 0, 1), any turn] p = (0, 1, 0)
+   1/4   F8 E15 224-36                [L-C twisted quarter: half n = (1, 0, 0) (2-fold axis), any m] p = (0, -1, -1)
+   1/4   F8 E16 404-28                [L-A 4 wedges about (0, 0, 1), any turn] p = (-1/2, 1/2, 0)
+   1/4   F9 E17 1125-127              [L-C twisted quarter: half n = (1, 0, 0) (2-fold axis), any m] p = (0, 1/3, -1)
+   1/4   F9 E18 1224-38               [L-C twisted quarter: half n = (1, 0, 0) (2-fold axis), any m] p = (0, 1/8, -1)
+   1/4   F9 E19 101034-2(10)          [L-C twisted quarter: half n = (1, 0, 0) (2-fold axis), any m] p = (0, 1, -1)
+   1/6   F7 E14 1123-18               [L-B wedge about (1, -1, -1), walls fixed by reflections] p = (1, -1, -1)
+   1/8   F6 E11 123-16                [L-B wedge about (0, 0, 1), walls fixed by reflections] p = (0, 0, 1)
+== list: 73 pairs; tagged H/L in the list: 19; reflective wedges of dc_classify: 6
+== machine pairs NOT in the list: []
+== list pairs tagged H/L NOT found by the machine: []
+== reflective wedges of dc_classify NOT found by the machine: []
+== list rebuilt from machine parts only (this script + machine F of dc_cells + class D polygons): 73 pairs; equal to the list: True; missing []; extra []
+(R) RUNNER for cones with fewer than three corners (abstract model of Stab(line a) acting on a-perp):
+   runner solutions (Gamma, k, position) examined: 78; all strict: True
+   isohedral arc partitions examined: 108; each is free (C_k) or has walls at reflection-fixed directions or arcs bisected by them (stabiliser a reflection, |Gamma'| = 2k): True
+FINAL ok (1s)

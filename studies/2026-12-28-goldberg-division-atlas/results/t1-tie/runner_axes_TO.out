@@ -1,0 +1,25 @@
+== parent TO, group of order 48: 26 rotation-axis points; control: none
+== convex polygons with 3 to 5 corners on rotation axes, up to G: 116; of area 4 pi / k: 25 [8s]
+   1/48  corners [(-1, -1, -1), (-1, -1, 0), (-1, 0, 0)]: 1 runner tilings by its images; STRICT cone: True; part F5 E9 32-6; in the list: True
+   1/12  corners [(-1, -1, -1), (-1, -1, 0), (0, 1, 1)]: 16 runner tilings by its images; STRICT cone: True; part F7 E14 151-18; in the list: True
+   1/24  corners [(-1, -1, -1), (-1, -1, 1), (-1, 0, 0)]: 1 runner tilings by its images; STRICT cone: True; part F6 E12 60-8; in the list: True
+   1/12  corners [(-1, -1, -1), (-1, -1, 1), (-1, 1, -1)]: 50+ runner tilings by its images; STRICT cone: True; part F7 E15 250-(10); in the list: True
+   1/24  corners [(-1, -1, -1), (-1, 0, 0), (0, -1, 0)]: 1 runner tilings by its images; STRICT cone: True; part F6 E12 222-8; in the list: True
+   1/12  corners [(-1, -1, -1), (-1, 0, 0), (0, 0, 1)]: 16 runner tilings by its images; STRICT cone: True; part F7 E15 331-(10); in the list: True
+   1/8   corners [(-1, -1, -1), (-1, 0, 0), (1, -1, 1)]: 50+ runner tilings by its images; STRICT cone: True; part F8 E18 440-(12); in the list: True
+   1/6   corners [(-1, -1, -1), (-1, 0, 1), (0, 1, -1)]: 16 runner tilings by its images; STRICT cone: True; part F8 E16 161-28; in the list: True
+   1/4   corners [(-1, -1, -1), (-1, 1, 1), (1, -1, 1)]: 2 runner tilings by its images; STRICT cone: True; part F10 E24 1630-(16); in the list: True
+   1/16  corners [(-1, -1, 0), (-1, 0, 0), (0, 0, -1)]: 50+ runner tilings by its images; STRICT cone: True; part F6 E12 222-8; in the list: True
+   1/8   corners [(-1, -1, 0), (-1, 0, 0), (1, 0, -1)]: 50+ runner tilings by its images; STRICT cone: True; part F7 E15 2032-(10); in the list: True
+   1/8   corners [(-1, -1, 0), (-1, 1, 0), (0, 0, -1)]: 3 runner tilings by its images; STRICT cone: True; part F7 E15 331-(10); in the list: True
+   1/4   corners [(-1, -1, 0), (-1, 1, 0), (1, 0, -1)]: 6 runner tilings by its images; STRICT cone: True; part F9 E20 2151-1(12); in the list: True
+   1/8   corners [(-1, 0, 0), (0, -1, 0), (0, 0, -1)]: 1 runner tilings by its images; STRICT cone: True; part F7 E15 1303-(10); in the list: True
+   1/24  corners [(-1, -1, -1), (-1, -1, 0), (-1, 0, 0), (-1, 0, -1)]: 1 runner tilings by its images; STRICT cone: True; part F6 E11 123-16; in the list: True
+   1/6   corners [(-1, -1, -1), (-1, -1, 0), (0, 1, 1), (-1, 0, -1)]: 4 runner tilings by its images; STRICT cone: True; part F9 E18 252-38; in the list: True
+   1/12  corners [(-1, -1, -1), (-1, -1, 0), (-1, 1, 0), (-1, 1, -1)]: 50+ runner tilings by its images; STRICT cone: True; part F7 E14 313-18; in the list: True
+   1/12  corners [(-1, -1, -1), (-1, 0, 0), (-1, -1, 1), (0, -1, 0)]: 1 runner tilings by its images; STRICT cone: True; part F8 E17 260-1(10); in the list: True
+   1/6   corners [(-1, -1, -1), (-1, -1, 1), (-1, 1, 1), (-1, 1, -1)]: 1 runner tilings by its images; STRICT cone: True; part F9 E20 450-1(12); in the list: True
+   1/6   corners [(-1, -1, -1), (-1, 0, 0), (0, 0, 1), (0, -1, 0)]: 4 runner tilings by its images; STRICT cone: True; part F9 E20 1341-1(12); in the list: True
+== polygons with a RUNNER tiling: 20; of them STRICT cones: 20; not strict: 0
+== their (fraction, formula) pairs: 20; not in the list: []
+FINAL ok (8s)

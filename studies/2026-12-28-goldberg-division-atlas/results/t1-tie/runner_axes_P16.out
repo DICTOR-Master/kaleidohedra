@@ -1,0 +1,14 @@
+== parent P16, group of order 24: 14 rotation-axis points; control: none
+== convex polygons with 3 to 5 corners on rotation axes, up to G: 22; of area 4 pi / k: 17 [0s]
+   1/24  corners [(-1, -1, -1), (-1, -1, 1), (-1, 0, 0)]: 1 runner tilings by its images; STRICT cone: True; part F5 E9 32-6; in the list: True
+   1/12  corners [(-1, -1, -1), (-1, -1, 1), (-1, 1, -1)]: 1 runner tilings by its images; STRICT cone: True; part F6 E12 222-8; in the list: True
+   1/12  corners [(-1, -1, -1), (-1, -1, 1), (-1, 1, 1)]: 1 runner tilings by its images; STRICT cone: True; part F7 E13 52-26; in the list: True
+   1/8   corners [(-1, -1, -1), (-1, 0, 0), (1, -1, 1)]: 50+ runner tilings by its images; STRICT cone: True; part F7 E14 1123-18; in the list: True
+   1/4   corners [(-1, -1, -1), (-1, 1, 1), (1, -1, 1)]: 1 runner tilings by its images; STRICT cone: True; part F9 E18 333-38; in the list: True
+   1/8   corners [(-1, -1, 1), (-1, 0, 0), (1, -1, -1)]: 50+ runner tilings by its images; STRICT cone: True; part F6 E12 222-8; in the list: True
+   1/4   corners [(-1, -1, 1), (-1, 1, -1), (1, -1, -1)]: 1 runner tilings by its images; STRICT cone: True; part F7 E15 1303-(10); in the list: True
+   1/12  corners [(-1, -1, -1), (-1, 0, 0), (-1, -1, 1), (0, -1, 0)]: 1 runner tilings by its images; STRICT cone: True; part F6 E11 123-16; in the list: True
+   1/6   corners [(-1, -1, -1), (-1, -1, 1), (-1, 1, 1), (-1, 1, -1)]: 1 runner tilings by its images; STRICT cone: True; part F10 E19 244-56; in the list: True
+== polygons with a RUNNER tiling: 9; of them STRICT cones: 9; not strict: 0
+== their (fraction, formula) pairs: 9; not in the list: []
+FINAL ok (0s)

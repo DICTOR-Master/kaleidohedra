@@ -984,3 +984,66 @@ vertical 0.55 against at least 0.67. WIN does not separate the readings (the con
 0.6 px only, with the piece off his lines. **Which is his:** reading (b), by parent and edge graph; reading (a) cannot be drawn so.
 The world draws (b): nothing to change there. Not shown: a member outside the family (other hexagon, other parent) that fits
 his proportions; not sought (no new freedom).
+
+## T1 TIE: 8-XXX COLUMNS (30 Dec)
+Tie T1, approved by DICTO 30 Dec ("yes to all ties"). Purpose: the two questions left open in "Prism pairs by other motions
+(Fable, 29 Dec)", item 2c: is every tiling by 8-XXX made of hexagonal-prism columns, and can a column be filled a second
+way? Piece as built 26 Dec: P(L, z9) = {0 <= x <= L, half-hexagon y >= 0, z <= min(m(x - L/4), m(3L/4 - x))}, m = -4 z9 / L,
+-1 < z9 < -1/2, hexagon side 1 with corners (0, +-1), (sqrt3/2, +-1/2) in (y, z). Goldberg 1981 (octahedra) p. 327 and the
+table row p. 334, "1/4 of regular hexagonal prism", as quoted in the 29 Dec section. Scripts scripts/gen_x30_t1.py (with the
+Part III certificate core gencert_core.py); Lean lean/T1X30.lean; results results/t1-tie/.
+
+**Verdicts.** Every tiling made of hexagonal columns: EXCLUDED (a tiling with no hexagonal column, every member; Lean for
+the member z9 = -3/4, every L). A second filling of the column: PROVED, yes (infinitely many, every member; Lean for z9 =
+-3/4). Still OPEN: whether every tiling by 8-XXX is made of half-columns, and whether a half-column has only the one filling
+(up to slides); obstacle below.
+
+**The fact behind both: the half-column.** Let H = half-hexagon x R (the prism over the trapezoid (0, 1), (sqrt3/2, 1/2),
+(sqrt3/2, -1/2), (0, -1), infinite along x). The translates P + (jL, 0, 0) fill {z <= T(x)} inside H, T the zigzag with
+T(jL) = z9 and T(jL + L/2) = -z9; the glide images (x + L/2, y, -z) fill {z >= -T(x - L/2)} = {z >= T(x)}, since the zigzag
+satisfies T(x + L/2) = -T(x). So copies of P fill H, for every member. The plane y = 0 is covered on both sides by the
+pentagon faces, and the three other walls of H by the hexagon, quadrilateral and triangle faces: H is bounded by planes,
+so any two half-columns can be placed next to each other independently. The column tiling is the case where each pair of
+half-columns shares its long wall (the plane through two opposite corners of the hexagon).
+
+**Q1, EXCLUDED: a tiling with no hexagonal column.** Lay the half-hexagons of the cross-section as a plane tiling in which
+no two share a long side: a half-hexagon T and its turn T' by 180 degrees about the midpoint of a leg make a parallelogram
+(sides 3 and 1, angles 60 and 120); these fill a strip; stack the strips with no shift. Across each strip boundary the long
+sides of one strip (z in [1/2, 5/2] + 3j, frame of P4XXX.lean) meet the long sides of the next (z in [-1, 1] + 3j): never
+equal. Each half-hexagon carries its half-column filling (moved by the same plane motion, x fixed). This is a tiling by
+copies of 8-XXX. It has no hexagonal column parallel to the axis of the pieces (the columns of the column tiling): suppose
+some copies make up such a column Z. Its boundary lies in planes parallel to the x axis. Within one half-column the copies are
+joined in a chain by end triangles (normal along x) and tent faces (normal (-+m, 0, 1)), neither parallel to the x axis, so
+a half-column with one copy in Z lies wholly in Z. Hence Z is a union of half-columns, its cross-section a regular hexagon
+of side 1 made of two half-hexagons of the plane tiling; two half-hexagons make a regular hexagon only when they share their
+long side; none do. So no column. (Columns along another axis are not argued here.) Exact check (gen_x30_t1.py): in a patch
+of 98 half-hexagons no long side is shared; control that must fail: the column tiling's cross-section, 49 shared long sides.
+Lean: GoldbergRevisited.goldberg8XXX_tiling_strips (L) (hL : 0 < L) : IsTiling (goldberg8XXX L) (fun p => t1x30stripCert.
+conjMotion ... p.1 p.2), certificate t1x30stripCert (corners x30Corners, 4 diagonal motions: id; (x + 1/2, y, -z);
+(x, 1/2 - y, 3/2 - z); (x + 1/2, 1/2 - y, 3/2 + z); lattice (1, 0, 0), (0, 1/2, 0), (0, 0, 3) in the frame (L x, sqrt3 y, z);
+reach 1, 55 separating normals). The strips may also be shifted by any amount, and other plane tilings by half-hexagons
+serve as well, so there are uncountably many such tilings.
+
+**Q2, PROVED: a second filling of the hexagonal column.** In the column tiling slide the half y <= 0 of every column by
+s along the axis. Both halves are still filled, and the column is filled. For s not a multiple of L this is not the first
+filling moved: every slide of the first filling, and its turn by 180 degrees, keeps the two halves mirror images of each
+other in the dividing plane y = 0 (the 180-degree turn equals the slide by L/2, item 2c); the turns by 60 and 120 degrees put
+the pentagon faces on another plane; here the pentagon faces are on y = 0 and the halves are mirror images only after a
+slide by s. Lean: GoldbergRevisited.goldberg8XXX_tiling_slid, the member z9 = -3/4, every L, s = L/4 (certificate
+t1x30slidCert: id; (x + 1/4, -y, z); (x + 1/2, y, -z); (x + 3/4, -y, -z); lattice (1, 0, 0), (0, 1, 0), (0, 1/2, 3/2);
+reach 1, 55 normals). So the parked note of 29 Dec ("each column's filling may be slid ... independently of its
+neighbours") understated the freedom: each HALF-column may be slid independently.
+**Controls.** Pass: both certificates (separation of all copy pairs within reach, tetrahedra, volume 4 x 3/8 = 3/2 = cell),
+both Lean theorems (decide +kernel; axioms propext, Classical.choice, Quot.sound; results/t1-tie/lean_compile_2026-12-30.txt).
+Must fail, and does: the strip arrangement with T' moved instead of turned (copies overlap) is rejected by the certificate
+core (16 pairs without a separating plane); the column tiling's cross-section shows 49 shared long sides.
+
+**OPEN, with the obstacle.** (1) Is every tiling by 8-XXX made of half-columns (every copy with its pentagon face in a plane
+covered by pentagons, and its three lateral faces on walls of a half-hexagon prism)? (2) Has the half-column only the one
+filling, up to slides along the axis? Obstacle: a neighbour enumeration across the eight faces of the piece for every member
+(two parameters, L and z9; the dihedral angles 60, 90, 120, 90 + alpha, 180 - 2 alpha, and the tent angles coincide at
+special alpha, so the list changes with the member), not attempted. Columns along another axis (Q1 above) belong to the same
+enumeration.
+
+**Run** (compute host, scripts/): `python3 gen_x30_t1.py <Part III scripts>/gencert_core.py <outdir>` (about 1 min); Lean:
+one foreground `lean` run of T1X30.lean against the built Part VII library (about 70 s). With Claude (Anthropic).

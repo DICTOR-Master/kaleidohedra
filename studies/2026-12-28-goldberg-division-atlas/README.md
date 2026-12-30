@@ -1074,3 +1074,136 @@ as its end member c = 1/2), but the drawings are not views of any member: their 
 choice of c removes, and the cap heights he drew scatter (0.28-0.33 for 12-VI, 0.42 for 12-VI-0, 0.41 for 10-XXIII's parent).
 The taller caps of the recheck are part of the same freehand distortion, not a different member. No new member set is claimed
 for any drawing; the family is recorded as a concordance note on 8-VIII, 10-XII, 10-XIV, 10-XV, 10-XVI, 10-XVII (not as a name).
+
+## T1 TIE: DIVISION COMPLETENESS (30 Dec)
+Tie T1, approved by DICTO 30 Dec ("yes to all ties"). Purpose: close the three parked parts of division completeness
+(sections "Division completeness (Fable, 29 Dec)" and "... machine enumeration (sphere cells, 29 Dec)"): (a) the RUNNER
+reading for k >= 5; (b) machine enumeration of the classes with fewer than three corners (H, L-A, L-B, L-C), which rested on
+Lemma 3 by hand; (c) Lean. Scripts scripts/dc_lunes.py, scripts/dc_runner_axes.py; Lean lean/T1Division.lean; outputs
+results/t1-tie/. Exact arithmetic throughout (integers, rationals; floats only as an area prefilter in dc_runner_axes.py).
+
+**Verdicts.** (b) PROVED (machine, both parents; with Lemma 3 corrected). (a) OPEN, narrowed: RUNNER proved for every cone
+with fewer than three corners at every k, and for every tile whose corners all lie on rotation axes of G at every k; the
+rest (polygon tiles with a corner on a mirror or a free corner, k >= 5) stays open, obstacle below. (c) Lemma 1 (central
+cuts) and Lemma 2 (Euler count, with the one-free-orbit corollary) PROVED in Lean; the family list and Theorems A and B on
+8-XXXVI OPEN in Lean, obstacle below. The two lists stand: 163 pairs for the truncated octahedron, 73 for 16-I.
+
+**Known / new.** Known: isohedral tilings of the sphere (Grünbaum and Shephard 1981), finite subgroups of O(2), orbit
+counting against the Euler characteristic (orbifold method, Thurston, Conway), separation of convex sets (Hahn-Banach; Lean:
+Mathlib's geometric_hahn_banach_open_open). Not found in the sources checked: the corrected form of Lemma 3 as used here,
+the stratification of lines by their stabiliser, the abstract O(2) runner model, and the resulting machine lists for the
+two Goldberg parents. Nothing about the tilings themselves is claimed.
+
+**Correction: Lemma 3 was misstated (recorded in RECHECK-LEDGER).** The 29 Dec text says "a tiling by congruent lunes either
+has all lunes at one pair of poles, or is two hemispheres each cut into two lunes with the poles turned (k = 4)". The "k = 4"
+holds only under STRICT: six lunes of 60 degrees, three in each of two complementary hemispheres with the two pencils turned,
+tile the sphere. Every earlier use of Lemma 3 is under STRICT or at k = 4 (RUNNER k <= 4), so no conclusion changes.
+Lemma 3' (used here). Let k >= 3 congruent lunes (angle 2 pi / k < pi) tile the sphere. Then either all have the same poles
++-a (a PENCIL), or k is even and the tiling is two complementary closed hemispheres H, H', each tiled by k/2 lunes with
+common poles, +-a for H and +-b for H', a and b on the common boundary circle, b != +-a (TWISTED).
+Proof. Take a pole a of a lune. The tiles at a have a corner there (angle 2 pi / k) or hold a inside a side (angle pi); with
+c tiles of the first kind and e of the second, c (2 pi / k) + e pi = 2 pi and c >= 1, so e <= 1. A tile with a corner at a
+is a lune with poles +-a. If e = 0, c = k: a pencil. If e = 1, the k/2 lunes with poles +-a fill the angle pi at a, hence a
+closed hemisphere H bounded by a great circle through +-a; the other k/2 lunes tile H'. A lune inside a closed hemisphere has
+its poles on the boundary circle, so a pole b of a lune in H' lies on it. A tile of H' holding b inside a side would have
+that side on a great circle through b inside H', that is on the boundary circle, and would cover the whole half-disc of H'
+at b, overlapping the lune with pole b; so every tile of H' at b has a corner at b, and these k/2 lunes with poles +-b cover
+H'. If b = +-a, it is a pencil. QED. Under STRICT, an element of K carrying a lune of H to another lune of H carries the
+pencil at +-a to itself, so it keeps H; the stabiliser of H acts on the half-circle of directions at a inside H by the
+identity or the reflection, and transitivity on k/2 lunes gives k/2 <= 2: a twisted STRICT tiling has k = 4.
+
+**(b) The machine enumeration (scripts/dc_lunes.py).** For G = Oh (truncated octahedron) and Td (16-I), exhaustive:
+- (H) a hemisphere {n.x >= 0} is K-isohedral (2 tiles) iff some h in K reverses n and K keeps the line n; the region of
+  normals is the union over h in G of the (-1)-eigenspaces E_-(h) (K = <h> suffices), computed from the matrices. Oh: every
+  normal (the inversion); Td: the three planes perpendicular to the coordinate axes (as the hand class H).
+- (P) pencils: lines a are cut into strata on which Stab_G(line a) is constant (the special subspaces E_+(g), E_-(g),
+  g != +-1, give 9 circles and 13 lines for each group; every circle cut at every special point). On a stratum the image
+  Gamma of the stabiliser in O(a-perp) is C_r or D_r. Isohedral partitions of a circle into k >= 3 equal arcs under a finite
+  subgroup of O(2) are free (Gamma' = C_k, any turn) or have every wall at a reflection-fixed direction; this lemma is
+  checked in the abstract model (108 partitions). Free wedges need a rotation of order k on a-perp (isolated lines a: L-A);
+  reflective wedges have walls span(a, u), u fixed by a reflection of Gamma, and every candidate is tested by the exact
+  tiling test under every subgroup of Stab_G(line a). On an open arc of a circle c-perp the reflective walls are the plane
+  c-perp and span(a, c) (normals c and a x c, linear in a): quarter families.
+- (T) twisted quarters Q = {n.x >= 0, m.x >= 0}: an element r keeping the upper hemisphere and swapping its quarters has r n
+  = n, r m = -m, so r is the half-turn about n (n a 2-fold axis, m free on the circle n-perp, cut at every special
+  direction) or the mirror with normal m (then a reverser h with h m != +-m exists only at isolated n). Tested exactly under
+  K = <r, h> for every reverser h.
+- Every sampled member (one exact sample per cell of the forms that govern the part, dc_families.samples) is re-tested by the
+  exact tiling test before its part is recorded; every part has exactly 1/k of the parent's volume.
+
+| parent | strata of lines (orbits) | image groups on a-perp | machine pairs (< 3 corners) | list rebuilt from machine parts only |
+|---|---|---|---|---|
+| truncated octahedron (Oh) | 9 circles, 13 lines; 3 open arcs up to G | D2, D4, D6 | 35 (1/2: 14, 1/3: 4, 1/4: 11, 1/6: 4, 1/8: 1, 1/12: 1) | 163 = the list |
+| 16-I (Td) | 9 circles, 13 lines; 5 open arcs up to G | D1, D3, D4 | 19 (1/2: 4, 1/3: 4, 1/4: 9, 1/6: 1, 1/8: 1) | 73 = the list |
+
+"List rebuilt from machine parts only" = these pairs + the machine F pairs of dc_cells.py + the class D polygons of
+dc_classify.py (both machine searches): equal to the list, nothing missing, nothing extra. Machine pairs not in the list: none.
+List pairs tagged H or L not found: none. Reflective wedges of dc_classify.py not found: none. Sampled members 894 and 234,
+none failing its tiling test. So the hand step of Lemma 3 is replaced: the classes with fewer than three corners are now a
+machine enumeration resting only on Lemma 3' above (proved) and the exact tiling test.
+**Controls.** Pass: FINAL ok both (results/t1-tie/lunes_TO.out, lunes_P16.out). Must fail, and do: twisted quarters left
+out, 16-I: 4 pairs missing, rebuilt list 69 not 73 (control noT); pencil arcs and twisted both left out, truncated
+octahedron: 4 pairs missing (noPT; either alone is covered by the other in Oh: noP, noT pass there, recorded); free-turn
+wedges left out: 5 and 4 pairs missing (noA); runner model with cyclic subgroups only: 68 runner solutions reported not
+strict (cyc). Files results/t1-tie/lunes_*_control_*.out.
+
+**(a) RUNNER: what is proved now.**
+- Corner lemma. In a RUNNER tiling of the sphere by convex polygons (tiles g_i T, g_i in G), every corner t of T lies on a
+  rotation axis of G, or on a mirror of G, or is G-equivalent to another corner of T. Proof: at a vertex v the tiles with a
+  corner there are g T with g t_a = v; if v has trivial stabiliser in G, then for each corner t_a at most one g has g t_a = v,
+  so at most one tile per corner of T in the orbit G v; a corner needs at least two tiles at its vertex (angle < pi), so a
+  second corner of T lies in G v. A nontrivial stabiliser of a point is a rotation group about it or a reflection.
+- Cones with fewer than three corners, every k (dc_lunes.py, part (R)). Hemispheres: trivially STRICT. Pencils: every tile
+  carries the poles +-a to +-a, so lies in Stab_G(line a); in the abstract model (Gamma = C_r or D_r, r = 1, 2, 3, 4, 6, arcs
+  of 1/k, positions solved exactly) every runner pencil has a subgroup Gamma' whose orbit of the first arc is the whole
+  partition (78 solutions, all strict); K = the preimage of Gamma' is a subgroup of G carrying the lunes transitively. Twisted
+  with k/2 >= 3 lunes per hemisphere: the half-pencil model gives the same (all strict). Twisted with k = 4: checked in G
+  itself: every configuration where a runner twisted tiling exists (412 for Oh, 112 for Td) has a quarter cone that tiles
+  under some subgroup (STRICT). So for these cones RUNNER = STRICT, at every k.
+- Tiles with every corner on a rotation axis of G, every k (scripts/dc_runner_axes.py): every convex polygon with 3 to 5
+  corners among the 26 (14) axis points of G (5 suffice: a monohedral tiling has fewer than 6 corners per tile on average) of
+  area 4 pi / k is tested for every subset of its G-images that tiles (exact cover of one test point per sector at every
+  vertex of the arrangement of all walls). Truncated octahedron: 116 polygons up to G, 25 of the right area, 20 with RUNNER
+  tilings, all 20 STRICT cones, pairs all in the list. 16-I: 22, 17, 9, all 9 STRICT, all in the list. Two eighths of 16-I
+  have 50 or more runner tilings by their images (the search stops at 50); their cones are STRICT all the same. Control (must fail, does):
+  with the STRICT test switched off every runner tiling is reported unexplained (runner_axes_*_control_nogroup.out).
+- With the 29 Dec proof (RUNNER at k = 2, 3, 4), the RUNNER reading is now settled for every part with at most two corners,
+  for every part with all corners on rotation axes, and for every part at k <= 4.
+
+**(a) OPEN, with the obstacle.** RUNNER for k >= 5 when the tile has a corner on a mirror (one parameter) or a free corner
+paired with a G-image of itself (two parameters; up to two such pairs on a pentagon). Obstacle: unlike the STRICT case, the
+covering lemma does not apply (which images form the tiling is not fixed by a group), so tilability is not constant on cells
+of a line arrangement: it is cut out by angle and area equations (algebraic in the corner coordinates, through products of
+unit complex numbers) on a parameter space of up to four dimensions. Closing it needs either a cylindrical decomposition of
+those sets or a classification of monohedral convex tilings of the sphere restricted to tiles whose images lie in G (known
+for triangles in general: Davies 1967, Ueno and Agaoka 2002; not for quadrangles and pentagons). Sampling cannot replace it:
+runner-only tilings, if any, sit on lower-dimensional sets that random samples miss. Non-convex parts: outside, as before.
+
+**(c) Lean (lean/T1Division.lean; new module, compiled against the built Part VII library, no lake build; results/t1-tie/
+lean_compile_2026-12-30.txt; axioms of every theorem: propext, Classical.choice, Quot.sound).**
+- GoldbergRevisited.T1.central_separation: two convex sets with non-empty, disjoint interiors that both contain c lie on the
+  two sides of a hyperplane through c (Lemma 1, core).
+- GoldbergRevisited.T1.centre_mem_part, parts_separated_by_central_plane: parts that are images of one convex part under
+  isometries fixing the centre all contain it, and any two with disjoint interiors are separated by a plane through it.
+- GoldbergRevisited.T1.orbit_sum_identity, euler_orbit_count: V - E + F = 2 with V = sum |K|/s_i, 2E = sum d_i |K|/s_i,
+  F = |K|/|S| gives sum (d_i/2 - 1)/s_i = 1/|S| - 2/|K| (Lemma 2).
+- GoldbergRevisited.T1.one_free_orbit: with every degree >= 3, each orbit on a rotation axis, on a mirror (stabiliser 2) or
+  free (stabiliser 1), and a mirror orbit of odd degree forcing 2 | |S|: at most one orbit off the axes, and it is F1
+  (free, degree 3, |S| = 1), F2 (mirror, degree 4, |S| = 1) or F3 (mirror, degree 3, |S| = 2). This is the step that
+  dc_symbols.py takes as given.
+- GoldbergRevisited.T1.parity_hypothesis_needed (control): without the parity hypothesis the corollary fails (two mirror
+  orbits of degree 3, |S| = 1, |K| = 4 satisfy the Euler identity). The parity fact itself: a reflection fixing a vertex of
+  odd degree fixes one of the tiles there (proved here in text, a hypothesis in Lean).
+- OPEN in Lean, obstacles: (1) from pairwise central separation to "each part = parent cut by a convex cone at the centre"
+  (needs the cover argument with closures; small, not done); (2) the counts V, E, F of a K-isohedral map and Euler's formula
+  for maps on the sphere (Mathlib has no Euler formula for planar or spherical maps); (3) Lemma 3', the covering lemma, the
+  symbol enumeration and the family list (no spherical polygons or tilings in our library; the list would need kernel
+  certificates for every cell of every family); (4) Theorems A and B on 8-XXXVI rest on (1)-(3) and
+  on the face formulas of cut parts, for which there is no Lean lemma yet (the Part IV obstacle "corners of hull(S) cut by a
+  plane").
+
+**Run** (compute host, from scripts/, each well under a minute): `python3 dc_lunes.py TO dc_list_TO.json dc_discrete_Oh.json
+dc_cells_TO.json out.json [noP|noT|noPT|noA|cyc]` (9 s), the same with P16, Td (1 s); `python3 dc_runner_axes.py TO|P16
+dc_list_*.json out.json [nogroup]` (8 s, 0.4 s). Lean: one foreground `lean` run per file (T1Division.lean 7 s).
+**Credits.** As in the sections above; Lemma 3' corrects our own Lemma 3. Davies (1967) and Ueno and Agaoka (2002) for the
+triangle classification named in the obstacle. With Claude (Anthropic).

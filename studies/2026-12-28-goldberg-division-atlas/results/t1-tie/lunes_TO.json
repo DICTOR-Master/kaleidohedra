@@ -1,0 +1,360 @@
+{
+"parent": "TO",
+"pairs": [
+{
+"k": 2,
+"formula": "F10 E24 104014-(16)",
+"family": "H any plane (inversion)",
+"p": [
+"0",
+"0",
+"1"
+]
+},
+{
+"k": 2,
+"formula": "F10 E24 3250-(16)",
+"family": "H any plane (inversion)",
+"p": [
+"1",
+"2",
+"2"
+]
+},
+{
+"k": 2,
+"formula": "F11 E25 3242-2(14)",
+"family": "H any plane (inversion)",
+"p": [
+"1",
+"2",
+"4"
+]
+},
+{
+"k": 2,
+"formula": "F11 E25 4052-2(14)",
+"family": "H any plane (inversion)",
+"p": [
+"1",
+"1",
+"2"
+]
+},
+{
+"k": 2,
+"formula": "F11 E26 3260-1(16)",
+"family": "H any plane (inversion)",
+"p": [
+"0",
+"1",
+"2"
+]
+},
+{
+"k": 2,
+"formula": "F11 E26 3341-1(16)",
+"family": "H any plane (inversion)",
+"p": [
+"1",
+"2",
+"3"
+]
+},
+{
+"k": 2,
+"formula": "F11 E26 4151-1(16)",
+"family": "H any plane (inversion)",
+"p": [
+"2",
+"3",
+"4"
+]
+},
+{
+"k": 2,
+"formula": "F11 E27 3440-(18)",
+"family": "H any plane (inversion)",
+"p": [
+"0",
+"1",
+"1"
+]
+},
+{
+"k": 2,
+"formula": "F11 E27 5060-(18)",
+"family": "H any plane (inversion)",
+"p": [
+"1",
+"1",
+"1"
+]
+},
+{
+"k": 2,
+"formula": "F12 E29 104133-1(18)",
+"family": "H any plane (inversion)",
+"p": [
+"1",
+"2",
+"5"
+]
+},
+{
+"k": 2,
+"formula": "F12 E29 112233-1(18)",
+"family": "H any plane (inversion)",
+"p": [
+"2",
+"3",
+"6"
+]
+},
+{
+"k": 2,
+"formula": "F12 E30 104151-(20)",
+"family": "H any plane (inversion)",
+"p": [
+"0",
+"1",
+"3"
+]
+},
+{
+"k": 2,
+"formula": "F12 E30 112332-(20)",
+"family": "H any plane (inversion)",
+"p": [
+"3",
+"5",
+"8"
+]
+},
+{
+"k": 2,
+"formula": "F13 E33 10022224-(22)",
+"family": "H any plane (inversion)",
+"p": [
+"4",
+"4",
+"11"
+]
+},
+{
+"k": 3,
+"formula": "F10 E22 2242-2(12)",
+"family": "L-A 3 wedges about (1, -1, -1), any turn",
+"p": [
+"-1",
+"-1",
+"0"
+]
+},
+{
+"k": 3,
+"formula": "F10 E23 1531-1(14)",
+"family": "L-A 3 wedges about (1, -1, -1), any turn",
+"p": [
+"-5/6",
+"-2/3",
+"-1/6"
+]
+},
+{
+"k": 3,
+"formula": "F10 E24 1630-(16)",
+"family": "L-A 3 wedges about (1, -1, -1), any turn",
+"p": [
+"-25/36",
+"-7/18",
+"-11/36"
+]
+},
+{
+"k": 3,
+"formula": "F11 E27 13322-(18)",
+"family": "L-A 3 wedges about (1, -1, -1), any turn",
+"p": [
+"-11/12",
+"-5/6",
+"-1/12"
+]
+},
+{
+"k": 4,
+"formula": "F10 E24 20422-(16)",
+"family": "L-B/L-C quarter about a on the circle perpendicular to (0, 1, -1)",
+"p": [
+"1/4",
+"1",
+"1"
+]
+},
+{
+"k": 4,
+"formula": "F10 E24 4141-(16)",
+"family": "L-A 4 wedges about (0, 0, 1), any turn",
+"p": [
+"1/6",
+"5/6",
+"0"
+]
+},
+{
+"k": 4,
+"formula": "F8 E17 1232-1(10)",
+"family": "L-B/L-C quarter about a on the circle perpendicular to (0, 0, 1)",
+"p": [
+"-1/2",
+"1",
+"0"
+]
+},
+{
+"k": 4,
+"formula": "F8 E18 2222-(12)",
+"family": "L-B wedge about (0, 1, -1), walls fixed by reflections",
+"p": [
+"0",
+"1",
+"-1"
+]
+},
+{
+"k": 4,
+"formula": "F8 E18 4004-(12)",
+"family": "L-A 4 wedges about (0, 0, 1), any turn",
+"p": [
+"0",
+"1",
+"0"
+]
+},
+{
+"k": 4,
+"formula": "F8 E18 440-(12)",
+"family": "L-B/L-C quarter about a on the circle perpendicular to (0, 1, -1)",
+"p": [
+"1",
+"1/4",
+"1/4"
+]
+},
+{
+"k": 4,
+"formula": "F9 E20 1341-1(12)",
+"family": "L-B wedge about (1, -1, -1), walls fixed by reflections",
+"p": [
+"1",
+"-1",
+"-1"
+]
+},
+{
+"k": 4,
+"formula": "F9 E20 450-1(12)",
+"family": "L-A 4 wedges about (0, 0, 1), any turn",
+"p": [
+"1/3",
+"2/3",
+"0"
+]
+},
+{
+"k": 4,
+"formula": "F9 E21 1440-(14)",
+"family": "L-B/L-C quarter about a on the circle perpendicular to (0, 1, -1)",
+"p": [
+"1",
+"5/6",
+"5/6"
+]
+},
+{
+"k": 4,
+"formula": "F9 E21 4032-(14)",
+"family": "L-B/L-C quarter about a on the circle perpendicular to (0, 0, 1)",
+"p": [
+"-1/4",
+"1",
+"0"
+]
+},
+{
+"k": 4,
+"formula": "F9 E21 630-(14)",
+"family": "L-A 4 wedges about (0, 0, 1), any turn",
+"p": [
+"1/2",
+"1/2",
+"0"
+]
+},
+{
+"k": 6,
+"formula": "F8 E16 1214-28",
+"family": "L-A 6 wedges about (1, -1, -1), any turn",
+"p": [
+"-1",
+"-1",
+"0"
+]
+},
+{
+"k": 6,
+"formula": "F8 E17 341-1(10)",
+"family": "L-A 6 wedges about (1, -1, -1), any turn",
+"p": [
+"-1",
+"-4/5",
+"-1/5"
+]
+},
+{
+"k": 6,
+"formula": "F8 E18 440-(12)",
+"family": "L-A 6 wedges about (1, -1, -1), any turn",
+"p": [
+"-1",
+"-1/2",
+"-1/2"
+]
+},
+{
+"k": 6,
+"formula": "F9 E21 12132-(14)",
+"family": "L-A 6 wedges about (1, -1, -1), any turn",
+"p": [
+"-1",
+"-9/10",
+"-1/10"
+]
+},
+{
+"k": 8,
+"formula": "F7 E15 1303-(10)",
+"family": "L-B wedge about (0, 0, 1), walls fixed by reflections",
+"p": [
+"0",
+"0",
+"1"
+]
+},
+{
+"k": 12,
+"formula": "F7 E14 313-18",
+"family": "L-B wedge about (1, -1, -1), walls fixed by reflections",
+"p": [
+"1",
+"-1",
+"-1"
+]
+}
+],
+"machine_not_in_list": [],
+"hl_not_found": [],
+"rebuilt_equal": true,
+"model_ok": true,
+"ok": true
+}
