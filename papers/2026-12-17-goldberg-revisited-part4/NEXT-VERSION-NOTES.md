@@ -5,4 +5,4 @@
 
    Goldberg's figure of 8-XXVII (1981, p. 333) shows this hexagonal sixth, in its triangular prism with the hexagonal prism inside, and its seventeen edges are the edge graph of this piece corner for corner; no parallel view of the sixth of the truncated octahedron of Section 4.2 draws five parallel edges on five lines, as he does. His proportions, though, are those of no member: the medium and the long vertical edges together make the height of the prism for every <i>f</i>, and drawn they make 0.72 of it. In Lean the hexagonal sixth fills space: <code>goldberg8XXVIIhex_fillsSpace</code> (entry version 2, pending).
 
-   Check at the version: the followups record of 30 Dec describes the v2 theorem as "8-XXVII-0 at h = H, every f, H"; state the members the theorem covers from the built entry before adding "for every f and every height".
+   Checked 30 Dec on the built entry (p4v2build1 FINAL ok, 9ecbbc2): goldberg8XXVIIhex_fillsSpace has hypotheses 0 ≤ f, f ≤ 1/2, 0 < H. Write "for every f with 0 ≤ f ≤ 1/2 and every height H > 0", not "for every f".
