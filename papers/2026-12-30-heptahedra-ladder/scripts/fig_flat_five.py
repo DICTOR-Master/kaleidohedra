@@ -18,12 +18,28 @@ SOL = {'T': ([(1, 1, 1), (1, -1, -1), (-1, 1, -1), (-1, -1, 1)], (-1, -1, -1)),
        'C': (list(itertools.product((1, -1), repeat=3)), (0, 0, 1)),
        'I': ([q for a in (1, -1) for b in (1, -1) for q in cyc((0, a, b * phi))], (phi, 0, 2 * phi + 1)),
        'D': (list(itertools.product((1, -1), repeat=3)) + [q for a in (1, -1) for b in (1, -1) for q in cyc((0, a * phi, b / phi))], (0, 1, phi))}
-TXT = {'D': ('D  dodecahedron', '11 faces; 12 fill the dodecahedron cut at 1/3', 'square cut t = 0.915', 'fills space: no'),
+TXT = {'D': ('D  dodecahedron', '11 faces, the Third-Truncated-Dodecahedron Hendecahedron; 12 fill the dodecahedron truncated at one third', 'square cut t = 0.915', 'fills space: no'),
        'I': ('I  icosahedron', '7 faces, the C60 Heptahedron; 20 fill the truncated icosahedron', 'square cut t = 0.816', 'fills space: no'),
-       'C': ('C  cube', '9 faces; 6 fill the cube cut at 1/3', 'square cut t = 7/9', 'fills space: no'),
-       'T': ('T  tetrahedron', '7 faces; 4 fill the truncated tetrahedron', 'square cut t = 5/9', 'fills space: no'),
-       'O': ('O  octahedron', '7 faces, the half-cube; 8 fill the truncated octahedron', 'the two cuts coincide, t = 2/3', 'fills space: yes')}
+       'C': ('C  cube', '9 faces, the Third-Truncated-Cube Enneahedron; 6 fill the cube truncated at one third', 'square cut t = 7/9', 'fills space: no'),
+       'T': ('T  tetrahedron', '7 faces, the Truncated-Tetrahedron Heptahedron; 4 fill the truncated tetrahedron', 'square cut t = 5/9', 'fills space: no'),
+       'O': ('O  octahedron', '7 faces, the DICTO Octahedron Heptahedron (the half-cube); 8 fill the truncated octahedron', 'the two cuts coincide, t = 2/3', 'fills space: yes')}
 GREY_CUT = np.array((0.30, 0.30, 0.34))
+def hwrap(dr, text, f, width):
+    """wrap() that may also break a long hyphenated name after a hyphen (the piece names of Section 6)"""
+    toks = []
+    for wd in text.split(' '):
+        parts = wd.split('-')
+        toks += [(p + '-', False) for p in parts[:-1]] + [(parts[-1], True)]
+    out, cur, sp = [], '', False
+    for tok, ends in toks:
+        t = cur + (' ' if sp and cur else '') + tok
+        if dr.textlength(t, font=f) <= width or not cur: cur = t
+        else: out.append(cur); cur = tok
+        sp = ends
+    out.append(cur)
+    for ln in out: assert dr.textlength(ln, font=f) <= width + 1, ln
+    return out
+
 
 def face_of(key):
     V, u = SOL[key]; V = np.array(V, float); u = np.array(u, float)
@@ -86,7 +102,7 @@ for i, key in enumerate('DICTO'):
     cv.panel(x0, Y0 + 2 * RH, CW, RH, lambda w, h, s=s, R=R3: render(s, R, w, h))
     yy = Y0 + 3 * RH + 15
     for k, ln in enumerate(TXT[key][1:]):
-        for part in wrap(cv.dr, ln, font(38, k == 2), CW - 24):
+        for part in hwrap(cv.dr, ln, font(38, k == 2), CW - 24):
             cv.dr.text((x0 + CW / 2, yy), part, fill=(60, 60, 65) if k < 2 else (20, 20, 25), font=font(38, k == 2), anchor='ma'); yy += 47
         yy += 8
     print(key, 'square cut t =', round(tsq, 6))

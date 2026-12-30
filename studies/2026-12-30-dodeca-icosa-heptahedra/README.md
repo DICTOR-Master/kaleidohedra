@@ -242,6 +242,8 @@ SHELLS (DICTO: "does it still fill space infinitely in shells?"): NO.
 
 ## FLAT HEPTAHEDRA FOR ALL FIVE (30 Dec, DICTO "so are there flat equivalent heptahedra for the Platonic solids too?")
 
+NAMING (DICTO decision 1a, 30 Dec, applied afterwards; the text below keeps its original wording): the pieces are named by the solid they fill plus their face count: Truncated-Tetrahedron Heptahedron (T), DICTO Octahedron Heptahedron (O, also called the Truncated-Octahedron Heptahedron), C60 Heptahedron (I, also called the Truncated-Icosahedron Heptahedron), Third-Truncated-Cube Enneahedron (C, 9 faces), Third-Truncated-Dodecahedron Hendecahedron (D, 11 faces); the construction is "the n-piece flat dissection of <solid>" (short "the flat <solid> body"), the family "the flat dissections"; C and D bodies are "the cube/dodecahedron truncated at one third".
+
 PURPOSE. The C60 Heptahedron (the flat I piece of Q6(e), DICTO's name, decision 1a) is the icosahedron's face cone with its
 three outer corners cut square to their axes. Does the same rule give flat pieces for D, C, T and O, and do they fill space?
 The flat T, O, C and D pieces are described here, not named. I is the control (it reproduces the recorded values).
@@ -363,6 +365,8 @@ solids into n flat face-cone pieces with corners cut square to the axes: not fou
 cube and the truncated octahedron (Goldberg 1978; Steinhaus lead), Debrunner 1980, Dehn 1901, Niven.
 
 ### PRIOR ART: FLAT PIECES (30 Dec)
+
+NAMING (DICTO decision 1a, 30 Dec, applied afterwards; the text below keeps its original wording): names as in the note at the top of "FLAT HEPTAHEDRA FOR ALL FIVE" (Truncated-Tetrahedron Heptahedron, DICTO Octahedron Heptahedron, C60 Heptahedron, Third-Truncated-Cube Enneahedron, Third-Truncated-Dodecahedron Hendecahedron; "the flat dissections").
 
 PURPOSE. DICTO, 30 Dec: "the flat five seem like some of the shapes may be not found?!" A fuller search than the paragraph
 above (which had two library queries): 8 library queries, 6 web searches, the Goldberg papers read in the library, and a grep of
