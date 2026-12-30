@@ -836,6 +836,8 @@ projected vertical stays vertical), its own scale and its own offset (5 numbers;
 view). Starts: psi on 24 steps, eta on 13 steps in [-1.2, 1.2]; Powell twice on the best 6. (3) All three views scored together on the
 full panel. Method check (p7_pictorial.py check): the third view drawn through the new raster at the plain side pose of each rescore
 result gives that result to 0.001 px (12-VI 2.332, 12-VI-0 2.610, 12-VII 0.801, RDhex on 12-VI 3.315 and 12-VI-0 4.123).
+Two calls reached the deadline while still scoring starts (before any state is saved; Timeout tracebacks in pict_roll_diag.log and
+pictns.log); those rows were simply run again from the beginning in the next call. Every number below is from a complete row (RESULT).
 
 | row | own: locked from top + front | own, 3 views | control (RDhex), 3 views | margin | per view (own) | verdict |
 |---|---|---|---|---|---|---|
