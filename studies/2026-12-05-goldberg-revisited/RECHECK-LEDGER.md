@@ -891,3 +891,7 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
 ## 31 Dec 2026 01:00 — local python3 started by an agent (rule: no compute on the interface machine)
 - Slip: the From Cube to C60 Lean pass 3 agent started `python3 -` locally; it waited on stdin, ran nothing, and was stopped. All computation ran on the compute host.
 - Guard: every agent brief already says "No python3 locally"; repeat it as the first line of compute briefs.
+
+## 31 Dec 2026 01:20 — agent count limit possibly exceeded
+- Slip: the dodecahedron-paper agent started its own referee sub-agent while two other agents ran, so four agents may have run at once (rule: at most 3, never 4).
+- Guard: every brief now says "do not start sub-agents".
