@@ -147,3 +147,5 @@ vendored modules are, apart from their headers and namespace, those of #126's pu
 `DICTOR-Master/heptahedra-carbon-cages-lean`, commit 91f9b8f). Not yet done: `lake comparator` with the three kernels.
 
 With Claude (Anthropic).
+
+- 31 Dec 2026: local comparator run (real package folders) on the entry at k-research c9826149f: "Your solution is okay"; Lean kernel, NanoDa and con-ron accept. Official Palomar gate waits for a public repository.

@@ -38,3 +38,5 @@ Corollary, Tiling, Stars, DehnCut; only the imports `DictoHeptahedra.Canon.*` re
 Dehn Canon (DICTOR-Master/dehn-canon-lean, PALOMAR-2026-11-20-000003); `DehnTable/` = DICTO's Dehn table modules (Bridges,
 Periodic, Heptahedra). `DehnCanon/Dehn10Edges.lean`, `Dehn11Union.lean` from the public Dehn Canon (commit 5839a82). `DeltahedraHeptahedra/Counts.lean` = the study file DeltahedraCounts.lean of 29 Dec (comments reworded,
 #print lines moved to Axioms.lean). With Claude (Anthropic).
+
+- 31 Dec 2026: local comparator run (real package folders) on the entry at k-research 3646e3354: "Your solution is okay"; Lean kernel, NanoDa and con-ron accept. Official Palomar gate waits for a public repository.
