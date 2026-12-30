@@ -1,0 +1,100 @@
+ROWS 10, 11: THE PRISM CAPS (prism_caps.py, exact)
+====================================================================================================
+
+[1] caps.json row 10: cube, 3 caps, C2v, V/E/F 12/18/8, position ['C2v: in a mirror plane, one corner on a 2-fold axis']; corners of K point at ['no special point', 'no special point', 'square centre']
+   PASS row 10: K lies in the plane z = 0 (normal along the 4-fold axis z)
+   PASS row 10: K equilateral
+   PASS row 10: convex hull of square + K exact (6 corners, all strictly convex)
+   PASS row 10: V, E, F of the prism over the 6-gon = caps.json (12/18/8)
+   PASS row 10: prism corners (base x [-1,1]) = caps.json corners_float
+   PASS row 10: every angle proved exactly; sum = 720
+   corners (cube [-1,1]^3, e = 2), counter-clockwise, with the interior angle:
+     0: (-1 - sqrt(3)/3, -2)  angle 90
+     1: (1 - sqrt(3)/3, -2)  angle 150
+     2: (1 + 2*sqrt(3)/3, -1)  angle 120
+     3: (1 + 2*sqrt(3)/3, 1)  angle 120
+     4: (1 - sqrt(3)/3, 2)  angle 150
+     5: (-1 - sqrt(3)/3, 2)  angle 90
+   sides in units of e (side i joins corner i to i+1): ['1', '1', '1', '1', '1', '2']
+   corner 0 of K = (2*sqrt(3)/3, 0): on the 4-fold axis x (through the centre of the face x = 1): True; on the 2-fold axis x = y (through the midpoint of an edge): False
+   corner of the base on the positive x axis: []; on the diagonal x = y: []
+
+[1] caps.json row 11: cube, 3 caps, C2v, V/E/F 14/21/9, position ['C2v: in a mirror plane, one corner on a 2-fold axis']; corners of K point at ['edge midpoint', 'no special point', 'no special point']
+   PASS row 11: K lies in the plane z = 0 (normal along the 4-fold axis z)
+   PASS row 11: K equilateral
+   PASS row 11: convex hull of square + K exact (7 corners, all strictly convex)
+   PASS row 11: V, E, F of the prism over the 7-gon = caps.json (14/21/9)
+   PASS row 11: prism corners (base x [-1,1]) = caps.json corners_float
+   PASS row 11: every angle proved exactly; sum = 900
+   corners (cube [-1,1]^3, e = 2), counter-clockwise, with the interior angle:
+     0: ((-3*sqrt(2) - sqrt(6))/6 - 1, -1 + (-sqrt(6) + 3*sqrt(2))/6)  angle 135
+     1: (-1 + (-sqrt(6) + 3*sqrt(2))/6, (-3*sqrt(2) - sqrt(6))/6 - 1)  angle 135
+     2: ((-sqrt(6) + 3*sqrt(2))/6 + 1, (-3*sqrt(2) - sqrt(6))/6 - 1)  angle 105
+     3: (sqrt(6)/3 + 1, -1 + sqrt(6)/3)  angle 165
+     4: (sqrt(6)/3 + 1, sqrt(6)/3 + 1)  angle 90
+     5: (-1 + sqrt(6)/3, sqrt(6)/3 + 1)  angle 165
+     6: ((-3*sqrt(2) - sqrt(6))/6 - 1, (-sqrt(6) + 3*sqrt(2))/6 + 1)  angle 105
+   sides in units of e (side i joins corner i to i+1): ['1', '1', '1', '1', '1', '1', '1']
+   corner 0 of K = (sqrt(6)/3, sqrt(6)/3): on the 4-fold axis x (through the centre of the face x = 1): False; on the 2-fold axis x = y (through the midpoint of an edge): True
+   corner of the base on the positive x axis: []; on the diagonal x = y: [4]
+   PASS row 10 is the hexagon with K corner on the 4-fold axis; row 11 the heptagon with K corner on the 2-fold axis
+
+[2] CONFIGURATIONS (dihedral angles: 90 at base edges and at lateral edges over right angles; the polygon angles)
+   row 10: classes [90, 120, 150]; 360: [(90, 90, 90, 90), (90, 120, 150), (120, 120, 120)]; 180 beside a face: [(90, 90)]; face-capable: [90]
+   row 11: classes [90, 105, 135, 165]; 360: [(90, 90, 90, 90), (90, 105, 165), (90, 135, 135)]; 180 beside a face: [(90, 90)]; face-capable: [90]
+   PASS row 10 configurations = {4x90, 3x120, 90+120+150}; 180 = face + 2x90
+   PASS row 11 configurations = {4x90, 90+105+165, 90+135+135}; 180 = face + 2x90
+
+[3] THE PLANE
+   row 10 hexagon, Reinhardt types 1-3, all 12 labellings: none
+   PASS row 10 hexagon satisfies no Reinhardt type (Grunbaum-Shephard labelling)
+   opposite sides (i, i+3): parallel, equal = [(0, False, True), (1, False, True), (2, True, False)]  (type 1 is exactly: a pair of opposite sides parallel and equal)
+   PASS row 10 hexagon: no pair of opposite sides both parallel and equal (type 1, independent of labelling)
+   PASS row 10 hexagon: no three alternate angles all 120 (type 3; alternate triples [[90, 120, 150], [90, 120, 150]])
+   PASS control: regular hexagon satisfies types 1, 2 and 3
+   PASS control: centrally symmetric hexagon (0,0),(2,0),(3,1),(2,2),(0,2),(-1,1) satisfies type 1
+   independent proof (row 10, plane): corners 90 at [0, 5]; the side joining them: [5] (length 2e); sides at a 120 or 150 corner: [0, 1, 2, 3, 4], lengths ['1']e
+   PASS row 10 (plane, local proof premises): two 150, two 120, two 90 corners; the side between the 90s is 2e; every side at a 120 or 150 corner is e
+   PASS row 11 heptagon (plane): one 90 corner, two each of 105, 135, 165 (Niven 1978: no convex 7-gon tiles; counting of [5] in the plane agrees)
+
+[4] LEMMA W: far corners of the lateral faces at the non-90 lateral edges, and the chord check
+   row 10: (corner, angle, face width/e, far corner, far angle): [(1, 150, 1, 2, 120), (1, 150, 1, 0, 90), (2, 120, 1, 3, 120), (2, 120, 1, 1, 150), (3, 120, 1, 4, 150), (3, 120, 1, 2, 120), (4, 150, 1, 5, 90), (4, 150, 1, 3, 120)]
+   row 10: lateral faces whose far edge is 90 (the only faces that can carry a perpendicular base face): at angle(s), width [(150, '1')]
+     side 0 (|s| = 1e) on l, d = 1e: chord [0, 3.73205080757] (e = 2; exact signs), width 4.00000: covers s
+     side 1 (|s| = 1e) on l, d = 1e: chord [-1.15470053838, 2.84529946162] (e = 2; exact signs), width 4.46410: covers s
+     side 2 (|s| = 1e) on l, d = 1e: chord [-1.00000000000, 3.00000000000] (e = 2; exact signs), width 3.73205: covers s
+     side 3 (|s| = 1e) on l, d = 1e: chord [-0.845299461621, 3.15470053838] (e = 2; exact signs), width 4.46410: covers s
+     side 4 (|s| = 1e) on l, d = 1e: chord [-1.73205080757, 2.00000000000] (e = 2; exact signs), width 4.00000: covers s
+     side 5 (|s| = 2e) on l, d = 1e: chord [0, 4.00000000000] (e = 2; exact signs), width 3.73205: covers s
+   PASS row 10: chord check: at distance d (= width of every face with far edge 90) every side s of the base is covered, d < width
+   row 11: (corner, angle, face width/e, far corner, far angle): [(0, 135, 1, 1, 135), (0, 135, 1, 6, 105), (1, 135, 1, 2, 105), (1, 135, 1, 0, 135), (2, 105, 1, 3, 165), (2, 105, 1, 1, 135), (3, 165, 1, 4, 90), (3, 165, 1, 2, 105), (5, 165, 1, 6, 105), (5, 165, 1, 4, 90), (6, 105, 1, 0, 135), (6, 105, 1, 5, 165)]
+   row 11: lateral faces whose far edge is 90 (the only faces that can carry a perpendicular base face): at angle(s), width [(165, '1')]
+     side 0 (|s| = 1e) on l, d = 1e: chord [-1.07600960492, 3.07600960492] (e = 2; exact signs), width 4.56048: covers s
+     side 1 (|s| = 1e) on l, d = 1e: chord [-1.41421356237, 2.51763809020] (e = 2; exact signs), width 3.93185: covers s
+     side 2 (|s| = 1e) on l, d = 1e: chord [-0.478292623476, 3.53465397596] (e = 2; exact signs), width 4.18154: covers s
+     side 3 (|s| = 1e) on l, d = 1e: chord [-1.93185165258, 2.00000000000] (e = 2; exact signs), width 3.93185: covers s
+     side 4 (|s| = 1e) on l, d = 1e: chord [0, 3.93185165258] (e = 2; exact signs), width 3.93185: covers s
+     side 5 (|s| = 1e) on l, d = 1e: chord [-1.53465397596, 2.47829262348] (e = 2; exact signs), width 4.18154: covers s
+     side 6 (|s| = 1e) on l, d = 1e: chord [-0.517638090205, 3.41421356237] (e = 2; exact signs), width 3.93185: covers s
+   PASS row 11: chord check: at distance d (= width of every face with far edge 90) every side s of the base is covered, d < width
+   PASS row 10: a perpendicular base face can lie only against the face from a 150 edge to a 90 edge (width e)
+   PASS row 11: a perpendicular base face can lie only against the face from a 165 edge to the 90 edge (width e)
+
+[5] COUNTING (per tile, lateral edge length in units of e; the prism height is e)
+   row 11: lateral lengths {90: '1', 105: '2', 135: '2', 165: '2'}; 165 edges linked to the one lateral 90 edge: 2
+   lateral 90 needed: lambda_135 = 1 (90+135+135, perpendicular partner impossible) + u + f, with u + lambda_W = lambda_105 = 2 and f >= lambda_W/2; minimum over lambda_W in [0, 2] = 2 (at lambda_W = 2: 2); supply 1
+   PASS row 11: lateral 90 needed > supply for every split (3 - lambda_W/2 >= 2 > 1): NO TILING in any arrangement
+   row 10: lateral lengths {90: '2', 120: '2', 150: '2'}; each 150 edge linked to the lateral 90 edge at corner [0, 5] (distinct)
+   PASS row 10: the two 150 edges are linked to different lateral 90 edges
+   row 10: lambda_P + lambda_W = L150 = 2; lateral 90 used >= lambda_P (partner) + lambda_W (own face) + lambda_P (bad, long-face lemma) <= 2  =>  lambda_P <= 0; 3x120 length = L120 - L150 = 0
+   PASS row 10: lambda_P has density 0 and 3x120 has density 0 (not a contradiction: lambda_W = 2 is allowed)
+
+[6] CONTROLS
+   PASS cube: base angles 90 x 4 (exact); no non-90 class, nothing excluded; columns of the square lattice tile (area 4 = det diag(2,2))
+   PASS regular hexagonal prism: angles 120 x 6 (exact), Reinhardt type 3; translation lattice t_k = v_k + v_(k+1): |det| = area; configurations at 120: only 3x120 (no 90 needed): counting accepts it
+   PASS regular pentagonal prism: angles 108 x 5 (exact); 108 is in no configuration (360 or 180): FILLS SPACE IN NO ARRANGEMENT (excluded, as it must be)
+   PASS positive control: prism over (1,0),(3,0),(3,2),(2,3),(0,3),(0,1), angles [135, 90, 135, 135, 90, 135]: centrally symmetric, |det| of t_k = area = 8; configurations [(90, 90, 90, 90), (90, 135, 135)]; counting: lambda_135 = 2 needs lateral 90 = 2 <= supply 2: accepted
+
+====================================================================================================
+checks: 33 PASS, 0 FAIL
+FINAL ok

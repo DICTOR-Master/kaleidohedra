@@ -376,6 +376,7 @@ icosidodecahedron themselves (belts of 8; of 12; every dihedral angle without co
 - **Seven Dehn-zero cap leads undecided** (caps.json rows 9, 10, 11, 12, 13, 53, 75; row 8 is excluded, row 50 fills space since 30 Dec). Obstacle: no
   general method decides whether one polyhedron tiles space; edge configurations, length balance, prism sections and Lemma 3 do not decide them.
   > Superseded for rows 13 and 53 (30 Dec, later): both DO NOT FILL SPACE, see "ROWS 13, 53 (AND 10, 11) BY FORCED PATCHES (30 Dec)" below. Rows 10, 11 stay OPEN.
+  > Superseded for rows 10, 11 (30 Dec, later): row 11 DOES NOT FILL SPACE; row 10 stays OPEN, narrowed; see "ROWS 10, 11: THE PRISM CAPS (30 Dec)" below.
 - Exact coordinates of the equal-edged stretch itself (λ = e/|a|) are not stored for all 52 rows. Proposition 1 makes the face structure exact without
   them; `tiling.py` builds them exactly (field extended by √2 or √3) for the four tilers.
 - Closed 29 Dec evening: general directions (no exceptional set left), snub caps' Dehn invariant (exact proof), chamfered tetrahedron (exact corners),
@@ -538,6 +539,8 @@ F 127, no 2e edge, as the rule says), family 3 18/18, family 2 17/17. **Queued**
 1003/1003, of which 84 checks in counts mode. **Done 30 Dec:** families 2, 3, 10 17/17, 18/18, 49/49 (FINAL ok); total 1003/1003.
 
 ## Tiling tests of the cap leads (29 Dec evening)
+
+> Superseded for rows 10, 11 (30 Dec, later): row 11 DOES NOT FILL SPACE; row 10 stays OPEN, narrowed; see "ROWS 10, 11: THE PRISM CAPS (30 Dec)" below.
 
 `scripts/tiling_leads.py` (`results/tiling_leads.log/.json`, configurations exact 28/28, FINAL ok): edge configurations (each proved by minimal
 polynomials of ∏(cos θ + i sin θ)^n), length balance (weights w_c ≥ 0 with Σ w_c n_(a,c) = L_a; necessary, from counting edge length in a large
@@ -750,6 +753,7 @@ VERDICTS.
 | 75 | truncated octahedron, three caps, C3v, 24/36/14 | DOES NOT FILL SPACE, PROVED (follow-up section "T3 TIE: ROW 75 DECIDED") |
 
 > Superseded for rows 13 and 53 (30 Dec, later): both DO NOT FILL SPACE, see "ROWS 13, 53 (AND 10, 11) BY FORCED PATCHES (30 Dec)" below. Rows 10, 11 stay OPEN.
+> Superseded for rows 10, 11 (30 Dec, later): row 11 DOES NOT FILL SPACE; row 10 stays OPEN, narrowed; see "ROWS 10, 11: THE PRISM CAPS (30 Dec)" below.
 
 OBSTACLE for rows 9-13 and 53 (row 75: see the follow-up section below). The tilings outside the class are: non-face-to-face tilings (a face covered by parts of several faces, as
 the merged 2e edges of these solids invite), tilings with two or more tile orbits, and stabilisers containing rotations. Each
@@ -803,6 +807,7 @@ ROW 75 VERDICT. Does not fill space, PROVED (impossibility). The other cap rows 
 tilings by this solid, or a proof that it does not tile, not found in the sources checked (library queries above).
 
 > Superseded for rows 13 and 53 (30 Dec, later): both DO NOT FILL SPACE, see "ROWS 13, 53 (AND 10, 11) BY FORCED PATCHES (30 Dec)" below. Rows 10, 11 stay OPEN.
+> Superseded for rows 10, 11 (30 Dec, later): row 11 DOES NOT FILL SPACE; row 10 stays OPEN, narrowed; see "ROWS 10, 11: THE PRISM CAPS (30 Dec)" below.
 
 With Claude (Anthropic).
 
@@ -810,6 +815,7 @@ With Claude (Anthropic).
 
 > Superseded for row 9 (30 Dec, later): row 9 DOES NOT FILL SPACE, see "ROW 9 BY COLUMNS (30 Dec)" below. Rows 10, 11, 13, 53 stay OPEN.
 > Superseded for rows 13 and 53 (30 Dec, later): both DO NOT FILL SPACE, see "ROWS 13, 53 (AND 10, 11) BY FORCED PATCHES (30 Dec)" below. Rows 10, 11 stay OPEN.
+> Superseded for rows 10, 11 (30 Dec, later): row 11 DOES NOT FILL SPACE; row 10 stays OPEN, narrowed; see "ROWS 10, 11: THE PRISM CAPS (30 Dec)" below.
 
 PURPOSE. Try the exact local method that decided row 75 on the six Dehn-zero cap leads still open: rows 9-13 (cube, three caps)
 and 53 (truncated tetrahedron, four caps, C3v). Controls: row 50 (fills space, known) must not be excluded; row 8 (fills space in
@@ -996,10 +1002,13 @@ re-derived here) and on the exact checks of `results/t3_row9_columns.log` (FINAL
 10, 11, 13, 53 stay OPEN as stated above.
 
 > Superseded for rows 13 and 53 (30 Dec, later): both DO NOT FILL SPACE, see "ROWS 13, 53 (AND 10, 11) BY FORCED PATCHES (30 Dec)" below. Rows 10, 11 stay OPEN.
+> Superseded for rows 10, 11 (30 Dec, later): row 11 DOES NOT FILL SPACE; row 10 stays OPEN, narrowed; see "ROWS 10, 11: THE PRISM CAPS (30 Dec)" below.
 
 With Claude (Anthropic).
 
 ## ROWS 13, 53 (AND 10, 11) BY FORCED PATCHES (30 Dec)
+
+> Superseded for rows 10, 11 (30 Dec, later): row 11 DOES NOT FILL SPACE; row 10 stays OPEN, narrowed; see "ROWS 10, 11: THE PRISM CAPS (30 Dec)" below.
 
 PURPOSE. Try the row 9 steps (forced neighbours, a new face lemma, propagation, an obstruction) on the cap leads still open after
 "ROW 9 BY COLUMNS": rows 13 and 53, then 10 and 11. Exact arithmetic decides everything (mq.py numbers; sympy for the recheck);
@@ -1120,5 +1129,114 @@ FINAL: rows 13 and 53 DO NOT FILL SPACE — conditional on the edge lemma and th
 anchor steps (A1), (A2) of "CAPS 9-13, 53 BY FORCED NEIGHBOURS" (reused, not re-derived here), the corner lemma above, and the exact
 checks of the logs listed (all FINAL ok, every pair of both certificates confirmed by the independent recheck). Rows 10 and 11 stay
 OPEN (nothing is forced: no anchor face, no corner with two non-face-capable edges; sliding contacts not enumerated).
+
+With Claude (Anthropic).
+
+## ROWS 10, 11: THE PRISM CAPS (30 Dec)
+
+PURPOSE. Decide caps.json rows 10 and 11, the cube with three caps in a mirror plane perpendicular to a 4-fold axis. Both are right
+prisms of height e (cube Q plus a flat triangle K in the plane z = 0: (square + K) × [-e/2, e/2]), both Dehn zero, and the forced-neighbour
+and forced-patch methods force nothing for them (sections above). Script `scripts/prism_caps.py` (exact: sympy algebraic numbers, zero iff
+the minimal polynomial is x); log `results/prism_caps.log`, `results/prism_caps.json`; compute host, under 110 s, 33 PASS, 0 FAIL, FINAL ok.
+
+**VERDICTS.**
+| row | solid | verdict |
+|---|---|---|
+| 10 | cube, three caps, C2v: right prism over the hexagon 2,1,1,1,1,1 / 90,90,150,120,120,150 (K corner on the 4-fold axis) | **OPEN, narrowed.** The hexagon does not tile the plane (Reinhardt, checked exactly, and a local proof), so no tiling has all axes parallel. Proved: in any tiling, almost every point (density 1) of every 150° edge has a copy with a PERPENDICULAR axis in its edge configuration; tilings in which these do not occur are excluded |
+| 11 | cube, three caps, C2v: right prism over the equilateral heptagon (K corner on a 2-fold axis) | **DOES NOT FILL SPACE, PROVED** (any number of orbits, any orientations, mirror copies allowed): a length count in a large ball (below) |
+
+THE BASES (exact; cube [-1,1]³, e = 2; corners of each prism = caps.json corners_float, V/E/F = 12/18/8 and 14/21/9).
+- Row 10: K has a corner (2√3/3, 0) on the 4-fold axis x (through the centre of the face x = 1). Base hexagon, counter-clockwise:
+  (-1-√3/3, -2) 90°, (1-√3/3, -2) 150°, (1+2√3/3, -1) 120°, (1+2√3/3, 1) 120°, (1-√3/3, 2) 150°, (-1-√3/3, 2) 90°; sides e, e, e, e, e, 2e
+  (the 2e side joins the two right angles; it is a square side merged with the triangle side parallel to it). It is a rectangle e × 2e
+  plus half a regular hexagon of side e. Opposite sides: one parallel pair (2e and e), two non-parallel pairs of equal length.
+- Row 11: K has a corner (√6/3, √6/3) on the 2-fold axis x = y (towards the midpoint of an edge of the cube). Base heptagon, all sides e,
+  angles in cyclic order 135, 135, 105, 165, 90, 165, 105 (the 90° corner (1+√6/3, 1+√6/3) on the diagonal). No side of K is parallel to a
+  side of the square, so nothing merges.
+- Every angle is proved exactly (the next side is the previous one turned by the exterior angle). Note: caps.json "hows" reads "one corner
+  on a 2-fold axis" for both rows; that is the 2-fold axis of the kept group C2v. For row 10 it is the cube's 4-fold axis
+  (corners_point_at: "square centre"), for row 11 a 2-fold axis of the cube ("edge midpoint").
+
+CONFIGURATIONS (exact; all angles are whole degrees). Dihedral angles: 90° at the base edges and at the lateral edges over right angles,
+the polygon's angles at the other lateral edges.
+- Row 10: 360 = 4×90 = 3×120 = 90+120+150; 180 = face + 2×90. Row 11: 360 = 4×90 = 90+105+165 = 90+135+135; 180 = face + 2×90.
+- So only 90° is face-capable. Every non-right edge is a lateral edge, and at a generic point of it there are exactly three tiles, each with
+  an edge along the line: two non-right lateral edges (their tiles have axes parallel to the line) and, except in 3×120, one 90° edge.
+  That 90° edge is either a lateral edge (PARALLEL partner) or a base edge of a tile whose axis is perpendicular to the line
+  (PERPENDICULAR partner, W).
+
+THE PLANE.
+- Row 10 hexagon: Reinhardt's types 1-3 (Reinhardt 1918; complete for convex hexagons by Bollobás 1963), all 12 labellings, Grünbaum-
+  Shephard labelling, exact: none. Independent of labelling: no pair of opposite sides is both parallel and equal (type 1), and no three
+  alternate angles are 120° (type 3; the alternate triples are 90, 120, 150). Controls: the regular hexagon satisfies types 1, 2, 3; a
+  centrally symmetric hexagon satisfies type 1. Second, local proof: in a tiling of the plane, each tile has two 150° corners, each at a
+  vertex 90+120+150; the two 120° and two 90° corners per tile are then all used there (counting), so no corner lies inside another
+  tile's side. Across the 2e side, the neighbour at a right-angle end has a 120° or 150° corner there, and every side at such a corner is
+  e, so it has a corner at the midpoint of the 2e side, a point inside a side: contradiction. So the hexagon tiles nothing.
+- Row 11 heptagon: no convex polygon with 7 or more sides tiles the plane (Niven 1978, Amer. Math. Monthly 85, 785-792; the classical
+  statement goes back to Reinhardt 1918). The count below, done in the plane, gives it again for this heptagon.
+- So in both rows a tiling with all axes parallel is impossible (a plane across the axes would be tiled by the base). The question is
+  tilings with axes in several directions.
+
+LEMMA W (exact chord check). Let a non-right lateral edge L of a tile T lie on a line l, and let W be a perpendicular partner at a generic
+point p of L. W's two faces at l lie on the two half-planes it shares with the other two tiles; one of them is W's base face B_W (a copy of
+the base, with a side s along l covering p). Say it lies on the half-plane h shared with a tile T' whose face F on h is a lateral face of
+width d, with far lateral edge M at distance d from l. Chord check (script, all sides s of the base, exact): at distance d = e from l, the
+chord of the base covers the whole of s, and e is less than the width. So the point of M at the height of p lies in the relative interior
+of B_W, and M must be face-capable: **M is a 90° edge, and at that height M lies in the configuration face + 90 + 90.** The faces with a 90°
+far edge are: row 10 only the face from a 150° edge to a 90° edge; row 11 only the face from a 165° edge to the 90° edge (both of width e).
+So W occurs only at 90+120+150 (row 10) and 90+105+165 (row 11), with B_W against the 150° (165°) tile's face towards its right angle.
+
+ROW 11 DOES NOT FILL SPACE (proof). In a ball of radius ρ with N tiles, boundary effects are O(ρ²) and N grows like ρ³. Per tile, lateral
+lengths in units of e: 90°: 1, 105°: 2, 135°: 2, 165°: 2.
+- Each line 90+135+135 carries two 135° edges and a 90°, which by Lemma W is a lateral 90° edge (a perpendicular partner would need a
+  face with far edge 90° at a 135° corner; there is none). Length of such lines: N (= 2N/2), so they use N of lateral 90° edge.
+- Each line 90+105+165 carries one 105° edge: total length 2N = u + λ_W, u with a parallel partner (using lateral 90° edge), λ_W with W.
+- By Lemma W, each W point forces the point at the same height of the 165° tile's own lateral 90° edge into face + 90 + 90. A tile has two
+  165° edges, both linked to its single 90° edge, so these forced points have length at least λ_W / 2.
+- A point of a lateral 90° edge has one configuration, so N + u + λ_W/2 ≤ N + O(ρ²) (the supply). Hence u + λ_W = O(ρ²), but u + λ_W = 2N.
+  Contradiction for large ρ. ∎ (Any orientations and mirror copies; no periodicity assumed.)
+
+ROW 10, NARROWED (proof of the reduction; not a decision). Per tile: lateral 90°: 2, 120°: 2, 150°: 2.
+- Every 150° point lies on a line 90+120+150 (one 150° per line): λ_P + λ_W = 2N (parallel partner, perpendicular partner). Such lines use
+  2N of 120° edge, all of it: 3×120 has density 0.
+- Lemma W: each W point forces the point at the same height of the 150° tile's own lateral 90° edge (the one at the end of its face of width
+  e) into face + 90 + 90. The two 150° edges of a tile are linked to different 90° edges: forced length ≥ λ_W, injectively.
+- LONG-FACE LEMMA. At a parallel-type point, the partner T has its 90° lateral edge on l, and its 2e × e face (over the 2e side) lies on a
+  half-plane shared with the 120° or 150° tile. That tile's face there has width e (every side at a 120° or 150° corner is e), so its far
+  edge crosses the interior of T's 2e face and must be 90°: it is the 150° tile Y, and Y's 90° edge at that height is in face + 90 + 90,
+  although Y's 150° edge at that height has a parallel partner (not W). These points are disjoint from the forced ones and have length ≥ λ_P.
+- Supply: λ_P + λ_W + λ_P ≤ 2N + O(ρ²), so λ_P = O(ρ²). **In any tiling, density-almost every 150° and 120° edge point has a perpendicular
+  partner** whose base face covers the 150° tile's face towards its right angle, and 3×120 has density 0.
+- What is not done (the exact gap): excluding (or building) a tiling in which density-almost every 150° line has a perpendicular partner.
+  The local arrangement is consistent as far as followed by hand: the tile T° with the 120° edge then has its face over the side 120-150
+  against T*'s face (collinear far edges 120 and 150), and its face over the side 120-120 against W's lateral face (W's thickness e equals
+  that width), and its other 120° edge again carries the same W as a perpendicular partner. A finite exact case analysis of the positions
+  of B_W along l (which side s of the hexagon lies on l, and the slide of s against T*'s edge), continued to T*'s 2e face, is what would
+  settle it; not written.
+
+THE GENERAL QUESTION (can a right prism over a convex polygon that does not tile the plane fill space?). Not settled in general here; row
+11 shows it cannot for its heptagon, by the edge lemma alone, and row 10 is the case left. Sources: the local sources (Goldberg 1976-1982,
+Mann 2015, Mann-McLoud-Von Derau 2018) contain no such statement. Web, 2 searches: Greenfeld-Lev (cited in arXiv 1602.08854) show that
+a cylinder I × Σ tiles by TRANSLATIONS iff Σ does; this does not cover copies turned to other axes, which is exactly the case here. A
+statement for congruent copies in any orientation: not found in the sources checked. The counting is the length balance of 29 Dec
+("Tiling tests of the cap leads"), refined by the direction of the partner edge and Lemma W; not claimed as a new method.
+
+CONTROLS (all pass, exact).
+- Cube (square base, all 90°): no non-right class, so nothing is excluded; columns of the square lattice tile.
+- Regular hexagonal prism (height e): Reinhardt type 3; lattice t_k = v_k + v_(k+1) with |det| = area; at 120° only 3×120 (no 90° needed),
+  so the count accepts it.
+- Regular pentagonal prism: 108° is in no configuration (360 or 180), so it fills space in no arrangement (excluded, as it must be).
+- Positive control for the count with 90° partners: the prism over the centrally symmetric hexagon (1,0), (3,0), (3,2), (2,3), (0,3), (0,1)
+  (angles 135, 90, 135, 135, 90, 135; tiles by translations, |det| = area = 8): the 135° lines need 2 of lateral 90° per tile, the supply
+  is 2: accepted.
+
+FILES. `scripts/prism_caps.py`; `results/prism_caps.log`, `results/prism_caps.json`. Run (compute host, scripts/, under 110 s):
+`python prism_caps.py ../results`.
+
+FINAL: row 11 DOES NOT FILL SPACE, conditional on the edge lemma of the T3 sections, the exact configuration list and angles above, Lemma W
+with its exact chord check, and the length count (all checks of `prism_caps.log` PASS, FINAL ok). Row 10 stays OPEN: its hexagon does not
+tile the plane (Reinhardt-Bollobás, checked exactly, and the local proof), so tilings with all axes parallel are excluded, and in any tiling
+density-almost every 150° edge point has a perpendicular partner; tilings of that kind are neither excluded nor found.
 
 With Claude (Anthropic).
