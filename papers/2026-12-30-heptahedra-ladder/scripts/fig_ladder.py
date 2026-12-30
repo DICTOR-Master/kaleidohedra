@@ -1,9 +1,10 @@
 # Figures 1 and 2 of "From Cube to C60" (30 Dec 2026; with Claude (Anthropic)): the half-cube, and the lattice ladder Z^3 > bcc > fcc.
 # Exact coordinates (the half-cube Q: corners 0, e_k and the permutations of (1, 1/2, 0); the T pieces: Q under e_k -> d_k),
 # the same as the study scripts halfcube_two_groupings.py and fcc_bcc_one_piece.py; drawn in floating point only.
+# The grand cube of Figure 1 (Corollary 1) is checked exactly here, in Fractions, before drawing.
 # Element colours: O yellow (232,200,82), T red (205,62,40); see-through crystal for partners and helpers.
 # usage: python fig_ladder.py OUTDIR MARK.png
-import sys, random
+import sys, random, itertools
 import numpy as np
 from PIL import Image, ImageDraw
 from figkit import *
@@ -32,8 +33,56 @@ def cube_faces(m, e=1.0):
 
 S8 = [np.array(t, float) for t in [(a, b, c) for a in (1, -1) for b in (1, -1) for c in (1, -1)]]
 
+# ======================= exact check: the grand cube (Corollary 1), in Fractions =======================
+# The cube [-1,1]^3 of the TO tiling: its 8 unit cubes, each cut by the hexagonal plane s.x = 3/2 between its two corners
+# in B (the origin and the corner s in {±1}^3). Inner half (holds the origin) = s·Q; outer half (holds s) = s - s·Q.
+from fractions import Fraction as Fr
+QX = [tuple(Fr(c) for c in p) for p in [(0, 0, 0), (1, 0, 0), (0, 1, 0), (0, 0, 1)]] + \
+     [tuple(p) for p in set(itertools.permutations((Fr(1), Fr(1, 2), Fr(0))))]
+assert len(QX) == 10
+SX = [(a, b, c) for a in (1, -1) for b in (1, -1) for c in (1, -1)]
+inner = {s: [tuple(s[k] * q[k] for k in range(3)) for q in QX] for s in SX}
+outer = {s: [tuple(s[k] - s[k] * q[k] for k in range(3)) for q in QX] for s in SX}
+t = Fr(3, 2); volQ = (t ** 3 - 3 * (t - 1) ** 3) / 6                     # vol {x in [0,1]^3 : x+y+z <= t}, 1 <= t <= 2
+assert volQ == Fr(1, 2)
+halves = [('in', s, inner[s]) for s in SX] + [('out', s, outer[s]) for s in SX]
+assert len(halves) * volQ == 8 == 2 ** 3                                   # 16 isometric copies of Q fill the volume of [-1,1]^3
+assert all(-1 <= x <= 1 for _, _, V in halves for p in V for x in p)        # all inside the cube
+dot = lambda n, p: sum(a * b for a, b in zip(n, p))
+planes = [((1, 0, 0), 0), ((0, 1, 0), 0), ((0, 0, 1), 0)] + [(s, t) for s in SX]   # coordinate planes; the cut planes s.x = 3/2
+npair = 0
+for i in range(16):
+    for j in range(i + 1, 16):
+        A, B_ = halves[i][2], halves[j][2]
+        ok = any((max(dot(n, p) for p in A) <= c <= min(dot(n, p) for p in B_)) or
+                 (max(dot(n, p) for p in B_) <= c <= min(dot(n, p) for p in A)) for n, c in planes)
+        assert ok, (halves[i][:2], halves[j][:2]); npair += 1
+assert npair == 120                                                          # interiors pairwise disjoint: the 16 tile the cube
+l1 = lambda p: sum(abs(x) for x in p)
+assert all(l1(p) <= t for s in SX for p in inner[s])                         # inner halves lie in TO (convex)
+assert 8 - 8 * volQ == 4 == 8 * volQ                                         # vol TO = 8 - 8 corner pieces = vol of the 8 inner halves
+for s in SX:                                                                 # outer half: in TO_s = s + TO, one eighth of it
+    assert all(l1([p[k] - s[k] for k in range(3)]) <= t and all(abs(p[k] - s[k]) <= 1 for k in range(3)) for p in outer[s])
+    assert all(dot(s, p) >= t for p in outer[s]) and all(dot(s, p) <= t for p in inner[s])   # the cut is the plane s.x = 3/2
+    assert all(x % 2 == 1 for x in s)                                        # s is in 2Z^3 + (1,1,1), a point of B
+assert volQ == Fr(4, 8)                                                      # vol TO_s / 8
+# the two layers are boxes of Proposition 3: the TO tiling's halves in [0,2]x[0,2]x[0,1]
+def tiling_halves(m):
+    e = tuple(x + (x % 2) for x in m); o = tuple(x + 1 - (x % 2) for x in m)  # the all-even and the all-odd corner of the cube at m
+    return [[tuple(e[k] + (o[k] - e[k]) * q[k] for k in range(3)) for q in QX], [tuple(o[k] + (e[k] - o[k]) * q[k] for k in range(3)) for q in QX]]
+box = {frozenset(H) for m in [(a, b, 0) for a in (0, 1) for b in (0, 1)] for H in tiling_halves(m)}
+assert len(box) == 8
+for z, f in [(-1, lambda p: (p[0] + 1, p[1] + 1, p[2] + 1)), (1, lambda p: (p[0] + 1, p[1] + 1, 1 - p[2]))]:
+    layer = {frozenset(f(p) for p in V) for _, s, V in halves if s[2] == z}
+    assert layer == box, z
+# and the inner/outer halves are the TO tiling's own halves (Proposition 1(c))
+til = {frozenset(H) for m in [(a, b, c) for a in (-1, 0) for b in (-1, 0) for c in (-1, 0)] for H in tiling_halves(m)}
+assert til == {frozenset(V) for _, _, V in halves}
+print('grand cube (Corollary 1), exact: 16 halves, volume 16 x 1/2 = 8; 120 pairs separated; 8 inner = TO (volume 4); '
+      '8 outer = eighths of TO_s, s in B; both layers = the box of Proposition 3; PASS')
+
 # ======================= Figure 1: the half-cube =======================
-cv = Canvas(1960, 'The half-cube', 'Goldberg’s 7-XVII in its cube case, the DICTO Octahedron Heptahedron: two make the cube, '
+cv = Canvas(2240, 'The half-cube', 'Goldberg’s 7-XVII in its cube case, the DICTO Octahedron Heptahedron: two make the cube, '
             'eight make the truncated octahedron; one tiling, grouped in twos or in eights', MARK, GOLD)
 Y0 = cv.top; CW = (W - 120) / 4; RH = 860
 
@@ -70,7 +119,7 @@ cv.panel(60 + 3 * CW, Y0, CW, RH, img(s, 20, 32), 'Eight make the truncated octa
          'the Voronoi cell of bcc (black dots) in its 8 cubes; far halves glass', lh=270)
 
 # (e) second grouping: a box of 4 cubes, its 8 halves pulled apart a little; (f) free diagonals, cubes pulled apart
-Y1 = Y0 + RH + 40; CW2 = (W - 120) / 2; RH2 = cv.bottom - Y1
+Y1 = Y0 + RH + 40; CW2 = (W - 120) / 3; RH2 = cv.bottom - Y1
 s = Scene(); bc = np.array([1, 1, 0.5])
 for m in [(a, b, 0) for a in (0, 1) for b in (0, 1)]:
     u = tuple(int(x) % 2 for x in m)
@@ -86,6 +135,16 @@ for m in [(a, b, c) for a in (0, 1) for b in (0, 1) for c in (0, 1)]:
     s.solid(half(m, u, True), YEL, shift=sh); s.glass(half(m, u, False), alpha=0.3, shift=sh)
 cv.panel(60 + CW2, Y1, CW2, RH2, img(s, 22, 30), 'Free diagonals (Proposition 2)',
          'each cube cut on any one of its 4 body diagonals; one choice shown, cubes pulled apart')
+# (g) the grand cube (Corollary 1): 16 halves fill the cube of edge 2; inner 8 = the truncated octahedron, outer 8 pulled out
+YELL = YEL * 0.55 + 0.45
+s = Scene(); s.glass(cube_faces((-1, -1, -1), 2), alpha=0.22, enclosing=True)
+for sg in S8:
+    s.solid([F * sg for F in QF], YEL if np.prod(sg) > 0 else YEL2)
+    s.solid([sg - F * sg for F in QF], YELL, shift=0.62 * sg)
+    s.point(1.62 * sg, **BCC)
+s.point((0, 0, 0), **BCC)
+cv.panel(60 + 2 * CW2, Y1, CW2, RH2, img(s, 17, 14), 'Sixteen make the cube of edge 2 (Corollary 1)',
+         'inner 8: the truncated octahedron in the cube (glass); outer 8, light, pulled out: eighths of the next ones')
 e = cv.save(f'{OUT}/fig1-halfcube.png'); print('figure 1 panels touching their edge:', e); assert not any(e)
 
 # ======================= Figure 2: the lattice ladder =======================
