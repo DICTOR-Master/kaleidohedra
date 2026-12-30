@@ -1,0 +1,34 @@
+# The tree of the entry heptahedra-angle-shells-lean (branch v2-with-dodecahedron, commit effb858)
+# with the library DodAngles of the paper "The Dodecahedron Build of the DICTO Heptahedra Has No Totient Formula".
+name = "HeptaAngleShells"
+version = "0.1.0"
+defaultTargets = ["HeptaAngles", "HeptaFormula", "HeptaGnomon", "Challenge", "Solution", "DodAngles"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.35.0-rc2"
+
+[[lean_lib]]
+name = "HeptaAngles"
+globs = ["HeptaAngles.+"]
+
+[[lean_lib]]
+name = "HeptaFormula"
+globs = ["HeptaFormula.+"]
+
+[[lean_lib]]
+name = "HeptaGnomon"
+globs = ["HeptaGnomon.+"]
+
+[[lean_lib]]
+name = "Challenge"
+roots = ["Challenge"]
+
+[[lean_lib]]
+name = "Solution"
+roots = ["Solution"]
+
+[[lean_lib]]
+name = "DodAngles"
+globs = ["DodAngles.+"]

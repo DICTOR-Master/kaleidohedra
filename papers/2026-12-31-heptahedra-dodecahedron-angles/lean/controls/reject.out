@@ -1,0 +1,32 @@
+controls/Reject.lean:9:31: error: unsolved goals
+⊢ 36 = 0
+controls/Reject.lean:11:103: error: unsolved goals
+⊢ False
+controls/Reject.lean:15:2: error: Tactic `decide` proved that the proposition
+  (axisG.all fun g => axisG.all fun g2 => decide (g2 = g) || sepP g g2 || sepP g2 g) = true
+is false
+controls/Reject.lean:17:55: error: unsolved goals
+⊢ 12 * psi 1 + 6 = 12 * psi 1 + 5
+controls/Reject.lean:19:37: error: Tactic `decide` proved that the proposition
+  axT.all cert4 = true
+is false
+controls/Reject.lean:25:17: error: Tactic `decide` proved that the proposition
+  (midT.all fun T =>
+      decide (0 < (eVec T).1) && decide (0 < (eVec T).2.1) && decide (0 < (eVec T).2.2) ||
+            decide ((eVec T).1 < 0) && decide ((eVec T).2.1 < 0) && decide ((eVec T).2.2 < 0) ||
+          decide ((eVec T).1 = 0) && decide ((eVec T).2.1 = 0) ||
+        decide ((eVec T).1 = 0) && decide ((eVec T).2.2 = 0)) =
+    true
+is false
+controls/Reject.lean:27:48: error: Tactic `decide` proved that the proposition
+  (2, 2, 2) ∉ wcoef 1
+is false
+controls/Reject.lean:30:48: error: Tactic `decide` proved that the proposition
+  (1, 4, 0) ∉ wcoef 1
+is false
+controls/Reject.lean:32:38: error: Tactic `decide` proved that the proposition
+  coprimeUpTo 10 12 = 4
+is false
+controls/Reject.lean:34:76: error: Tactic `decide` proved that the proposition
+  fDb 1 = fDb 1 - 1
+is false

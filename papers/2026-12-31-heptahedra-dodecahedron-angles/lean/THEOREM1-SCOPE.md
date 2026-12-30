@@ -1,0 +1,63 @@
+# Theorem 1 (no formula in the class 𝒯): scope of a Lean proof
+
+Status, 31 December 2026: **not attempted.** Of the three number-theoretic lemmas used in the proof
+(paper, Section 7), Lemma 6 is proved here (`DodAngles.PartialTotient`); Lemmas 7 and 8 are not elementary
+and are not proved. Theorem 1 also rests on Theorem 4(e), which rests on the exact decisions of Theorems
+4(a), 4(b) and on Theorem 5(a). So it cannot be attempted on this pass.
+
+## What is already in Lean (this folder and the entry [3], commit effb858)
+
+| needed by Theorem 1 | Lean |
+|---|---|
+| Theorem 2, `a(n) = F(n) − X(n)`, `X(n) ≥ 0`, real definitions | `DodAngles.dodecahedron_identity` |
+| `F ∈ 𝒯` (needs only the definition of `F`) | `dodecahedronBound` (Challenge.lean of [3]); membership in 𝒯 not stated |
+| Proposition 2 (presence) | `DodAngles.presence` |
+| Lemma 6 (`φ_ρ(m) = ρ φ(m) + O(2^ω(m))`, and the `O(x log x)` in progressions) | `DodAngles.phiRho_sub`, `DodAngles.sum_phiRho_sub` |
+| Lemmas 3, 4 (used by Theorem 4) | `DodAngles.axis_count`, `DodAngles.one_cone` (exact model) |
+| Table 1 maps A, B, family L | `Lcount_eq`, `plane_axis` in [4] (L only); A, B not in Lean |
+
+## Definitions still to write
+
+1. **Quasi-polynomial**: `q : ℕ → ℚ` with a period `P ≥ 1` and coefficients `c_i : Fin P → ℚ` such that
+   `q n = Σ_{i ≤ d} c_i (n mod P) · n^i`.
+2. **Periodic coefficient** `e : ℕ → ℚ` with a period.
+3. **Partial totient term** `n ↦ φ_ρ(a n + b)` for rational `a > 0`, `b`, `ρ ∈ (0, 1]`, counted only where
+   `a n + b` is a positive integer (`DodAngles.phiRho` gives `φ_ρ` for real `ρ ≥ 0`).
+4. **The class 𝒯**: `f ∈ 𝒯 ↔ ∃ P ≥ 1, ∃ q, ∃ K, ∃ (e_k, a_k, b_k, ρ_k)_{k<K}, ∀ᶠ n, f (n + P) − f n = q n + Σ_k e_k n · φ_{ρ_k}(a_k n + b_k)`.
+   About 60 lines with the closure lemmas (sums `Σ φ_ρ(m)` over ranges with linear ends lie in 𝒯; sums and
+   scalar multiples of members are members), which the theorem needs only for `F` (one lemma, ~150 lines:
+   `F(n + P) − F(n)` as a signed sum of boundedly many totient values with periodic indicators).
+
+## Lemmas still to prove
+
+| lemma | content | elementary? | Mathlib support (v4.35.0-rc2) | estimate (lines) |
+|---|---|---|---|---|
+| Mean value of `φ` and of `φ_ρ` in a residue class modulo a prime, with its local factor `u_p` | `Σ_{n≤N, n≡r} φ_ρ(a n + b) = C N² u_p(r) u_{p′}(r′) + O(N log N)` | yes, but long | `ArithmeticFunction.moebius`, `sum_Ioc_mul_eq_sum_sum`, `sum_Ioc_sigma0_eq_sum_div`, `harmonic_le_one_add_log`, `hasSum_zeta_two` (`ζ(2) = π²/6`), `AbelSummation`; **no** asymptotic for `Σ_{m≤x} φ(m)` (Mertens) was found by search | 600–1000 |
+| The formula side: mixed difference of every term of 𝒯 is `O(N log N)` on the quadruple `𝒬_0` | from the mean values and the choice of `p, p′, c, c′` | yes | as above | 300–500 |
+| **Lemma 7** (golden coincidences as lattice points) | `N(S, S′)` on the line `t_0 + ℤ τ`, cut by the window polygon of the linear pair; Lipschitz section functions `Λ_{g,c}`; content and parity periodic with modulus `G = 2^α 3^β` | no: needs the window polygons of Theorem 4(a) for the 48 linear pairs (exact, but not in Lean), integer points on a segment, a Möbius sum over `6 gcd(S, S′)` | lattice arithmetic (`Int.emod`, `ZMod`), Lipschitz functions exist (`LipschitzWith`); no polygon / lattice-segment counting | 1500–2500 |
+| **Lemma 8** (mixed differences of `Z_{ℓℓ′}`, `12 L`, `R_X`) | survivors and the rest; partial summation; `Σ_{g≤x, g≡γ} g ω(g) = c(γ) x² + O(x log x)`; `O(N^{3/2} log² N)` bounds | no: analytic, with Lemma 7(ii) as input | `AbelSummation`, `Asymptotics.IsBigO`, `Finset.sum` manipulation | 2000–4000 |
+| **Theorem 4(e)**: `X = 12(A + B) + 12 L + R_X`, `Σ_{n≤N} |R_X(n)| = O(N^{11/6+ε})`, `X(n) = O(n^{1+ε})` | needs Theorem 4(a)–(d) and Theorem 5 | no | see below | dominant |
+| Theorem 4(a), (b): the windows of all 2256 ordered pairs and 6768 wall positions | cylindrical decomposition over ℚ(√5), 26,436 critical factors with Sturm counts, 25,380 bands | finite, but a certificate checker is needed: Sturm sequences over ℚ (Mathlib has only `List.SignVariations` and a Sturm-type count in modular forms, no Sturm theorem for real roots), resultants and discriminants over ℚ (`Polynomial.resultant` exists), sample-point sign evaluation over ℚ(√5) (exact `ℤ[φ]` arithmetic of [3] can be reused) | 5000–15000, plus data files of the decomposition (far more than one module of 110 s: must be split into hundreds of kernel-checked certificate modules) |
+| Theorem 4(c), (d): the decomposition of `X(n)` and `κ(n) ≤ C (I_q(n) + n^{1/2+ε})` | the families of Tables 1 and 2, 24 fixed links, the four cases for `κ` | partly finite, partly divisor counting | needs a divisor bound `τ(n) = O(n^ε)` (not in Mathlib; `Nat.card_divisors_le_self` only) | 2000–4000 |
+| Theorem 5(a): `I_q(n) = O(n^{1+ε})`, `Σ_{n≤N} I_q(n) = O(N^{11/6+ε})` | norms and contents in `ℤ[φ]`, divisor bound in `ℤ[φ]` (class number one), counts of `c′U − cW = d` in boxes | no | `ℤ[φ]` as `Zsqrtd`/`NumberField` exists, unique factorisation of `ℤ[φ]` not packaged for this use; divisor bound in `ℤ[φ]` absent | 3000–6000 |
+| The lower-bound construction of Section 7 (`N_A(S, S′) ≥ S/40 − 2`, content 1, primitivity, presence) | explicit triples on a line | yes | — | 200–400 |
+| Assembly (choice of `p, p′, u, u′`, transfer, contradiction) | | yes | `Nat.exists_infinite_primes`, CRT (`Nat.chineseRemainder`) | 400–700 |
+
+## Size estimate
+
+Without Theorem 4(a)–(e) and Theorem 5(a): about 5,000–9,000 lines (definitions, mean values, Lemmas 7
+and 8, the construction, the assembly). With them: about 15,000–35,000 lines and a certificate format for
+the cylindrical decomposition. A shortcut that avoids Theorem 4(e) is not available from what is proved:
+Theorem 3 (Pila) gives `X(n) = O(n^{3/2+ε})` pointwise, which still forces `deg q ≤ 1`, but the transfer
+needs `Σ_{n≤N} |R_X(n)| = o(N²)` for the remainder after the golden part, and the pointwise bound only
+gives `O(N^{5/2+ε})`.
+
+## Order of work, if undertaken
+
+1. The class 𝒯 and `F ∈ 𝒯` (small).
+2. Mean values of totient terms in residue classes; the formula side (no geometry).
+3. The construction of Section 7 (finite, independent).
+4. Lemma 7 for the two maps `A`, `B` once the 48 linear windows are certified (the linear pairs are the
+   easy half of Theorem 4(a): polygons, no conics).
+5. Lemma 8.
+6. Theorem 4(a)–(e) and Theorem 5(a), the bulk.
