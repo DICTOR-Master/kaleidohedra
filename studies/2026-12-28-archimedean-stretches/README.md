@@ -375,6 +375,7 @@ icosidodecahedron themselves (belts of 8; of 12; every dihedral angle without co
   the cube's three caps and the truncated tetrahedron's four caps off the symmetric positions (Dehn-zero in every position).
 - **Seven Dehn-zero cap leads undecided** (caps.json rows 9, 10, 11, 12, 13, 53, 75; row 8 is excluded, row 50 fills space since 30 Dec). Obstacle: no
   general method decides whether one polyhedron tiles space; edge configurations, length balance, prism sections and Lemma 3 do not decide them.
+  > Superseded for rows 13 and 53 (30 Dec, later): both DO NOT FILL SPACE, see "ROWS 13, 53 (AND 10, 11) BY FORCED PATCHES (30 Dec)" below. Rows 10, 11 stay OPEN.
 - Exact coordinates of the equal-edged stretch itself (λ = e/|a|) are not stored for all 52 rows. Proposition 1 makes the face structure exact without
   them; `tiling.py` builds them exactly (field extended by √2 or √3) for the four tilers.
 - Closed 29 Dec evening: general directions (no exceptional set left), snub caps' Dehn invariant (exact proof), chamfered tetrahedron (exact corners),
@@ -748,6 +749,8 @@ VERDICTS.
 | 53 | truncated tetrahedron, four caps, C3v, 18/30/14 | OPEN; the same class EXCLUDED |
 | 75 | truncated octahedron, three caps, C3v, 24/36/14 | DOES NOT FILL SPACE, PROVED (follow-up section "T3 TIE: ROW 75 DECIDED") |
 
+> Superseded for rows 13 and 53 (30 Dec, later): both DO NOT FILL SPACE, see "ROWS 13, 53 (AND 10, 11) BY FORCED PATCHES (30 Dec)" below. Rows 10, 11 stay OPEN.
+
 OBSTACLE for rows 9-13 and 53 (row 75: see the follow-up section below). The tilings outside the class are: non-face-to-face tilings (a face covered by parts of several faces, as
 the merged 2e edges of these solids invite), tilings with two or more tile orbits, and stabilisers containing rotations. Each
 needs a neighbour (corona) enumeration with sliding contacts, which is not written. (Row 75 was finished from Lemma 3; next section.)
@@ -799,11 +802,14 @@ in the log, each checkable by hand.
 ROW 75 VERDICT. Does not fill space, PROVED (impossibility). The other cap rows of T3 (9-13, 53) stay OPEN as above. Prior art:
 tilings by this solid, or a proof that it does not tile, not found in the sources checked (library queries above).
 
+> Superseded for rows 13 and 53 (30 Dec, later): both DO NOT FILL SPACE, see "ROWS 13, 53 (AND 10, 11) BY FORCED PATCHES (30 Dec)" below. Rows 10, 11 stay OPEN.
+
 With Claude (Anthropic).
 
 ## CAPS 9-13, 53 BY FORCED NEIGHBOURS (30 Dec)
 
 > Superseded for row 9 (30 Dec, later): row 9 DOES NOT FILL SPACE, see "ROW 9 BY COLUMNS (30 Dec)" below. Rows 10, 11, 13, 53 stay OPEN.
+> Superseded for rows 13 and 53 (30 Dec, later): both DO NOT FILL SPACE, see "ROWS 13, 53 (AND 10, 11) BY FORCED PATCHES (30 Dec)" below. Rows 10, 11 stay OPEN.
 
 PURPOSE. Try the exact local method that decided row 75 on the six Dehn-zero cap leads still open: rows 9-13 (cube, three caps)
 and 53 (truncated tetrahedron, four caps, C3v). Controls: row 50 (fills space, known) must not be excluded; row 8 (fills space in
@@ -988,5 +994,131 @@ FILES. `scripts/t3_row9_columns.py` (reuses `scripts/t3_caps_forced.py`, `script
 FINAL: row 9 DOES NOT FILL SPACE — conditional on the edge lemma and the exact configuration list of the T3 sections (reused, not
 re-derived here) and on the exact checks of `results/t3_row9_columns.log` (FINAL ok). Row 9 thus joins row 12 as excluded; rows
 10, 11, 13, 53 stay OPEN as stated above.
+
+> Superseded for rows 13 and 53 (30 Dec, later): both DO NOT FILL SPACE, see "ROWS 13, 53 (AND 10, 11) BY FORCED PATCHES (30 Dec)" below. Rows 10, 11 stay OPEN.
+
+With Claude (Anthropic).
+
+## ROWS 13, 53 (AND 10, 11) BY FORCED PATCHES (30 Dec)
+
+PURPOSE. Try the row 9 steps (forced neighbours, a new face lemma, propagation, an obstruction) on the cap leads still open after
+"ROW 9 BY COLUMNS": rows 13 and 53, then 10 and 11. Exact arithmetic decides everything (mq.py numbers; sympy for the recheck);
+floats only propose interior points and pre-select pairs of edges or faces to test (a pre-selection can skip a test, never cause
+an exclusion).
+
+**VERDICTS.**
+| row | solid | verdict |
+|---|---|---|
+| 13 | cube, three caps, C2v, 14/24/12 | **DOES NOT FILL SPACE, PROVED** (any number of orbits, mirror copies allowed): no tile can lie at corner 0 of face 7 |
+| 53 | truncated tetrahedron, four caps, C3v, 18/30/14 | **DOES NOT FILL SPACE, PROVED** (same scope): the neighbour across anchor square 2 and the neighbour at corner 0 of face 0 cannot both exist; all 3 × 2 choices checked |
+| 10 | cube, three caps, C2v, prism over the hexagon 2,1,1,1,1,1 | OPEN, at step (a): nothing is forced (below) |
+| 11 | cube, three caps, C2v, prism over an equilateral heptagon | OPEN, at step (a): nothing is forced (below) |
+
+METHOD (`scripts/t3_rows_forced.py`; reuses `t3_caps_forced.py` and `mq.py`).
+1. Edge lemma and configuration lists of the T3 sections, reused: at a generic point of an edge line of a tiling the angles there
+   sum to 360°, or to 180° beside the face of another tile; a class is FACE-CAPABLE if it occurs in a 180° configuration.
+2. Anchor faces (no face-capable edge), steps (A1), (A2) of "CAPS 9-13, 53 BY FORCED NEIGHBOURS", reused: across an anchor face
+   lies exactly one face of one neighbour, from a finite exact list.
+3. CORNER LEMMA (new; it contains the row 9 semi-anchor lemma, which used it at the corners of squares 1, 2, 7). Let c be a corner
+   of a face f of S, of angle α, at which neither edge E1, E2 of f is face-capable, and suppose every face of S that can touch f has
+   all its corners ≥ α. Then exactly one face of another tile touches f near c; it has a corner at c of angle α with its two sides
+   along E1 and E2.
+   Proof. (a) At a generic point of open E1 or E2 no face of another tile has that point in its relative interior (the edge would
+   lie inside a face; its class is in no 180° configuration). (b) A touching face containing c in its relative interior, or in the
+   relative interior of one of its sides, would contain points of open E1 or E2 in its relative interior: the open half-disc it
+   has at c meets the wedge of f (α < 180°) only if one of the rays E1, E2 enters it. So c is a corner of every touching face that
+   contains it; such a corner cannot cross the ray E1 or E2 (its interior would contain points of open E1 or E2), so these corners
+   lie in the wedge of f and, since the touching faces cover f near c, they fill it with disjoint interiors. Each is ≥ α: there is
+   exactly one, of angle α, filling the wedge. (c) An anchor face of another tile touching f contains f (A1); this is excluded
+   exactly where f is wider or larger than every anchor face. ∎
+   The neighbour at c is then one of finitely many rigid placements: a touchable face of a copy, a corner of it of angle α, its two
+   sides on the rays E1, E2 (two ways), outward normals opposite, proper or improper. All are enumerated exactly.
+4. CONTACT CHECK (exact) for two tiles with disjoint interiors: (i) an edge of one lying in a face plane of the other and meeting the
+   open face must be face-capable; (ii) collinear edges sharing a segment must occur together in one configuration (360°, or 180°
+   with a face). Every candidate is filtered by overlap (exact interior point) and the contact check with S.
+5. FIRST CORONA. In a tiling, S has one neighbour from each obligation's list (anchor faces, and corners where the corner lemma
+   applies), and these neighbours are pairwise compatible (no exact common interior point, contact check passed; one tile may serve
+   two obligations). All joint choices are searched exhaustively; if none exists, S lies in no tiling. The smallest unsatisfiable set
+   of obligations is printed with the exact reason for each pair, and every pair is confirmed again by an independent recheck
+   (sympy, separate code: dihedral angles recomputed from face normals, collinear overlap, a sample point strictly inside a face, or
+   the interior point re-tested against both tiles).
+6. Where the first corona is consistent (the controls): exhaustive search (D) of a patch in which every tile within the radius
+   meets every obligation.
+Steps (b) propagation and (c) a hole were not needed: for rows 13 and 53 the obstruction appears already in the first corona, as
+forced overlaps and contact failures. Step (a) was done with the corner lemma; the earlier forced patches (45 tiles for row 13; 33
+tiles for row 53) used anchor faces only, which is why they were consistent.
+
+ROW 13 DOES NOT FILL SPACE (log `results/t3_rows_forced-13-row.log`, recheck `-13-recheck.log`). S = Q + K, Q = [-1,1]³ (e = 2),
+a = √6/3. Face 7 is the square z = 1 + a, -1 ≤ x ≤ 1, -1 + a ≤ y ≤ 1 + a; its edges x = ±1 have angle 129.23°, its edge y = 1 + a
+90°, its edge y = -1 + a 135° (shared with the trapezoid face 4, an anchor). Only 90° is face-capable (configurations 90 + 135 +
+135, 90 + 129.23 + 140.77, 2 × 116.57 + 126.87, 4 × 90, face + 2 × 90).
+- Corner c = (1, -1 + a, 1 + a) of face 7 has edges 129.23° and 135°: the corner lemma applies (the touchable faces are the six
+  rectangles 0, 1, 2, 7, 8, 11, all corners 90°; the rhombi and trapezoids are anchors narrower than face 7). 48 placements, 2
+  distinct survivors, both mirror copies with their square face 0 exactly on face 7: x ↦ (-y, z, x) + (-√6/6, √6/2, 3 + a) and
+  x ↦ (z, y, x) + (√6/6, √6/2, 3 + a).
+- Across anchor face 4 the neighbour is forced (unique; previous section): X4 = S + (0, -2, 2). X4 has 129.23° edges on the
+  vertical lines x = ±1, y = -1 + a, for 1 + a ≤ z ≤ 3 + a (images of the edges x = ±1 of face 8).
+- Each survivor has a 135° edge on one of these two lines, 1 + a ≤ z ≤ 5 + a. The common segment carries 129.23° and 135°, which
+  are in no configuration (135° occurs only in 90 + 135 + 135, 129.23° only in 90 + 129.23 + 140.77). So no tile can lie at
+  corner c of face 7 beside X4: S tiles nothing. ∎ (Independent recheck: both pairs CONFIRMED.)
+
+ROW 53 DOES NOT FILL SPACE (log `results/t3_rows_forced-53-row.log`, recheck `-53-recheck.log`; all coordinates rational).
+S = P + K, P the truncated tetrahedron (permutations of (3,1,1), even number of minus signs; e = 2√2). Face-capable: 70.53° and
+109.47° (the only 180° configuration is face + 70.53 + 109.47).
+- Face 0 is a trapezoid (sides 2e, e, e, e; normal ∝ (-5, 1, 1)); its long side has 141.06°, its legs 125.26°, its short side
+  109.47°. Its base corner 0 (60°) has edges 141.06° and 125.26°: the corner lemma applies (touchable faces: triangles of side e
+  and 2e, trapezoids, hexagons, all corners ≥ 60°; the anchor squares are narrower). 36 placements, 2 distinct survivors: a proper
+  copy with a unit triangle (face 5) at the corner, translation (-70/9, -10/9, 20/9); or a mirror copy with its big triangle
+  (face 12, side 2e) covering face 0 and overhanging its short side, translation (-64/9, 2/9, 2/9).
+- Across anchor square 2: the 3 candidates of the previous section, all mirror copies with translation (-16/3, -16/3, 8/3).
+- All 6 pairs are incompatible: 4 share an exact interior point (e.g. candidate 0 of square 2 and the big-triangle copy:
+  (-16/3, -4/3, 5/3)); in the other 2 a 141.06° edge, resp. a 125.26° edge, of the square-2 neighbour lies in the plane of a
+  hexagon of the big-triangle copy and crosses its interior (e.g. the edge (-8, -2, 4)-(-4, -2, 0) runs from a corner of that
+  hexagon into it: its direction (1, 0, -1) = (1/3)(4, 1, 1) + (1/3)(-1, -1, -4), the hexagon's sides there having directions (4, 1, 1) and
+  (-1, -1, -4)).
+  So S has no compatible pair of neighbours there: S tiles nothing. ∎ (Independent recheck: all 6 pairs CONFIRMED.)
+- The earlier exhaustive anchor-only search (27 joint choices, consistent 33-tile patch) is not contradicted: it did not use the
+  corner obligations.
+
+ROWS 10 AND 11 STAY OPEN (logs `-10-row.log`, `-11-row.log`). Both are right prisms (cube rows with K in a face plane). They have no
+anchor face (every face has a 90° edge) and no corner at which both edges are non-face-capable: their non-face-capable edges are the
+lateral edges at the polygon's non-right angles (row 10: 120°, 150°; row 11: 105°, 135°, 165°), parallel to the axis, never two at
+one corner of a face (row 10 faces 5, 6, 7 and row 11 faces 0, 1, 4, 5, 7 have two OPPOSITE such edges, the others at most one).
+So steps (a) and (b) force nothing. The exact step where the method stops: across a lateral face, a neighbour's face has an edge on
+the axis line E1 (and E2), but may slide along it; the neighbours form one-parameter families, and deciding them needs a corona
+enumeration with sliding contacts (intervals of the slide allowed by the configurations and by non-overlap), not written. Known
+partial results stand: no tiling with all axes parallel (29 Dec), no isohedral face-to-face tiling with trivial or mirror
+stabiliser (T3).
+
+CONTROLS (all pass).
+- Truncated octahedron, rhombic dodecahedron (tile; every face an anchor): first corona consistent; exhaustive search within half a
+  diameter finds consistent patches (15 and 13 tiles); nothing excluded (`-TO-row.log`, `-RD-row.log`).
+- Elongated dodecahedron (tiles; positive control for the CORNER LEMMA, which applies at the 8 hexagon tips, angle 109.47°, edges
+  120°): one candidate per tip, 2 per anchor rhombus; first corona consistent; consistent patch of 37 tiles (`-x-ED.log`).
+- Row 50 (fills space; not face to face): no anchor face and no corner lemma, nothing forced, not excluded (`-50-row.log`). Its
+  known tiling (section "Row 50 fills space", index 60) passes the overlap and contact checks for all 132 pairs of nearby tiles,
+  among them 96 partial face contacts; density check 6 vol S = |det| of the period lattice = 960 (`-x-tiling50.log`). So the contact
+  check accepts a genuine non-face-to-face tiling.
+- Row 8 (fills space in no arrangement): excluded (anchor face 3 has no candidate) (`-8-row.log`). Row 12: excluded (anchor face 11)
+  (`-12-row.log`).
+- Row 9 (does not fill space, previous section): also excluded by the first corona, smallest unsatisfiable set: triangle 3 and the
+  corner neighbours of faces 0, 1, 2 (`-9-row.log`). A second, local proof, consistent with "ROW 9 BY COLUMNS".
+- Note (RECHECK): the first version of the independent recheck did not confirm the two row 53 contact pairs; its point-in-face test
+  ignored that a mirror image reverses the order of a face's corners. Fixed (orientation taken from the face itself); all pairs then
+  confirmed. The main check was not affected (it takes the orientation from each polygon).
+
+PRIOR ART. The corner step is the face-matching step of corona (Heesch-type) enumerations and of Delone's method, made exact; not
+claimed as new. Tilings by these solids, or proofs that they do not tile: not found in the sources checked for the T3 sections.
+
+FILES. `scripts/t3_rows_forced.py`; `results/t3_rows_forced-{13,53,8,9,10,11,12,50,TO,RD}-row.log`,
+`results/t3_rows_forced-{13,53}-recheck.log`, `results/t3_rows_forced-x-ED.log`, `results/t3_rows_forced-x-tiling50.log` (all FINAL ok).
+Run (compute host, scripts/, each call under 110 s): `python t3_rows_forced.py ../results row R` for R in 13 53 8 9 10 11 12 50;
+`python t3_rows_forced.py ../results recheck R` for R in 13 53; `RAD=1/2 python t3_rows_forced.py ../results row TO` (and RD);
+`RAD=1/2 python t3_rows_forced.py ../results ED x`; `python t3_rows_forced.py ../results tiling50 x`.
+
+FINAL: rows 13 and 53 DO NOT FILL SPACE — conditional on the edge lemma and the exact configuration lists of the T3 sections, the
+anchor steps (A1), (A2) of "CAPS 9-13, 53 BY FORCED NEIGHBOURS" (reused, not re-derived here), the corner lemma above, and the exact
+checks of the logs listed (all FINAL ok, every pair of both certificates confirmed by the independent recheck). Rows 10 and 11 stay
+OPEN (nothing is forced: no anchor face, no corner with two non-face-capable edges; sliding contacts not enumerated).
 
 With Claude (Anthropic).

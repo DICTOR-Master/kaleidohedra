@@ -1,0 +1,23 @@
+=== row 50 (row 50): truncated tetrahedron, 4 caps, Td; field of the true solid: [1]
+PASS row 50: V/E/F 12/18/8 = caps.json 12/18/8
+PASS row 50: the exact corners equal caps.json corners_float (6 digits)
+  angle class 0: 70.5288 deg, cos^2 1/9, sign of cos +1, 6 edges, length 12 e
+  angle class 1: 109.4712 deg, cos^2 1/9, sign of cos -1, 12 edges, length 12 e
+  configuration 2 x 70.53 + 2 x 109.47  exact True
+  configuration face + 1 x 70.53 + 1 x 109.47  exact True
+PASS row 50: every configuration proved exactly  2 configurations
+  face-capable classes (may lie inside a face of another tile): 70.53, 109.47
+  face 0: normal (-4.0, -4.0, -4.0), 6 sides ['1', '2', '1', '2', '1', '2'] (e), edge angles [109.47, 70.53, 109.47, 70.53, 109.47, 70.53]
+  face 1: normal (-4.0, 4.0, 4.0), 6 sides ['2', '1', '2', '1', '2', '1'] (e), edge angles [70.53, 109.47, 70.53, 109.47, 70.53, 109.47]
+  face 2: normal (-4.0, -4.0, 4.0), 3 sides ['1', '1', '1'] (e), edge angles [109.47, 109.47, 109.47]
+  face 3: normal (-4.0, 4.0, -4.0), 3 sides ['1', '1', '1'] (e), edge angles [109.47, 109.47, 109.47]
+  face 4: normal (4.0, -4.0, 4.0), 6 sides ['1', '2', '1', '2', '1', '2'] (e), edge angles [109.47, 70.53, 109.47, 70.53, 109.47, 70.53]
+  face 5: normal (4.0, 4.0, -4.0), 6 sides ['2', '1', '2', '1', '2', '1'] (e), edge angles [70.53, 109.47, 70.53, 109.47, 70.53, 109.47]
+  face 6: normal (4.0, -4.0, -4.0), 3 sides ['1', '1', '1'] (e), edge angles [109.47, 109.47, 109.47]
+  face 7: normal (4.0, 4.0, 4.0), 3 sides ['1', '1', '1'] (e), edge angles [109.47, 109.47, 109.47]
+  anchor faces: []
+  row 50: no anchor face and no corner to which the corner lemma applies: nothing is forced
+PASS row 50 (fills space): not excluded  nothing forced
+time 1.9 s
+RESULT {"50": {"obligations": {}, "result": "nothing forced"}}
+FINAL ok

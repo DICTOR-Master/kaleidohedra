@@ -1,0 +1,69 @@
+=== row 13 (row 13): cube, 3 caps, C2v; field of the true solid: [1, 6]
+PASS row 13: V/E/F 14/24/12 = caps.json 14/24/12
+PASS row 13: the exact corners equal caps.json corners_float (6 digits)
+  angle class 0: 90.0000 deg, cos^2 0, sign of cos +0, 6 edges, length 7 e
+  angle class 1: 116.5651 deg, cos^2 1/5, sign of cos -1, 4 edges, length 4 e
+  angle class 2: 126.8699 deg, cos^2 9/25, sign of cos -1, 2 edges, length 2 e
+  angle class 3: 129.2315 deg, cos^2 2/5, sign of cos -1, 4 edges, length 4 e
+  angle class 4: 135.0000 deg, cos^2 1/2, sign of cos -1, 4 edges, length 6 e
+  angle class 5: 140.7685 deg, cos^2 3/5, sign of cos -1, 4 edges, length 4 e
+  configuration 2 x 116.57 + 1 x 126.87  exact True
+  configuration 1 x 90.00 + 2 x 135.00  exact True
+  configuration 1 x 90.00 + 1 x 129.23 + 1 x 140.77  exact True
+  configuration 4 x 90.00  exact True
+  configuration face + 2 x 90.00  exact True
+PASS row 13: every configuration proved exactly  5 configurations
+  face-capable classes (may lie inside a face of another tile): 90.00
+  face 0: normal (-4.0, 0.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [90.0, 140.77, 140.77, 90.0]
+  face 1: normal (0.0, -4.0, 0.0), 4 sides ['1', '2', '1', '2'] (e), edge angles [90.0, 135.0, 90.0, 90.0]
+  face 2: normal (0.0, 0.0, -4.0), 4 sides ['1', '2', '1', '2'] (e), edge angles [90.0, 135.0, 90.0, 90.0]
+  face 3: normal (-2.449489742783178, 0.0, 2.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [116.57, 129.23, 126.87, 140.77]  ANCHOR
+  face 4: normal (0.0, -2.449489742783178, 2.449489742783178), 4 sides ['2', '1', '1', '1'] (e), edge angles [135.0, 116.57, 135.0, 116.57]  ANCHOR
+  face 5: normal (-2.449489742783178, 2.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [140.77, 126.87, 129.23, 116.57]  ANCHOR
+  face 6: normal (0.0, 2.449489742783178, -2.449489742783178), 4 sides ['1', '1', '1', '2'] (e), edge angles [116.57, 135.0, 116.57, 135.0]  ANCHOR
+  face 7: normal (0.0, 0.0, 4.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [129.23, 90.0, 129.23, 135.0]
+  face 8: normal (0.0, 4.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [129.23, 90.0, 129.23, 135.0]
+  face 9: normal (2.449489742783178, 0.0, 2.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [140.77, 126.87, 129.23, 116.57]  ANCHOR
+  face 10: normal (2.449489742783178, 2.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [116.57, 129.23, 126.87, 140.77]  ANCHOR
+  face 11: normal (4.0, 0.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [140.77, 140.77, 90.0, 90.0]
+  anchor faces: [3, 4, 5, 6, 9, 10]
+  anchor face 3: 1 candidates
+  anchor face 4: 1 candidates
+  anchor face 5: 1 candidates
+  anchor face 6: 1 candidates
+  anchor face 9: 1 candidates
+  anchor face 10: 1 candidates
+  corner lemma: face 0 corner 2 (edges 140.77, 140.77; angle 90.00): placements 48, rejected {'collinear edges': 28}, distinct candidates 5
+     its face 0, det -1, t = ('-4', '-1/3*sqrt6', '-1/3*sqrt6')
+     its face 1, det -1, t = ('-3 + -1/6*sqrt6', '-1 + -1/6*sqrt6', '-1/3*sqrt6')
+     its face 1, det 1, t = ('-3 + -1/6*sqrt6', '-1/3*sqrt6', '-1 + -1/6*sqrt6')
+     its face 7, det -1, t = ('-3 + -1/3*sqrt6', '-1/2*sqrt6', '-1/6*sqrt6')
+     its face 7, det 1, t = ('-3 + -1/3*sqrt6', '-1/6*sqrt6', '-1/2*sqrt6')
+  corner lemma: face 7 corner 0 (edges 129.23, 135.00; angle 90.00): placements 48, rejected {'collinear edges': 32, 'edge': 8}, distinct candidates 2
+     its face 0, det -1, t = ('-1/6*sqrt6', '1/2*sqrt6', '3 + 1/3*sqrt6')
+     its face 0, det -1, t = ('1/6*sqrt6', '1/2*sqrt6', '3 + 1/3*sqrt6')
+  corner lemma: face 7 corner 3 (edges 135.00, 129.23; angle 90.00): placements 48, rejected {'collinear edges': 32, 'edge': 8}, distinct candidates 2
+     its face 0, det -1, t = ('1/6*sqrt6', '1/2*sqrt6', '3 + 1/3*sqrt6')
+     its face 0, det 1, t = ('-1/6*sqrt6', '1/2*sqrt6', '3 + 1/3*sqrt6')
+  corner lemma: face 8 corner 0 (edges 129.23, 135.00; angle 90.00): placements 48, rejected {'collinear edges': 32, 'edge': 8}, distinct candidates 2
+     its face 0, det -1, t = ('1/6*sqrt6', '3 + 1/3*sqrt6', '1/2*sqrt6')
+     its face 0, det -1, t = ('-1/6*sqrt6', '3 + 1/3*sqrt6', '1/2*sqrt6')
+  corner lemma: face 8 corner 3 (edges 135.00, 129.23; angle 90.00): placements 48, rejected {'collinear edges': 32, 'edge': 8}, distinct candidates 2
+     its face 0, det -1, t = ('-1/6*sqrt6', '3 + 1/3*sqrt6', '1/2*sqrt6')
+     its face 0, det 1, t = ('1/6*sqrt6', '3 + 1/3*sqrt6', '1/2*sqrt6')
+  corner lemma: face 11 corner 1 (edges 140.77, 140.77; angle 90.00): placements 48, rejected {'collinear edges': 28}, distinct candidates 5
+     its face 0, det -1, t = ('4', '-1/3*sqrt6', '-1/3*sqrt6')
+     its face 1, det -1, t = ('3 + 1/6*sqrt6', '-1/3*sqrt6', '-1 + -1/6*sqrt6')
+     its face 1, det 1, t = ('3 + 1/6*sqrt6', '-1 + -1/6*sqrt6', '-1/3*sqrt6')
+     its face 7, det -1, t = ('3 + 1/3*sqrt6', '-1/6*sqrt6', '-1/2*sqrt6')
+     its face 7, det 1, t = ('3 + 1/3*sqrt6', '-1/2*sqrt6', '-1/6*sqrt6')
+  first corona: NO joint choice; smallest unsatisfiable set of obligations of S: [('A', 4), ('C', 7, 0)]
+    ('A', 4) candidate 0: det 1, translation (0, -2, 2), matrix [['1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']]
+    ('C', 7, 0) candidate 0: det -1, translation (-1/6*sqrt6, 1/2*sqrt6, 3 + 1/3*sqrt6), matrix [['0', '-1', '0'], ['0', '0', '1'], ['1', '0', '0']]
+    ('C', 7, 0) candidate 1: det -1, translation (1/6*sqrt6, 1/2*sqrt6, 3 + 1/3*sqrt6), matrix [['0', '0', '1'], ['0', '1', '0'], ['1', '0', '0']]
+    ('A', 4)[0] with ('C', 7, 0)[0]: contact: collinear edges (-1, -1 + 1/3*sqrt6, 1 + 1/3*sqrt6)-(-1, -1 + 1/3*sqrt6, 5 + 1/3*sqrt6) (class 135.00) and (-1, -1 + 1/3*sqrt6, 3 + 1/3*sqrt6)-(-1, -1 + 1/3*sqrt6, 1 + 1/3*sqrt6) (class 129.23) share a segment; the two classes are in no configuration
+    ('A', 4)[0] with ('C', 7, 0)[1]: contact: collinear edges (1, -1 + 1/3*sqrt6, 5 + 1/3*sqrt6)-(1, -1 + 1/3*sqrt6, 1 + 1/3*sqrt6) (class 135.00) and (1, -1 + 1/3*sqrt6, 3 + 1/3*sqrt6)-(1, -1 + 1/3*sqrt6, 1 + 1/3*sqrt6) (class 129.23) share a segment; the two classes are in no configuration
+  row 13: first corona none
+time 17.5 s
+RESULT {"13": {"obligations": {"('A', 3)": 1, "('A', 4)": 1, "('A', 5)": 1, "('A', 6)": 1, "('A', 9)": 1, "('A', 10)": 1, "('C', 0, 2)": 5, "('C', 7, 0)": 2, "('C', 7, 3)": 2, "('C', 8, 0)": 2, "('C', 8, 3)": 2, "('C', 11, 1)": 5}, "first_corona": {"result": "none", "core": ["('A', 4)", "('C', 7, 0)"], "core_keys": [["A", 4], ["C", 7, 0]]}, "result": "excluded"}}
+FINAL ok

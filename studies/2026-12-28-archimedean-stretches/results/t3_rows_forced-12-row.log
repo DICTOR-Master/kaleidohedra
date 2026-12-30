@@ -1,0 +1,52 @@
+=== row 12 (row 12): cube, 3 caps, C2v; field of the true solid: [1, 2, 3]
+PASS row 12: V/E/F 16/26/12 = caps.json 16/26/12
+PASS row 12: the exact corners equal caps.json corners_float (6 digits)
+  angle class 0: 90.0000 deg, cos^2 0, sign of cos +0, 8 edges, length 8 e
+  angle class 1: 98.2132 deg, cos^2 1/49, sign of cos -1, 2 edges, length 2 e
+  angle class 2: 112.2077 deg, cos^2 1/7, sign of cos -1, 4 edges, length 4 e
+  angle class 3: 130.8934 deg, cos^2 3/7, sign of cos -1, 4 edges, length 4 e
+  angle class 4: 135.0000 deg, cos^2 1/2, sign of cos -1, 4 edges, length 4 e
+  angle class 5: 157.7923 deg, cos^2 6/7, sign of cos -1, 4 edges, length 4 e
+  configuration 1 x 98.21 + 2 x 130.89  exact True
+  configuration 1 x 90.00 + 2 x 135.00  exact True
+  configuration 1 x 90.00 + 1 x 112.21 + 1 x 157.79  exact True
+  configuration 4 x 90.00  exact True
+  configuration face + 2 x 90.00  exact True
+PASS row 12: every configuration proved exactly  5 configurations
+  face-capable classes (may lie inside a face of another tile): 90.00
+  face 0: normal (-2.8284271247461903, 0.0, 0.0), 6 sides ['1', '1', '1', '1', '1', '1'] (e), edge angles [90.0, 90.0, 90.0, 90.0, 90.0, 90.0]
+  face 1: normal (0.0, -4.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [157.79, 135.0, 90.0, 90.0]
+  face 2: normal (0.0, 0.0, -4.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [90.0, 135.0, 157.79, 90.0]
+  face 3: normal (0.0, -2.449489742783178, 2.449489742783178), 5 sides ['1', '1', '1', '1', '1'] (e), edge angles [130.89, 130.89, 135.0, 90.0, 135.0]
+  face 4: normal (0.0, 0.0, 4.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [157.79, 90.0, 90.0, 135.0]
+  face 5: normal (0.0, 2.449489742783178, -2.449489742783178), 5 sides ['1', '1', '1', '1', '1'] (e), edge angles [90.0, 135.0, 130.89, 130.89, 135.0]
+  face 6: normal (0.0, 4.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [90.0, 90.0, 157.79, 135.0]
+  face 7: normal (1.4142135623730951, -3.4641016151377544, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [98.21, 112.21, 130.89, 157.79]  ANCHOR
+  face 8: normal (1.4142135623730951, 0.0, -3.4641016151377544), 4 sides ['1', '1', '1', '1'] (e), edge angles [157.79, 130.89, 112.21, 98.21]  ANCHOR
+  face 9: normal (1.4142135623730951, 0.0, 3.4641016151377544), 4 sides ['1', '1', '1', '1'] (e), edge angles [112.21, 98.21, 157.79, 130.89]  ANCHOR
+  face 10: normal (1.4142135623730951, 3.4641016151377544, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [130.89, 157.79, 98.21, 112.21]  ANCHOR
+  face 11: normal (4.0, 0.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [112.21, 112.21, 112.21, 112.21]  ANCHOR
+  anchor faces: [7, 8, 9, 10, 11]
+  anchor face 7: 1 candidates
+  anchor face 8: 1 candidates
+  anchor face 9: 1 candidates
+  anchor face 10: 1 candidates
+  anchor face 11: 0 candidates
+  face 1 corner 1: an anchor face could contain it ([11]); lemma not used
+  face 2 corner 2: an anchor face could contain it ([11]); lemma not used
+  face 3 corner 0: some touchable face has a smaller corner; lemma not used
+  face 3 corner 2: some touchable face has a smaller corner; lemma not used
+  face 4 corner 0: an anchor face could contain it ([11]); lemma not used
+  face 5 corner 2: some touchable face has a smaller corner; lemma not used
+  face 5 corner 4: some touchable face has a smaller corner; lemma not used
+  face 6 corner 3: an anchor face could contain it ([11]); lemma not used
+  corner lemma: face 3 corner 1 (edges 130.89, 130.89; angle 60.00): placements 4, rejected {}, distinct candidates 1
+     its face 3, det -1, t = ('0', '-2', '2')
+  corner lemma: face 5 corner 3 (edges 130.89, 130.89; angle 60.00): placements 4, rejected {}, distinct candidates 1
+     its face 3, det -1, t = ('0', '2', '-2')
+  first corona: obligation ('A', 11) has no candidate at all
+  row 12: first corona none
+PASS row 12 (does not fill space, known): excluded  excluded
+time 11.4 s
+RESULT {"12": {"obligations": {"('A', 7)": 1, "('A', 8)": 1, "('A', 9)": 1, "('A', 10)": 1, "('A', 11)": 0, "('C', 3, 1)": 1, "('C', 5, 3)": 1}, "first_corona": {"result": "none", "core": [["A", 11]]}, "result": "excluded"}}
+FINAL ok

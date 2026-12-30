@@ -1,0 +1,169 @@
+=== row 9 (row 9): cube, 3 caps, C3v; field of the true solid: [1, 2]
+PASS row 9: V/E/F 15/24/11 = caps.json 15/24/11
+PASS row 9: the exact corners equal caps.json corners_float (6 digits)
+  angle class 0: 90.0000 deg, cos^2 0, sign of cos +0, 12 edges, length 12 e
+  angle class 1: 125.2644 deg, cos^2 1/3, sign of cos -1, 3 edges, length 3 e
+  angle class 2: 135.0000 deg, cos^2 1/2, sign of cos -1, 6 edges, length 6 e
+  angle class 3: 144.7356 deg, cos^2 2/3, sign of cos -1, 3 edges, length 3 e
+  configuration 1 x 90.00 + 2 x 135.00  exact True
+  configuration 1 x 90.00 + 1 x 125.26 + 1 x 144.74  exact True
+  configuration 4 x 90.00  exact True
+  configuration face + 2 x 90.00  exact True
+PASS row 9: every configuration proved exactly  4 configurations
+  face-capable classes (may lie inside a face of another tile): 90.00
+  face 0: normal (-4.0, 0.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [135.0, 90.0, 90.0, 135.0]
+  face 1: normal (-2.8284271247461903, -2.8284271247461903, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [135.0, 90.0, 135.0, 144.74]
+  face 2: normal (-2.8284271247461903, 0.0, -2.8284271247461903), 4 sides ['1', '1', '1', '1'] (e), edge angles [135.0, 90.0, 135.0, 144.74]
+  face 3: normal (-2.0, -2.0, -2.0), 3 sides ['1', '1', '1'] (e), edge angles [144.74, 144.74, 144.74]  ANCHOR
+  face 4: normal (0.0, 0.0, 2.8284271247461903), 6 sides ['1', '1', '1', '1', '1', '1'] (e), edge angles [90.0, 125.26, 90.0, 90.0, 90.0, 90.0]
+  face 5: normal (0.0, 2.8284271247461903, 0.0), 6 sides ['1', '1', '1', '1', '1', '1'] (e), edge angles [90.0, 90.0, 90.0, 125.26, 90.0, 90.0]
+  face 6: normal (0.0, -4.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [90.0, 90.0, 135.0, 135.0]
+  face 7: normal (0.0, -2.8284271247461903, -2.8284271247461903), 4 sides ['1', '1', '1', '1'] (e), edge angles [144.74, 135.0, 90.0, 135.0]
+  face 8: normal (0.0, 0.0, -4.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [135.0, 90.0, 90.0, 135.0]
+  face 9: normal (2.0, 2.0, 2.0), 3 sides ['1', '1', '1'] (e), edge angles [125.26, 125.26, 125.26]  ANCHOR
+  face 10: normal (2.8284271247461903, 0.0, 0.0), 6 sides ['1', '1', '1', '1', '1', '1'] (e), edge angles [90.0, 125.26, 90.0, 90.0, 90.0, 90.0]
+  anchor faces: [3, 9]
+  anchor face 3: 1 candidates
+  anchor face 9: 1 candidates
+  corner lemma: face 0 corner 0 (edges 135.00, 135.00; angle 90.00): placements 60, rejected {'collinear edges': 12}, distinct candidates 8
+     its face 0, det -1, t = ('-2 + -4/3*sqrt2', '0', '0')
+     its face 0, det -1, t = ('-2 + -4/3*sqrt2', '2/3*sqrt2', '0')
+     its face 0, det 1, t = ('-2 + -4/3*sqrt2', '0', '2/3*sqrt2')
+     its face 0, det -1, t = ('-2 + -4/3*sqrt2', '2/3*sqrt2', '2/3*sqrt2')
+     its face 1, det -1, t = ('-4/3 + -5/3*sqrt2', '2/3*sqrt2', '1/3*sqrt2')
+     its face 1, det 1, t = ('-4/3 + -5/3*sqrt2', '1/3*sqrt2', '2/3*sqrt2')
+     its face 4, det -1, t = ('-2 + -1*sqrt2', '2/3*sqrt2', '1*sqrt2')
+     its face 4, det 1, t = ('-2 + -1*sqrt2', '1*sqrt2', '2/3*sqrt2')
+  corner lemma: face 1 corner 0 (edges 135.00, 144.74; angle 90.00): placements 60, rejected {'collinear edges': 30, 'edge': 12}, distinct candidates 3
+     its face 0, det 1, t = ('-4/3 + -2/3*sqrt2', '-2 + -2/3*sqrt2', '2/3*sqrt2')
+     its face 0, det -1, t = ('-2 + -2/3*sqrt2', '-4/3 + -2/3*sqrt2', '2/3*sqrt2')
+     its face 1, det 1, t = ('-2 + -1/3*sqrt2', '-2 + -1/3*sqrt2', '2/3*sqrt2')
+  corner lemma: face 1 corner 3 (edges 144.74, 135.00; angle 90.00): placements 60, rejected {'collinear edges': 30, 'edge': 12}, distinct candidates 3
+     its face 0, det -1, t = ('-2 + -2/3*sqrt2', '-4/3 + -2/3*sqrt2', '2/3*sqrt2')
+     its face 0, det -1, t = ('-4/3 + -2/3*sqrt2', '-2 + -2/3*sqrt2', '2/3*sqrt2')
+     its face 1, det -1, t = ('-2 + -1/3*sqrt2', '-2 + -1/3*sqrt2', '2/3*sqrt2')
+  corner lemma: face 2 corner 0 (edges 135.00, 144.74; angle 90.00): placements 60, rejected {'collinear edges': 30, 'edge': 12}, distinct candidates 3
+     its face 0, det 1, t = ('-2 + -2/3*sqrt2', '2/3*sqrt2', '-4/3 + -2/3*sqrt2')
+     its face 0, det -1, t = ('-4/3 + -2/3*sqrt2', '2/3*sqrt2', '-2 + -2/3*sqrt2')
+     its face 1, det 1, t = ('-2 + -1/3*sqrt2', '2/3*sqrt2', '-2 + -1/3*sqrt2')
+  corner lemma: face 2 corner 3 (edges 144.74, 135.00; angle 90.00): placements 60, rejected {'collinear edges': 30, 'edge': 12}, distinct candidates 3
+     its face 0, det -1, t = ('-4/3 + -2/3*sqrt2', '2/3*sqrt2', '-2 + -2/3*sqrt2')
+     its face 0, det -1, t = ('-2 + -2/3*sqrt2', '2/3*sqrt2', '-4/3 + -2/3*sqrt2')
+     its face 1, det -1, t = ('-2 + -1/3*sqrt2', '2/3*sqrt2', '-2 + -1/3*sqrt2')
+  corner lemma: face 6 corner 3 (edges 135.00, 135.00; angle 90.00): placements 60, rejected {'collinear edges': 12}, distinct candidates 8
+     its face 0, det -1, t = ('0', '-2 + -4/3*sqrt2', '0')
+     its face 0, det -1, t = ('0', '-2 + -4/3*sqrt2', '2/3*sqrt2')
+     its face 0, det 1, t = ('2/3*sqrt2', '-2 + -4/3*sqrt2', '0')
+     its face 0, det -1, t = ('2/3*sqrt2', '-2 + -4/3*sqrt2', '2/3*sqrt2')
+     its face 1, det -1, t = ('1/3*sqrt2', '-4/3 + -5/3*sqrt2', '2/3*sqrt2')
+     its face 1, det 1, t = ('2/3*sqrt2', '-4/3 + -5/3*sqrt2', '1/3*sqrt2')
+     its face 4, det -1, t = ('1*sqrt2', '-2 + -1*sqrt2', '2/3*sqrt2')
+     its face 4, det 1, t = ('2/3*sqrt2', '-2 + -1*sqrt2', '1*sqrt2')
+  corner lemma: face 7 corner 0 (edges 144.74, 135.00; angle 90.00): placements 60, rejected {'collinear edges': 30, 'edge': 12}, distinct candidates 3
+     its face 0, det -1, t = ('2/3*sqrt2', '-2 + -2/3*sqrt2', '-4/3 + -2/3*sqrt2')
+     its face 0, det -1, t = ('2/3*sqrt2', '-4/3 + -2/3*sqrt2', '-2 + -2/3*sqrt2')
+     its face 1, det -1, t = ('2/3*sqrt2', '-2 + -1/3*sqrt2', '-2 + -1/3*sqrt2')
+  corner lemma: face 7 corner 1 (edges 135.00, 144.74; angle 90.00): placements 60, rejected {'collinear edges': 30, 'edge': 12}, distinct candidates 3
+     its face 0, det 1, t = ('2/3*sqrt2', '-4/3 + -2/3*sqrt2', '-2 + -2/3*sqrt2')
+     its face 0, det -1, t = ('2/3*sqrt2', '-2 + -2/3*sqrt2', '-4/3 + -2/3*sqrt2')
+     its face 1, det 1, t = ('2/3*sqrt2', '-2 + -1/3*sqrt2', '-2 + -1/3*sqrt2')
+  corner lemma: face 8 corner 0 (edges 135.00, 135.00; angle 90.00): placements 60, rejected {'collinear edges': 12}, distinct candidates 8
+     its face 0, det -1, t = ('0', '0', '-2 + -4/3*sqrt2')
+     its face 0, det -1, t = ('2/3*sqrt2', '0', '-2 + -4/3*sqrt2')
+     its face 0, det 1, t = ('0', '2/3*sqrt2', '-2 + -4/3*sqrt2')
+     its face 0, det -1, t = ('2/3*sqrt2', '2/3*sqrt2', '-2 + -4/3*sqrt2')
+     its face 1, det -1, t = ('2/3*sqrt2', '1/3*sqrt2', '-4/3 + -5/3*sqrt2')
+     its face 1, det 1, t = ('1/3*sqrt2', '2/3*sqrt2', '-4/3 + -5/3*sqrt2')
+     its face 4, det -1, t = ('2/3*sqrt2', '1*sqrt2', '-2 + -1*sqrt2')
+     its face 4, det 1, t = ('1*sqrt2', '2/3*sqrt2', '-2 + -1*sqrt2')
+  first corona: NO joint choice; smallest unsatisfiable set of obligations of S: [('A', 3), ('C', 0, 0), ('C', 1, 0), ('C', 2, 0)]
+    ('A', 3) candidate 0: det -1, translation (-2, -2, -2), matrix [['1', '0', '0'], ['0', '0', '1'], ['0', '1', '0']]
+    ('C', 0, 0) candidate 0: det -1, translation (-2 + -4/3*sqrt2, 0, 0), matrix [['-1', '0', '0'], ['0', '1', '0'], ['0', '0', '1']]
+    ('C', 0, 0) candidate 1: det -1, translation (-2 + -4/3*sqrt2, 2/3*sqrt2, 0), matrix [['-1', '0', '0'], ['0', '0', '-1'], ['0', '1', '0']]
+    ('C', 0, 0) candidate 2: det 1, translation (-2 + -4/3*sqrt2, 0, 2/3*sqrt2), matrix [['-1', '0', '0'], ['0', '1', '0'], ['0', '0', '-1']]
+    ('C', 0, 0) candidate 3: det -1, translation (-2 + -4/3*sqrt2, 2/3*sqrt2, 2/3*sqrt2), matrix [['-1', '0', '0'], ['0', '-1', '0'], ['0', '0', '-1']]
+    ('C', 0, 0) candidate 4: det -1, translation (-4/3 + -5/3*sqrt2, 2/3*sqrt2, 1/3*sqrt2), matrix [['-1/2*sqrt2', '-1/2*sqrt2', '0'], ['0', '0', '-1'], ['-1/2*sqrt2', '1/2*sqrt2', '0']]
+    ('C', 0, 0) candidate 5: det 1, translation (-4/3 + -5/3*sqrt2, 1/3*sqrt2, 2/3*sqrt2), matrix [['-1/2*sqrt2', '-1/2*sqrt2', '0'], ['-1/2*sqrt2', '1/2*sqrt2', '0'], ['0', '0', '-1']]
+    ('C', 0, 0) candidate 6: det -1, translation (-2 + -1*sqrt2, 2/3*sqrt2, 1*sqrt2), matrix [['0', '0', '1'], ['-1', '0', '0'], ['0', '1', '0']]
+    ('C', 0, 0) candidate 7: det 1, translation (-2 + -1*sqrt2, 1*sqrt2, 2/3*sqrt2), matrix [['0', '0', '1'], ['0', '1', '0'], ['-1', '0', '0']]
+    ('C', 1, 0) candidate 0: det 1, translation (-4/3 + -2/3*sqrt2, -2 + -2/3*sqrt2, 2/3*sqrt2), matrix [['-1/2*sqrt2', '-1/2*sqrt2', '0'], ['-1/2*sqrt2', '1/2*sqrt2', '0'], ['0', '0', '-1']]
+    ('C', 1, 0) candidate 1: det -1, translation (-2 + -2/3*sqrt2, -4/3 + -2/3*sqrt2, 2/3*sqrt2), matrix [['-1/2*sqrt2', '1/2*sqrt2', '0'], ['-1/2*sqrt2', '-1/2*sqrt2', '0'], ['0', '0', '-1']]
+    ('C', 1, 0) candidate 2: det 1, translation (-2 + -1/3*sqrt2, -2 + -1/3*sqrt2, 2/3*sqrt2), matrix [['0', '-1', '0'], ['-1', '0', '0'], ['0', '0', '-1']]
+    ('C', 2, 0) candidate 0: det 1, translation (-2 + -2/3*sqrt2, 2/3*sqrt2, -4/3 + -2/3*sqrt2), matrix [['-1/2*sqrt2', '1/2*sqrt2', '0'], ['0', '0', '-1'], ['-1/2*sqrt2', '-1/2*sqrt2', '0']]
+    ('C', 2, 0) candidate 1: det -1, translation (-4/3 + -2/3*sqrt2, 2/3*sqrt2, -2 + -2/3*sqrt2), matrix [['-1/2*sqrt2', '-1/2*sqrt2', '0'], ['0', '0', '-1'], ['-1/2*sqrt2', '1/2*sqrt2', '0']]
+    ('C', 2, 0) candidate 2: det 1, translation (-2 + -1/3*sqrt2, 2/3*sqrt2, -2 + -1/3*sqrt2), matrix [['-1', '0', '0'], ['0', '0', '-1'], ['0', '-1', '0']]
+    ('A', 3)[0] with ('C', 0, 0)[0]: overlap: ('-2349540/665857', '-665857/706248', '-627776/665857')
+    ('A', 3)[0] with ('C', 0, 0)[1]: compatible
+    ('A', 3)[0] with ('C', 0, 0)[2]: compatible
+    ('A', 3)[0] with ('C', 0, 0)[3]: compatible
+    ('A', 3)[0] with ('C', 0, 0)[4]: compatible
+    ('A', 3)[0] with ('C', 0, 0)[5]: compatible
+    ('A', 3)[0] with ('C', 0, 0)[6]: compatible
+    ('A', 3)[0] with ('C', 0, 0)[7]: compatible
+    ('A', 3)[0] with ('C', 1, 0)[0]: contact: edge (-1 + -5/3*sqrt2, -3 + -2/3*sqrt2, -1 + 1/3*sqrt2)-(-1 + -5/3*sqrt2, -1 + -2/3*sqrt2, -1 + 1/3*sqrt2) of class 125.26 (not face-capable) meets the relative interior of the face with corners ['(-3 + 1/3*sqrt2, -3 + -2/3*sqrt2, -1 + 1/3*sqrt2)', '(-3 + -2/3*sqrt2, -3 + 1/3*sqrt2, -1 + 1/3*sqrt2)', '(-3 + -2/3*sqrt2, -1 + 1/3*sqrt2, -1 + 1/3*sqrt2)', '(-1 + -2/3*sqrt2, -1 + 1/3*sqrt2, -1 + 1/3*sqrt2)', '(-1 + 1/3*sqrt2, -1 + -2/3*sqrt2, -1 + 1/3*sqrt2)', '(-1 + 1/3*sqrt2, -3 + -2/3*sqrt2, -1 + 1/3*sqrt2)'] of the other tile
+    ('A', 3)[0] with ('C', 1, 0)[1]: contact: edge (-3 + -2/3*sqrt2, -1 + -5/3*sqrt2, -1 + 1/3*sqrt2)-(-1 + -2/3*sqrt2, -1 + -5/3*sqrt2, -1 + 1/3*sqrt2) of class 125.26 (not face-capable) meets the relative interior of the face with corners ['(-3 + 1/3*sqrt2, -3 + -2/3*sqrt2, -1 + 1/3*sqrt2)', '(-3 + -2/3*sqrt2, -3 + 1/3*sqrt2, -1 + 1/3*sqrt2)', '(-3 + -2/3*sqrt2, -1 + 1/3*sqrt2, -1 + 1/3*sqrt2)', '(-1 + -2/3*sqrt2, -1 + 1/3*sqrt2, -1 + 1/3*sqrt2)', '(-1 + 1/3*sqrt2, -1 + -2/3*sqrt2, -1 + 1/3*sqrt2)', '(-1 + 1/3*sqrt2, -3 + -2/3*sqrt2, -1 + 1/3*sqrt2)'] of the other tile
+    ('A', 3)[0] with ('C', 1, 0)[2]: compatible
+    ('A', 3)[0] with ('C', 2, 0)[0]: contact: edge (-3 + -2/3*sqrt2, -1 + 1/3*sqrt2, -1 + -5/3*sqrt2)-(-1 + -2/3*sqrt2, -1 + 1/3*sqrt2, -1 + -5/3*sqrt2) of class 125.26 (not face-capable) meets the relative interior of the face with corners ['(-1 + 1/3*sqrt2, -1 + 1/3*sqrt2, -3 + -2/3*sqrt2)', '(-1 + 1/3*sqrt2, -1 + 1/3*sqrt2, -1 + -2/3*sqrt2)', '(-1 + -2/3*sqrt2, -1 + 1/3*sqrt2, -1 + 1/3*sqrt2)', '(-3 + -2/3*sqrt2, -1 + 1/3*sqrt2, -1 + 1/3*sqrt2)', '(-3 + -2/3*sqrt2, -1 + 1/3*sqrt2, -3 + 1/3*sqrt2)', '(-3 + 1/3*sqrt2, -1 + 1/3*sqrt2, -3 + -2/3*sqrt2)'] of the other tile
+    ('A', 3)[0] with ('C', 2, 0)[1]: contact: edge (-1 + -5/3*sqrt2, -1 + 1/3*sqrt2, -3 + -2/3*sqrt2)-(-1 + -5/3*sqrt2, -1 + 1/3*sqrt2, -1 + -2/3*sqrt2) of class 125.26 (not face-capable) meets the relative interior of the face with corners ['(-1 + 1/3*sqrt2, -1 + 1/3*sqrt2, -3 + -2/3*sqrt2)', '(-1 + 1/3*sqrt2, -1 + 1/3*sqrt2, -1 + -2/3*sqrt2)', '(-1 + -2/3*sqrt2, -1 + 1/3*sqrt2, -1 + 1/3*sqrt2)', '(-3 + -2/3*sqrt2, -1 + 1/3*sqrt2, -1 + 1/3*sqrt2)', '(-3 + -2/3*sqrt2, -1 + 1/3*sqrt2, -3 + 1/3*sqrt2)', '(-3 + 1/3*sqrt2, -1 + 1/3*sqrt2, -3 + -2/3*sqrt2)'] of the other tile
+    ('A', 3)[0] with ('C', 2, 0)[2]: compatible
+    ('C', 0, 0)[0] with ('C', 1, 0)[0]: contact: edge (-1 + -5/3*sqrt2, -1 + -2/3*sqrt2, -1 + 1/3*sqrt2)-(-1 + -5/3*sqrt2, -1 + -2/3*sqrt2, 1 + 1/3*sqrt2) of class 135.00 (not face-capable) meets the relative interior of the face with corners ['(-2 + -2/3*sqrt2, -2 + 1/3*sqrt2, 1 + 4/3*sqrt2)', '(-1 + -2/3*sqrt2, -1 + 1/3*sqrt2, 1 + 1/3*sqrt2)', '(-1 + -2/3*sqrt2, -1 + 1/3*sqrt2, -1 + 1/3*sqrt2)', '(-1 + -5/3*sqrt2, -1 + -2/3*sqrt2, -1 + 1/3*sqrt2)', '(-2 + -5/3*sqrt2, -2 + -2/3*sqrt2, -1 + 4/3*sqrt2)', '(-2 + -5/3*sqrt2, -2 + -2/3*sqrt2, 1 + 4/3*sqrt2)'] of the other tile
+    ('C', 0, 0)[0] with ('C', 1, 0)[1]: overlap: ('-2861753/784060', '-822801/665857', '118863/665857')
+    ('C', 0, 0)[0] with ('C', 1, 0)[2]: overlap: ('-1842475/548842', '-742019/665857', '38081/665857')
+    ('C', 0, 0)[1] with ('C', 1, 0)[0]: compatible
+    ('C', 0, 0)[1] with ('C', 1, 0)[1]: contact: edge (-3 + -2/3*sqrt2, -1 + 1/3*sqrt2, 1 + 1/3*sqrt2)-(-3 + -2/3*sqrt2, -1 + 1/3*sqrt2, -1 + 1/3*sqrt2) of class 135.00 (not face-capable) meets the relative interior of the face with corners ['(-3 + -5/3*sqrt2, -1 + 1/3*sqrt2, -1 + -2/3*sqrt2)', '(-3 + -5/3*sqrt2, -1 + 1/3*sqrt2, 1 + -2/3*sqrt2)', '(-3 + -2/3*sqrt2, -1 + 1/3*sqrt2, 1 + 1/3*sqrt2)', '(-1 + -2/3*sqrt2, -1 + 1/3*sqrt2, 1 + 1/3*sqrt2)', '(-1 + -2/3*sqrt2, -1 + 1/3*sqrt2, -1 + 1/3*sqrt2)', '(-1 + -5/3*sqrt2, -1 + 1/3*sqrt2, -1 + -2/3*sqrt2)'] of the other tile
+    ('C', 0, 0)[1] with ('C', 1, 0)[2]: compatible
+    ('C', 0, 0)[2] with ('C', 1, 0)[0]: contact: edge (-1 + -5/3*sqrt2, -1 + -2/3*sqrt2, 1 + 1/3*sqrt2)-(-1 + -5/3*sqrt2, -1 + -2/3*sqrt2, -1 + 1/3*sqrt2) of class 135.00 (not face-capable) meets the relative interior of the face with corners ['(-2 + -2/3*sqrt2, -2 + 1/3*sqrt2, 1 + 4/3*sqrt2)', '(-1 + -2/3*sqrt2, -1 + 1/3*sqrt2, 1 + 1/3*sqrt2)', '(-1 + -2/3*sqrt2, -1 + 1/3*sqrt2, -1 + 1/3*sqrt2)', '(-1 + -5/3*sqrt2, -1 + -2/3*sqrt2, -1 + 1/3*sqrt2)', '(-2 + -5/3*sqrt2, -2 + -2/3*sqrt2, -1 + 4/3*sqrt2)', '(-2 + -5/3*sqrt2, -2 + -2/3*sqrt2, 1 + 4/3*sqrt2)'] of the other tile
+    ('C', 0, 0)[2] with ('C', 1, 0)[1]: overlap: ('-2861753/784060', '-822801/665857', '118863/665857')
+    ('C', 0, 0)[2] with ('C', 1, 0)[2]: overlap: ('-1842475/548842', '-742019/665857', '1035134/842419')
+    ('C', 0, 0)[3] with ('C', 1, 0)[0]: compatible
+    ('C', 0, 0)[3] with ('C', 1, 0)[1]: contact: edge (-3 + -2/3*sqrt2, -1 + 1/3*sqrt2, 1 + 1/3*sqrt2)-(-3 + -2/3*sqrt2, -1 + 1/3*sqrt2, -1 + 1/3*sqrt2) of class 135.00 (not face-capable) meets the relative interior of the face with corners ['(-1 + -5/3*sqrt2, -1 + 1/3*sqrt2, 1 + 4/3*sqrt2)', '(-1 + -2/3*sqrt2, -1 + 1/3*sqrt2, 1 + 1/3*sqrt2)', '(-1 + -2/3*sqrt2, -1 + 1/3*sqrt2, -1 + 1/3*sqrt2)', '(-3 + -2/3*sqrt2, -1 + 1/3*sqrt2, -1 + 1/3*sqrt2)', '(-3 + -5/3*sqrt2, -1 + 1/3*sqrt2, -1 + 4/3*sqrt2)', '(-3 + -5/3*sqrt2, -1 + 1/3*sqrt2, 1 + 4/3*sqrt2)'] of the other tile
+    ('C', 0, 0)[3] with ('C', 1, 0)[2]: contact: edge (-3 + -2/3*sqrt2, -1 + 1/3*sqrt2, 1 + 1/3*sqrt2)-(-1 + -2/3*sqrt2, -1 + 1/3*sqrt2, 1 + 1/3*sqrt2) of class 135.00 (not face-capable) meets the relative interior of the face with corners ['(-1 + -5/3*sqrt2, -1 + 1/3*sqrt2, 1 + 4/3*sqrt2)', '(-1 + -2/3*sqrt2, -1 + 1/3*sqrt2, 1 + 1/3*sqrt2)', '(-1 + -2/3*sqrt2, -1 + 1/3*sqrt2, -1 + 1/3*sqrt2)', '(-3 + -2/3*sqrt2, -1 + 1/3*sqrt2, -1 + 1/3*sqrt2)', '(-3 + -5/3*sqrt2, -1 + 1/3*sqrt2, -1 + 4/3*sqrt2)', '(-3 + -5/3*sqrt2, -1 + 1/3*sqrt2, 1 + 4/3*sqrt2)'] of the other tile
+    ('C', 0, 0)[4] with ('C', 1, 0)[0]: compatible
+    ('C', 0, 0)[4] with ('C', 1, 0)[1]: contact: edge (-3 + -2/3*sqrt2, -1 + 1/3*sqrt2, 1 + 1/3*sqrt2)-(-3 + -2/3*sqrt2, -1 + 1/3*sqrt2, -1 + 1/3*sqrt2) of class 135.00 (not face-capable) meets the relative interior of the face with corners ['(-1 + -5/3*sqrt2, -1 + 1/3*sqrt2, -1 + -2/3*sqrt2)', '(-1 + -8/3*sqrt2, -1 + 1/3*sqrt2, -1 + 1/3*sqrt2)', '(-1 + -8/3*sqrt2, -1 + 1/3*sqrt2, 1 + 1/3*sqrt2)', '(-1 + -5/3*sqrt2, -1 + 1/3*sqrt2, 1 + 4/3*sqrt2)', '(-1 + -2/3*sqrt2, -1 + 1/3*sqrt2, 1 + 1/3*sqrt2)', '(-1 + -2/3*sqrt2, -1 + 1/3*sqrt2, -1 + 1/3*sqrt2)'] of the other tile
+    ('C', 0, 0)[4] with ('C', 1, 0)[2]: contact: edge (-3 + -2/3*sqrt2, -1 + 1/3*sqrt2, 1 + 1/3*sqrt2)-(-1 + -2/3*sqrt2, -1 + 1/3*sqrt2, 1 + 1/3*sqrt2) of class 135.00 (not face-capable) meets the relative interior of the face with corners ['(-1 + -5/3*sqrt2, -1 + 1/3*sqrt2, -1 + -2/3*sqrt2)', '(-1 + -8/3*sqrt2, -1 + 1/3*sqrt2, -1 + 1/3*sqrt2)', '(-1 + -8/3*sqrt2, -1 + 1/3*sqrt2, 1 + 1/3*sqrt2)', '(-1 + -5/3*sqrt2, -1 + 1/3*sqrt2, 1 + 4/3*sqrt2)', '(-1 + -2/3*sqrt2, -1 + 1/3*sqrt2, 1 + 1/3*sqrt2)', '(-1 + -2/3*sqrt2, -1 + 1/3*sqrt2, -1 + 1/3*sqrt2)'] of the other tile
+    ('C', 0, 0)[5] with ('C', 1, 0)[0]: contact: edge (-1 + -2/3*sqrt2, -1 + 1/3*sqrt2, 1 + 1/3*sqrt2)-(-1 + -5/3*sqrt2, -1 + -2/3*sqrt2, 1 + 1/3*sqrt2) of class 135.00 (not face-capable) meets the relative interior of the face with corners ['(-2 + -2/3*sqrt2, -2 + 1/3*sqrt2, 1 + 4/3*sqrt2)', '(-1 + -2/3*sqrt2, -1 + 1/3*sqrt2, 1 + 1/3*sqrt2)', '(-1 + -2/3*sqrt2, -1 + 1/3*sqrt2, -1 + 1/3*sqrt2)', '(-1 + -5/3*sqrt2, -1 + -2/3*sqrt2, -1 + 1/3*sqrt2)', '(-2 + -5/3*sqrt2, -2 + -2/3*sqrt2, -1 + 4/3*sqrt2)', '(-2 + -5/3*sqrt2, -2 + -2/3*sqrt2, 1 + 4/3*sqrt2)'] of the other tile
+    ('C', 0, 0)[5] with ('C', 1, 0)[1]: overlap: ('-1842475/548842', '-742019/665857', '1035134/842419')
+    ('C', 0, 0)[5] with ('C', 1, 0)[2]: overlap: ('-1842475/548842', '-742019/665857', '1035134/842419')
+    ('C', 0, 0)[6] with ('C', 1, 0)[0]: compatible
+    ('C', 0, 0)[6] with ('C', 1, 0)[1]: contact: edge (-3 + -2/3*sqrt2, -1 + 1/3*sqrt2, 1 + 1/3*sqrt2)-(-3 + -2/3*sqrt2, -1 + 1/3*sqrt2, -1 + 1/3*sqrt2) of class 135.00 (not face-capable) meets the relative interior of the face with corners ['(-3 + -5/3*sqrt2, -1 + 1/3*sqrt2, 1 + 4/3*sqrt2)', '(-1 + -5/3*sqrt2, -1 + 1/3*sqrt2, 1 + 4/3*sqrt2)', '(-1 + -2/3*sqrt2, -1 + 1/3*sqrt2, 1 + 1/3*sqrt2)', '(-1 + -2/3*sqrt2, -1 + 1/3*sqrt2, -1 + 1/3*sqrt2)', '(-3 + -2/3*sqrt2, -1 + 1/3*sqrt2, -1 + 1/3*sqrt2)', '(-3 + -5/3*sqrt2, -1 + 1/3*sqrt2, -1 + 4/3*sqrt2)'] of the other tile
+    ('C', 0, 0)[6] with ('C', 1, 0)[2]: contact: edge (-3 + -2/3*sqrt2, -1 + 1/3*sqrt2, 1 + 1/3*sqrt2)-(-1 + -2/3*sqrt2, -1 + 1/3*sqrt2, 1 + 1/3*sqrt2) of class 135.00 (not face-capable) meets the relative interior of the face with corners ['(-3 + -5/3*sqrt2, -1 + 1/3*sqrt2, 1 + 4/3*sqrt2)', '(-1 + -5/3*sqrt2, -1 + 1/3*sqrt2, 1 + 4/3*sqrt2)', '(-1 + -2/3*sqrt2, -1 + 1/3*sqrt2, 1 + 1/3*sqrt2)', '(-1 + -2/3*sqrt2, -1 + 1/3*sqrt2, -1 + 1/3*sqrt2)', '(-3 + -2/3*sqrt2, -1 + 1/3*sqrt2, -1 + 1/3*sqrt2)', '(-3 + -5/3*sqrt2, -1 + 1/3*sqrt2, -1 + 4/3*sqrt2)'] of the other tile
+    ('C', 0, 0)[7] with ('C', 1, 0)[0]: compatible
+    ('C', 0, 0)[7] with ('C', 1, 0)[1]: contact: collinear edges (-3 + -2/3*sqrt2, -1 + 1/3*sqrt2, 1 + 1/3*sqrt2)-(-1 + -2/3*sqrt2, -1 + 1/3*sqrt2, 1 + 1/3*sqrt2) (class 135.00) and (-1 + -2/3*sqrt2, -1 + 1/3*sqrt2, 1 + 1/3*sqrt2)-(-3 + -2/3*sqrt2, -1 + 1/3*sqrt2, 1 + 1/3*sqrt2) (class 144.74) share a segment; the two classes are in no configuration
+    ('C', 0, 0)[7] with ('C', 1, 0)[2]: compatible
+    ('C', 0, 0)[0] with ('C', 2, 0)[0]: overlap: ('-2861753/784060', '118863/665857', '-822801/665857')
+    ('C', 0, 0)[0] with ('C', 2, 0)[1]: contact: edge (-1 + -5/3*sqrt2, 1 + 1/3*sqrt2, -1 + -2/3*sqrt2)-(-1 + -5/3*sqrt2, -1 + 1/3*sqrt2, -1 + -2/3*sqrt2) of class 135.00 (not face-capable) meets the relative interior of the face with corners ['(-2 + -2/3*sqrt2, 1 + 4/3*sqrt2, -2 + 1/3*sqrt2)', '(-1 + -2/3*sqrt2, 1 + 1/3*sqrt2, -1 + 1/3*sqrt2)', '(-1 + -2/3*sqrt2, -1 + 1/3*sqrt2, -1 + 1/3*sqrt2)', '(-1 + -5/3*sqrt2, -1 + 1/3*sqrt2, -1 + -2/3*sqrt2)', '(-2 + -5/3*sqrt2, -1 + 4/3*sqrt2, -2 + -2/3*sqrt2)', '(-2 + -5/3*sqrt2, 1 + 4/3*sqrt2, -2 + -2/3*sqrt2)'] of the other tile
+    ('C', 0, 0)[0] with ('C', 2, 0)[2]: overlap: ('-1842475/548842', '38081/665857', '-742019/665857')
+    ('C', 0, 0)[1] with ('C', 2, 0)[0]: overlap: ('-2861753/784060', '118863/665857', '-822801/665857')
+    ('C', 0, 0)[1] with ('C', 2, 0)[1]: contact: edge (-1 + -5/3*sqrt2, 1 + 1/3*sqrt2, -1 + -2/3*sqrt2)-(-1 + -5/3*sqrt2, -1 + 1/3*sqrt2, -1 + -2/3*sqrt2) of class 135.00 (not face-capable) meets the relative interior of the face with corners ['(-2 + -2/3*sqrt2, 1 + 4/3*sqrt2, -2 + 1/3*sqrt2)', '(-1 + -2/3*sqrt2, 1 + 1/3*sqrt2, -1 + 1/3*sqrt2)', '(-1 + -2/3*sqrt2, -1 + 1/3*sqrt2, -1 + 1/3*sqrt2)', '(-1 + -5/3*sqrt2, -1 + 1/3*sqrt2, -1 + -2/3*sqrt2)', '(-2 + -5/3*sqrt2, -1 + 4/3*sqrt2, -2 + -2/3*sqrt2)', '(-2 + -5/3*sqrt2, 1 + 4/3*sqrt2, -2 + -2/3*sqrt2)'] of the other tile
+    ('C', 0, 0)[1] with ('C', 2, 0)[2]: overlap: ('-1842475/548842', '1035134/842419', '-742019/665857')
+    ('C', 0, 0)[2] with ('C', 2, 0)[0]: contact: edge (-3 + -2/3*sqrt2, 1 + 1/3*sqrt2, -1 + 1/3*sqrt2)-(-3 + -2/3*sqrt2, -1 + 1/3*sqrt2, -1 + 1/3*sqrt2) of class 135.00 (not face-capable) meets the relative interior of the face with corners ['(-3 + -5/3*sqrt2, -1 + -2/3*sqrt2, -1 + 1/3*sqrt2)', '(-3 + -5/3*sqrt2, 1 + -2/3*sqrt2, -1 + 1/3*sqrt2)', '(-3 + -2/3*sqrt2, 1 + 1/3*sqrt2, -1 + 1/3*sqrt2)', '(-1 + -2/3*sqrt2, 1 + 1/3*sqrt2, -1 + 1/3*sqrt2)', '(-1 + -2/3*sqrt2, -1 + 1/3*sqrt2, -1 + 1/3*sqrt2)', '(-1 + -5/3*sqrt2, -1 + -2/3*sqrt2, -1 + 1/3*sqrt2)'] of the other tile
+    ('C', 0, 0)[2] with ('C', 2, 0)[1]: compatible
+    ('C', 0, 0)[2] with ('C', 2, 0)[2]: compatible
+    ('C', 0, 0)[3] with ('C', 2, 0)[0]: contact: edge (-3 + -2/3*sqrt2, 1 + 1/3*sqrt2, -1 + 1/3*sqrt2)-(-3 + -2/3*sqrt2, -1 + 1/3*sqrt2, -1 + 1/3*sqrt2) of class 135.00 (not face-capable) meets the relative interior of the face with corners ['(-3 + -5/3*sqrt2, 1 + 4/3*sqrt2, -1 + 1/3*sqrt2)', '(-3 + -5/3*sqrt2, -1 + 4/3*sqrt2, -1 + 1/3*sqrt2)', '(-3 + -2/3*sqrt2, -1 + 1/3*sqrt2, -1 + 1/3*sqrt2)', '(-1 + -2/3*sqrt2, -1 + 1/3*sqrt2, -1 + 1/3*sqrt2)', '(-1 + -2/3*sqrt2, 1 + 1/3*sqrt2, -1 + 1/3*sqrt2)', '(-1 + -5/3*sqrt2, 1 + 4/3*sqrt2, -1 + 1/3*sqrt2)'] of the other tile
+    ('C', 0, 0)[3] with ('C', 2, 0)[1]: compatible
+    ('C', 0, 0)[3] with ('C', 2, 0)[2]: contact: edge (-1 + -2/3*sqrt2, 1 + 1/3*sqrt2, -1 + 1/3*sqrt2)-(-3 + -2/3*sqrt2, 1 + 1/3*sqrt2, -1 + 1/3*sqrt2) of class 135.00 (not face-capable) meets the relative interior of the face with corners ['(-3 + -5/3*sqrt2, 1 + 4/3*sqrt2, -1 + 1/3*sqrt2)', '(-3 + -5/3*sqrt2, -1 + 4/3*sqrt2, -1 + 1/3*sqrt2)', '(-3 + -2/3*sqrt2, -1 + 1/3*sqrt2, -1 + 1/3*sqrt2)', '(-1 + -2/3*sqrt2, -1 + 1/3*sqrt2, -1 + 1/3*sqrt2)', '(-1 + -2/3*sqrt2, 1 + 1/3*sqrt2, -1 + 1/3*sqrt2)', '(-1 + -5/3*sqrt2, 1 + 4/3*sqrt2, -1 + 1/3*sqrt2)'] of the other tile
+    ('C', 0, 0)[4] with ('C', 2, 0)[0]: overlap: ('-1842475/548842', '1035134/842419', '-742019/665857')
+    ('C', 0, 0)[4] with ('C', 2, 0)[1]: contact: edge (-1 + -2/3*sqrt2, 1 + 1/3*sqrt2, -1 + 1/3*sqrt2)-(-1 + -5/3*sqrt2, 1 + 1/3*sqrt2, -1 + -2/3*sqrt2) of class 135.00 (not face-capable) meets the relative interior of the face with corners ['(-2 + -2/3*sqrt2, 1 + 4/3*sqrt2, -2 + 1/3*sqrt2)', '(-1 + -2/3*sqrt2, 1 + 1/3*sqrt2, -1 + 1/3*sqrt2)', '(-1 + -2/3*sqrt2, -1 + 1/3*sqrt2, -1 + 1/3*sqrt2)', '(-1 + -5/3*sqrt2, -1 + 1/3*sqrt2, -1 + -2/3*sqrt2)', '(-2 + -5/3*sqrt2, -1 + 4/3*sqrt2, -2 + -2/3*sqrt2)', '(-2 + -5/3*sqrt2, 1 + 4/3*sqrt2, -2 + -2/3*sqrt2)'] of the other tile
+    ('C', 0, 0)[4] with ('C', 2, 0)[2]: overlap: ('-1842475/548842', '1035134/842419', '-742019/665857')
+    ('C', 0, 0)[5] with ('C', 2, 0)[0]: contact: edge (-3 + -2/3*sqrt2, 1 + 1/3*sqrt2, -1 + 1/3*sqrt2)-(-3 + -2/3*sqrt2, -1 + 1/3*sqrt2, -1 + 1/3*sqrt2) of class 135.00 (not face-capable) meets the relative interior of the face with corners ['(-1 + -5/3*sqrt2, -1 + -2/3*sqrt2, -1 + 1/3*sqrt2)', '(-1 + -8/3*sqrt2, -1 + 1/3*sqrt2, -1 + 1/3*sqrt2)', '(-1 + -8/3*sqrt2, 1 + 1/3*sqrt2, -1 + 1/3*sqrt2)', '(-1 + -5/3*sqrt2, 1 + 4/3*sqrt2, -1 + 1/3*sqrt2)', '(-1 + -2/3*sqrt2, 1 + 1/3*sqrt2, -1 + 1/3*sqrt2)', '(-1 + -2/3*sqrt2, -1 + 1/3*sqrt2, -1 + 1/3*sqrt2)'] of the other tile
+    ('C', 0, 0)[5] with ('C', 2, 0)[1]: compatible
+    ('C', 0, 0)[5] with ('C', 2, 0)[2]: contact: edge (-1 + -2/3*sqrt2, 1 + 1/3*sqrt2, -1 + 1/3*sqrt2)-(-3 + -2/3*sqrt2, 1 + 1/3*sqrt2, -1 + 1/3*sqrt2) of class 135.00 (not face-capable) meets the relative interior of the face with corners ['(-1 + -5/3*sqrt2, -1 + -2/3*sqrt2, -1 + 1/3*sqrt2)', '(-1 + -8/3*sqrt2, -1 + 1/3*sqrt2, -1 + 1/3*sqrt2)', '(-1 + -8/3*sqrt2, 1 + 1/3*sqrt2, -1 + 1/3*sqrt2)', '(-1 + -5/3*sqrt2, 1 + 4/3*sqrt2, -1 + 1/3*sqrt2)', '(-1 + -2/3*sqrt2, 1 + 1/3*sqrt2, -1 + 1/3*sqrt2)', '(-1 + -2/3*sqrt2, -1 + 1/3*sqrt2, -1 + 1/3*sqrt2)'] of the other tile
+    ('C', 0, 0)[6] with ('C', 2, 0)[0]: contact: collinear edges (-3 + -2/3*sqrt2, 1 + 1/3*sqrt2, -1 + 1/3*sqrt2)-(-1 + -2/3*sqrt2, 1 + 1/3*sqrt2, -1 + 1/3*sqrt2) (class 135.00) and (-1 + -2/3*sqrt2, 1 + 1/3*sqrt2, -1 + 1/3*sqrt2)-(-3 + -2/3*sqrt2, 1 + 1/3*sqrt2, -1 + 1/3*sqrt2) (class 144.74) share a segment; the two classes are in no configuration
+    ('C', 0, 0)[6] with ('C', 2, 0)[1]: compatible
+    ('C', 0, 0)[6] with ('C', 2, 0)[2]: compatible
+    ('C', 0, 0)[7] with ('C', 2, 0)[0]: contact: edge (-3 + -2/3*sqrt2, 1 + 1/3*sqrt2, -1 + 1/3*sqrt2)-(-3 + -2/3*sqrt2, -1 + 1/3*sqrt2, -1 + 1/3*sqrt2) of class 135.00 (not face-capable) meets the relative interior of the face with corners ['(-3 + -5/3*sqrt2, 1 + 4/3*sqrt2, -1 + 1/3*sqrt2)', '(-1 + -5/3*sqrt2, 1 + 4/3*sqrt2, -1 + 1/3*sqrt2)', '(-1 + -2/3*sqrt2, 1 + 1/3*sqrt2, -1 + 1/3*sqrt2)', '(-1 + -2/3*sqrt2, -1 + 1/3*sqrt2, -1 + 1/3*sqrt2)', '(-3 + -2/3*sqrt2, -1 + 1/3*sqrt2, -1 + 1/3*sqrt2)', '(-3 + -5/3*sqrt2, -1 + 4/3*sqrt2, -1 + 1/3*sqrt2)'] of the other tile
+    ('C', 0, 0)[7] with ('C', 2, 0)[1]: compatible
+    ('C', 0, 0)[7] with ('C', 2, 0)[2]: contact: edge (-1 + -2/3*sqrt2, 1 + 1/3*sqrt2, -1 + 1/3*sqrt2)-(-3 + -2/3*sqrt2, 1 + 1/3*sqrt2, -1 + 1/3*sqrt2) of class 135.00 (not face-capable) meets the relative interior of the face with corners ['(-3 + -5/3*sqrt2, 1 + 4/3*sqrt2, -1 + 1/3*sqrt2)', '(-1 + -5/3*sqrt2, 1 + 4/3*sqrt2, -1 + 1/3*sqrt2)', '(-1 + -2/3*sqrt2, 1 + 1/3*sqrt2, -1 + 1/3*sqrt2)', '(-1 + -2/3*sqrt2, -1 + 1/3*sqrt2, -1 + 1/3*sqrt2)', '(-3 + -2/3*sqrt2, -1 + 1/3*sqrt2, -1 + 1/3*sqrt2)', '(-3 + -5/3*sqrt2, -1 + 4/3*sqrt2, -1 + 1/3*sqrt2)'] of the other tile
+    ('C', 1, 0)[0] with ('C', 2, 0)[0]: compatible
+    ('C', 1, 0)[0] with ('C', 2, 0)[1]: compatible
+    ('C', 1, 0)[0] with ('C', 2, 0)[2]: compatible
+    ('C', 1, 0)[1] with ('C', 2, 0)[0]: compatible
+    ('C', 1, 0)[1] with ('C', 2, 0)[1]: compatible
+    ('C', 1, 0)[1] with ('C', 2, 0)[2]: compatible
+    ('C', 1, 0)[2] with ('C', 2, 0)[0]: compatible
+    ('C', 1, 0)[2] with ('C', 2, 0)[1]: compatible
+    ('C', 1, 0)[2] with ('C', 2, 0)[2]: compatible
+  row 9: first corona none
+time 26.4 s
+RESULT {"9": {"obligations": {"('A', 3)": 1, "('A', 9)": 1, "('C', 0, 0)": 8, "('C', 1, 0)": 3, "('C', 1, 3)": 3, "('C', 2, 0)": 3, "('C', 2, 3)": 3, "('C', 6, 3)": 8, "('C', 7, 0)": 3, "('C', 7, 1)": 3, "('C', 8, 0)": 8}, "first_corona": {"result": "none", "core": ["('A', 3)", "('C', 0, 0)", "('C', 1, 0)", "('C', 2, 0)"], "core_keys": [["A", 3], ["C", 0, 0], ["C", 1, 0], ["C", 2, 0]]}, "result": "excluded"}}
+FINAL ok

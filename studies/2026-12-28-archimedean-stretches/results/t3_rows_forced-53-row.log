@@ -1,0 +1,67 @@
+=== row 53 (row 53): truncated tetrahedron, 4 caps, C3v; field of the true solid: [1]
+PASS row 53: V/E/F 18/30/14 = caps.json 18/30/14
+PASS row 53: the exact corners equal caps.json corners_float (6 digits)
+  angle class 0: 70.5288 deg, cos^2 1/9, sign of cos +1, 3 edges, length 3 e
+  angle class 1: 109.4712 deg, cos^2 1/9, sign of cos -1, 12 edges, length 15 e
+  angle class 2: 125.2644 deg, cos^2 1/3, sign of cos -1, 9 edges, length 9 e
+  angle class 3: 141.0576 deg, cos^2 49/81, sign of cos -1, 3 edges, length 6 e
+  angle class 4: 164.2068 deg, cos^2 25/27, sign of cos -1, 3 edges, length 3 e
+  configuration 1 x 109.47 + 2 x 125.26  exact True
+  configuration 2 x 109.47 + 1 x 141.06  exact True
+  configuration 1 x 70.53 + 1 x 125.26 + 1 x 164.21  exact True
+  configuration 2 x 70.53 + 2 x 109.47  exact True
+  configuration face + 1 x 70.53 + 1 x 109.47  exact True
+PASS row 53: every configuration proved exactly  5 configurations
+  face-capable classes (may lie inside a face of another tile): 70.53, 109.47
+  face 0: normal (-6.666666666666667, 1.3333333333333333, 1.3333333333333333), 4 sides ['2', '1', '1', '1'] (e), edge angles [141.06, 125.26, 109.47, 125.26]
+  face 1: normal (-4.0, -4.0, -4.0), 6 sides ['1', '1', '1', '1', '1', '1'] (e), edge angles [125.26, 109.47, 125.26, 109.47, 125.26, 109.47]
+  face 2: normal (-5.333333333333333, -5.333333333333333, 2.6666666666666665), 4 sides ['1', '1', '1', '1'] (e), edge angles [125.26, 164.21, 125.26, 125.26]  ANCHOR
+  face 3: normal (-5.333333333333333, 2.6666666666666665, -5.333333333333333), 4 sides ['1', '1', '1', '1'] (e), edge angles [125.26, 164.21, 125.26, 125.26]  ANCHOR
+  face 4: normal (-4.0, 4.0, 4.0), 6 sides ['1', '2', '1', '1', '2', '1'] (e), edge angles [70.53, 109.47, 70.53, 109.47, 141.06, 109.47]
+  face 5: normal (-4.0, -4.0, 4.0), 3 sides ['1', '1', '1'] (e), edge angles [164.21, 109.47, 109.47]
+  face 6: normal (-4.0, 4.0, -4.0), 3 sides ['1', '1', '1'] (e), edge angles [109.47, 109.47, 164.21]
+  face 7: normal (1.3333333333333333, -6.666666666666667, 1.3333333333333333), 4 sides ['1', '2', '1', '1'] (e), edge angles [125.26, 141.06, 125.26, 109.47]
+  face 8: normal (1.3333333333333333, 1.3333333333333333, -6.666666666666667), 4 sides ['1', '1', '2', '1'] (e), edge angles [109.47, 125.26, 141.06, 125.26]
+  face 9: normal (4.0, -4.0, 4.0), 6 sides ['1', '1', '2', '1', '1', '2'] (e), edge angles [109.47, 70.53, 109.47, 70.53, 109.47, 141.06]
+  face 10: normal (4.0, 4.0, -4.0), 6 sides ['2', '1', '1', '2', '1', '1'] (e), edge angles [141.06, 109.47, 70.53, 109.47, 70.53, 109.47]
+  face 11: normal (2.6666666666666665, -5.333333333333333, -5.333333333333333), 4 sides ['1', '1', '1', '1'] (e), edge angles [125.26, 125.26, 164.21, 125.26]  ANCHOR
+  face 12: normal (4.0, 4.0, 4.0), 3 sides ['2', '2', '2'] (e), edge angles [109.47, 109.47, 109.47]
+  face 13: normal (4.0, -4.0, -4.0), 3 sides ['1', '1', '1'] (e), edge angles [164.21, 109.47, 109.47]
+  anchor faces: [2, 3, 11]
+  anchor face 2: 3 candidates
+  anchor face 3: 3 candidates
+  anchor face 11: 3 candidates
+  corner lemma: face 0 corner 0 (edges 141.06, 125.26; angle 60.00): placements 36, rejected {'collinear edges': 18, 'edge': 6}, distinct candidates 2
+     its face 5, det 1, t = ('-70/9', '-10/9', '20/9')
+     its face 12, det -1, t = ('-64/9', '2/9', '2/9')
+  corner lemma: face 0 corner 1 (edges 125.26, 141.06; angle 60.00): placements 36, rejected {'collinear edges': 18, 'edge': 6}, distinct candidates 2
+     its face 5, det -1, t = ('-70/9', '20/9', '-10/9')
+     its face 12, det -1, t = ('-64/9', '2/9', '2/9')
+  corner lemma: face 7 corner 1 (edges 141.06, 125.26; angle 60.00): placements 36, rejected {'collinear edges': 18, 'edge': 6}, distinct candidates 2
+     its face 5, det 1, t = ('20/9', '-70/9', '-10/9')
+     its face 12, det -1, t = ('2/9', '-64/9', '2/9')
+  corner lemma: face 7 corner 2 (edges 125.26, 141.06; angle 60.00): placements 36, rejected {'collinear edges': 18, 'edge': 6}, distinct candidates 2
+     its face 5, det -1, t = ('-10/9', '-70/9', '20/9')
+     its face 12, det -1, t = ('2/9', '-64/9', '2/9')
+  corner lemma: face 8 corner 2 (edges 141.06, 125.26; angle 60.00): placements 36, rejected {'collinear edges': 18, 'edge': 6}, distinct candidates 2
+     its face 5, det 1, t = ('-10/9', '20/9', '-70/9')
+     its face 12, det -1, t = ('2/9', '2/9', '-64/9')
+  corner lemma: face 8 corner 3 (edges 125.26, 141.06; angle 60.00): placements 36, rejected {'collinear edges': 18, 'edge': 6}, distinct candidates 2
+     its face 5, det -1, t = ('20/9', '-10/9', '-70/9')
+     its face 12, det -1, t = ('2/9', '2/9', '-64/9')
+  first corona: NO joint choice; smallest unsatisfiable set of obligations of S: [('A', 2), ('C', 0, 0)]
+    ('A', 2) candidate 0: det -1, translation (-16/3, -16/3, 8/3), matrix [['-4/9', '-4/9', '-7/9'], ['8/9', '-1/9', '-4/9'], ['-1/9', '8/9', '-4/9']]
+    ('A', 2) candidate 1: det -1, translation (-16/3, -16/3, 8/3), matrix [['0', '-1', '0'], ['0', '0', '-1'], ['-1', '0', '0']]
+    ('A', 2) candidate 2: det -1, translation (-16/3, -16/3, 8/3), matrix [['8/9', '-4/9', '-1/9'], ['-4/9', '-7/9', '-4/9'], ['-1/9', '-4/9', '8/9']]
+    ('C', 0, 0) candidate 0: det 1, translation (-70/9, -10/9, 20/9), matrix [['-2/3', '-1/3', '2/3'], ['1/3', '2/3', '2/3'], ['-2/3', '2/3', '-1/3']]
+    ('C', 0, 0) candidate 1: det -1, translation (-64/9, 2/9, 2/9), matrix [['2/3', '1/3', '2/3'], ['2/3', '-2/3', '-1/3'], ['-1/3', '-2/3', '2/3']]
+    ('A', 2)[0] with ('C', 0, 0)[0]: overlap: ('-5630727/989368', '-890539/304686', '2098179/974306')
+    ('A', 2)[0] with ('C', 0, 0)[1]: overlap: ('-16/3', '-4/3', '5/3')
+    ('A', 2)[1] with ('C', 0, 0)[0]: overlap: ('-4894497/764663', '-26/9', '3623989/915979')
+    ('A', 2)[1] with ('C', 0, 0)[1]: contact: edge (-8, -2, 4)-(-4, -2, 0) of class 141.06 (not face-capable) meets the relative interior of the face with corners ['(-16/3, -4/3, 14/3)', '(-10/3, -4/3, 8/3)', '(-14/3, -8/3, -8/3)', '(-22/3, -10/3, -10/3)', '(-28/3, -10/3, -4/3)', '(-8, -2, 4)'] of the other tile
+    ('A', 2)[2] with ('C', 0, 0)[0]: overlap: ('-5452678/716035', '-2588538/716035', '1391525/903822')
+    ('A', 2)[2] with ('C', 0, 0)[1]: contact: edge (-26/3, -8/3, 4/3)-(-20/3, -8/3, -2/3) of class 125.26 (not face-capable) meets the relative interior of the face with corners ['(-16/3, -4/3, 14/3)', '(-10/3, -4/3, 8/3)', '(-14/3, -8/3, -8/3)', '(-22/3, -10/3, -10/3)', '(-28/3, -10/3, -4/3)', '(-8, -2, 4)'] of the other tile
+  row 53: first corona none
+time 18.9 s
+RESULT {"53": {"obligations": {"('A', 2)": 3, "('A', 3)": 3, "('A', 11)": 3, "('C', 0, 0)": 2, "('C', 0, 1)": 2, "('C', 7, 1)": 2, "('C', 7, 2)": 2, "('C', 8, 2)": 2, "('C', 8, 3)": 2}, "first_corona": {"result": "none", "core": ["('A', 2)", "('C', 0, 0)"], "core_keys": [["A", 2], ["C", 0, 0]]}, "result": "excluded"}}
+FINAL ok

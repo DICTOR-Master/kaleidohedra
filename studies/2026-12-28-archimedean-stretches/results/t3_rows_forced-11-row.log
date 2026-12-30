@@ -1,0 +1,27 @@
+=== row 11 (row 11): cube, 3 caps, C2v; field of the true solid: [1, 2, 6]
+PASS row 11: V/E/F 14/21/9 = caps.json 14/21/9
+PASS row 11: the exact corners equal caps.json corners_float (6 digits)
+  angle class 0: 90.0000 deg, cos^2 0, sign of cos +0, 15 edges, length 15 e
+  angle class 1: 105.0000 deg, cos^2 1/2 + -1/4*sqrt3, sign of cos -1, 2 edges, length 2 e
+  angle class 2: 135.0000 deg, cos^2 1/2, sign of cos -1, 2 edges, length 2 e
+  angle class 3: 165.0000 deg, cos^2 1/2 + 1/4*sqrt3, sign of cos -1, 2 edges, length 2 e
+  configuration 1 x 90.00 + 2 x 135.00  exact True
+  configuration 1 x 90.00 + 1 x 105.00 + 1 x 165.00  exact True
+  configuration 4 x 90.00  exact True
+  configuration face + 2 x 90.00  exact True
+PASS row 11: every configuration proved exactly  4 configurations
+  face-capable classes (may lie inside a face of another tile): 90.00
+  face 0: normal (-4.0, 0.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [135.0, 90.0, 105.0, 90.0]
+  face 1: normal (-2.8284271247461903, -2.8284271247461903, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [135.0, 90.0, 135.0, 90.0]
+  face 2: normal (0.0, 0.0, -2.8284271247461903), 7 sides ['1', '1', '1', '1', '1', '1', '1'] (e), edge angles [90.0, 90.0, 90.0, 90.0, 90.0, 90.0, 90.0]
+  face 3: normal (0.0, 0.0, 2.8284271247461903), 7 sides ['1', '1', '1', '1', '1', '1', '1'] (e), edge angles [90.0, 90.0, 90.0, 90.0, 90.0, 90.0, 90.0]
+  face 4: normal (-1.0352761804100827, 3.863703305156273, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [105.0, 90.0, 165.0, 90.0]
+  face 5: normal (0.0, -4.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [105.0, 90.0, 135.0, 90.0]
+  face 6: normal (0.0, 4.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [165.0, 90.0, 90.0, 90.0]
+  face 7: normal (3.863703305156273, -1.0352761804100827, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [165.0, 90.0, 105.0, 90.0]
+  face 8: normal (4.0, 0.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [90.0, 90.0, 165.0, 90.0]
+  anchor faces: []
+  row 11: no anchor face and no corner to which the corner lemma applies: nothing is forced
+time 5.2 s
+RESULT {"11": {"obligations": {}, "result": "nothing forced"}}
+FINAL ok

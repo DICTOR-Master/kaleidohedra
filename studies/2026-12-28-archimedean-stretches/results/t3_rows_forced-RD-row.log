@@ -1,0 +1,37 @@
+=== row RD (control); field of the true solid: [1]
+  V/E/F 14/24/12
+  angle class 0: 120.0000 deg, cos^2 1/4, sign of cos -1, 24 edges, length 24 e
+  configuration 3 x 120.00  exact True
+PASS row RD: every configuration proved exactly  1 configurations
+  face-capable classes (may lie inside a face of another tile): none
+  face 0: normal (-2.0, -2.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [120.0, 120.0, 120.0, 120.0]  ANCHOR
+  face 1: normal (-2.0, 0.0, -2.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [120.0, 120.0, 120.0, 120.0]  ANCHOR
+  face 2: normal (-2.0, 0.0, 2.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [120.0, 120.0, 120.0, 120.0]  ANCHOR
+  face 3: normal (-2.0, 2.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [120.0, 120.0, 120.0, 120.0]  ANCHOR
+  face 4: normal (0.0, -2.0, -2.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [120.0, 120.0, 120.0, 120.0]  ANCHOR
+  face 5: normal (0.0, -2.0, 2.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [120.0, 120.0, 120.0, 120.0]  ANCHOR
+  face 6: normal (0.0, 2.0, -2.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [120.0, 120.0, 120.0, 120.0]  ANCHOR
+  face 7: normal (0.0, 2.0, 2.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [120.0, 120.0, 120.0, 120.0]  ANCHOR
+  face 8: normal (2.0, -2.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [120.0, 120.0, 120.0, 120.0]  ANCHOR
+  face 9: normal (2.0, 0.0, -2.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [120.0, 120.0, 120.0, 120.0]  ANCHOR
+  face 10: normal (2.0, 0.0, 2.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [120.0, 120.0, 120.0, 120.0]  ANCHOR
+  face 11: normal (2.0, 2.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [120.0, 120.0, 120.0, 120.0]  ANCHOR
+  anchor faces: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  anchor face 0: 1 candidates
+  anchor face 1: 1 candidates
+  anchor face 2: 1 candidates
+  anchor face 3: 1 candidates
+  anchor face 4: 1 candidates
+  anchor face 5: 1 candidates
+  anchor face 6: 1 candidates
+  anchor face 7: 1 candidates
+  anchor face 8: 1 candidates
+  anchor face 9: 1 candidates
+  anchor face 10: 1 candidates
+  anchor face 11: 1 candidates
+  row RD: first corona consistent
+  row RD: exhaustive search, every tile within 1/2 diameter(s) of S meets every obligation: found, 13 nodes, consistent patch of 13 tiles
+PASS RD (tiles): not excluded, consistent patch found  consistent
+time 35.8 s
+RESULT {"RD": {"obligations": {"('A', 0)": 1, "('A', 1)": 1, "('A', 2)": 1, "('A', 3)": 1, "('A', 4)": 1, "('A', 5)": 1, "('A', 6)": 1, "('A', 7)": 1, "('A', 8)": 1, "('A', 9)": 1, "('A', 10)": 1, "('A', 11)": 1}, "first_corona": {"result": "consistent"}, "search": {"res": "found", "nodes": 13, "tiles": 13, "radius": "1/2"}, "result": "consistent"}}
+FINAL ok

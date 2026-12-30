@@ -1,0 +1,42 @@
+=== row TO (control); field of the true solid: [1]
+  V/E/F 24/36/14
+  angle class 0: 109.4712 deg, cos^2 1/9, sign of cos -1, 12 edges, length 12 e
+  angle class 1: 125.2644 deg, cos^2 1/3, sign of cos -1, 24 edges, length 24 e
+  configuration 1 x 109.47 + 2 x 125.26  exact True
+PASS row TO: every configuration proved exactly  1 configurations
+  face-capable classes (may lie inside a face of another tile): none
+  face 0: normal (-2.0, 0.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [125.26, 125.26, 125.26, 125.26]  ANCHOR
+  face 1: normal (-1.0, -1.0, -1.0), 6 sides ['1', '1', '1', '1', '1', '1'] (e), edge angles [109.47, 125.26, 109.47, 125.26, 109.47, 125.26]  ANCHOR
+  face 2: normal (-1.0, -1.0, 1.0), 6 sides ['1', '1', '1', '1', '1', '1'] (e), edge angles [125.26, 109.47, 125.26, 109.47, 125.26, 109.47]  ANCHOR
+  face 3: normal (-1.0, 1.0, -1.0), 6 sides ['1', '1', '1', '1', '1', '1'] (e), edge angles [109.47, 125.26, 109.47, 125.26, 109.47, 125.26]  ANCHOR
+  face 4: normal (-1.0, 1.0, 1.0), 6 sides ['1', '1', '1', '1', '1', '1'] (e), edge angles [125.26, 109.47, 125.26, 109.47, 125.26, 109.47]  ANCHOR
+  face 5: normal (0.0, -2.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [125.26, 125.26, 125.26, 125.26]  ANCHOR
+  face 6: normal (0.0, 0.0, -2.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [125.26, 125.26, 125.26, 125.26]  ANCHOR
+  face 7: normal (0.0, 0.0, 2.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [125.26, 125.26, 125.26, 125.26]  ANCHOR
+  face 8: normal (0.0, 2.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [125.26, 125.26, 125.26, 125.26]  ANCHOR
+  face 9: normal (1.0, -1.0, -1.0), 6 sides ['1', '1', '1', '1', '1', '1'] (e), edge angles [125.26, 109.47, 125.26, 109.47, 125.26, 109.47]  ANCHOR
+  face 10: normal (1.0, -1.0, 1.0), 6 sides ['1', '1', '1', '1', '1', '1'] (e), edge angles [109.47, 125.26, 109.47, 125.26, 109.47, 125.26]  ANCHOR
+  face 11: normal (1.0, 1.0, -1.0), 6 sides ['1', '1', '1', '1', '1', '1'] (e), edge angles [125.26, 109.47, 125.26, 109.47, 125.26, 109.47]  ANCHOR
+  face 12: normal (1.0, 1.0, 1.0), 6 sides ['1', '1', '1', '1', '1', '1'] (e), edge angles [109.47, 125.26, 109.47, 125.26, 109.47, 125.26]  ANCHOR
+  face 13: normal (2.0, 0.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [125.26, 125.26, 125.26, 125.26]  ANCHOR
+  anchor faces: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  anchor face 0: 1 candidates
+  anchor face 1: 1 candidates
+  anchor face 2: 1 candidates
+  anchor face 3: 1 candidates
+  anchor face 4: 1 candidates
+  anchor face 5: 1 candidates
+  anchor face 6: 1 candidates
+  anchor face 7: 1 candidates
+  anchor face 8: 1 candidates
+  anchor face 9: 1 candidates
+  anchor face 10: 1 candidates
+  anchor face 11: 1 candidates
+  anchor face 12: 1 candidates
+  anchor face 13: 1 candidates
+  row TO: first corona consistent
+  row TO: exhaustive search, every tile within 1/2 diameter(s) of S meets every obligation: found, 15 nodes, consistent patch of 15 tiles
+PASS TO (tiles): not excluded, consistent patch found  consistent
+time 84.0 s
+RESULT {"TO": {"obligations": {"('A', 0)": 1, "('A', 1)": 1, "('A', 2)": 1, "('A', 3)": 1, "('A', 4)": 1, "('A', 5)": 1, "('A', 6)": 1, "('A', 7)": 1, "('A', 8)": 1, "('A', 9)": 1, "('A', 10)": 1, "('A', 11)": 1, "('A', 12)": 1, "('A', 13)": 1}, "first_corona": {"result": "consistent"}, "search": {"res": "found", "nodes": 15, "tiles": 15, "radius": "1/2"}, "result": "consistent"}}
+FINAL ok
