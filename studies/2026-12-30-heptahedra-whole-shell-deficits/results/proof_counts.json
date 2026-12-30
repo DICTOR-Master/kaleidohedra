@@ -1,0 +1,163 @@
+{
+ "dodecahedron": {
+  "classes": 602,
+  "interior": 300,
+  "wall": 270,
+  "edge": 32,
+  "other_rings_checked": [
+   1,
+   2,
+   3,
+   7
+  ],
+  "a_classes_consistent": true,
+  "b_counts_equal_computed_n1_to": 7,
+  "c_quadratics_equal_fits": true,
+  "d_value_set_equal": true,
+  "quadratics_n_ge_1": {
+   "corners": "150n² + 360n + 212",
+   "spikes": "60n² + 150n + 92",
+   "pits": "90n² + 210n + 120",
+   "convex": "30n² + 30n",
+   "dimple": "30n² + 60n + 32",
+   "saddle": "90n² + 270n + 180"
+  },
+  "per_value_n_ge_1": {
+   "-216.000000": "30n² + 30n",
+   "-135.434949": "60n² + 60n",
+   "-36.000000": "60n + 60",
+   "-30.189685": "60n + 60",
+   "2.754736": "60n + 60",
+   "135.735791": "20",
+   "150.948426": "12",
+   "201.624634": "60n",
+   "210.490527": "30n",
+   "243.434949": "60n²"
+  }
+ },
+ "icosahedron": {
+  "classes": 202,
+  "interior": 100,
+  "wall": 90,
+  "edge": 12,
+  "other_rings_checked": [
+   1,
+   2,
+   3,
+   9
+  ],
+  "a_classes_consistent": true,
+  "b_counts_equal_computed_n1_to": 9,
+  "c_quadratics_equal_fits": true,
+  "d_value_set_equal": true,
+  "quadratics_n_ge_1": {
+   "corners": "50n² + 120n + 72",
+   "spikes": "20n² + 90n + 72",
+   "pits": "30n² + 30n",
+   "convex": "10n² + 10n",
+   "dimple": "10n² + 20n + 12",
+   "saddle": "30n² + 90n + 60"
+  },
+  "per_value_n_ge_1": {
+   "-113.130102": "30n² + 30n",
+   "3.434949": "60n + 60",
+   "42.825256": "12",
+   "106.260205": "30n",
+   "169.695154": "20n²"
+  }
+ },
+ "cube": {
+  "classes": 218,
+  "interior": 120,
+  "wall": 84,
+  "edge": 14,
+  "other_rings_checked": [
+   1,
+   2,
+   3,
+   9
+  ],
+  "a_classes_consistent": true,
+  "b_counts_equal_computed_n1_to": 9,
+  "c_quadratics_equal_fits": true,
+  "d_value_set_equal": true,
+  "quadratics_n_ge_1": {
+   "corners": "60n² + 120n + 62",
+   "spikes": "24n² + 60n + 38",
+   "pits": "36n² + 60n + 24",
+   "convex": "12n² + 12n",
+   "dimple": "12n² + 24n + 14",
+   "saddle": "36n² + 84n + 48"
+  },
+  "per_value_n_ge_1": {
+   "-180.000000": "12n² + 12n",
+   "-90.000000": "24n² + 24n",
+   "-19.471221": "24n + 24",
+   "19.471221": "24n + 24",
+   "31.586338": "8",
+   "77.884883": "6",
+   "109.471221": "24n",
+   "141.057559": "12n",
+   "180.000000": "24n²"
+  }
+ },
+ "tetrahedron": {
+  "classes": 42,
+  "interior": 20,
+  "wall": 18,
+  "edge": 4,
+  "other_rings_checked": [
+   1,
+   12,
+   2,
+   3
+  ],
+  "a_classes_consistent": true,
+  "b_counts_equal_computed_n1_to": 12,
+  "c_quadratics_equal_fits": true,
+  "d_value_set_equal": true,
+  "quadratics_n_ge_1": {
+   "corners": "10n² + 24n + 16",
+   "spikes": "4n² + 12n + 16",
+   "pits": "6n² + 12n",
+   "convex": "2n² + 14n + 16",
+   "dimple": "2n² − 2n",
+   "saddle": "6n² + 12n"
+  },
+  "per_value_n_ge_1": {
+   "-77.884883": "6n",
+   "-21.057559": "6n² + 6n",
+   "31.586338": "4n² + 4",
+   "49.471221": "12n + 12"
+  }
+ },
+ "octahedron": {
+  "classes": 64,
+  "interior": 40,
+  "wall": 24,
+  "edge": 0,
+  "other_rings_checked": [
+   1,
+   12,
+   2,
+   3
+  ],
+  "a_classes_consistent": true,
+  "b_counts_equal_computed_n1_to": 12,
+  "c_quadratics_equal_fits": true,
+  "d_value_set_equal": true,
+  "quadratics_n_ge_1": {
+   "corners": "20n² + 36n + 24",
+   "spikes": "8n² + 24n + 24",
+   "pits": "12n² + 12n",
+   "convex": "4n² + 28n + 24",
+   "dimple": "4n² − 4n",
+   "saddle": "12n² + 12n"
+  },
+  "per_value_n_ge_1": {
+   "-60.000000": "12n² + 12n",
+   "30.000000": "24n + 24",
+   "90.000000": "8n²"
+  }
+ }
+}

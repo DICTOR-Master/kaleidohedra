@@ -1,0 +1,1015 @@
+{
+"solid": "tetrahedron",
+"n": 1,
+"corners": 50,
+"vertex_cycles": 50,
+"distinct_vertices": 50,
+"nonmanifold_halfedges": 0,
+"corners_failing_1_2": 0,
+"type_single_valued": true,
+"classes": [
+{
+"key": [
+"I",
+0,
+[
+"0",
+"1/2",
+"0"
+],
+"3/2"
+],
+"type": [
+-21.057558731,
+"pit",
+"saddle"
+],
+"types": [
+[
+-21.057558731,
+"pit",
+"saddle"
+]
+],
+"count": 1
+},
+{
+"key": [
+"W",
+[
+[
+"((Fraction(-1, 1), Fraction(0, 1)), (Fraction(1, 1), Fraction(0, 1)), (Fraction(-1, 1), Fraction(0, 1)))",
+"1/2"
+],
+[
+"((Fraction(1, 1), Fraction(0, 1)), (Fraction(1, 1), Fraction(0, 1)), (Fraction(1, 1), Fraction(0, 1)))",
+"0"
+]
+],
+"3/2"
+],
+"type": [
+49.471220634,
+"spike",
+"convex"
+],
+"types": [
+[
+49.471220634,
+"spike",
+"convex"
+]
+],
+"count": 2
+},
+{
+"key": [
+"W",
+[
+[
+"((Fraction(-1, 1), Fraction(0, 1)), (Fraction(1, 1), Fraction(0, 1)), (Fraction(-1, 1), Fraction(0, 1)))",
+"0"
+],
+[
+"((Fraction(1, 1), Fraction(0, 1)), (Fraction(1, 1), Fraction(0, 1)), (Fraction(1, 1), Fraction(0, 1)))",
+"0"
+]
+],
+"1"
+],
+"type": [
+-77.884882538,
+"pit",
+"saddle"
+],
+"types": [
+[
+-77.884882538,
+"pit",
+"saddle"
+]
+],
+"count": 1
+},
+{
+"key": [
+"W",
+[
+[
+"((Fraction(1, 1), Fraction(0, 1)), (Fraction(-1, 1), Fraction(0, 1)), (Fraction(-1, 1), Fraction(0, 1)))",
+"1/2"
+],
+[
+"((Fraction(1, 1), Fraction(0, 1)), (Fraction(1, 1), Fraction(0, 1)), (Fraction(1, 1), Fraction(0, 1)))",
+"0"
+]
+],
+"3/2"
+],
+"type": [
+49.471220634,
+"spike",
+"convex"
+],
+"types": [
+[
+49.471220634,
+"spike",
+"convex"
+]
+],
+"count": 2
+},
+{
+"key": [
+"I",
+0,
+[
+"0",
+"0",
+"1/2"
+],
+"3/2"
+],
+"type": [
+-21.057558731,
+"pit",
+"saddle"
+],
+"types": [
+[
+-21.057558731,
+"pit",
+"saddle"
+]
+],
+"count": 1
+},
+{
+"key": [
+"W",
+[
+[
+"((Fraction(1, 1), Fraction(0, 1)), (Fraction(-1, 1), Fraction(0, 1)), (Fraction(-1, 1), Fraction(0, 1)))",
+"0"
+],
+[
+"((Fraction(1, 1), Fraction(0, 1)), (Fraction(1, 1), Fraction(0, 1)), (Fraction(1, 1), Fraction(0, 1)))",
+"0"
+]
+],
+"1"
+],
+"type": [
+-77.884882538,
+"pit",
+"saddle"
+],
+"types": [
+[
+-77.884882538,
+"pit",
+"saddle"
+]
+],
+"count": 1
+},
+{
+"key": [
+"I",
+0,
+[
+"0",
+"0",
+"0"
+],
+"2"
+],
+"type": [
+31.586338097,
+"spike",
+"convex"
+],
+"types": [
+[
+31.586338097,
+"spike",
+"convex"
+]
+],
+"count": 1
+},
+{
+"key": [
+"W",
+[
+[
+"((Fraction(-1, 1), Fraction(0, 1)), (Fraction(1, 1), Fraction(0, 1)), (Fraction(-1, 1), Fraction(0, 1)))",
+"1/2"
+],
+[
+"((Fraction(1, 1), Fraction(0, 1)), (Fraction(-1, 1), Fraction(0, 1)), (Fraction(-1, 1), Fraction(0, 1)))",
+"0"
+]
+],
+"3/2"
+],
+"type": [
+49.471220634,
+"spike",
+"convex"
+],
+"types": [
+[
+49.471220634,
+"spike",
+"convex"
+]
+],
+"count": 2
+},
+{
+"key": [
+"I",
+0,
+[
+"1/2",
+"0",
+"0"
+],
+"3/2"
+],
+"type": [
+-21.057558731,
+"pit",
+"saddle"
+],
+"types": [
+[
+-21.057558731,
+"pit",
+"saddle"
+]
+],
+"count": 1
+},
+{
+"key": [
+"W",
+[
+[
+"((Fraction(-1, 1), Fraction(0, 1)), (Fraction(1, 1), Fraction(0, 1)), (Fraction(-1, 1), Fraction(0, 1)))",
+"0"
+],
+[
+"((Fraction(1, 1), Fraction(0, 1)), (Fraction(-1, 1), Fraction(0, 1)), (Fraction(-1, 1), Fraction(0, 1)))",
+"0"
+]
+],
+"1"
+],
+"type": [
+-77.884882538,
+"pit",
+"saddle"
+],
+"types": [
+[
+-77.884882538,
+"pit",
+"saddle"
+]
+],
+"count": 1
+},
+{
+"key": [
+"W",
+[
+[
+"((Fraction(1, 1), Fraction(0, 1)), (Fraction(-1, 1), Fraction(0, 1)), (Fraction(-1, 1), Fraction(0, 1)))",
+"0"
+],
+[
+"((Fraction(1, 1), Fraction(0, 1)), (Fraction(1, 1), Fraction(0, 1)), (Fraction(1, 1), Fraction(0, 1)))",
+"1/2"
+]
+],
+"3/2"
+],
+"type": [
+49.471220634,
+"spike",
+"convex"
+],
+"types": [
+[
+49.471220634,
+"spike",
+"convex"
+]
+],
+"count": 2
+},
+{
+"key": [
+"W",
+[
+[
+"((Fraction(-1, 1), Fraction(0, 1)), (Fraction(1, 1), Fraction(0, 1)), (Fraction(-1, 1), Fraction(0, 1)))",
+"0"
+],
+[
+"((Fraction(1, 1), Fraction(0, 1)), (Fraction(-1, 1), Fraction(0, 1)), (Fraction(-1, 1), Fraction(0, 1)))",
+"1/2"
+]
+],
+"3/2"
+],
+"type": [
+49.471220634,
+"spike",
+"convex"
+],
+"types": [
+[
+49.471220634,
+"spike",
+"convex"
+]
+],
+"count": 2
+},
+{
+"key": [
+"W",
+[
+[
+"((Fraction(-1, 1), Fraction(0, 1)), (Fraction(1, 1), Fraction(0, 1)), (Fraction(-1, 1), Fraction(0, 1)))",
+"0"
+],
+[
+"((Fraction(1, 1), Fraction(0, 1)), (Fraction(1, 1), Fraction(0, 1)), (Fraction(1, 1), Fraction(0, 1)))",
+"1/2"
+]
+],
+"3/2"
+],
+"type": [
+49.471220634,
+"spike",
+"convex"
+],
+"types": [
+[
+49.471220634,
+"spike",
+"convex"
+]
+],
+"count": 2
+},
+{
+"key": [
+"W",
+[
+[
+"((Fraction(-1, 1), Fraction(0, 1)), (Fraction(-1, 1), Fraction(0, 1)), (Fraction(1, 1), Fraction(0, 1)))",
+"1/2"
+],
+[
+"((Fraction(1, 1), Fraction(0, 1)), (Fraction(1, 1), Fraction(0, 1)), (Fraction(1, 1), Fraction(0, 1)))",
+"0"
+]
+],
+"3/2"
+],
+"type": [
+49.471220634,
+"spike",
+"convex"
+],
+"types": [
+[
+49.471220634,
+"spike",
+"convex"
+]
+],
+"count": 2
+},
+{
+"key": [
+"I",
+1,
+[
+"0",
+"1/2",
+"0"
+],
+"3/2"
+],
+"type": [
+-21.057558731,
+"pit",
+"saddle"
+],
+"types": [
+[
+-21.057558731,
+"pit",
+"saddle"
+]
+],
+"count": 1
+},
+{
+"key": [
+"W",
+[
+[
+"((Fraction(-1, 1), Fraction(0, 1)), (Fraction(-1, 1), Fraction(0, 1)), (Fraction(1, 1), Fraction(0, 1)))",
+"0"
+],
+[
+"((Fraction(1, 1), Fraction(0, 1)), (Fraction(1, 1), Fraction(0, 1)), (Fraction(1, 1), Fraction(0, 1)))",
+"0"
+]
+],
+"1"
+],
+"type": [
+-77.884882538,
+"pit",
+"saddle"
+],
+"types": [
+[
+-77.884882538,
+"pit",
+"saddle"
+]
+],
+"count": 1
+},
+{
+"key": [
+"I",
+1,
+[
+"0",
+"0",
+"1/2"
+],
+"3/2"
+],
+"type": [
+-21.057558731,
+"pit",
+"saddle"
+],
+"types": [
+[
+-21.057558731,
+"pit",
+"saddle"
+]
+],
+"count": 1
+},
+{
+"key": [
+"I",
+1,
+[
+"0",
+"0",
+"0"
+],
+"2"
+],
+"type": [
+31.586338097,
+"spike",
+"convex"
+],
+"types": [
+[
+31.586338097,
+"spike",
+"convex"
+]
+],
+"count": 1
+},
+{
+"key": [
+"I",
+1,
+[
+"1/2",
+"0",
+"0"
+],
+"3/2"
+],
+"type": [
+-21.057558731,
+"pit",
+"saddle"
+],
+"types": [
+[
+-21.057558731,
+"pit",
+"saddle"
+]
+],
+"count": 1
+},
+{
+"key": [
+"W",
+[
+[
+"((Fraction(-1, 1), Fraction(0, 1)), (Fraction(-1, 1), Fraction(0, 1)), (Fraction(1, 1), Fraction(0, 1)))",
+"1/2"
+],
+[
+"((Fraction(1, 1), Fraction(0, 1)), (Fraction(-1, 1), Fraction(0, 1)), (Fraction(-1, 1), Fraction(0, 1)))",
+"0"
+]
+],
+"3/2"
+],
+"type": [
+49.471220634,
+"spike",
+"convex"
+],
+"types": [
+[
+49.471220634,
+"spike",
+"convex"
+]
+],
+"count": 2
+},
+{
+"key": [
+"W",
+[
+[
+"((Fraction(-1, 1), Fraction(0, 1)), (Fraction(-1, 1), Fraction(0, 1)), (Fraction(1, 1), Fraction(0, 1)))",
+"0"
+],
+[
+"((Fraction(1, 1), Fraction(0, 1)), (Fraction(-1, 1), Fraction(0, 1)), (Fraction(-1, 1), Fraction(0, 1)))",
+"0"
+]
+],
+"1"
+],
+"type": [
+-77.884882538,
+"pit",
+"saddle"
+],
+"types": [
+[
+-77.884882538,
+"pit",
+"saddle"
+]
+],
+"count": 1
+},
+{
+"key": [
+"W",
+[
+[
+"((Fraction(-1, 1), Fraction(0, 1)), (Fraction(-1, 1), Fraction(0, 1)), (Fraction(1, 1), Fraction(0, 1)))",
+"0"
+],
+[
+"((Fraction(1, 1), Fraction(0, 1)), (Fraction(-1, 1), Fraction(0, 1)), (Fraction(-1, 1), Fraction(0, 1)))",
+"1/2"
+]
+],
+"3/2"
+],
+"type": [
+49.471220634,
+"spike",
+"convex"
+],
+"types": [
+[
+49.471220634,
+"spike",
+"convex"
+]
+],
+"count": 2
+},
+{
+"key": [
+"W",
+[
+[
+"((Fraction(-1, 1), Fraction(0, 1)), (Fraction(-1, 1), Fraction(0, 1)), (Fraction(1, 1), Fraction(0, 1)))",
+"0"
+],
+[
+"((Fraction(1, 1), Fraction(0, 1)), (Fraction(1, 1), Fraction(0, 1)), (Fraction(1, 1), Fraction(0, 1)))",
+"1/2"
+]
+],
+"3/2"
+],
+"type": [
+49.471220634,
+"spike",
+"convex"
+],
+"types": [
+[
+49.471220634,
+"spike",
+"convex"
+]
+],
+"count": 2
+},
+{
+"key": [
+"I",
+2,
+[
+"0",
+"1/2",
+"0"
+],
+"3/2"
+],
+"type": [
+-21.057558731,
+"pit",
+"saddle"
+],
+"types": [
+[
+-21.057558731,
+"pit",
+"saddle"
+]
+],
+"count": 1
+},
+{
+"key": [
+"I",
+2,
+[
+"0",
+"0",
+"1/2"
+],
+"3/2"
+],
+"type": [
+-21.057558731,
+"pit",
+"saddle"
+],
+"types": [
+[
+-21.057558731,
+"pit",
+"saddle"
+]
+],
+"count": 1
+},
+{
+"key": [
+"I",
+2,
+[
+"0",
+"0",
+"0"
+],
+"2"
+],
+"type": [
+31.586338097,
+"spike",
+"convex"
+],
+"types": [
+[
+31.586338097,
+"spike",
+"convex"
+]
+],
+"count": 1
+},
+{
+"key": [
+"W",
+[
+[
+"((Fraction(-1, 1), Fraction(0, 1)), (Fraction(-1, 1), Fraction(0, 1)), (Fraction(1, 1), Fraction(0, 1)))",
+"0"
+],
+[
+"((Fraction(-1, 1), Fraction(0, 1)), (Fraction(1, 1), Fraction(0, 1)), (Fraction(-1, 1), Fraction(0, 1)))",
+"0"
+]
+],
+"1"
+],
+"type": [
+-77.884882538,
+"pit",
+"saddle"
+],
+"types": [
+[
+-77.884882538,
+"pit",
+"saddle"
+]
+],
+"count": 1
+},
+{
+"key": [
+"W",
+[
+[
+"((Fraction(-1, 1), Fraction(0, 1)), (Fraction(-1, 1), Fraction(0, 1)), (Fraction(1, 1), Fraction(0, 1)))",
+"1/2"
+],
+[
+"((Fraction(-1, 1), Fraction(0, 1)), (Fraction(1, 1), Fraction(0, 1)), (Fraction(-1, 1), Fraction(0, 1)))",
+"0"
+]
+],
+"3/2"
+],
+"type": [
+49.471220634,
+"spike",
+"convex"
+],
+"types": [
+[
+49.471220634,
+"spike",
+"convex"
+]
+],
+"count": 2
+},
+{
+"key": [
+"I",
+2,
+[
+"1/2",
+"0",
+"0"
+],
+"3/2"
+],
+"type": [
+-21.057558731,
+"pit",
+"saddle"
+],
+"types": [
+[
+-21.057558731,
+"pit",
+"saddle"
+]
+],
+"count": 1
+},
+{
+"key": [
+"W",
+[
+[
+"((Fraction(-1, 1), Fraction(0, 1)), (Fraction(-1, 1), Fraction(0, 1)), (Fraction(1, 1), Fraction(0, 1)))",
+"0"
+],
+[
+"((Fraction(-1, 1), Fraction(0, 1)), (Fraction(1, 1), Fraction(0, 1)), (Fraction(-1, 1), Fraction(0, 1)))",
+"1/2"
+]
+],
+"3/2"
+],
+"type": [
+49.471220634,
+"spike",
+"convex"
+],
+"types": [
+[
+49.471220634,
+"spike",
+"convex"
+]
+],
+"count": 2
+},
+{
+"key": [
+"I",
+3,
+[
+"0",
+"1/2",
+"0"
+],
+"3/2"
+],
+"type": [
+-21.057558731,
+"pit",
+"saddle"
+],
+"types": [
+[
+-21.057558731,
+"pit",
+"saddle"
+]
+],
+"count": 1
+},
+{
+"key": [
+"I",
+3,
+[
+"0",
+"0",
+"1/2"
+],
+"3/2"
+],
+"type": [
+-21.057558731,
+"pit",
+"saddle"
+],
+"types": [
+[
+-21.057558731,
+"pit",
+"saddle"
+]
+],
+"count": 1
+},
+{
+"key": [
+"I",
+3,
+[
+"0",
+"0",
+"0"
+],
+"2"
+],
+"type": [
+31.586338097,
+"spike",
+"convex"
+],
+"types": [
+[
+31.586338097,
+"spike",
+"convex"
+]
+],
+"count": 1
+},
+{
+"key": [
+"I",
+3,
+[
+"1/2",
+"0",
+"0"
+],
+"3/2"
+],
+"type": [
+-21.057558731,
+"pit",
+"saddle"
+],
+"types": [
+[
+-21.057558731,
+"pit",
+"saddle"
+]
+],
+"count": 1
+},
+{
+"key": [
+"E",
+"((Fraction(-1, 1), Fraction(0, 1)), (Fraction(1, 1), Fraction(0, 1)), (Fraction(-1, 1), Fraction(0, 1)))",
+"1"
+],
+"type": [
+31.586338097,
+"spike",
+"convex"
+],
+"types": [
+[
+31.586338097,
+"spike",
+"convex"
+]
+],
+"count": 1
+},
+{
+"key": [
+"E",
+"((Fraction(1, 1), Fraction(0, 1)), (Fraction(-1, 1), Fraction(0, 1)), (Fraction(-1, 1), Fraction(0, 1)))",
+"1"
+],
+"type": [
+31.586338097,
+"spike",
+"convex"
+],
+"types": [
+[
+31.586338097,
+"spike",
+"convex"
+]
+],
+"count": 1
+},
+{
+"key": [
+"E",
+"((Fraction(1, 1), Fraction(0, 1)), (Fraction(1, 1), Fraction(0, 1)), (Fraction(1, 1), Fraction(0, 1)))",
+"1"
+],
+"type": [
+31.586338097,
+"spike",
+"convex"
+],
+"types": [
+[
+31.586338097,
+"spike",
+"convex"
+]
+],
+"count": 1
+},
+{
+"key": [
+"E",
+"((Fraction(-1, 1), Fraction(0, 1)), (Fraction(-1, 1), Fraction(0, 1)), (Fraction(1, 1), Fraction(0, 1)))",
+"1"
+],
+"type": [
+31.586338097,
+"spike",
+"convex"
+],
+"types": [
+[
+31.586338097,
+"spike",
+"convex"
+]
+],
+"count": 1
+}
+],
+"ok": true
+}

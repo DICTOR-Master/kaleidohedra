@@ -66,11 +66,11 @@ head = ("Each cluster is the body plus whole shells 1 to n as #126 defines them 
 fig.text(0.05, 0.953, '\n'.join(textwrap.wrap(head, 182)), fontsize=6.0, va='top', linespacing=1.35)
 mins = {nm: min(r[READ]['min_abs'] for r in T[nm]['rings']) for nm, *_ in ORDER}
 nv = {nm: len({round(d['deg'], 9) for r in T[nm]['rings'] for d in r[READ]['distinct']}) for nm, *_ in ORDER}
-find = ("FINDINGS. On whole shells the deficits do not get finer outwards: for every solid the list of values is complete at n = 1 and does not change up to the last "
-        f"shell computed (D to n = 7, I and C to 9, T and O to 12): D {nv['dodecahedron']}, I {nv['icosahedron']}, C {nv['cube']}, T {nv['tetrahedron']}, O {nv['octahedron']} values. "
+find = ("FINDINGS (proved for every n, see README PROOF). On whole shells the deficits do not get finer outwards: for every solid the list of values is complete at n = 1 and is the "
+        f"same at every later shell: D {nv['dodecahedron']}, I {nv['icosahedron']}, C {nv['cube']}, T {nv['tetrahedron']}, O {nv['octahedron']} values. "
         f"Smallest |deficit|: D {mins['dodecahedron']:.4f}°, I {mins['icosahedron']:.4f}°, C {mins['cube']:.4f}° (D, I, C: the body's), T {mins['tetrahedron']:.4f}° (new at n = 1). "
-        "No tunnels in any ring (the windows are filled). What grows is the number of corners, quadratically: corners = N(5n²/2 + kn) + c0 per solid (fits, not proved).")
-fig.text(0.05, 0.078, '\n'.join(textwrap.wrap(find, 158)), fontsize=6.3, va='top', linespacing=1.35, weight='bold', color='0.15')
+        "No tunnels at any shell (the windows are filled). What grows is the number of corners: corners = N(5n²/2 + kn) + c0 per solid, exact quadratics for every n.")
+fig.text(0.05, 0.078, '\n'.join(textwrap.wrap(find, 148)), fontsize=6.3, va='top', linespacing=1.35, weight='bold', color='0.15')
 row_h = 0.162; top = 0.897
 for r, (nm, L, name, col) in enumerate(ORDER):
     y0 = top - (r + 1) * row_h
@@ -101,11 +101,11 @@ for r, (nm, L, name, col) in enumerate(ORDER):
     fig.text(0.295, y0 + row_h * 0.37, '\n'.join(textwrap.wrap(txt, 150)), fontsize=4.9, va='top', linespacing=1.3, family='DejaVu Sans')
     sq = S[nm]
     fits = '   '.join(f"{k}: {sq[k + '_closed']['formula']}" for k in ('corners', 'spikes', 'pits', 'convex', 'dimple', 'saddle'))
-    fig.text(0.295, y0 + 0.006, '\n'.join(textwrap.wrap(f"Per ring n (fits through n = 0, 1, 2, checked on n = 3–{nl}; not proved):  " + fits, 150)), fontsize=4.9, va='bottom', linespacing=1.3, color='0.15')
+    fig.text(0.295, y0 + 0.006, '\n'.join(textwrap.wrap(f"Per ring n, every n ≥ 0 (proved: locality argument, classes from n = 3; computed n = 0–{nl} agree):  " + fits, 150)), fontsize=4.9, va='bottom', linespacing=1.3, color='0.15')
 kx = fig.add_axes([0.05, 0.016, 0.5, 0.016]); kx.axis('off')
 kx.legend(handles=[Line2D([], [], marker='^', ls='', mfc='white', mec='black', ms=5, label='spike corner (deficit > 0)'),
                    Line2D([], [], marker='o', ls='', mfc='black', mec='black', ms=4.5, label='pit corner (deficit < 0)')],
           loc='center left', ncol=2, fontsize=7, frameon=False)
-fig.text(0.05, 0.006, "DICTO, 30 Dec 2026. Computation and drafting with Claude (Anthropic). Exact coordinates in Q(√5); angle identities found by PSLQ and checked to 1e-30. UNFINISHED: formulas are fits.", fontsize=5.5, color='0.35')
+fig.text(0.05, 0.006, "DICTO, 30 Dec 2026. Computation and drafting with Claude (Anthropic). Exact coordinates in Q(√5); angle identities found by PSLQ and checked to 1e-30. Open: DICTO's choice of terms.", fontsize=5.5, color='0.35')
 img = plt.imread(logo); la = fig.add_axes([0.875, 0.004, 0.1, 0.045]); la.imshow(img); la.axis('off')
 fig.savefig(out); print('wrote', out)
