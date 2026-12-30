@@ -172,6 +172,72 @@ the truncated icosahedron; the D parallelepiped (thin, angles about 40 deg, hexa
 rhombohedron each as piece + grey reflection; the I piece inside the flat piece, the three small grey corner wedges being the
 pit fifths.
 
+## FLAT C60 PIECE: RENDER AND SPACE TEST (30 Dec, DICTO "I would like to see a render and we should test whether the C60 heptahedra fills space"; "does it still fill space infinitely in shells?")
+
+Names (DICTO, 30 Dec). Cleo-Icos = the TETRAHEDRON (centre + one icosahedron face). The DICTO Icosahedron Heptahedron = the
+Cleo-Icos with its three outer corners cut parallel to the opposite faces at t = 2/3 (the I piece of this README). Cleo-IcosF = the
+flat C60 piece of Q6(e): the truncated icosahedron cut by the cone from its centre over one icosahedron face, which is the same
+Cleo-Icos with its three corners cut square to their axes at t = (2 + 1/sqrt5)/3 = 0.8157. It has 3 triangles, 3 pentagons and
+1 hexagon, with 10 corners, and 20 direct copies fill the canonical C60. The pits belong to the 20-piece body of DICTO Icosahedron
+Heptahedra (at the 12 five-fold vertices), not to any piece. Cleo-IcosF closes them: its 20 copies have no pits.
+
+RENDER (scripts/render_flat_c60.py on the compute host, results/render_flat_c60.out; figures/cleo-icosf-render.png; see-through
+glass, icosahedron blue (58,112,205), the DICTO mark tinted in that blue; each panel drawn alone, cropped to its object and scaled
+to fill its cell; no panel touches its canvas edge (checked in the script). figcheck.mjs checks HTML/PDF pages, so it does not apply
+to a PNG. Looked at before these lines.) What each panel shows:
+(a) Cleo-IcosF alone from two views, the visible faces labelled. From outside: the hexagon, two of the triangles and a pentagon.
+From the centre side: the pentagons meeting at the centre. (b) Cleo-IcosF solid among the other 19 as faint glass, filling the
+C60. (c) The 20 pieces pulled apart from the centre. (d) Both cut from the Cleo-Icos tetrahedron, at one scale, in a side view along
+one corner axis (dashed: centre to corner X), with the cut triangles dark. Left: the DICTO Icosahedron Heptahedron, its cut
+slanting through t = 2/3. Right: Cleo-IcosF, its cut square to the axis at t = 0.816. (e) The two 20-piece bodies at an angle,
+with the C60 outline in black. Left: 20 DICTO Icosahedron Heptahedra, the corner-cut triangles dark and sunk below the outline at
+the 12 five-fold vertices (the pits). Right: 20 Cleo-IcosF, flush with the outline (the C60 itself).
+
+SPACE TEST (scripts/flat_c60_dehn.py on the compute host, results/flat_c60_dehn.out: 17 PASS, FINAL ok, 3 s after the geometry).
+It is exact: the geometry is in Q(sqrt5) from dodeca_icosa.py; the angles are tested in sympy by minimal polynomials. A dihedral
+angle theta is a rational multiple of pi iff e^{i theta} is a root of unity, iff its minimal polynomial is cyclotomic. No floating
+point enters any decision.
+(A) DEHN INVARIANT: NON-ZERO, so Cleo-IcosF is EXCLUDED as a space-filler.
+- Its 15 edges, with the TI edge a (a^2 = 4/9 in these coordinates):
+  - 3 hexagon-triangle edges: length a, the full TI hexagon-pentagon angle theta1 (cos^2 = (5 + 2sqrt5)/15, 142.62 deg).
+  - 3 hexagon-pentagon edges: length a, theta2/2, where theta2 = the TI hexagon-hexagon angle = the icosahedron's dihedral angle
+    (cos = -sqrt5/3, 138.19 deg). The mirror plane through the centre halves it.
+  - 6 triangle-pentagon edges (pentagon centre to corner): pi/2.
+  - 3 pentagon-pentagon edges (centre to pentagon centre): 2pi/5, five pieces round each five-fold axis.
+  The last two kinds are rational multiples of pi, so they drop out.
+- Basis: the Dehn Canon's two word angles, alpha = arccos(1/sqrt5) (wordAlpha) and beta = arccos((3 - sqrt5)/sqrt(3(10 - 2sqrt5)))
+  (wordBeta). Exactly (cos and sin both checked): theta1 = alpha + beta (the Canon's eps kind) and theta2 = 2pi - alpha - 2beta (the
+  icosa kind). Hence 2 theta1 + theta2 = 2pi + alpha, and e^{i(2 theta1 + theta2)} = (1 + 2i)/sqrt5, checked.
+- D(Cleo-IcosF) = a (x) (3 theta1 + (3/2) theta2) = (3/2) a (x) (2 theta1 + theta2) = (3/2) a (x) alpha  (mod Q pi).
+- alpha is not a rational multiple of pi: 2 cos alpha = 2/sqrt5 has minimal polynomial x^2 - 4/5. That is not in Z[x], so 2 cos alpha
+  is not an algebraic integer, and by Niven / Dehn 1901 alpha is not in Q pi. The root-of-unity test agrees. In Lean this is
+  wordAlpha_not_ratPi (dicto-geometry-lean, lib/DehnCanon/Dehn4Words.lean). A tensor a (x) [alpha] with a != 0 and [alpha] != 0 in
+  R/Q pi is non-zero (tensor over Q of two non-zero vectors), so D != 0.
+- Cross-check: D(TI) = a (x) (60 theta1 + 30 theta2) = 30 a (x) alpha = 20 D(Cleo-IcosF), as it must be, since 20 congruent copies
+  fill the TI. This also closes the obstacle left open in Q6(e): the TI's Dehn invariant is non-zero exactly, no longer only on the
+  PSLQ evidence of the 30 Nov study. The two TI angles are not independent modulo pi: 2 theta1 + theta2 = alpha (mod pi).
+- Theorem used: a polytope that tiles space by congruent copies (mirror images allowed, periodic or not) has Dehn invariant zero
+  (Debrunner 1980). The periodic case is said to be in Lean as periodicTiling_dehnSet in the Part II entry. A grep of
+  dicto-geometry-lean did not find that name, so it is not cited here as checked.
+- Controls, by the same code. The O piece (half cube) has Dehn 0: its non-rational angles 54.74 and 125.26 deg pair to pi on the
+  equal-length hexagon edges, and it tiles. The DICTO Icosahedron Heptahedron (I piece) has Dehn 0: 69.09 + 110.91 = pi on its
+  hexagon edges, as recorded in this study (half the prolate golden rhombohedron, which tiles). The C and D pieces have Dehn 0. The
+  truncated icosahedron has Dehn 30 a (x) alpha != 0.
+(B) TILING SEARCH: NOT RUN, because (A) excludes every tiling. No lattice, periodic or non-periodic tiling of space by congruent
+copies of Cleo-IcosF exists.
+SHELLS (DICTO: "does it still fill space infinitely in shells?"): NO.
+- (i) The shell rule of the 30 Nov study does not carry over. That rule moves copies by (2/3)(X - centre) for the three cut corners
+  X, and within each sector the growth is the brick tiling, where a piece and its point reflection make one parallelepiped cell.
+  This needs the piece to be half of a parallelepiped. Cleo-IcosF has no parallel faces (exact, Q4), so it is half of no
+  parallelepiped, and the rule's pairing cannot occur.
+- (ii) More strongly, since D(Cleo-IcosF) != 0 it fills space in NO way at all, shells included: infinite shell growth round the
+  C60 core would be a tiling of space by congruent copies, which Debrunner's theorem forbids. Only finite clusters remain, such
+  as the 20-piece C60 core itself.
+- (iii) Not needed: the question is decided.
+- Contrast: the DICTO Icosahedron Heptahedron (Dehn 0) grows in shells 1, 3, 6, 10 x the body. Its corner cut at 2/3 (cut fractions
+  summing to 1) is what makes its Dehn invariant vanish (#126 Proposition 4, dehn_cut). Cleo-IcosF's square cut closes the pits of
+  the body but brings back a non-zero Dehn invariant, so its C60 is a closed body and cannot be grown into space.
+
 ## Sources checked
 
 Library (ask-library, three queries): Grunbaum 2010 (Bilinski dodecahedron, zonohedra); Senechal 2004 (golden rhombohedra,

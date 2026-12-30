@@ -1,0 +1,61 @@
+=== the flat C60 piece: TI cap the cone over one icosahedron face (README Q6(e)) ===
+
+--- flat C60 piece: 10 vertices, 15 edges, 7 faces ---
+    6 edges  length^2 = (2/9 + 2/45*sqrt5) (0.567101)  faces [(3, 5)]  cos = 0  (90.0000 deg): rational multiple of pi (e^(i theta) a primitive 4-th root of unity)
+    3 edges  length^2 = 4/9 (0.666667)  faces [(3, 6)]  cos = -sqrt(15)*sqrt(2*sqrt(5) + 5)/15  (142.6226 deg): NOT a rational multiple of pi (minimal polynomial of e^(i theta) not cyclotomic)
+    3 edges  length^2 = 4/9 (0.666667)  faces [(5, 6)]  cos = sqrt(6)*sqrt(3 - sqrt(5))/6  (69.0948 deg): NOT a rational multiple of pi (minimal polynomial of e^(i theta) not cyclotomic)
+    3 edges  length^2 = (25/18 + 41/90*sqrt5) (1.551626)  faces [(5, 5)]  cos = sqrt(2)*sqrt(3 - sqrt(5))/4  (72.0000 deg): rational multiple of pi (e^(i theta) a primitive 5-th root of unity)
+PASS flat C60 piece: 10 vertices, 15 edges, 7 faces (3 triangles, 3 pentagons, 1 hexagon)
+PASS truncated icosahedron: 90 edges, one length
+  TI edge^2 a^2 = 4/9; hexagon-pentagon angle theta1: cos = -sqrt(15)*sqrt(2*sqrt(5) + 5)/15 (142.6226 deg); hexagon-hexagon theta2: cos = -sqrt(5)/3 (138.1897 deg)
+PASS theta2 = icosahedron dihedral angle: cos theta2 = -sqrt5/3
+PASS theta1: cos^2 theta1 = (5 + 2 sqrt5)/15 (the 142.62 deg of the study)
+PASS theta1 = alpha + beta exactly (cos and sin agree; the Canon's eps-kind angle)
+PASS theta2 = 2 pi - alpha - 2 beta exactly (the Canon's icosa-kind angle)
+  3 x TI edge, full theta1 (hexagon-pentagon edge, triangle + hexagon)
+  6 x pi/2 (pentagon centre to corner: triangle meets lateral plane at right angles)
+  3 x TI edge, theta2/2 (hexagon-hexagon edge halved by the mirror plane)
+  3 x 2 pi/5 (centre to pentagon centre: five pieces round each five-fold axis)
+PASS edge kinds: 3 x theta1, 3 x theta2/2 (all length a), 6 x pi/2, 3 x 2pi/5
+PASS non-rational angles only on the six TI edges (length a)
+  flat C60 piece: length^2 4/9: sum of the non-rational angles over these edges is NOT a rational multiple of pi
+PASS 2 theta1 + theta2 = 2 pi + alpha exactly: e^{i(2 theta1 + theta2)} = (1 + 2i)/sqrt5
+  => D(flat C60 piece) = a (x) (3 theta1 + (3/2) theta2) = (3/2) a (x) (2 theta1 + theta2) = (3/2) a (x) alpha   (mod Q pi),  a = TI edge
+PASS alpha = arccos(1/sqrt5) is not a rational multiple of pi: 2 cos alpha = 2/sqrt5 has minimal polynomial 5*x**2 - 4, not monic in Z[x], so not an algebraic integer (Niven / Dehn 1901; Lean: wordAlpha_not_ratPi)
+PASS root-of-unity test agrees: e^{i alpha} = (1 + 2i)/sqrt5 is not a root of unity
+PASS VERDICT: D(flat C60 piece) = (3/2) a (x) alpha != 0  ->  EXCLUDED as a space-filler (Debrunner 1980)
+
+--- truncated icosahedron (control): 60 vertices, 90 edges, 32 faces ---
+   60 edges  length^2 = 4/9 (0.666667)  faces [(5, 6)]  cos = -sqrt(15)*sqrt(2*sqrt(5) + 5)/15  (142.6226 deg): NOT a rational multiple of pi (minimal polynomial of e^(i theta) not cyclotomic)
+   30 edges  length^2 = 4/9 (0.666667)  faces [(6, 6)]  cos = -sqrt(5)/3  (138.1897 deg): NOT a rational multiple of pi (minimal polynomial of e^(i theta) not cyclotomic)
+  TI: length^2 4/9: sum of the non-rational angles over these edges is NOT a rational multiple of pi
+PASS CONTROL: D(TI) = a (x) (60 theta1 + 30 theta2) = 30 a (x) alpha != 0 = 20 x D(flat piece), as 20 congruent copies fill the TI
+
+=== controls ===
+
+--- O piece (half cube; the TO's octant): 10 vertices, 15 edges, 7 faces ---
+    6 edges  length^2 = 1/9 (0.333333)  faces [(3, 5)]  cos = 0  (90.0000 deg): rational multiple of pi (e^(i theta) a primitive 4-th root of unity)
+    3 edges  length^2 = 2/9 (0.471405)  faces [(3, 6)]  cos = -sqrt(3)/3  (125.2644 deg): NOT a rational multiple of pi (minimal polynomial of e^(i theta) not cyclotomic)
+    3 edges  length^2 = 2/9 (0.471405)  faces [(5, 6)]  cos = sqrt(3)/3  (54.7356 deg): NOT a rational multiple of pi (minimal polynomial of e^(i theta) not cyclotomic)
+    3 edges  length^2 = 4/9 (0.666667)  faces [(5, 5)]  cos = 0  (90.0000 deg): rational multiple of pi (e^(i theta) a primitive 4-th root of unity)
+  O piece: length^2 2/9: sum of the non-rational angles over these edges is a rational multiple of pi (contributes 0)
+PASS CONTROL O piece: 7 faces, Dehn invariant 0 (it tiles: two make a cube; eight make the truncated octahedron)
+
+--- DICTO Icosahedron Heptahedron (I piece; cut from the Cleo-Icos tetrahedron; half the prolate golden rhombohedron): 10 vertices, 15 edges, 7 faces ---
+    6 edges  length^2 = (5/18 + 1/18*sqrt5) (0.634038)  faces [(3, 5)]  cos = -sqrt(2)*sqrt(3 - sqrt(5))/4  (108.0000 deg): rational multiple of pi (e^(i theta) a primitive 10-th root of unity)
+    3 edges  length^2 = 4/9 (0.666667)  faces [(3, 6)]  cos = -sqrt(6)*sqrt(3 - sqrt(5))/6  (110.9052 deg): NOT a rational multiple of pi (minimal polynomial of e^(i theta) not cyclotomic)
+    3 edges  length^2 = 4/9 (0.666667)  faces [(5, 6)]  cos = sqrt(6)*sqrt(3 - sqrt(5))/6  (69.0948 deg): NOT a rational multiple of pi (minimal polynomial of e^(i theta) not cyclotomic)
+    3 edges  length^2 = (10/9 + 2/9*sqrt5) (1.268075)  faces [(5, 5)]  cos = sqrt(2)*sqrt(3 - sqrt(5))/4  (72.0000 deg): rational multiple of pi (e^(i theta) a primitive 5-th root of unity)
+  I piece: length^2 4/9: sum of the non-rational angles over these edges is a rational multiple of pi (contributes 0)
+PASS CONTROL DICTO Icosahedron Heptahedron (I piece): Dehn invariant 0, as recorded in the study (half a parallelepiped; two make the prolate golden rhombohedron, which tiles)
+
+--- C piece (control): 10 vertices, 15 edges, 7 faces ---
+  C piece: every dihedral angle is a rational multiple of pi -> Dehn invariant 0
+PASS CONTROL C piece: Dehn invariant 0 (half a parallelepiped)
+
+--- D piece (control): 10 vertices, 15 edges, 7 faces ---
+  D piece: length^2 (2/3 - 2/9*sqrt5): sum of the non-rational angles over these edges is a rational multiple of pi (contributes 0)
+PASS CONTROL D piece: Dehn invariant 0 (half a parallelepiped)
+
+elapsed 3.3 s (after the geometry)
+FINAL ok
