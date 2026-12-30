@@ -1,4 +1,10 @@
-import Debrunner
+module
+
+public import Debrunner
+
+@[expose] public section
+
+/-! Axiom report for the library theorems (expected: propext, Classical.choice, Quot.sound). -/
 
 open Debrunner
 
@@ -187,3 +193,13 @@ open Debrunner
 #print axioms debrunner
 #print axioms control_overlap_fails
 #print axioms control_disjoint_holds
+#print axioms intShift_apply
+#print axioms mem_cubeSet_iff
+#print axioms mem_intShift_cube
+#print axioms isConvexBody_cube
+#print axioms cube_cover
+#print axioms interior_intShift_cube
+#print axioms cube_disjoint
+#print axioms cube_locallyFinite
+#print axioms cube_isTiling
+#print axioms tetra_not_isTiling

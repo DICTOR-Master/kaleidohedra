@@ -1,0 +1,220 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+# formalization.yaml v0.4
+version: "v0.4"
+
+project:
+  name: "Debrunner's theorem: a convex polytope whose congruent copies tile space has Dehn invariant zero"
+  description: >-
+    Debrunner's theorem (1980) in Lean 4 with Mathlib, 6 compared theorems:
+    if the copies of a convex polytope P under a family of isometries of
+    Euclidean 3-space (mirror images allowed, any countable index set, no
+    periodicity assumed) cover space, have pairwise disjoint interiors and
+    are locally finite, then the Dehn invariant of P is zero. The notion of
+    tiling (IsTiling) is that of DICTO's Goldberg Revisited Part II entry,
+    word for word; the convex polytopes (IsPoly) and the Dehn invariant
+    (dehnSet, in R tensor_Q R/Q.pi, defined from the set alone by tangent
+    cones and sector areas) are those of DICTO's Dehn Canon entry, word for
+    word. Statements that show the hypotheses can hold and the conclusion is
+    not automatic: the cube [-1/2,1/2]^3 and its translates by the integer
+    vectors tile space, the cube is a convex polytope with Dehn invariant
+    zero; the regular tetrahedron has Dehn invariant not zero, so no family
+    of isometric copies of it tiles space. Not formalised: Debrunner's
+    stronger conclusion that a tiling polyhedron is scissors congruent to a
+    cube (it needs Sydler's theorem); tilings by solids that are not convex
+    or by several different solids; other dimensions.
+  authors:
+    - "DICTO"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "DICTO"
+
+classification:
+  arxiv: ["math.MG"]
+  msc2020: ["52B45", "52C22"]
+
+sources:
+  - title: "Über Zerlegungsgleichheit von Pflasterpolyedern mit Würfeln"
+    authors:
+      - "H. E. Debrunner"
+    id: "doi:10.1007/BF01235384"
+    type: "paper"
+    location: "Arch. Math. 35 (1980) 583-587"
+    relationship: "formalizes"
+    note: >-
+      The theorem: a polyhedron that tiles space by congruent copies is
+      scissors congruent to a cube, so its Dehn invariant is zero (accounts
+      differ on whether the tiling is assumed periodic). Formalised:
+      the Dehn-invariant statement for convex polytopes, for every tiling in
+      the sense of IsTiling (debrunner). Not formalised: scissors congruence
+      to a cube (Sydler's theorem). The Lean proof is by Hadwiger functionals,
+      cancellation inside a patch of tiles and a volume count; it is not a
+      transcription of the paper.
+    author_endorsement: "n/a"
+  - title: "Vorlesungen über Inhalt, Oberfläche und Isoperimetrie"
+    authors:
+      - "H. Hadwiger"
+    type: "book"
+    location: "Springer, Berlin-Göttingen-Heidelberg, 1957"
+    relationship: "background"
+    note: "Hadwiger's additive functionals, length times f(angle) with f Q-linear and f(pi) = 0, which test the Dehn invariant in the proof (dehnSpace_eq_zero_iff in the library)."
+    author_endorsement: "n/a"
+  - title: "Polytopes that fill R^n and scissors congruence"
+    authors:
+      - "J. C. Lagarias"
+      - "D. Moews"
+    id: "doi:10.1007/BF02574064"
+    type: "paper"
+    location: "Discrete Comput. Geom. 13 (1995) 573-583"
+    relationship: "background"
+    note: "The Dehn-invariant statement for every tiling by congruent copies, in every dimension; only dimension 3 is formalised here."
+    author_endorsement: "n/a"
+  - title: "Ueber den Rauminhalt"
+    authors:
+      - "M. Dehn"
+    type: "paper"
+    location: "Math. Ann. 55 (1901) 465-478"
+    relationship: "background"
+    note: "The regular tetrahedron has a non-zero invariant (tetra_dehnSet_ne_zero, from the Dehn Canon library)."
+    author_endorsement: "n/a"
+  - title: "The Dehn Canon: Hilbert's Third Problem, Machine-Checked — From the solids up, deciding every pair of the canon (paper #113)"
+    authors:
+      - "DICTO"
+    id: "doi:10.5281/zenodo.24383552"
+    type: "paper"
+    location: "https://doi.org/10.5281/zenodo.24383552"
+    relationship: "background"
+    note: "The convex polytopes, the Dehn invariant of a set and its library (seventeen modules in DehnCanon/, unchanged)."
+    license: "CC-BY-SA-4.0"
+    author_endorsement: "participated"
+  - title: "Goldberg's Space-Fillers Revisited: Knowns and Unknowns. Part II: The Hexahedra (paper #134)"
+    authors:
+      - "DICTO"
+    id: "doi:10.5281/zenodo.24992920"
+    type: "paper"
+    location: "https://doi.org/10.5281/zenodo.24992920"
+    relationship: "background"
+    note: "The definitions of filling space (Space, IsConvexBody, IsTiling, intShift), copied unchanged."
+    license: "CC-BY-SA-4.0"
+    author_endorsement: "participated"
+
+related_formalizations:
+  - id: "PALOMAR-2026-12-12-000015"
+    relationship: "other"
+    note: "DICTO's Goldberg Revisited Part II entry (goldberg-revisited-part2-lean). Shared: the definitions Space, IsConvexBody, IsTiling and intShift, word for word. It proves the lattice-periodic case (periodicTiling_dehnSet); debrunner here assumes no periodicity, and its proof does not use that theorem."
+  - id: "PALOMAR-2026-12-06-000062"
+    relationship: "other"
+    note: "DICTO's Goldberg Revisited Part I entry (goldberg-revisited-lean), where IsConvexBody and IsTiling were first stated; carried here through Part II, unchanged."
+  - id: "PALOMAR-2026-11-20-000003"
+    relationship: "other"
+    note: "DICTO's entry on Hilbert's third problem (dehn-canon-lean). Shared: the definitions ratPi, Angle, DehnSpace, sol, IsPoly, tcone, linSpace, wedgeSet, wedgeAngle, theta, edgeAngle, dehnSet, R3, tetN, tetraSet, cubeN, cubeSet, word for word, and seventeen of its modules, unchanged, in DehnCanon/ (isPoly_cube, dehnSet_cube and dehnSet_tetra_ne_zero prove three of the statements here). The library here adds the edge reading for every convex polytope, the Hadwiger functionals, the angle sum round a line and the tiling argument."
+
+status:
+  scope: >-
+    Formalised, 6 compared theorems in the namespace DictoDebrunner:
+    debrunner (for every family of isometries g and every convex polytope P
+    with IsTiling P g, dehnSet P = 0), cube_isTiling, cube_isPoly,
+    cube_dehnSet, tetra_dehnSet_ne_zero, tetra_not_isTiling. IsTiling: P a
+    convex body, countably many isometric copies (mirror images allowed),
+    cover, pairwise disjoint interiors, locally finite; no periodicity. Not
+    formalised: scissors congruence of a tiling polyhedron to a cube
+    (Debrunner's conclusion, which needs Sydler's theorem); tilings by
+    solids that are not convex or by several different solids; dimensions
+    other than 3; the edge form of the conclusion (library lemmas
+    dehnSet_eq_sum_edges and hadwiger_dehnSet, not compared).
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["Claude Opus (Anthropic)"]
+      framework: "Claude Code (Opus)"
+      tool_setup: >-
+        A Claude Code agent wrote the Lean statements and proofs in a terminal
+        session, compiling with Lake against Mathlib v4.35.0-rc2 on a Linux
+        workstation; plain Mathlib tactics.
+      cost:
+        wall_time: "31 December 2026"
+        spend_usd: "subscription-based"
+        hardware: "local Linux workstation"
+      prompting_notes: >-
+        DICTO set the project, the theorem and the definitions; the agent
+        followed a route sized in advance (edge reading, Hadwiger functionals,
+        angle sum, cancellation, counting), with milestone builds and negative
+        controls.
+  spend_usd: "subscription-based"
+  notes: >-
+    DICTO directed the work; the Lean statements and proofs were written by
+    the agent. Every milestone was checked by a Lake build and by #print
+    axioms (only propext, Classical.choice and Quot.sound). No independent
+    human line-by-line audit of the Lean code has been made.
+
+fidelity:
+  divergences: >-
+    (1) Dimension 3, convex polytopes only (IsPoly: bounded intersections of
+    finitely many closed half-spaces); IsTiling also makes P a convex body,
+    so P has interior points. (2) The Dehn invariant is the Dehn Canon's
+    dehnSet, defined from the set by tangent cones and sector areas; for a
+    convex polytope with interior points it is the classical edge sum (proved
+    in the Dehn Canon entry). (3) Debrunner's conclusion, scissors congruence
+    to a cube, is stated only through the Dehn invariant. (4) The cube of the
+    statements is [-1/2,1/2]^3 (the canon's cubeSet (1/2)), tiled by its
+    translates by the integer vectors.
+
+review:
+  status: "self-assessed"
+  reviewers:
+    - "none"
+  notes: >-
+    The statement file was compared with the definitions of the two source
+    entries line by line (every definition line of Challenge.lean occurs in
+    them). scripts/check-constants.sh: the 31 constants of Challenge.lean are
+    identical in Solution.lean. Negative controls in the library (proved in
+    the build): the regular tetrahedron has an edge, and the edge sum without
+    lengths or without angles differs from its invariant; Hadwiger functionals
+    need f(pi) = 0; a single half-space has angle pi, not 2 pi (the cover
+    cannot be dropped); space taken twice has angle 4 pi (disjoint interiors
+    cannot be dropped); without disjoint interiors, k sets of volume v inside
+    B need not have k v <= vol B. In the statements, the regular tetrahedron
+    shows that the conclusion is not automatic and the cube that the
+    hypotheses can hold.
+
+alignment:
+  namespace: "DictoDebrunner"
+  statements:
+    - source: "Debrunner (1980), the theorem"
+      lean: "DictoDebrunner.debrunner"
+      module: "Challenge"
+      status: "proved"
+      note: "For every family of isometries g and every convex polytope P, IsTiling P g implies dehnSet P = 0."
+    - source: "Debrunner (1980), example: the cube tiles space"
+      lean: "DictoDebrunner.cube_isTiling"
+      module: "Challenge"
+      status: "proved"
+      note: "The cube [-1/2,1/2]^3 and its translates by all integer vectors form a tiling (IsTiling)."
+    - source: "Debrunner (1980), example: the cube"
+      lean: "DictoDebrunner.cube_isPoly"
+      module: "Challenge"
+      status: "proved"
+      note: "The cube [-1/2,1/2]^3 is a convex polytope (IsPoly)."
+    - source: "Debrunner (1980), example: the cube"
+      lean: "DictoDebrunner.cube_dehnSet"
+      module: "Challenge"
+      status: "proved"
+      note: "The Dehn invariant of the cube [-1/2,1/2]^3 is zero."
+    - source: "Dehn (1901): the regular tetrahedron"
+      lean: "DictoDebrunner.tetra_dehnSet_ne_zero"
+      module: "Challenge"
+      status: "proved"
+      note: "The Dehn invariant of the regular tetrahedron is not zero."
+    - source: "Debrunner (1980), consequence: the regular tetrahedron"
+      lean: "DictoDebrunner.tetra_not_isTiling"
+      module: "Challenge"
+      status: "proved"
+      note: "For every index type and every family of isometries, the copies of the regular tetrahedron are not a tiling."
+
+acknowledgements: >-
+  Mathlib and the Lean FRO toolchain; the Palomar template. Mathematical
+  credits as listed under sources: Debrunner (1980); Hadwiger (1957);
+  Lagarias and Moews (1995); Dehn (1901); DICTO's papers #113 and #134.

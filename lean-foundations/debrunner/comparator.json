@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "DictoDebrunner.debrunner",
+    "DictoDebrunner.cube_isTiling",
+    "DictoDebrunner.cube_isPoly",
+    "DictoDebrunner.cube_dehnSet",
+    "DictoDebrunner.tetra_dehnSet_ne_zero",
+    "DictoDebrunner.tetra_not_isTiling"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

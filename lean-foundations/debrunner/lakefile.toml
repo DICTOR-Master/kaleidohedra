@@ -1,6 +1,6 @@
 name = "Debrunner"
 version = "0.1.0"
-defaultTargets = ["Debrunner"]
+defaultTargets = ["Debrunner", "Challenge", "Solution"]
 
 [[require]]
 name = "mathlib"
@@ -12,3 +12,11 @@ name = "DehnCanon"
 
 [[lean_lib]]
 name = "Debrunner"
+
+[[lean_lib]]
+name = "Challenge"
+roots = ["Challenge"]
+
+[[lean_lib]]
+name = "Solution"
+roots = ["Solution"]

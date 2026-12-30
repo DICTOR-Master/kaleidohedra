@@ -10,7 +10,7 @@ No `sorry`, no new axioms, no `native_decide`; every declaration below depends o
 The canon's `dehnSet P` is **defined from the set alone**, not through triangulations: at each point `x` of `P`
 the tangent cone `tcone P x`; at points whose cone has a line as lineality space, the angle of the cone round
 that line; `dehnSet P` = Σ over angle classes of (1-dim Hausdorff length of the points with that class) ⊗ class.
-So no simplex-by-simplex agreement and no union theorem (`dehnLocal_iUnion`, in the deltahedra project, for
+So no simplex-by-simplex agreement and no union theorem (`dehnLocal_iUnion`, in the Dehn Canon's `Dehn11Union.lean`, for
 non-convex unions) were needed: the edge reading is a regrouping of that sum by tangent cone, plus the proof
 that the groups are segments. The canon's `dehnSet_eq_dehn_edgeList` reads the same sum by *constraint sets*
 of a given half-space description; the new reading is by geometric edges and does not depend on the

@@ -1,0 +1,6 @@
+'DictoDebrunner.debrunner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DictoDebrunner.cube_isTiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DictoDebrunner.cube_isPoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DictoDebrunner.cube_dehnSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DictoDebrunner.tetra_dehnSet_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DictoDebrunner.tetra_not_isTiling' depends on axioms: [propext, Classical.choice, Quot.sound]

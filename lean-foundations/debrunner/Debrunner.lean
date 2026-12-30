@@ -11,3 +11,4 @@ public import Debrunner.Counting
 public import Debrunner.Main
 public import Debrunner.Controls
 public import Debrunner.CountingControls
+public import Debrunner.Anchors
