@@ -1,0 +1,1139 @@
+{
+ "8-I": {
+  "batch": "B4",
+  "drawing": "8-I/8-II/8-III",
+  "page": "t2/g8o-07.png",
+  "box": [
+   684,
+   255,
+   812,
+   470
+  ],
+  "own": "8-I",
+  "wrong": "8-I-s"
+ },
+ "8-II": {
+  "batch": "B4",
+  "drawing": "8-I/8-II/8-III",
+  "page": "t2/g8o-07.png",
+  "box": [
+   684,
+   255,
+   812,
+   470
+  ],
+  "own": "8-II",
+  "wrong": "8-I-s"
+ },
+ "8-III": {
+  "batch": "B4",
+  "drawing": "8-I/8-II/8-III",
+  "page": "t2/g8o-07.png",
+  "box": [
+   684,
+   255,
+   812,
+   470
+  ],
+  "own": "8-III",
+  "wrong": "8-I-s"
+ },
+ "8-I-s": {
+  "batch": "B4",
+  "drawing": "8-I-s/8-II-s/8-III-s",
+  "page": "t2/g8o-07.png",
+  "box": [
+   685,
+   488,
+   848,
+   717
+  ],
+  "own": "8-I-s",
+  "wrong": "8-I-s-0"
+ },
+ "8-II-s": {
+  "batch": "B4",
+  "drawing": "8-I-s/8-II-s/8-III-s",
+  "page": "t2/g8o-07.png",
+  "box": [
+   685,
+   488,
+   848,
+   717
+  ],
+  "own": "8-II-s",
+  "wrong": "8-I-s-0"
+ },
+ "8-III-s": {
+  "batch": "B4",
+  "drawing": "8-I-s/8-II-s/8-III-s",
+  "page": "t2/g8o-07.png",
+  "box": [
+   685,
+   488,
+   848,
+   717
+  ],
+  "own": "8-III-s",
+  "wrong": "8-I-s-0"
+ },
+ "8-I-s-0": {
+  "batch": "B4",
+  "drawing": "8-I-s-0/8-II-s-0/8-III-s-0",
+  "page": "t2/g8o-07.png",
+  "box": [
+   685,
+   738,
+   985,
+   889
+  ],
+  "own": "8-I-s-0",
+  "wrong": "8-I-1"
+ },
+ "8-II-s-0": {
+  "batch": "B4",
+  "drawing": "8-I-s-0/8-II-s-0/8-III-s-0",
+  "page": "t2/g8o-07.png",
+  "box": [
+   685,
+   738,
+   985,
+   889
+  ],
+  "own": "8-II-s-0",
+  "wrong": "8-I-1"
+ },
+ "8-III-s-0": {
+  "batch": "B4",
+  "drawing": "8-I-s-0/8-II-s-0/8-III-s-0",
+  "page": "t2/g8o-07.png",
+  "box": [
+   685,
+   738,
+   985,
+   889
+  ],
+  "own": "8-III-s-0",
+  "wrong": "8-I-1"
+ },
+ "8-I-1": {
+  "batch": "B4",
+  "drawing": "8-I-1/8-I-2",
+  "page": "t2/g8o-07.png",
+  "box": [
+   685,
+   911,
+   970,
+   1059
+  ],
+  "own": "8-I-1",
+  "wrong": "8-IV"
+ },
+ "8-I-2": {
+  "batch": "B4",
+  "drawing": "8-I-1/8-I-2",
+  "page": "t2/g8o-07.png",
+  "box": [
+   685,
+   911,
+   970,
+   1059
+  ],
+  "own": "8-I-2",
+  "wrong": "8-IV"
+ },
+ "8-IV": {
+  "batch": "B4",
+  "drawing": "8-IV",
+  "page": "t2/g8o-07.png",
+  "box": [
+   682,
+   1085,
+   862,
+   1245
+  ],
+  "own": "8-IV",
+  "wrong": "8-VII-1"
+ },
+ "8-V": {
+  "batch": "B4",
+  "drawing": "8-V",
+  "page": "t2/g8o-07.png",
+  "box": [
+   683,
+   1263,
+   903,
+   1467
+  ],
+  "own": "8-V",
+  "wrong": "8-VI"
+ },
+ "8-VI": {
+  "batch": "B4",
+  "drawing": "8-VI",
+  "page": "t2/g8o-07.png",
+  "box": [
+   681,
+   1489,
+   849,
+   1731
+  ],
+  "own": "8-VI",
+  "wrong": "8-VI-0"
+ },
+ "8-VI-0": {
+  "batch": "B4",
+  "drawing": "8-VI-0",
+  "page": "t2/g8o-08.png",
+  "box": [
+   687,
+   257,
+   817,
+   423
+  ],
+  "own": "8-VI-0",
+  "wrong": "8-VII-1"
+ },
+ "8-VII-1": {
+  "batch": "B4",
+  "drawing": "8-VII-1/8-VII-2/8-VII-3",
+  "page": "t2/g8o-08.png",
+  "box": [
+   687,
+   434,
+   863,
+   647
+  ],
+  "own": "8-VII-1",
+  "wrong": "8-VIII"
+ },
+ "8-VII-2": {
+  "batch": "B4",
+  "drawing": "8-VII-1/8-VII-2/8-VII-3",
+  "page": "t2/g8o-08.png",
+  "box": [
+   687,
+   434,
+   863,
+   647
+  ],
+  "own": "8-VII-2",
+  "wrong": "8-VIII"
+ },
+ "8-VII-3": {
+  "batch": "B4",
+  "drawing": "8-VII-1/8-VII-2/8-VII-3",
+  "page": "t2/g8o-08.png",
+  "box": [
+   687,
+   434,
+   863,
+   647
+  ],
+  "own": "8-VII-3",
+  "wrong": "8-VIII"
+ },
+ "8-VIII": {
+  "batch": "B4",
+  "drawing": "8-VIII",
+  "page": "t2/g8o-08.png",
+  "box": [
+   688,
+   662,
+   856,
+   898
+  ],
+  "own": "8-VIII",
+  "wrong": "8-IX"
+ },
+ "8-IX": {
+  "batch": "B4",
+  "drawing": "8-IX",
+  "page": "t2/g8o-08.png",
+  "box": [
+   690,
+   912,
+   908,
+   1098
+  ],
+  "own": "8-IX",
+  "wrong": "8-X"
+ },
+ "8-X": {
+  "batch": "B4",
+  "drawing": "8-X",
+  "page": "t2/g8o-08.png",
+  "box": [
+   690,
+   1128,
+   936,
+   1330
+  ],
+  "own": "8-X",
+  "wrong": "8-XI"
+ },
+ "8-XI": {
+  "batch": "B4",
+  "drawing": "8-XI",
+  "page": "t2/g8o-08.png",
+  "box": [
+   691,
+   1355,
+   904,
+   1569
+  ],
+  "own": "8-XI",
+  "wrong": "8-XII"
+ },
+ "8-XII": {
+  "batch": "B4",
+  "drawing": "8-XII",
+  "page": "t2/g8o-08.png",
+  "box": [
+   693,
+   1592,
+   822,
+   1716
+  ],
+  "own": "8-XII",
+  "wrong": "8-XIII"
+ },
+ "8-XIII": {
+  "batch": "B4",
+  "drawing": "8-XIII",
+  "page": "t2/g8o-09.png",
+  "box": [
+   685,
+   255,
+   840,
+   415
+  ],
+  "own": "8-XIII",
+  "wrong": "8-XV"
+ },
+ "8-XIV": {
+  "batch": "B4",
+  "drawing": "8-XIV",
+  "page": "t2/g8o-09.png",
+  "box": [
+   686,
+   435,
+   859,
+   639
+  ],
+  "own": "8-XIV",
+  "wrong": "8-XV"
+ },
+ "8-XV": {
+  "batch": "B4",
+  "drawing": "8-XV",
+  "page": "t2/g8o-09.png",
+  "box": [
+   686,
+   654,
+   904,
+   877
+  ],
+  "own": "8-XV",
+  "wrong": "8-XVI"
+ },
+ "8-XVI": {
+  "batch": "B4",
+  "drawing": "8-XVI",
+  "page": "t2/g8o-09.png",
+  "box": [
+   687,
+   890,
+   907,
+   1108
+  ],
+  "own": "8-XVI",
+  "wrong": "8-XVII"
+ },
+ "8-XVII": {
+  "batch": "B4",
+  "drawing": "8-XVII",
+  "page": "t2/g8o-09.png",
+  "box": [
+   689,
+   1120,
+   955,
+   1300
+  ],
+  "own": "8-XVII",
+  "wrong": "8-XVIII"
+ },
+ "8-XVIII": {
+  "batch": "B4",
+  "drawing": "8-XVIII",
+  "page": "t2/g8o-09.png",
+  "box": [
+   689,
+   1315,
+   837,
+   1540
+  ],
+  "own": "8-XVIII",
+  "wrong": "8-XIX"
+ },
+ "8-XIX": {
+  "batch": "B4",
+  "drawing": "8-XIX",
+  "page": "t2/g8o-09.png",
+  "box": [
+   689,
+   1561,
+   915,
+   1729
+  ],
+  "own": "8-XIX",
+  "wrong": "8-XX"
+ },
+ "8-XX": {
+  "batch": "B4",
+  "drawing": "8-XX",
+  "page": "t2/g8o-10.png",
+  "box": [
+   681,
+   256,
+   891,
+   457
+  ],
+  "own": "8-XX",
+  "wrong": "8-XXIV"
+ },
+ "8-XXI": {
+  "batch": "B4",
+  "drawing": "8-XXI",
+  "page": "t2/g8o-10.png",
+  "box": [
+   678,
+   481,
+   923,
+   637
+  ],
+  "own": "8-XXI",
+  "wrong": "8-XXI-1"
+ },
+ "8-XXI-1": {
+  "batch": "B4",
+  "drawing": "8-XXI-1",
+  "page": "t2/g8o-10.png",
+  "box": [
+   679,
+   661,
+   943,
+   814
+  ],
+  "own": "8-XXI-1",
+  "wrong": "8-XXII"
+ },
+ "8-XXII": {
+  "batch": "B4",
+  "drawing": "8-XXII",
+  "page": "t2/g8o-10.png",
+  "box": [
+   678,
+   840,
+   915,
+   996
+  ],
+  "own": "8-XXII",
+  "wrong": "8-XXII-1"
+ },
+ "8-XXII-1": {
+  "batch": "B4",
+  "drawing": "8-XXII-1",
+  "page": "t2/g8o-10.png",
+  "box": [
+   677,
+   1020,
+   949,
+   1177
+  ],
+  "own": "8-XXII-1",
+  "wrong": "8-XXIII"
+ },
+ "8-XXIII": {
+  "batch": "B4",
+  "drawing": "8-XXIII",
+  "page": "t2/g8o-10.png",
+  "box": [
+   677,
+   1196,
+   913,
+   1354
+  ],
+  "own": "8-XXIII",
+  "wrong": "8-XXIII-1"
+ },
+ "8-XXIII-1": {
+  "batch": "B4",
+  "drawing": "8-XXIII-1",
+  "page": "t2/g8o-10.png",
+  "box": [
+   659,
+   1379,
+   929,
+   1534
+  ],
+  "own": "8-XXIII-1",
+  "wrong": "8-XXIV"
+ },
+ "8-XXIV": {
+  "batch": "B4",
+  "drawing": "8-XXIV",
+  "page": "t2/g8o-10.png",
+  "box": [
+   674,
+   1544,
+   911,
+   1726
+  ],
+  "own": "8-XXIV",
+  "wrong": "8-XXV"
+ },
+ "8-XXV": {
+  "batch": "B4",
+  "drawing": "8-XXV",
+  "page": "t2/g8o-11.png",
+  "box": [
+   684,
+   256,
+   942,
+   461
+  ],
+  "own": "8-XXV",
+  "wrong": "8-XXVI"
+ },
+ "8-XXVI": {
+  "batch": "B4",
+  "drawing": "8-XXVI",
+  "page": "t2/g8o-11.png",
+  "box": [
+   681,
+   535,
+   897,
+   763
+  ],
+  "own": "8-XXVI",
+  "wrong": "8-XXVII"
+ },
+ "8-XXVII": {
+  "batch": "B4",
+  "drawing": "8-XXVII",
+  "page": "t2/g8o-11.png",
+  "box": [
+   686,
+   816,
+   996,
+   1181
+  ],
+  "own": "8-XXVII",
+  "wrong": "8-XXVIII"
+ },
+ "8-XXVII-0": {
+  "batch": "B4",
+  "drawing": "8-XXVII-0",
+  "page": "t2/g8o-11.png",
+  "box": [
+   689,
+   1237,
+   850,
+   1424
+  ],
+  "own": "8-XXVII-0",
+  "wrong": "8-XXVIII"
+ },
+ "8-XXVIII": {
+  "batch": "B4",
+  "drawing": "8-XXVIII",
+  "page": "t2/g8o-11.png",
+  "box": [
+   688,
+   1469,
+   916,
+   1727
+  ],
+  "own": "8-XXVIII",
+  "wrong": "8-XXIX"
+ },
+ "8-XXIX": {
+  "batch": "B4",
+  "drawing": "8-XXIX",
+  "page": "t2/g8o-12.png",
+  "box": [
+   681,
+   249,
+   934,
+   449
+  ],
+  "own": "8-XXIX",
+  "wrong": "8-XXX"
+ },
+ "8-XXX": {
+  "batch": "B4",
+  "drawing": "8-XXX",
+  "page": "t2/g8o-12.png",
+  "box": [
+   682,
+   470,
+   1020,
+   676
+  ],
+  "own": "8-XXX",
+  "wrong": "8-XXXI"
+ },
+ "8-XXXI": {
+  "batch": "B4",
+  "drawing": "8-XXXI",
+  "page": "t2/g8o-12.png",
+  "box": [
+   682,
+   696,
+   940,
+   890
+  ],
+  "own": "8-XXXI",
+  "wrong": "8-XXXII"
+ },
+ "8-XXXII": {
+  "batch": "B4",
+  "drawing": "8-XXXII",
+  "page": "t2/g8o-12.png",
+  "box": [
+   684,
+   925,
+   950,
+   1174
+  ],
+  "own": "8-XXXII",
+  "wrong": "8-XXXIII"
+ },
+ "8-XXXIII": {
+  "batch": "B4",
+  "drawing": "8-XXXIII",
+  "page": "t2/g8o-12.png",
+  "box": [
+   698,
+   1217,
+   903,
+   1420
+  ],
+  "own": "8-XXXIII",
+  "wrong": "8-XXXIV"
+ },
+ "8-XXXIV": {
+  "batch": "B4",
+  "drawing": "8-XXXIV",
+  "page": "t2/g8o-12.png",
+  "box": [
+   679,
+   1456,
+   881,
+   1724
+  ],
+  "own": "8-XXXIV",
+  "wrong": "8-XXXV"
+ },
+ "8-XXXV": {
+  "batch": "B4",
+  "drawing": "8-XXXV",
+  "page": "t2/g8o-13.png",
+  "box": [
+   682,
+   250,
+   905,
+   398
+  ],
+  "own": "8-XXXV",
+  "wrong": "8-I-s"
+ },
+ "9-I-1": {
+  "batch": "B5",
+  "drawing": "9-I-1",
+  "page": "t2/g9m-04.png",
+  "box": [
+   690,
+   1262,
+   842,
+   1345
+  ],
+  "own": "9-I-1",
+  "wrong": "9-I-2"
+ },
+ "9-I-2": {
+  "batch": "B5",
+  "drawing": "9-I-2",
+  "page": "t2/g9m-04.png",
+  "box": [
+   690,
+   1410,
+   900,
+   1488
+  ],
+  "own": "9-I-2",
+  "wrong": "9-I-3"
+ },
+ "9-I-3": {
+  "batch": "B5",
+  "drawing": "9-I-3",
+  "page": "t2/g9m-04.png",
+  "box": [
+   690,
+   1553,
+   800,
+   1629
+  ],
+  "own": "9-I-3",
+  "wrong": "9-II-0"
+ },
+ "9-II": {
+  "batch": "B5",
+  "drawing": "9-II",
+  "page": "t2/g9m-05.png",
+  "box": [
+   690,
+   185,
+   830,
+   272
+  ],
+  "own": "9-II",
+  "wrong": "9-II-0"
+ },
+ "9-II-0": {
+  "batch": "B5",
+  "drawing": "9-II-0",
+  "page": "t2/g9m-05.png",
+  "box": [
+   690,
+   340,
+   830,
+   432
+  ],
+  "own": "9-II-0",
+  "wrong": "9-III"
+ },
+ "9-III": {
+  "batch": "B5",
+  "drawing": "9-III",
+  "page": "t2/g9m-05.png",
+  "box": [
+   705,
+   495,
+   840,
+   608
+  ],
+  "own": "9-III",
+  "wrong": "9-IV"
+ },
+ "9-IV": {
+  "batch": "B5",
+  "drawing": "9-IV",
+  "page": "t2/g9m-05.png",
+  "box": [
+   690,
+   670,
+   832,
+   822
+  ],
+  "own": "9-IV",
+  "wrong": "9-V"
+ },
+ "9-V": {
+  "batch": "B5",
+  "drawing": "9-V",
+  "page": "t2/g9m-05.png",
+  "box": [
+   690,
+   875,
+   832,
+   1017
+  ],
+  "own": "9-V",
+  "wrong": "9-VI"
+ },
+ "9-VI": {
+  "batch": "B5",
+  "drawing": "9-VI",
+  "page": "t2/g9m-05.png",
+  "box": [
+   695,
+   1075,
+   832,
+   1228
+  ],
+  "own": "9-VI",
+  "wrong": "9-VII"
+ },
+ "9-VII": {
+  "batch": "B5",
+  "drawing": "9-VII",
+  "page": "t2/g9m-05.png",
+  "box": [
+   690,
+   1290,
+   850,
+   1450
+  ],
+  "own": "9-VII",
+  "wrong": "9-XII"
+ },
+ "9-VIII": {
+  "batch": "B5",
+  "drawing": "9-VIII",
+  "page": "t2/g9m-05.png",
+  "box": [
+   690,
+   1515,
+   800,
+   1642
+  ],
+  "own": "9-VIII",
+  "wrong": "9-IX"
+ },
+ "9-IX": {
+  "batch": "B5",
+  "drawing": "9-IX",
+  "page": "t2/g9m-06.png",
+  "box": [
+   690,
+   185,
+   775,
+   297
+  ],
+  "own": "9-IX",
+  "wrong": "9-IX-0"
+ },
+ "9-IX-0": {
+  "batch": "B5",
+  "drawing": "9-IX-0",
+  "page": "t2/g9m-06.png",
+  "box": [
+   690,
+   410,
+   762,
+   522
+  ],
+  "own": "9-IX-0",
+  "wrong": "9-X"
+ },
+ "9-X": {
+  "batch": "B5",
+  "drawing": "9-X",
+  "page": "t2/g9m-06.png",
+  "box": [
+   690,
+   645,
+   805,
+   772
+  ],
+  "own": "9-X",
+  "wrong": "9-X-1"
+ },
+ "9-X-1": {
+  "batch": "B5",
+  "drawing": "9-X-1",
+  "page": "t2/g9m-06.png",
+  "box": [
+   690,
+   840,
+   805,
+   962
+  ],
+  "own": "9-X-1",
+  "wrong": "9-X-2"
+ },
+ "9-X-2": {
+  "batch": "B5",
+  "drawing": "9-X-2",
+  "page": "t2/g9m-06.png",
+  "box": [
+   690,
+   1018,
+   805,
+   1067
+  ],
+  "own": "9-X-2",
+  "wrong": "9-XI-1"
+ },
+ "9-XI-1": {
+  "batch": "B5",
+  "drawing": "9-XI-1",
+  "page": "t2/g9m-06.png",
+  "box": [
+   690,
+   1115,
+   792,
+   1252
+  ],
+  "own": "9-XI-1",
+  "wrong": "9-XI-2"
+ },
+ "9-XI-2": {
+  "batch": "B5",
+  "drawing": "9-XI-2",
+  "page": "t2/g9m-06.png",
+  "box": [
+   690,
+   1310,
+   792,
+   1442
+  ],
+  "own": "9-XI-2",
+  "wrong": "9-XI-0"
+ },
+ "9-XI-0": {
+  "batch": "B5",
+  "drawing": "9-XI-0",
+  "page": "t2/g9m-06.png",
+  "box": [
+   690,
+   1505,
+   757,
+   1627
+  ],
+  "own": "9-XI-0",
+  "wrong": "9-XII"
+ },
+ "9-XII": {
+  "batch": "B5",
+  "drawing": "9-XII",
+  "page": "t2/g9m-07.png",
+  "box": [
+   690,
+   188,
+   802,
+   302
+  ],
+  "own": "9-XII",
+  "wrong": "9-XII-0"
+ },
+ "9-XII-0": {
+  "batch": "B5",
+  "drawing": "9-XII-0",
+  "page": "t2/g9m-07.png",
+  "box": [
+   690,
+   350,
+   802,
+   437
+  ],
+  "own": "9-XII-0",
+  "wrong": "9-XIX"
+ },
+ "9-XVII": {
+  "batch": "B5",
+  "drawing": "9-XVII",
+  "page": "t2/g9m-07.png",
+  "box": [
+   690,
+   1190,
+   787,
+   1417
+  ],
+  "own": "9-XVII",
+  "wrong": "9-XVIII"
+ },
+ "9-XVIII": {
+  "batch": "B5",
+  "drawing": "9-XVIII",
+  "page": "t2/g9m-07.png",
+  "box": [
+   690,
+   1460,
+   787,
+   1647
+  ],
+  "own": "9-XVIII",
+  "wrong": "9-XIX"
+ },
+ "9-XIX": {
+  "batch": "B5",
+  "drawing": "9-XIX",
+  "page": "t2/g9m-08.png",
+  "box": [
+   690,
+   175,
+   842,
+   317
+  ],
+  "own": "9-XIX",
+  "wrong": "9-XX"
+ },
+ "9-XX": {
+  "batch": "B5",
+  "drawing": "9-XX",
+  "page": "t2/g9m-08.png",
+  "box": [
+   690,
+   375,
+   842,
+   527
+  ],
+  "own": "9-XX",
+  "wrong": "9-XXII"
+ },
+ "9-XXI": {
+  "batch": "B5",
+  "drawing": "9-XXI",
+  "page": "t2/g9m-08.png",
+  "box": [
+   690,
+   585,
+   832,
+   727
+  ],
+  "own": "9-XXI",
+  "wrong": "9-XXI-1"
+ },
+ "9-XXI-1": {
+  "batch": "B5",
+  "drawing": "9-XXI-1",
+  "page": "t2/g9m-08.png",
+  "box": [
+   690,
+   785,
+   832,
+   957
+  ],
+  "own": "9-XXI-1",
+  "wrong": "9-XXII"
+ },
+ "9-XXII": {
+  "batch": "B5",
+  "drawing": "9-XXII",
+  "page": "t2/g9m-08.png",
+  "box": [
+   700,
+   1020,
+   822,
+   1202
+  ],
+  "own": "9-XXII",
+  "wrong": "9-XXII-1"
+ },
+ "9-XXII-1": {
+  "batch": "B5",
+  "drawing": "9-XXII-1",
+  "page": "t2/g9m-08.png",
+  "box": [
+   700,
+   1270,
+   822,
+   1452
+  ],
+  "own": "9-XXII-1",
+  "wrong": "9-XXVIII"
+ },
+ "9-XXIII": {
+  "batch": "B5",
+  "drawing": "9-XXIII",
+  "page": "t2/g9m-08.png",
+  "box": [
+   700,
+   1515,
+   817,
+   1627
+  ],
+  "own": "9-XXIII",
+  "wrong": "9-XXIV"
+ },
+ "9-XXIV": {
+  "batch": "B5",
+  "drawing": "9-XXIV",
+  "page": "t2/g9m-09.png",
+  "box": [
+   690,
+   185,
+   842,
+   264
+  ],
+  "own": "9-XXIV",
+  "wrong": "9-XXV"
+ },
+ "9-XXV": {
+  "batch": "B5",
+  "drawing": "9-XXV",
+  "page": "t2/g9m-09.png",
+  "box": [
+   690,
+   325,
+   802,
+   432
+  ],
+  "own": "9-XXV",
+  "wrong": "9-XXVI"
+ },
+ "9-XXVI": {
+  "batch": "B5",
+  "drawing": "9-XXVI",
+  "page": "t2/g9m-09.png",
+  "box": [
+   690,
+   500,
+   852,
+   592
+  ],
+  "own": "9-XXVI",
+  "wrong": "9-XXVII"
+ },
+ "9-XXVII": {
+  "batch": "B5",
+  "drawing": "9-XXVII",
+  "page": "t2/g9m-09.png",
+  "box": [
+   690,
+   660,
+   822,
+   797
+  ],
+  "own": "9-XXVII",
+  "wrong": "9-XXVIII"
+ },
+ "9-XXVIII": {
+  "batch": "B5",
+  "drawing": "9-XXVIII",
+  "page": "t2/g9m-09.png",
+  "box": [
+   690,
+   870,
+   1002,
+   987
+  ],
+  "own": "9-XXVIII",
+  "wrong": "9-XXIX"
+ },
+ "9-XXIX": {
+  "batch": "B5",
+  "drawing": "9-XXIX",
+  "page": "t2/g9m-09.png",
+  "box": [
+   685,
+   1050,
+   1082,
+   1262
+  ],
+  "own": "9-XXIX",
+  "wrong": "9-XXX"
+ },
+ "9-XXX": {
+  "batch": "B5",
+  "drawing": "9-XXX",
+  "page": "t2/g9m-09.png",
+  "box": [
+   690,
+   1330,
+   852,
+   1642
+  ],
+  "own": "9-XXX",
+  "wrong": "9-III"
+ },
+ "_note": {
+  "no_model": [
+   "8-XXXVI"
+  ],
+  "b5_not_found": []
+ }
+}

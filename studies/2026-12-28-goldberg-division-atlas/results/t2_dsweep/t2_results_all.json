@@ -974,6 +974,162 @@
    "drawing": "8-XXXIV",
    "verdict": "close",
    "overlay": "outline on his lines; inner top triangle 5-8 px off"
+  },
+  "8-XIV": {
+   "own": "8-XIV",
+   "wrong": "8-XV",
+   "own_px": 4.127,
+   "wrong_px": 3.875,
+   "own_parent": false,
+   "wrong_parent": true,
+   "margin": -0.252,
+   "batch": "B4",
+   "drawing": "8-XIV",
+   "verdict": "not matched",
+   "overlay": "best rigid view of our member above 2.5 px"
+  },
+  "8-III-s": {
+   "own": "8-III-s",
+   "wrong": "8-I-s-0",
+   "own_px": 3.561,
+   "wrong_px": 3.315,
+   "own_parent": true,
+   "wrong_parent": true,
+   "margin": -0.246,
+   "batch": "B4",
+   "drawing": "8-I-s/8-II-s/8-III-s",
+   "verdict": "not matched",
+   "overlay": "best rigid view of our member above 2.5 px"
+  },
+  "8-III-s-0": {
+   "own": "8-III-s-0",
+   "wrong": "8-I-1",
+   "own_px": 7.062,
+   "wrong_px": 2.423,
+   "own_parent": true,
+   "wrong_parent": true,
+   "margin": -4.639,
+   "batch": "B4",
+   "drawing": "8-I-s-0/8-II-s-0/8-III-s-0",
+   "verdict": "not matched",
+   "overlay": "best rigid view of our member above 2.5 px"
+  },
+  "8-II-s-0": {
+   "own": "8-II-s-0",
+   "wrong": "8-I-1",
+   "own_px": 5.098,
+   "wrong_px": 2.423,
+   "own_parent": true,
+   "wrong_parent": true,
+   "margin": -2.676,
+   "batch": "B4",
+   "drawing": "8-I-s-0/8-II-s-0/8-III-s-0",
+   "verdict": "not matched",
+   "overlay": "best rigid view of our member above 2.5 px"
+  },
+  "8-II-s": {
+   "own": "8-II-s",
+   "wrong": "8-I-s-0",
+   "own_px": 3.62,
+   "wrong_px": 3.315,
+   "own_parent": true,
+   "wrong_parent": true,
+   "margin": -0.305,
+   "batch": "B4",
+   "drawing": "8-I-s/8-II-s/8-III-s",
+   "verdict": "not matched",
+   "overlay": "best rigid view of our member above 2.5 px"
+  },
+  "8-XV": {
+   "own": "8-XV",
+   "wrong": "8-XVI",
+   "own_px": 2.35,
+   "wrong_px": 2.6,
+   "own_parent": true,
+   "wrong_parent": true,
+   "margin": 0.25,
+   "batch": "B4",
+   "drawing": "8-XV",
+   "verdict": "not matched",
+   "overlay": "no margin over the control"
+  },
+  "8-XVII": {
+   "own": "8-XVII",
+   "wrong": "8-XVIII",
+   "own_px": 2.014,
+   "wrong_px": 4.473,
+   "own_parent": true,
+   "wrong_parent": true,
+   "margin": 2.459,
+   "batch": "B4",
+   "drawing": "8-XVII",
+   "verdict": "close",
+   "overlay": "parent outline and the cut diagonal on his lines; left inner edges 3-5 px beside his"
+  },
+  "8-XX": {
+   "own": "8-XX",
+   "wrong": "8-XXIV",
+   "own_px": 5.301,
+   "wrong_px": 5.094,
+   "own_parent": false,
+   "wrong_parent": false,
+   "margin": -0.207,
+   "batch": "B4",
+   "drawing": "8-XX",
+   "verdict": "not matched",
+   "overlay": "best rigid view of our member above 2.5 px"
+  },
+  "8-XXVII-0": {
+   "own": "8-XXVII-0",
+   "wrong": "8-XXVIII",
+   "own_px": 2.242,
+   "wrong_px": 3.315,
+   "own_parent": false,
+   "wrong_parent": false,
+   "margin": 1.073,
+   "batch": "B4",
+   "drawing": "8-XXVII-0",
+   "verdict": "not matched",
+   "overlay": "numbers within close, overlay: not a view of his drawing, model lines run past his and his inner lines have no model line"
+  },
+  "8-XXVII": {
+   "own": "8-XXVII",
+   "wrong": "8-XXVIII",
+   "own_px": 5.876,
+   "wrong_px": 8.262,
+   "own_parent": true,
+   "wrong_parent": true,
+   "margin": 2.385,
+   "batch": "B4",
+   "drawing": "8-XXVII",
+   "verdict": "not matched",
+   "overlay": "best rigid view of our member above 2.5 px"
+  },
+  "8-XXVIII": {
+   "own": "8-XXVIII",
+   "wrong": "8-XXIX",
+   "own_px": 4.276,
+   "wrong_px": 4.931,
+   "own_parent": true,
+   "wrong_parent": true,
+   "margin": 0.656,
+   "batch": "B4",
+   "drawing": "8-XXVIII",
+   "verdict": "not matched",
+   "overlay": "best rigid view of our member above 2.5 px"
+  },
+  "8-XXX": {
+   "own": "8-XXX",
+   "wrong": "8-XXXI",
+   "own_px": 3.861,
+   "wrong_px": 6.542,
+   "own_parent": true,
+   "wrong_parent": true,
+   "margin": 2.681,
+   "batch": "B4",
+   "drawing": "8-XXX",
+   "verdict": "not matched",
+   "overlay": "best rigid view of our member above 2.5 px"
   }
  },
  "pilot_controls": {
@@ -999,5 +1155,19 @@
    "batch": "ctl",
    "drawing": "10-II"
   }
- }
+ },
+ "followup_30dec": [
+  "8-II-s",
+  "8-II-s-0",
+  "8-III-s",
+  "8-III-s-0",
+  "8-XIV",
+  "8-XV",
+  "8-XVII",
+  "8-XX",
+  "8-XXVII",
+  "8-XXVII-0",
+  "8-XXVIII",
+  "8-XXX"
+ ]
 }

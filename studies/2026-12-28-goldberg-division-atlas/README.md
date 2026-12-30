@@ -1262,7 +1262,7 @@ controls come out as known, and the failed pilot rows now reach his pose.
 
 | batch | symbols | fitted | matched | close | not matched | not fitted |
 |---|---|---|---|---|---|---|
-| B4 (Part IV) | 51 | 38 | 2 | 8 | 28 | 13: no model in the fitter file (8-II-s, 8-III-s, 8-II-s-0, 8-III-s-0, 8-XIV, 8-XV, 8-XVII, 8-XX, 8-XXVII, 8-XXVII-0, 8-XXVIII, 8-XXX); 8-I-1-0 has no drawing of its own on pp. 329-335 |
+| B4 (Part IV) | 51 | 50 | 2 | 9 | 39 | 1: 8-I-1-0 has no drawing of its own on pp. 329-335 (the twelve rows first left without a model were fitted in the follow-up below) |
 | B5 (Part V) | 37 | 37 | 1 | 9 | 27 | 0 |
 
 **Per drawing** (own px vs control px; p = the parent reading won; every MATCHED and CLOSE overlay and every not-matched
@@ -1316,7 +1316,7 @@ overlay inside the close numbers was looked at):
 
 **Verdict changes.** Every one of these 75 rows was null (fit still needed) in drawing-sweep.json; none had an earlier
 verdict, so no verdict is reversed. 8-XXVII stays NOT MATCHED from the 30 Dec family fit (not refitted here: no model in the
-fitter file). Against the 29 Dec pilots: 8-XVIII and 9-VII (wrong poses) and 9-IV (no pose) are now CLOSE; 8-XIII is NOT MATCHED.
+fitter file; refitted in the follow-up below, still NOT MATCHED). Against the 29 Dec pilots: 8-XVIII and 9-VII (wrong poses) and 9-IV (no pose) are now CLOSE; 8-XIII is NOT MATCHED.
 
 **What NOT MATCHED says here.** No rigid view of our member at the build file's example values (the member drawn in the app)
 draws his figure within 2.5 px with a margin over the control. For rows built as families with free values ('sliders' in
@@ -1325,13 +1325,57 @@ fitted per drawing (no margin stacking). A family fit needs one value that expla
 as in the Part VI cap test. The single-view chamfer is coarse where Goldberg drew freehand: on the Part VI drawings, true views
 leave corners 9-16 px off. So a NOT MATCHED from numbers alone (above 2.5 px) is weaker than one from an invariant.
 
-**Left.** (1) The 12 B4 rows with no model in the fitter file (list above): their builds are in the Part IV study and the
-Lean entry, not yet in fitter form. (2) 8-I-1-0: no drawing of its own was found in the table. (3) 9-XXVIII and 9-XXIX are the
-widest crops (304 x 108, 390 x 201 px, the Koch rows on p. 305). The p5_drawcrops boxes were taken as they are; whether they
-hold more than the main view was not rechecked. (4) The 10 family rows above, if a family fit is wanted. (5) The model file
-gives 8-XVI and 8-XVIII one solid, and 9-I-3 and 9-II one solid. For 8-XVI and 8-XVIII this agrees with Goldberg's two
-descriptions (both F117, 1214-28, 1/6 of the truncated octahedron). For 9-I-3 and 9-II, whether the two are one solid was not
-checked against his rows.
+**Left.** (1) 8-I-1-0: no drawing of its own was found in the table. (2) The 10 family rows above, if a family fit is wanted.
+(Items left on first writing, the twelve unmodelled B4 rows, the 9-XXVIII and 9-XXIX crops and 9-I-3 against 9-II, are closed in
+the follow-up below.)
+
+### T2 follow-up (30 Dec): the twelve unmodelled B4 rows, 9-I-3 against 9-II, the 9-XXVIII and 9-XXIX crops
+Coordinator, 30 Dec (no incomplete agent work). Same fitter, settings, verdict rule and control rule. No family fits.
+
+**(1) The twelve B4 rows without a fitter model.** The models come from scripts/dsweep_t2_models_iv.py: each piece is the
+exact member that the Part IV gallery (fig_p4_gallery.py) draws and checks. The script repeats the check, 8 faces plus
+Goldberg's printed edge count and formula, and every row passes (FINAL ok). 8-XXVII is the drawn reading, the hexagonal sixth
+of the 30 Dec family fit: 7-XXIX at the example value f = 1/4 of exact_xxvii0.py, cut by the regular hexagonal prism of
+inradius 1/2 (341-1(10), as printed); f was not fitted. Its parents are the triangular prism and the hexagonal prism, both drawn
+dashed. The fitter now accepts more than one parent (key Qs); nothing else changed. Other parents come from each
+construction: the hexagonal prism of the -s halves, the square honeycomb cell for 8-XV and 8-XVII, the cell 12-V for 8-XX, the
+pentagonal prism for 8-XXVIII and the hexagonal prism for 8-XXX. Every piece lies inside its parents. 8-XIV and 8-XXVII-0 have no
+parent. Controls follow the control rule on the enlarged model file (dsweep_t2_rows.py, results/t2_dsweep/t2_rows_b.json).
+The 38 rows fitted first keep the controls they were fitted with. Fitter time 3.5 min (t2_b4new.log).
+
+| row | verdict | own | control | margin | what decides |
+|---|---|---|---|---|---|
+| 8-XVII | CLOSE | 2.01 p | 8-XVIII 4.47 | +2.46 | parent outline and the cut diagonal on his lines; left inner edges 3-5 px beside his |
+| 8-XXVII-0 | NOT MATCHED | 2.24 | 8-XXVIII 3.31 | +1.07 | numbers within CLOSE; overlay: not a view of his drawing (model lines run past his; his inner lines have no model line) |
+| 8-XV | NOT MATCHED | 2.35 p | 8-XVI 2.60 | +0.25 | fits within 2.5 px but no margin over the control (same square honeycomb parent) |
+| 8-XXVII | NOT MATCHED | 5.88 p | 8-XXVIII 8.26 | +2.39 | above 2.5 px; agrees with the 30 Dec family fit (not matched in proportion) |
+| 8-XXX | NOT MATCHED | 3.86 p | 8-XXXI 6.54 | +2.68 | above 2.5 px (built from his drawing, z9 = -3/4, at L = 3) |
+| 8-XXVIII | NOT MATCHED | 4.28 p | 8-XXIX 4.93 | +0.66 | above 2.5 px |
+| 8-XIV | NOT MATCHED | 4.13 | 8-XV 3.87 | -0.25 | above 2.5 px |
+| 8-XX | NOT MATCHED | 5.30 | 8-XXIV 5.09 | -0.21 | above 2.5 px |
+| 8-II-s, 8-III-s | NOT MATCHED | 3.62 p, 3.56 p | 8-I-s-0 3.32 | -0.30, -0.25 | above 2.5 px |
+| 8-II-s-0, 8-III-s-0 | NOT MATCHED | 5.10 p, 7.06 p | 8-I-1 2.42 | -2.68, -4.64 | above 2.5 px |
+
+B4 is now complete except 8-I-1-0 (no drawing): 50 of 51 fitted, 2 matched, 9 close, 39 not matched. 8-XXVII is confirmed NOT
+MATCHED (now also by the sweep).
+
+**(2) 9-I-3 against 9-II.** Goldberg's rows (1982, pp. 300-301):
+- 9-I-3: "Deformed capped half-cube, 16 edges, 54-54, 1/6 of deformed 4-cube star-cluster".
+- 9-II: "Capped quadrilateral prism, 16 edges, 54-54, 1/2 of 12-faced deformed pencil cube".
+
+Same edge count and same formula; two constructions. Ours (enneahedra_cat.py, both rows checked against his formula):
+- 9-I-3 = the box [-1,1]^2 x [0,1] with the apex (0,0,2), the centre of the central cube.
+- 9-II = the half z <= 0 of the pencil cube (cube [-1,1]^3 with apexes (0,0,+-2)), that is, the box [-1,1]^2 x [-1,0] with the
+  apex (0,0,-2).
+
+These are congruent (a half-turn), so the two models are rightly one solid at these members. This is a case of his remark on
+p. 300: "sometimes a particular shape can be derived by different methods". His two drawings are of the same shape too (a
+square prism capped by a pyramid, the same two views). Nothing to rebuild; both verdicts stand (NOT MATCHED, 3.13 and 2.85 px).
+The two families can part under their deformations, but no deformed member was fitted (no margin stacking).
+
+**(3) The 9-XXVIII and 9-XXIX crops.** P. 305 at 200 dpi was read. Each of these two rows has ONE drawing, the piece inside its
+dashed parent, unlike the Koch rows above it (two views each). The p5_drawcrops boxes (690-1002 x 870-987 and 685-1082 x
+1050-1262) hold exactly that drawing and nothing else. Nothing to recrop or refit; both verdicts stand.
 
 **Credits.** Pose solver, chamfer score and crops as in "Drawing sweep (29 Dec)" (Part VII's p7_cornerpose; Part VI's crops
 and read-pose refinement); Fibonacci sphere grid (standard). With Claude (Anthropic).

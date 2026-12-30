@@ -122,10 +122,12 @@ def global_fit(ink, V, E, EN=None, log=None):
 def members(sym, parent):
     """(V centred, E, EN=None) for the piece, with the parent's hull edges if parent; None if there is no parent."""
     m = M[sym]
-    if parent and not m.get('Q'): return None
-    P = np.array(m['P'], float); E, _ = hull_edges(P); nP = len(P)
+    Qs = m.get("Qs") or ([m["Q"]] if m.get("Q") else [])   # Qs: several drawn parents (8-XXVII: triangular and hexagonal prism)
+    if parent and not Qs: return None
+    P = np.array(m["P"], float); E, _ = hull_edges(P)
     if parent:
-        Q = np.array(m['Q'], float); E2, _ = hull_edges(Q, nP); P = np.vstack([P, Q]); E = E + E2
+        for Q in Qs:
+            Q = np.array(Q, float); E2, _ = hull_edges(Q, len(P)); P = np.vstack([P, Q]); E = E + E2
     return P - P.mean(0), E, None
 
 def best_reading(ink, sym, log):

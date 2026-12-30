@@ -45,11 +45,11 @@ for batch, D, pagef, rowsyms in (('B4', B4, 't2/g8o-%02d.png', None), ('B5', B5,
         for s in syms:
             if rowsyms is not None and s not in rowsyms: continue
             if s not in M: nomodel.append(s); continue
-            par = bool(M[s].get('Q')); w = None
+            par = bool(M[s].get("Q") or M[s].get("Qs")); w = None
             cong = lambda a, b: len(M[a]["P"]) == len(M[b]["P"]) and np.allclose(d2(M[a]["P"]), d2(M[b]["P"]), rtol=1e-6, atol=1e-9)
             for j in range(1, len(D)):
                 for t in D[(k + j) % len(D)][2]:
-                    if t in M and (not par or M[t].get("Q")) and not cong(s, t): w = t; break
+                    if t in M and (not par or M[t].get("Q") or M[t].get("Qs")) and not cong(s, t): w = t; break
                 if w: break
             rows[s] = dict(batch=batch, drawing='/'.join(syms), page=pagef % p, box=list(box), own=s, wrong=w)
 missing5 = [s for s in B5SYMS if s not in rows and s not in nomodel]
