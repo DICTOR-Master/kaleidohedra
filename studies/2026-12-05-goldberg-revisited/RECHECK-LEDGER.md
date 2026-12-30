@@ -895,3 +895,8 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
 ## 31 Dec 2026 01:20 — agent count limit possibly exceeded
 - Slip: the dodecahedron-paper agent started its own referee sub-agent while two other agents ran, so four agents may have run at once (rule: at most 3, never 4).
 - Guard: every brief now says "do not start sub-agents".
+
+## 31 Dec 2026 — Part VII: false claim about Part V's Lean (found by the 12-X Lean pass)
+- Mistake: Part VII Section 9 said "the union of four 7-XXIX is proved to fill space in Part V's Lean entry for f = 1/4". Part V's entry proves 7-XXIX and 7-XXIX-1 fill space (0 ≤ f ≤ 1/2) but has no union-of-four theorem (checked in its Statement.lean and Hepta7XXIX.lean).
+- Resolved: sentence rewritten to say what Part V proves, and that Part VII's v2 branch (774ddf7) now proves 12-X-0 (every height) and 12-X (d/L = 2/3, every height) at f = 1/4 as unions of four that fill space; Table 1 cells carry that scope.
+- Agent rule slips in the same pass: one empty local python3 heredoc (nothing ran); two modules built in one call (16 s + 15 s).
