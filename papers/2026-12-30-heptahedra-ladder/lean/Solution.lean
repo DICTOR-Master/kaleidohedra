@@ -62,28 +62,26 @@ abbrev Z3 := Fin 3 → ℤ
 /-- The bcc lattice B: all three coordinates of one parity. -/
 def B : AddSubgroup Z3 where
   carrier := {x | x 0 % 2 = x 1 % 2 ∧ x 1 % 2 = x 2 % 2}
-  zero_mem' := by simp
-  add_mem' := by
-    intro a b ha hb
-    simp only [Set.mem_ofPred_eq, Pi.add_apply] at *
-    omega
-  neg_mem' := by
-    intro a ha
-    simp only [Set.mem_ofPred_eq, Pi.neg_apply] at *
-    omega
+  zero_mem' := ⟨rfl, rfl⟩
+  add_mem' := fun {a b} ha hb => ⟨Int.ModEq.add ha.1 hb.1, Int.ModEq.add ha.2 hb.2⟩
+  neg_mem' := fun {a} ha => ⟨Int.ModEq.neg ha.1, Int.ModEq.neg ha.2⟩
 
 /-- The fcc lattice F: even coordinates with sum divisible by 4. -/
 def F : AddSubgroup Z3 where
   carrier := {x | x 0 % 2 = 0 ∧ x 1 % 2 = 0 ∧ x 2 % 2 = 0 ∧ (x 0 + x 1 + x 2) % 4 = 0}
-  zero_mem' := by simp
-  add_mem' := by
-    intro a b ha hb
-    simp only [Set.mem_ofPred_eq, Pi.add_apply] at *
-    omega
-  neg_mem' := by
-    intro a ha
-    simp only [Set.mem_ofPred_eq, Pi.neg_apply] at *
-    omega
+  zero_mem' := ⟨rfl, rfl, rfl, rfl⟩
+  add_mem' := fun {a b} ha hb =>
+    ⟨Int.ModEq.add (n := 2) (b := 0) (d := 0) ha.1 hb.1,
+      Int.ModEq.add (n := 2) (b := 0) (d := 0) ha.2.1 hb.2.1,
+      Int.ModEq.add (n := 2) (b := 0) (d := 0) ha.2.2.1 hb.2.2.1,
+      (congrArg (· % 4) ((add_add_add_comm (a 0 + a 1) (a 2) (b 0 + b 1) (b 2)).trans
+        (congrArg (· + (a 2 + b 2)) (add_add_add_comm (a 0) (a 1) (b 0) (b 1))))).symm.trans
+        (Int.ModEq.add (n := 4) (b := 0) (d := 0) ha.2.2.2 hb.2.2.2)⟩
+  neg_mem' := fun {a} ha =>
+    ⟨Int.ModEq.neg (n := 2) (b := 0) ha.1, Int.ModEq.neg (n := 2) (b := 0) ha.2.1,
+      Int.ModEq.neg (n := 2) (b := 0) ha.2.2.1,
+      (congrArg (· % 4) ((neg_add (a 0 + a 1) (a 2)).trans
+        (congrArg (· + -a 2) (neg_add (a 0) (a 1))))).symm.trans (Int.ModEq.neg (n := 4) (b := 0) ha.2.2.2)⟩
 
 /-- The four body diagonals `d 0, …, d 3` = `(1,1,1), (1,−1,−1), (−1,1,−1), (−1,−1,1)` (the paper's `d₁, …, d₄`). -/
 def d : Fin 4 → Z3 := ![![1, 1, 1], ![1, -1, -1], ![-1, 1, -1], ![-1, -1, 1]]
