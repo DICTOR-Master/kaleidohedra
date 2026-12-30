@@ -436,3 +436,5 @@ Steinhaus lead), the regular three-corner-cut piece (Conway-Torquato 2006). The 
 is free of rank <= n) is standard.
 
 With Claude (Anthropic).
+
+**Kabai–Bérczi lead resolved (30 Dec, source notebook downloaded by DICTO; read as text).** "Polyhedra Assembled from 20 Parts" (Wolfram Demonstrations, 2007): each part is the polyhedron with corners 0, A = (1/φ, 1, 0), C = (−1/φ, 1, 0), H = (0, 1/φ, 1) and T (on a radius slider, default 1.0704), faces ATC, CTH, ATH, 0AH, 0CH, 0AC: 5 corners, 6 triangles. Twenty round the centre give the rhombic triacontahedron and other icosahedral solids, including Spikey. Not the C60 Heptahedron, and the truncated icosahedron is not among them (its surface has 60 corners, hexagons and pentagons). Verdict for the flat I piece stays: not found in the sources checked.
