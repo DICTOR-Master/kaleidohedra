@@ -1,5 +1,7 @@
 # #126 The DICTO Heptahedra: notes for the next version
 
+**Superseded 30 Dec (DICTO decision 1a, later the same day):** items 1 and 2 below go into a stand-alone study paper (draft folder papers/2026-12-30-heptahedra-ladder). The next version of #126 carries only a pointer to that paper (one sentence where the octahedron piece is introduced, with its DOI once released). Items 1 and 2 stay here as the source of the statements.
+
 1. Addition (DICTO decision 1a, 30 Dec 2026): a section of its own on the cube, octahedron and truncated octahedron link. The cube's DICTO Heptahedron stays as it is.
    Content, all proved exactly (study 2026-11-30-heptahedron-spacefiller, section "HALF-CUBE, TWO GROUPINGS", commit 2936aa13c, scripts/halfcube_two_groupings.py):
    - the octahedron's DICTO Heptahedron is half a cube (of edge sqrt 2 at octahedron edge 3), cut through the centre by the plane square to a long diagonal (3 pentagons, 3 triangles, 1 hexagon);
