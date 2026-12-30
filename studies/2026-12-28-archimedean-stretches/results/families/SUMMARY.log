@@ -15,5 +15,5 @@ TD   truncated dodecahedron       families 12 | arcs  840 walls  840 | classes: 
 TI   truncated icosahedron        families 12 | arcs  784 walls  784 | classes: arcs  52 walls  60 | distinct V,E,F  43 | equal-edged classes  95 | regular 0 | field degree <=  8 | hull checks 52/52
 RID  rhombicosidodecahedron       families 12 | arcs 1054 walls 1054 | classes: arcs  72 walls  84 | distinct V,E,F  54 | equal-edged classes 139 | regular 0 | field degree <=  8 | hull checks 72/72
 TID  truncated icosidodecahedron  families 12 | arcs 1196 walls 1196 | classes: arcs  79 walls  91 | distinct V,E,F  58 | equal-edged classes 153 | regular 0 | field degree <=  8 | hull checks 79/79
-SD   snub dodecahedron            families 12 | arcs 2451 walls 2451 | classes: arcs 313 walls 311 | distinct V,E,F  81 | equal-edged classes 612 | regular 0 | field degree <= 24 | hull checks 229/229
-total: families 212, arcs 10805, walls 10805, arc classes 1003, wall classes 1131, hull checks 919/919
+SD   snub dodecahedron            families 12 | arcs 2451 walls 2451 | classes: arcs 313 walls 311 | distinct V,E,F  81 | equal-edged classes 612 | regular 0 | field degree <= 24 | hull checks 313/313
+total: families 212, arcs 10805, walls 10805, arc classes 1003, wall classes 1131, hull checks 1003/1003

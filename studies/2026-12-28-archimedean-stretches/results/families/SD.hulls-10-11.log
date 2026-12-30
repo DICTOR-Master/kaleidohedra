@@ -1,4 +1,4 @@
-snub dodecahedron | tet3+ on a 2-fold axis | field degree 24 | genuine walls  294, arcs  294 | classes: arcs  49, walls  49 | maps  6 | persistent zeros 2 | hull checks 0/0 | 450.1 s
+snub dodecahedron | tet3+ on a 2-fold axis | field degree 24 | genuine walls  294, arcs  294 | classes: arcs  49, walls  49 | maps  6 | persistent zeros 2 | hull checks 49/49 | 569.4 s
     arc  x  6 theta -119.0694..-118.5499: V=97 E=225 F=130 {'triangle (kept face of P)': 80, 'pentagon (kept face of P)': 12, 'triangle (kept face of K)': 3, '5-gon from a face of K widened by an edge of P': 1, 'rhombus': 34}
     arc  x  6 theta -118.5499..-117.3040: V=98 E=227 F=131 {'triangle (kept face of P)': 80, 'pentagon (kept face of P)': 12, 'triangle (kept face of K)': 3, '5-gon from a face of K widened by an edge of P': 1, 'rhombus': 35}
     arc  x  6 theta -117.3040..-116.9290: V=99 E=229 F=132 {'triangle (kept face of P)': 80, 'pentagon (kept face of P)': 12, 'triangle (kept face of K)': 3, '5-gon from a face of K widened by an edge of P': 1, 'rhombus': 36}
@@ -97,5 +97,5 @@ snub dodecahedron | tet3+ on a 2-fold axis | field degree 24 | genuine walls  29
     wall x  6 theta  -60.2379: V=93 E=216 F=125 2e=0 {'face of P parallel to an edge of K': 2} {'triangle (kept face of P)': 79, '5-gon from triangle widened by an edge of K': 1, 'pentagon (kept face of P)': 12, 'triangle (kept face of K)': 3, '5-gon from a face of K widened by an edge of P': 1, 'rhombus': 29}
     wall x  6 theta  -60.2068: V=93 E=216 F=125 2e=0 {'face of P parallel to an edge of K': 2} {'triangle (kept face of P)': 79, '5-gon from triangle widened by an edge of K': 1, 'pentagon (kept face of P)': 12, 'triangle (kept face of K)': 3, '5-gon from a face of K widened by an edge of P': 1, 'rhombus': 29}
     wall x  6 theta  -60.0000: V=93 E=215 F=124 2e=0 {'face of P parallel to an edge of K': 8} {'triangle (kept face of P)': 79, '5-gon from triangle widened by an edge of K': 1, 'pentagon (kept face of P)': 11, '7-gon from pentagon widened by an edge of K': 1, 'triangle (kept face of K)': 3, '5-gon from a face of K widened by an edge of P': 1, 'rhombus': 28}
-snub dodecahedron families 10:11: hull checks 0/0
+snub dodecahedron families 10:11: hull checks 49/49 (hull mode counts)
 FINAL ok
