@@ -1,0 +1,176 @@
+=== row 9 (lead: cube, three caps, C3v): cube, 3 caps, C3v; field of the true solid: [1, 2]
+PASS row 9: V/E/F 15/24/11 = caps.json 15/24/11
+PASS row 9: the exact corners equal caps.json corners_float (6 digits)
+  angle class 0: 90.0000 deg, cos^2 0, sign of cos +0, 12 edges, length 12 e
+  angle class 1: 125.2644 deg, cos^2 1/3, sign of cos -1, 3 edges, length 3 e
+  angle class 2: 135.0000 deg, cos^2 1/2, sign of cos -1, 6 edges, length 6 e
+  angle class 3: 144.7356 deg, cos^2 2/3, sign of cos -1, 3 edges, length 3 e
+  configuration 1 x 90.00 + 2 x 135.00  exact True
+  configuration 1 x 90.00 + 1 x 125.26 + 1 x 144.74  exact True
+  configuration 4 x 90.00  exact True
+  configuration face + 2 x 90.00  exact True
+PASS row 9: every configuration proved exactly  4 configurations
+  face-capable classes (may lie inside a face of another tile): 90.00
+  face 0: normal (-4.0, 0.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [135.0, 90.0, 90.0, 135.0]
+  face 1: normal (-2.8284271247461903, -2.8284271247461903, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [135.0, 90.0, 135.0, 144.74]
+  face 2: normal (-2.8284271247461903, 0.0, -2.8284271247461903), 4 sides ['1', '1', '1', '1'] (e), edge angles [135.0, 90.0, 135.0, 144.74]
+  face 3: normal (-2.0, -2.0, -2.0), 3 sides ['1', '1', '1'] (e), edge angles [144.74, 144.74, 144.74]  ANCHOR
+  face 4: normal (0.0, 0.0, 2.8284271247461903), 6 sides ['1', '1', '1', '1', '1', '1'] (e), edge angles [90.0, 125.26, 90.0, 90.0, 90.0, 90.0]
+  face 5: normal (0.0, 2.8284271247461903, 0.0), 6 sides ['1', '1', '1', '1', '1', '1'] (e), edge angles [90.0, 90.0, 90.0, 125.26, 90.0, 90.0]
+  face 6: normal (0.0, -4.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [90.0, 90.0, 135.0, 135.0]
+  face 7: normal (0.0, -2.8284271247461903, -2.8284271247461903), 4 sides ['1', '1', '1', '1'] (e), edge angles [144.74, 135.0, 90.0, 135.0]
+  face 8: normal (0.0, 0.0, -4.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [135.0, 90.0, 90.0, 135.0]
+  face 9: normal (2.0, 2.0, 2.0), 3 sides ['1', '1', '1'] (e), edge angles [125.26, 125.26, 125.26]  ANCHOR
+  face 10: normal (2.8284271247461903, 0.0, 0.0), 6 sides ['1', '1', '1', '1', '1', '1'] (e), edge angles [90.0, 125.26, 90.0, 90.0, 90.0, 90.0]
+  anchor faces: [3, 9]
+--- 1. the column C = union of S + k(2,2,2)
+PASS S = cube [-1,1]^3 + K: corners = {cube corner + K corner} hull (Solid construction)
+PASS K corners are sqrt2/3 (-2,1,1), sqrt2/3 (1,1,-2), sqrt2/3 (1,-2,1) (side 2 = cube edge, in the plane x+y+z = 0)
+PASS volume of S = 14 + 12 sqrt2 (exact)  14 + 12*sqrt2
+PASS neck: face 9 of S (on x+y+z = 3) = face 3 of S+(2,2,2) (the same triangle K + (1,1,1))
+PASS S lies in the slab -3 <= x+y+z <= 3 and meets x+y+z = +-3 only in its triangles: the tiles of a column meet only at necks
+  neck edges: S has 125.26 deg (face 9 with the hexagons 4, 5, 10), S+t has 144.74 deg (face 3 with the squares 1, 2, 7):
+    neck edge (0.057190958417936644, 1.4714045207910318, 1.4714045207910318)-(1.4714045207910318, 0.057190958417936644, 1.4714045207910318): outer faces 4 (normal (0.0, 0.0, 2.8284271247461903)) of S and 1 (normal (-2.8284271247461903, -2.8284271247461903, 0.0)) of S+t; normals perpendicular: True
+    neck edge (1.4714045207910318, 0.057190958417936644, 1.4714045207910318)-(1.4714045207910318, 1.4714045207910318, 0.057190958417936644): outer faces 10 (normal (2.8284271247461903, 0.0, 0.0)) of S and 7 (normal (0.0, -2.8284271247461903, -2.8284271247461903)) of S+t; normals perpendicular: True
+    neck edge (1.4714045207910318, 1.4714045207910318, 0.057190958417936644)-(0.057190958417936644, 1.4714045207910318, 1.4714045207910318): outer faces 5 (normal (0.0, 2.8284271247461903, 0.0)) of S and 2 (normal (-2.8284271247461903, 0.0, -2.8284271247461903)) of S+t; normals perpendicular: True
+PASS every neck edge is a 90-degree groove of the column (outer face normals perpendicular, exact)
+PASS C is not convex: a corner of S and a corner of S+t have their midpoint outside every tile of the column (exact)  (('-1 + -2/3*sqrt2', '-1 + 1/3*sqrt2', '1 + 1/3*sqrt2'), ('1 + -2/3*sqrt2', '1 + 1/3*sqrt2', '3 + 1/3*sqrt2'), ('-2/3*sqrt2', '1/3*sqrt2', '2 + 1/3*sqrt2'))
+  cross-sections (x+y+z = c, local height a = c mod 6 in [-3,3]): cube slice P_a + K; P_a is a point at a = +-3, a triangle
+  like K for 1 <= a <= 3, a hexagon for |a| <= 1, a triangle like -K for -3 <= a <= -1; at a = 3 (neck) the section is K.
+  Every section is a hexagon or triangle with sides in the three directions of K (the face diagonals of the cube).
+  Lateral faces: hexagons 10, 5, 4 (normals x, y, z; local heights -1..3), squares 0, 6, 8 (normals -x, -y, -z; -3..1),
+  squares 1, 2, 7 (normals -(1,1,0)/sqrt2 types; -3..-1). No lateral face is parallel to the axis (every normal has
+  a non-zero component along (1,1,1)).
+PASS no lateral face normal is perpendicular to (1,1,1)
+--- 2. neighbours across the squares 1, 2, 7 (semi-anchors: edges 135, 90, 135, 144.74; only the 90 is face-capable)
+PASS the squares are faces 0, 1, 2, 6, 7, 8, all of side 2 (minimal width^2 = 4)
+PASS (i) every face narrower than 2 is an anchor face (the triangles 3, 9)  [3, 9]
+PASS (ii) in each hexagon (4, 5, 10) every side from a 90-degree corner has length 2 and ends at a 135-degree corner: placed at the corner E1/E3 of a square face f, the hexagon reaches the line of E2 and its interior then contains points of the open edge E2 (the 135-degree turn keeps a wedge of it on both sides of that line)
+PASS face 1: edge angles [135.0, 90.0, 135.0, 144.74]; exactly one face-capable edge (the 90)
+  face 1: square placements 48, rejected (angle or overlap with the column) 30, distinct survivors 3
+    survivor: its face 0 on face 1; det -1; image of the axis (1,1,1) -> ('-1*sqrt2', '0', '-1'); translation ('-4/3 + -2/3*sqrt2', '-2 + -2/3*sqrt2', '2/3*sqrt2')
+    survivor: its face 0 on face 1; det -1; image of the axis (1,1,1) -> ('0', '-1*sqrt2', '-1'); translation ('-2 + -2/3*sqrt2', '-4/3 + -2/3*sqrt2', '2/3*sqrt2')
+    survivor: its face 1 on face 1; det 1; image of the axis (1,1,1) -> ('-1', '-1', '-1'); translation ('-2 + -1/3*sqrt2', '-2 + -1/3*sqrt2', '2/3*sqrt2')
+PASS face 2: edge angles [135.0, 90.0, 135.0, 144.74]; exactly one face-capable edge (the 90)
+  face 2: square placements 48, rejected (angle or overlap with the column) 30, distinct survivors 3
+    survivor: its face 0 on face 2; det -1; image of the axis (1,1,1) -> ('0', '-1', '-1*sqrt2'); translation ('-2 + -2/3*sqrt2', '2/3*sqrt2', '-4/3 + -2/3*sqrt2')
+    survivor: its face 0 on face 2; det -1; image of the axis (1,1,1) -> ('-1*sqrt2', '-1', '0'); translation ('-4/3 + -2/3*sqrt2', '2/3*sqrt2', '-2 + -2/3*sqrt2')
+    survivor: its face 1 on face 2; det 1; image of the axis (1,1,1) -> ('-1', '-1', '-1'); translation ('-2 + -1/3*sqrt2', '2/3*sqrt2', '-2 + -1/3*sqrt2')
+PASS face 7: edge angles [144.74, 135.0, 90.0, 135.0]; exactly one face-capable edge (the 90)
+  face 7: square placements 48, rejected (angle or overlap with the column) 30, distinct survivors 3
+    survivor: its face 0 on face 7; det -1; image of the axis (1,1,1) -> ('-1', '-1*sqrt2', '0'); translation ('2/3*sqrt2', '-4/3 + -2/3*sqrt2', '-2 + -2/3*sqrt2')
+    survivor: its face 0 on face 7; det -1; image of the axis (1,1,1) -> ('-1', '0', '-1*sqrt2'); translation ('2/3*sqrt2', '-2 + -2/3*sqrt2', '-4/3 + -2/3*sqrt2')
+    survivor: its face 1 on face 7; det 1; image of the axis (1,1,1) -> ('-1', '-1', '-1'); translation ('2/3*sqrt2', '-2 + -1/3*sqrt2', '-2 + -1/3*sqrt2')
+--- 3a. whole columns: a candidate across a square 1, 2, 7 dies if its column meets the column of S (|j|, |k| <= 8)
+  face 1, candidate (its face 0, det -1, axis -> ('-1*sqrt2', '0', '-1')): column tile k = 1 meets S + -1 t at the exact point ('-2861753/784060', '-1425721/690713', '-546994/665857'): REMOVED
+  face 1, candidate (its face 0, det -1, axis -> ('0', '-1*sqrt2', '-1')): column tile k = 1 meets S + -1 t at the exact point ('-1425721/690713', '-2861753/784060', '-1488658/665857'): REMOVED
+  face 1, candidate (its face 1, det 1, axis -> ('-1', '-1', '-1')): no clash
+  face 2, candidate (its face 0, det -1, axis -> ('0', '-1', '-1*sqrt2')): column tile k = 1 meets S + -1 t at the exact point ('-1425721/690713', '-546994/665857', '-2861753/784060'): REMOVED
+  face 2, candidate (its face 0, det -1, axis -> ('-1*sqrt2', '-1', '0')): column tile k = 1 meets S + -1 t at the exact point ('-2861753/784060', '-1488658/665857', '-1425721/690713'): REMOVED
+  face 2, candidate (its face 1, det 1, axis -> ('-1', '-1', '-1')): no clash
+  face 7, candidate (its face 0, det -1, axis -> ('-1', '-1*sqrt2', '0')): column tile k = 1 meets S + -1 t at the exact point ('-1488658/665857', '-2861753/784060', '-1425721/690713'): REMOVED
+  face 7, candidate (its face 0, det -1, axis -> ('-1', '0', '-1*sqrt2')): column tile k = 1 meets S + -1 t at the exact point ('-546994/665857', '-2075413/862142', '-2861753/784060'): REMOVED
+  face 7, candidate (its face 1, det 1, axis -> ('-1', '-1', '-1')): no clash
+PASS across each square 1, 2, 7 exactly one neighbour is left (the aligned copy of -S)
+--- 3. joint choice and exhaustive search (radius 1.0 diameters, node cap 4000)
+  across face 9: face 3, det -1, A = [['1', '0', '0'], ['0', '0', '1'], ['0', '1', '0']], t = ('2', '2', '2')
+  across face 3: face 9, det -1, A = [['1', '0', '0'], ['0', '0', '1'], ['0', '1', '0']], t = ('-2', '-2', '-2')
+PASS faces 9 and 3: one candidate each, the translates S + (2,2,2) and S - (2,2,2) (the map is a symmetry of S times the translation)
+  (C) joint choices across faces 1, 2, 7: 27, overlapping pairs (exact) 0, choices left 1: [(0, 0, 0)]
+  row 9 (D) exhaustive search of anchor neighbours within the radius: found (44 nodes, consistent patch of 44 tiles)
+  across face 9: face 3, det -1, A = [['1', '0', '0'], ['0', '0', '1'], ['0', '1', '0']], t = ('2', '2', '2')
+  across face 3: face 9, det -1, A = [['1', '0', '0'], ['0', '0', '1'], ['0', '1', '0']], t = ('-2', '-2', '-2')
+PASS faces 9 and 3: one candidate each, the translates S + (2,2,2) and S - (2,2,2) (the map is a symmetry of S times the translation)
+--- 4. the forced patch and the cube hole
+  forced patch within radius 14 of the centre of S: 327 tiles
+PASS every forced tile with centre within 10 is a tile S + Mz (sum z = 0 mod 3) or -S + Mz (sum z = 1 mod 3), Mz = 2z + sqrt2 (z - (sum z/3)(1,1,1))
+PASS every such tile with |Mz| < 10 is forced  116 tiles
+  hole: the cube [-1,1]^3 + Mz0, z0 = (-1, 0, 0), Mz0 = ('-2 + -2/3*sqrt2', '1/3*sqrt2', '1/3*sqrt2')
+    face of the hole with outward normal (1.0, 0.0, 0.0): lies inside a face of the forced tile S + M(0, 0, 0), which lies outside the hole
+    face of the hole with outward normal (-1.0, 0.0, 0.0): lies inside a face of the forced tile -S + M(-2, 0, 0), which lies outside the hole
+    face of the hole with outward normal (0.0, 1.0, 0.0): lies inside a face of the forced tile S + M(-1, 1, 0), which lies outside the hole
+    face of the hole with outward normal (0.0, -1.0, 0.0): lies inside a face of the forced tile -S + M(-1, -1, 0), which lies outside the hole
+    face of the hole with outward normal (0.0, 0.0, 1.0): lies inside a face of the forced tile S + M(-1, 0, 1), which lies outside the hole
+    face of the hole with outward normal (0.0, 0.0, -1.0): lies inside a face of the forced tile -S + M(-1, 0, -1), which lies outside the hole
+PASS each of the six faces of the hole lies inside a face of a forced tile lying on the far side of that face (exact)
+PASS volume of S (14 + 12 sqrt2) > volume of the hole (8)
+--- 5. control: S, -S and the cube tile space together (the near-tiling, exact)
+PASS volume: 2 vol(S) + 8 = 3 det M (one S, one -S, one cube per period cell of the lattice M{z : sum z = 0 mod 3})  36 + 24*sqrt2 = 3 x 12 + 8*sqrt2
+PASS each representative tile is separated from every other tile within centre distance 12 by an exact plane (948 pairs)
+PASS centre distance 12 exceeds twice the diameter (12^2 > 4 diam^2), so farther tiles cannot meet; every tile centre is within 1 of its site Mz (checked), and |Mw| >= 2|w|, so every site w with centre distance <= 12 lies in the box |w_i| <= 6  16 + 8*sqrt2
+--- 6. controls
+=== row cube (control: the cube, the three-cap of row 9 at cap size zero (cube + 0 K); its column, the cubes along a body diagonal, tiles space (the cube lattice 2Z^3 is the union of the columns z + Z(1,1,1))); field of the true solid: [1]
+  V/E/F 8/12/6
+  angle class 0: 90.0000 deg, cos^2 0, sign of cos +0, 12 edges, length 12 e
+  configuration 4 x 90.00  exact True
+  configuration face + 2 x 90.00  exact True
+PASS row cube: every configuration proved exactly  2 configurations
+  face-capable classes (may lie inside a face of another tile): 90.00
+  face 0: normal (-4.0, 0.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [90.0, 90.0, 90.0, 90.0]
+  face 1: normal (0.0, -4.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [90.0, 90.0, 90.0, 90.0]
+  face 2: normal (0.0, 0.0, -4.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [90.0, 90.0, 90.0, 90.0]
+  face 3: normal (0.0, 0.0, 4.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [90.0, 90.0, 90.0, 90.0]
+  face 4: normal (0.0, 4.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [90.0, 90.0, 90.0, 90.0]
+  face 5: normal (4.0, 0.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [90.0, 90.0, 90.0, 90.0]
+  anchor faces: []
+PASS cube (tiles): no anchor face and no semi-anchor face, so the method forces nothing and cannot exclude it
+=== row 8 (control: row 8 (fills space in no arrangement, 29 Dec, by the length balance)): cube, 3 caps, D3; field of the true solid: [1, 6]
+PASS row 8: V/E/F 18/33/17 = caps.json 18/33/17
+PASS row 8: the exact corners equal caps.json corners_float (6 digits)
+  angle class 0: 90.0000 deg, cos^2 0, sign of cos +0, 3 edges, length 3 e
+  angle class 1: 116.5651 deg, cos^2 1/5, sign of cos -1, 6 edges, length 6 e
+  angle class 2: 129.2315 deg, cos^2 2/5, sign of cos -1, 6 edges, length 6 e
+  angle class 3: 135.0000 deg, cos^2 1/2, sign of cos -1, 6 edges, length 6 e
+  angle class 4: 140.7685 deg, cos^2 3/5, sign of cos -1, 6 edges, length 6 e
+  angle class 5: 153.4349 deg, cos^2 4/5, sign of cos -1, 6 edges, length 6 e
+  configuration 1 x 90.00 + 2 x 135.00  exact True
+  configuration 1 x 90.00 + 1 x 129.23 + 1 x 140.77  exact True
+  configuration 1 x 90.00 + 1 x 116.57 + 1 x 153.43  exact True
+  configuration 4 x 90.00  exact True
+  configuration face + 2 x 90.00  exact True
+PASS row 8: every configuration proved exactly  5 configurations
+  face-capable classes (may lie inside a face of another tile): 90.00
+  face 0: normal (-4.0, 0.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [116.57, 90.0, 135.0, 153.43]
+  face 1: normal (-1.6329931618554518, -3.2659863237109037, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [153.43, 129.23, 116.57, 140.77]  ANCHOR
+  face 2: normal (-3.2659863237109037, 0.0, -1.6329931618554518), 4 sides ['1', '1', '1', '1'] (e), edge angles [153.43, 129.23, 116.57, 140.77]  ANCHOR
+  face 3: normal (-2.0, -2.0, -2.0), 3 sides ['1', '1', '1'] (e), edge angles [140.77, 140.77, 140.77]  ANCHOR
+  face 4: normal (0.0, 0.0, 4.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [153.43, 116.57, 90.0, 135.0]
+  face 5: normal (0.0, -1.6329931618554518, 1.6329931618554518), 4 sides ['1', '1', '1', '1'] (e), edge angles [129.23, 135.0, 129.23, 135.0]  ANCHOR
+  face 6: normal (-1.6329931618554518, 1.6329931618554518, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [129.23, 135.0, 129.23, 135.0]  ANCHOR
+  face 7: normal (0.0, 3.2659863237109037, 1.6329931618554518), 4 sides ['1', '1', '1', '1'] (e), edge angles [116.57, 140.77, 153.43, 129.23]  ANCHOR
+  face 8: normal (0.0, 0.0, -4.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [116.57, 90.0, 135.0, 153.43]
+  face 9: normal (0.0, -1.6329931618554518, -3.2659863237109037), 4 sides ['1', '1', '1', '1'] (e), edge angles [153.43, 129.23, 116.57, 140.77]  ANCHOR
+  face 10: normal (0.0, 4.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [135.0, 153.43, 116.57, 90.0]
+  face 11: normal (0.0, -4.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [90.0, 135.0, 153.43, 116.57]
+  face 12: normal (1.6329931618554518, 0.0, 3.2659863237109037), 4 sides ['1', '1', '1', '1'] (e), edge angles [116.57, 140.77, 153.43, 129.23]  ANCHOR
+  face 13: normal (2.0, 2.0, 2.0), 3 sides ['1', '1', '1'] (e), edge angles [140.77, 140.77, 140.77]  ANCHOR
+  face 14: normal (1.6329931618554518, 0.0, -1.6329931618554518), 4 sides ['1', '1', '1', '1'] (e), edge angles [129.23, 135.0, 129.23, 135.0]  ANCHOR
+  face 15: normal (3.2659863237109037, 1.6329931618554518, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [116.57, 140.77, 153.43, 129.23]  ANCHOR
+  face 16: normal (4.0, 0.0, 0.0), 4 sides ['1', '1', '1', '1'] (e), edge angles [153.43, 116.57, 90.0, 135.0]
+  anchor faces: [1, 2, 3, 5, 6, 7, 9, 12, 13, 14, 15]
+  row 8 anchor face 1: faces that fit inside it (area, width; anchors only if congruent) [1, 2, 7, 9, 12, 15]; exact area decompositions [{'15': 1}, {'12': 1}, {'9': 1}, {'7': 1}, {'2': 1}, {'1': 1}]
+  row 8 anchor face 1: congruent anchor-face maps 24, removed by (E) 18, by (O) with S 0; distinct candidates 1
+  row 8 anchor face 2: faces that fit inside it (area, width; anchors only if congruent) [1, 2, 7, 9, 12, 15]; exact area decompositions [{'15': 1}, {'12': 1}, {'9': 1}, {'7': 1}, {'2': 1}, {'1': 1}]
+  row 8 anchor face 2: congruent anchor-face maps 24, removed by (E) 18, by (O) with S 0; distinct candidates 1
+  row 8 anchor face 3: faces that fit inside it (area, width; anchors only if congruent) [3, 13]; exact area decompositions [{'13': 1}, {'3': 1}]
+  row 8 anchor face 3: congruent anchor-face maps 12, removed by (E) 12, by (O) with S 0; distinct candidates 0
+  row 8 anchor face 5: faces that fit inside it (area, width; anchors only if congruent) [5, 6, 14]; exact area decompositions [{'14': 1}, {'6': 1}, {'5': 1}]
+  row 8 anchor face 5: congruent anchor-face maps 12, removed by (E) 12, by (O) with S 0; distinct candidates 0
+  row 8 anchor face 6: faces that fit inside it (area, width; anchors only if congruent) [5, 6, 14]; exact area decompositions [{'14': 1}, {'6': 1}, {'5': 1}]
+  row 8 anchor face 6: congruent anchor-face maps 12, removed by (E) 12, by (O) with S 0; distinct candidates 0
+  row 8 anchor face 7: faces that fit inside it (area, width; anchors only if congruent) [1, 2, 7, 9, 12, 15]; exact area decompositions [{'15': 1}, {'12': 1}, {'9': 1}, {'7': 1}, {'2': 1}, {'1': 1}]
+  row 8 anchor face 7: congruent anchor-face maps 24, removed by (E) 18, by (O) with S 0; distinct candidates 1
+  row 8 anchor face 9: faces that fit inside it (area, width; anchors only if congruent) [1, 2, 7, 9, 12, 15]; exact area decompositions [{'15': 1}, {'12': 1}, {'9': 1}, {'7': 1}, {'2': 1}, {'1': 1}]
+  row 8 anchor face 9: congruent anchor-face maps 24, removed by (E) 18, by (O) with S 0; distinct candidates 1
+  row 8 anchor face 12: faces that fit inside it (area, width; anchors only if congruent) [1, 2, 7, 9, 12, 15]; exact area decompositions [{'15': 1}, {'12': 1}, {'9': 1}, {'7': 1}, {'2': 1}, {'1': 1}]
+  row 8 anchor face 12: congruent anchor-face maps 24, removed by (E) 18, by (O) with S 0; distinct candidates 1
+  row 8 anchor face 13: faces that fit inside it (area, width; anchors only if congruent) [3, 13]; exact area decompositions [{'13': 1}, {'3': 1}]
+  row 8 anchor face 13: congruent anchor-face maps 12, removed by (E) 12, by (O) with S 0; distinct candidates 0
+  row 8 anchor face 14: faces that fit inside it (area, width; anchors only if congruent) [5, 6, 14]; exact area decompositions [{'14': 1}, {'6': 1}, {'5': 1}]
+  row 8 anchor face 14: congruent anchor-face maps 12, removed by (E) 12, by (O) with S 0; distinct candidates 0
+  row 8 anchor face 15: faces that fit inside it (area, width; anchors only if congruent) [1, 2, 7, 9, 12, 15]; exact area decompositions [{'15': 1}, {'12': 1}, {'9': 1}, {'7': 1}, {'2': 1}, {'1': 1}]
+  row 8 anchor face 15: congruent anchor-face maps 24, removed by (E) 18, by (O) with S 0; distinct candidates 1
+PASS row 8 (non-tiler): excluded by the same face step (no neighbour across its anchor faces)
+RESULT {"column": {"volume": "14 + 12 sqrt2", "groove": true, "convex": false}, "diag": {"1": 3, "2": 3, "7": 3}, "column_clash": {"1": 1, "2": 1, "7": 1}, "patch": {"joint_left": 1, "alive": [[0, 0, 0]], "search": {"result": "found", "nodes": 44, "tiles": 44}, "radius": 1.0}, "hole": {"z0": [-1, 0, 0], "enclosed": true, "patch": 327}, "near_tiling": {"volume_ok": true, "separated": true, "pairs": 948}, "controls": {"cube": "not excluded (nothing forced)", "row8": "excluded"}}
+FINAL ok
+VERDICT row 9: DOES NOT FILL SPACE (the forced tiles enclose a cube hole of volume 8 < vol S; no tile fits in it)

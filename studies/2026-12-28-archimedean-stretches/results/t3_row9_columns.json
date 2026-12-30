@@ -1,0 +1,52 @@
+{
+ "column": {
+  "volume": "14 + 12 sqrt2",
+  "groove": true,
+  "convex": false
+ },
+ "diag": {
+  "1": 3,
+  "2": 3,
+  "7": 3
+ },
+ "column_clash": {
+  "1": 1,
+  "2": 1,
+  "7": 1
+ },
+ "patch": {
+  "joint_left": 1,
+  "alive": [
+   [
+    0,
+    0,
+    0
+   ]
+  ],
+  "search": {
+   "result": "found",
+   "nodes": 44,
+   "tiles": 44
+  },
+  "radius": 1.0
+ },
+ "hole": {
+  "z0": [
+   -1,
+   0,
+   0
+  ],
+  "enclosed": true,
+  "patch": 327
+ },
+ "near_tiling": {
+  "volume_ok": true,
+  "separated": true,
+  "pairs": 948
+ },
+ "controls": {
+  "cube": "not excluded (nothing forced)",
+  "row8": "excluded"
+ },
+ "verdict": "DOES NOT FILL SPACE"
+}

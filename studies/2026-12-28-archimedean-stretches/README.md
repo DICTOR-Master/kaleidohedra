@@ -894,3 +894,97 @@ FILES. `scripts/t3_caps_forced.py`, `scripts/mq.py`; `results/t3_caps_forced.log
 scripts/, 233 s): `python t3_caps_forced.py ../results`.
 
 With Claude (Anthropic).
+
+## ROW 9 BY COLUMNS (30 Dec)
+
+PURPOSE. Decide row 9 (cube, three caps, C3v, #49; Dehn invariant zero), left OPEN by the forced-neighbour section above, by
+reducing to the column of tiles that its two triangles force. Exact arithmetic throughout (Q(√2)); floats only propose
+interior points, which are then checked exactly.
+
+**VERDICT: row 9 DOES NOT FILL SPACE (proved; any number of orbits, mirror copies allowed).**
+
+THE SOLID. S = Q + K with Q = [-1,1]³ (edge e = 2) and K the triangle with corners (√2/3)(-2,1,1), (√2/3)(1,1,-2), (√2/3)(1,-2,1):
+side 2 = e, in the plane x+y+z = 0, sides along face diagonals of the cube. 15 corners, 24 edges, 11 faces: triangles 9 (on
+x+y+z = 3) and 3 (on x+y+z = -3), hexagons 10, 5, 4 (normals x, y, z), squares 0, 6, 8 (normals -x, -y, -z) and squares 1, 2, 7
+(normals -(1,1,0)/√2 and its turns). All edges have length 2. Volume 14 + 12√2 (exact).
+
+1. THE COLUMN. Across each triangle the only neighbour is the translate by t = (2,2,2) (section above), so every tile lies in a
+column C = ∪_k (S + k t). Exactly (`results/t3_row9_columns.log`, step 1):
+- consecutive tiles meet only in a neck: face 9 of S equals face 3 of S + t (the triangle K + (1,1,1)); S lies in the slab
+  -3 ≤ x+y+z ≤ 3 and touches its two planes only in these triangles;
+- the cross-section at height x+y+z = c (local height a = c mod 6 in [-3, 3]) is P_a + K, P_a the cube's slice: a point at
+  a = ±3, a triangle like K for 1 ≤ a ≤ 3, a hexagon for |a| ≤ 1, a triangle like -K for -3 ≤ a ≤ -1. So the column is a
+  chain of beads pinched to the triangle K at every neck; every section is a hexagon or triangle with sides along the three
+  directions of K;
+- C is NOT convex: at each of the three neck edges the column's angle is 125.26° + 144.74° = 270°, a 90° groove outside
+  (outer faces 10 of S and 7 of S + t, normals perpendicular; likewise 4/1 and 5/2); an exact witness pair of corners of S and
+  S + t has its midpoint outside C;
+- no lateral face is parallel to the axis (every face normal has a non-zero component along (1,1,1)): the column's side is a
+  saw-tooth of tilted faces, not a prism.
+
+2. NEIGHBOURS ACROSS THE SQUARES 1, 2, 7 ARE FORCED (new step; `scripts/t3_row9_columns.py`, step 2).
+A square 1, 2, 7 has edge angles 135, 90, 135, 144.74; only the 90° class is face-capable (it alone occurs in "face + 2 × 90").
+LEMMA (semi-anchor). Let f be such a square, E1, E2 its 135° edges (opposite), E3 its 144.74° edge. Then f is covered from the
+other side by exactly one face, a square of side 2 lying exactly on f.
+Proof. (a) At a generic point of an open E1, E2 or E3 no face of another tile has the point in its relative interior (that edge
+would lie inside a face: 180° = 135° + 45° or 144.74° + 35.26°, and 90° is the smallest angle). So the faces covering f near such
+a point have an edge on that line and lie on the side of f. (b) At the corner c = E1 ∩ E3 the covering faces stay in the
+quadrant of f (a face reaching outside would put points of open E1 or E3 into its relative interior), so their corners at c add
+to 90°: one face has a 90° corner at c with its sides along E1 and E3. (c) The triangles are anchor faces: they cannot meet f
+(step A1 above; also they have no 90° corner). Each hexagon's sides at a 90° corner have length 2 and end at a 135° corner
+(exact): placed at c, it reaches the line of E2 and then contains points of open E2 in its interior, which (a) forbids. So the
+face at c is a square of side 2 (all squares of S have side 2) with sides along E1 and E3: it is f.
+CANDIDATES. Every isometry (proper or improper) putting one of the six squares of a copy of S exactly on f, outward normals
+opposite: 48 per face. Kept if along the 144.74° edge the copy has 90° (125.26° + 144.74° are already there, from the column),
+along the other edges the two angles occur together in a configuration, and the copy shares no interior point with S ± t,
+S ± 2t: 3 survive per face. One is the aligned copy of -S (its square 1 on f, axis reversed); two are tilted improper copies (a
+cube square on f, axis turned to (-√2, 0, -1) or its mirror, i.e. columns crossing at an angle).
+COLUMNS CANNOT CROSS. The column rule holds at every tile, so a tilted neighbour Y brings its whole column Y + k g(t). For all six
+tilted candidates the tile Y + g(t) shares an exact interior point with S - t (step 3a). They are removed. Across each square
+1, 2, 7 the neighbour is therefore forced: the aligned copy of -S. Consequence: all columns of a tiling would be parallel, and
+the columns would alternate between C and -C across the squares.
+
+3. THE FORCED PATCH. Rules for faces 3, 9 (column) and 1, 2, 7 (step 2) applied from S outward give, exactly, the tiles
+S + Mz (z in Z³, z₁+z₂+z₃ ≡ 0 mod 3) and -S + Mz (sum ≡ 1), with Mz = 2z + √2 (z - ((z₁+z₂+z₃)/3)(1,1,1)): every forced tile
+with centre within 10 is one of these, and every one of these with |Mz| < 10 is forced (116 tiles; 327 forced tiles within
+radius 14 generated).
+
+4. THE HOLE (the obstruction). The sites with sum ≡ 2 carry no forced tile. For z₀ = (-1, 0, 0) the cube H = Q + Mz₀,
+Mz₀ = (-2 - 2√2/3, √2/3, √2/3), is enclosed: each of its six faces lies inside a face of a forced tile (S + M(0,0,0), -S + M(-2,0,0),
+S + M(-1,1,0), -S + M(-1,-1,0), S + M(-1,0,1), -S + M(-1,0,-1)) lying on the far side of that face (exact containment of the four
+corners; exact side test of all tile corners). A tile Z meeting the interior of H cannot leave H: crossing a face of H at a point
+of its relative interior would overlap the forced tile behind that face. So Z ⊂ H, impossible since vol S = 14 + 12√2 > 8 = vol H.
+No tile covers the interior of H: S does not tile space. ∎
+(The argument uses only: the edge lemma and configurations of the T3 sections, the column rule, the semi-anchor lemma, the exact
+candidate and clash checks, and the exact enclosure. No assumption on orbits, chirality or face-to-face contact elsewhere.)
+
+5. CONTROLS (all pass).
+- The forced arrangement is consistent: S, -S and the cube TOGETHER tile space (the "near-tiling": S + Mz, -S + Mz, Q + Mz by
+  z₁+z₂+z₃ mod 3), checked exactly: volume 2(14 + 12√2) + 8 = 36 + 24√2 = 3 det M per period cell of M{sum ≡ 0 mod 3}, and each of
+  the three representative tiles is separated from every tile within centre distance 12 by an exact plane (948 pairs; 12 exceeds
+  twice the diameter). So the rules of step 2 do not over-constrain: the forced neighbours are those of a genuine tiling, and
+  the only failure is that a hole of exactly one cube is left at every third site. (This near-tiling is the Minkowski-sum
+  pattern of the cube lattice with the tiling of the plane by K and -K.)
+- The cube (the three-cap at cap size zero, Q + 0·K; its column, cubes along a body diagonal, tiles space): every edge 90°,
+  every class face-capable, no anchor and no semi-anchor face: the method forces nothing and does not exclude it.
+- Row 8 (fills space in no arrangement, 29 Dec, by the length balance): excluded by the same face step (no neighbour across its
+  anchor faces), as before.
+
+ANSWERS TO THE THREE QUESTIONS. (1) C is a non-convex, infinite chain of beads with triangular necks K and 90° grooves; its
+side is a saw-tooth of faces tilted to the axis. (2) Columns must be parallel: a column at an angle across a square 1, 2, 7
+meets the column of S (exact point); parallel columns are forced to alternate C, -C with fixed relative slides (no free slide is
+left: the square contact is rigid). (3) Columns of C do not fill space: the forced parallel arrangement leaves an enclosed cube
+hole (step 4).
+
+PRIOR ART. The face-matching and enclosed-cavity steps are those of corona (Heesch-type) enumerations and of Delone's method,
+made exact here; not claimed as new. The near-tiling by S, -S and cubes is a Minkowski-sum (mixed-subdivision) pattern, not
+claimed as new. A tiling by this solid, or a proof that it does not tile: not found in the sources checked for the T3 sections.
+
+FILES. `scripts/t3_row9_columns.py` (reuses `scripts/t3_caps_forced.py`, `scripts/mq.py`); `results/t3_row9_columns.log`,
+`results/t3_row9_columns.json`. Run (compute host, scripts/, 27 s, 33 PASS, 0 FAIL): `python t3_row9_columns.py ../results all`.
+
+FINAL: row 9 DOES NOT FILL SPACE — conditional on the edge lemma and the exact configuration list of the T3 sections (reused, not
+re-derived here) and on the exact checks of `results/t3_row9_columns.log` (FINAL ok). Row 9 thus joins row 12 as excluded; rows
+10, 11, 13, 53 stay OPEN as stated above.
+
+With Claude (Anthropic).
