@@ -890,3 +890,10 @@ by the numbers, not line for line in the pictorial third view). Fair play: 12-V 
 Final drawing verdicts, all 16 rows (one method, the fixed rule): MATCHED 9 (12-I, 12-II, 12-II-0, 12-III, 12-III-0, 12-IV, 12-VII,
 12-VII-0, 12-VIII); CLOSE 4 (12-V, 12-V-0, 12-VI, 12-VI-0); NOT MATCHED 2 (12-IX, 12-X; 12-X's unequal caps held for DICTO); NO
 DRAWING 1 (12-X-0).
+
+## Lean v2 branch: local comparator (31 Dec)
+Branch v2-twelve-x of the Part VII Lean entry at 459fe6e (12-X and 12-X-0 on the median: union of four fills space for
+0 < f <= 1/2, 12-X also for 0 < d < L; face data for 0 < f < 1/2; f = 0 open; 27 compared theorems). Full lake build
+(9090 jobs) and the local comparator with all three kernels: job p7v2cmp2, FINAL ok (con-ron accepted 49725
+declarations; nanoda and the Lean default kernel accept). The earlier run p7v2cmp1 on 774ddf7 was stopped as superseded.
+Main stays e7b10ab (passed the Palomar gate). The Palomar gate for v2 waits on DICTO (it is a version submission).
