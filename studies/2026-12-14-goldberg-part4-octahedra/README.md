@@ -1062,3 +1062,7 @@ special alpha, so the list changes with the member), not attempted.
 
 **Run** (compute host, scripts/): `python3 gen_x30_t1.py <Part III scripts>/gencert_core.py <outdir>` (about 1 min); Lean:
 one foreground `lean` run of T1X30.lean against the built Part VII library (about 70 s). With Claude (Anthropic).
+
+## PALOMAR CHECK OF VERSION 2 (30 Dec)
+
+Gate gp4gate00015 on commit 2133fd3 (branch v2-x27-drawn of the Part IV entry, 98 theorems): PASS. con-ron accepted 81,589 declarations (--verified); NanoDa and Lean's kernel accepted. Wall time 3 h 19 min. Kit block 2b is CHECKED: submit after Part IV version 1 is registered, then move main to 2133fd3.
