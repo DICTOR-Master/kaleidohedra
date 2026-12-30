@@ -1085,7 +1085,7 @@ results/t1-tie/. Exact arithmetic throughout (integers, rationals; floats only a
 **Verdicts.** (b) PROVED (machine, both parents; with Lemma 3 corrected). (a) OPEN, narrowed: RUNNER proved for every cone
 with fewer than three corners at every k, and for every tile whose corners all lie on rotation axes of G at every k; the
 rest (polygon tiles with a corner on a mirror or a free corner, k >= 5) stays open, obstacle below. (c) Lemma 1 (central
-cuts) and Lemma 2 (Euler count, with the one-free-orbit corollary) PROVED in Lean; the family list and Theorems A and B on
+cuts, in full with the cover argument) and Lemma 2 (Euler count, with the one-free-orbit corollary) PROVED in Lean; the family list and Theorems A and B on
 8-XXXVI OPEN in Lean, obstacle below. The two lists stand: 163 pairs for the truncated octahedron, 73 for 16-I.
 
 **Known / new.** Known: isohedral tilings of the sphere (Grünbaum and Shephard 1981), finite subgroups of O(2), orbit
@@ -1194,11 +1194,21 @@ lean_compile_2026-12-30.txt; axioms of every theorem: propext, Classical.choice,
 - GoldbergRevisited.T1.parity_hypothesis_needed (control): without the parity hypothesis the corollary fails (two mirror
   orbits of degree 3, |S| = 1, |K| = 4 satisfy the Euler identity). The parity fact itself: a reflection fixing a vertex of
   odd degree fixes one of the tiles there (proved here in text, a hypothesis in Lean).
-- OPEN in Lean, obstacles: (1) from pairwise central separation to "each part = parent cut by a convex cone at the centre"
-  (needs the cover argument with closures; small, not done); (2) the counts V, E, F of a K-isohedral map and Euler's formula
+- Added 30 Dec (cover argument, item 1 of the earlier OPEN list, now PROVED): GoldbergRevisited.T1.central_separation_strict
+  (as central_separation, with f c < f on the interior of the second part); part_eq_parent_inter_cone: if a convex parent P
+  is the union of countably many closed parts A j with non-empty interiors, and f i j <= f i j c on A i, f i j c < f i j on
+  the interior of A j, then A i = P ∩ {x : f i j x <= f i j c for all j != i} (step "contains": the right side K is convex
+  and contains A i, so K is the closure of its interior; a point of the interior of K outside the closed A i has an open
+  neighbourhood in K missing A i, covered by the closed parts, so by Baire it meets the interior of some A j, j != i, where
+  f i j > f i j c: contradiction); parts_are_parent_cut_by_cones: for a convex parent split into closed convex parts with
+  non-empty, pairwise disjoint interiors, all containing c (for instance images of one part under symmetries fixing c,
+  centre_mem_part), there are non-zero f i j with every part = parent cut by the cone {f i j <= f i j c, j != i} at c
+  (polyhedral for finitely many parts). This is Lemma 1 in full. Axioms: propext, Classical.choice, Quot.sound.
+- OPEN in Lean, obstacles: (1) closed 30 Dec, see the item above;
+  (2) the counts V, E, F of a K-isohedral map and Euler's formula
   for maps on the sphere (Mathlib has no Euler formula for planar or spherical maps); (3) Lemma 3', the covering lemma, the
   symbol enumeration and the family list (no spherical polygons or tilings in our library; the list would need kernel
-  certificates for every cell of every family); (4) Theorems A and B on 8-XXXVI rest on (1)-(3) and
+  certificates for every cell of every family); (4) Theorems A and B on 8-XXXVI rest on (2)-(3) and
   on the face formulas of cut parts, for which there is no Lean lemma yet (the Part IV obstacle "corners of hull(S) cut by a
   plane").
 

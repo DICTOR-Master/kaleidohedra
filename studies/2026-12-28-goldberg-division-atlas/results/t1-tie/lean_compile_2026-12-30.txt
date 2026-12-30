@@ -1,9 +1,12 @@
-== T1Division.lean (one foreground lean run against the built Part VII library)
+== T1Division.lean (one foreground lean run against the built Part VII library; cover argument added 30 Dec)
 'GoldbergRevisited.T1.central_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
 'GoldbergRevisited.T1.parts_separated_by_central_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
 'GoldbergRevisited.T1.euler_orbit_count' depends on axioms: [propext, Classical.choice, Quot.sound]
 'GoldbergRevisited.T1.one_free_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
 'GoldbergRevisited.T1.parity_hypothesis_needed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.T1.central_separation_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.T1.part_eq_parent_inter_cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbergRevisited.T1.parts_are_parent_cut_by_cones' depends on axioms: [propext, Classical.choice, Quot.sound]
 exit 0
 == T1X30.lean
 'GoldbergRevisited.goldberg8XXX_tiling_strips' depends on axioms: [propext, Classical.choice, Quot.sound]

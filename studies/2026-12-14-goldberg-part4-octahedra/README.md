@@ -993,7 +993,7 @@ way? Piece as built 26 Dec: P(L, z9) = {0 <= x <= L, half-hexagon y >= 0, z <= m
 table row p. 334, "1/4 of regular hexagonal prism", as quoted in the 29 Dec section. Scripts scripts/gen_x30_t1.py (with the
 Part III certificate core gencert_core.py); Lean lean/T1X30.lean; results results/t1-tie/.
 
-**Verdicts.** Every tiling made of hexagonal columns: EXCLUDED (a tiling with no hexagonal column, every member; Lean for
+**Verdicts.** Every tiling made of hexagonal columns: EXCLUDED (a tiling with no hexagonal column along any axis, every member; Lean for
 the member z9 = -3/4, every L). A second filling of the column: PROVED, yes (infinitely many, every member; Lean for z9 =
 -3/4). Still OPEN: whether every tiling by 8-XXX is made of half-columns, and whether a half-column has only the one filling
 (up to slides); obstacle below.
@@ -1016,13 +1016,29 @@ some copies make up such a column Z. Its boundary lies in planes parallel to the
 joined in a chain by end triangles (normal along x) and tent faces (normal (-+m, 0, 1)), neither parallel to the x axis, so
 a half-column with one copy in Z lies wholly in Z. Hence Z is a union of half-columns, its cross-section a regular hexagon
 of side 1 made of two half-hexagons of the plane tiling; two half-hexagons make a regular hexagon only when they share their
-long side; none do. So no column. (Columns along another axis are not argued here.) Exact check (gen_x30_t1.py): in a patch
+long side; none do. So no column. (Other axes: next paragraph.) Exact check (gen_x30_t1.py): in a patch
 of 98 half-hexagons no long side is shared; control that must fail: the column tiling's cross-section, 49 shared long sides.
 Lean: GoldbergRevisited.goldberg8XXX_tiling_strips (L) (hL : 0 < L) : IsTiling (goldberg8XXX L) (fun p => t1x30stripCert.
 conjMotion ... p.1 p.2), certificate t1x30stripCert (corners x30Corners, 4 diagonal motions: id; (x + 1/2, y, -z);
 (x, 1/2 - y, 3/2 - z); (x + 1/2, 1/2 - y, 3/2 + z); lattice (1, 0, 0), (0, 1/2, 0), (0, 0, 3) in the frame (L x, sqrt3 y, z);
 reach 1, 55 separating normals). The strips may also be shifted by any amount, and other plane tilings by half-hexagons
 serve as well, so there are uncountably many such tilings.
+
+**Q1, other axes (added 30 Dec): the strip tiling has no hexagonal column along any axis.** Let copies make up an infinite
+regular hexagonal prism Z of side 1 with axis d. Each lateral face of Z is an unbounded strip of width 1; every point of it
+lies on the boundary of a copy inside Z, and up to a set of area zero the strip is covered by faces of those copies lying in
+its plane. So the three lateral normal lines of Z (coplanar, pairwise at 60 degrees) are face normals of copies. The motions
+of both tilings are diagonal sign changes with translations, so the face normal lines are x (end triangles), the three
+hexagon-side normals in the (y, z) plane, and (m, 0, 1), (m, 0, -1) (tent faces), m = -4 z9 / L. Exact enumeration
+(scripts/x30_axes.py, sympy, every m > 0; results/t1-tie/x30_axes_2026-12-30.txt): the only coplanar triples at 60 degrees
+are the hexagon normals (axis d = x, settled above) and {x, (m, 0, 1), (m, 0, -1)} at m = 1/sqrt3 (tent angle 30 degrees),
+axis d = y. Control that must fail, and does: with a face normal along z added, a new triple appears (at m = sqrt3). In the
+remaining case two lateral faces of Z lie in planes x = x0 and are strips infinite along y and 1 wide along z, covered up to
+area zero by end triangles. In the strip tiling the end triangles in one plane x = x0 belong to one half-hexagon each, at most
+one per half-hexagon; on a line {x = x0, y = y0} the half-hexagons met in one period 3 of z are one T and one T', and each end
+triangle meets the line in a segment of length at most 1 + z9 < 1/2. So the line is covered on a set of measure less than 1
+per period 3 and holds no covered segment of length 1: no such Z. Hence the strip tiling has no hexagonal column at all,
+for every member (the exact parts: the triple enumeration; the rest is the argument above).
 
 **Q2, PROVED: a second filling of the hexagonal column.** In the column tiling slide the half y <= 0 of every column by
 s along the axis. Both halves are still filled, and the column is filled. For s not a multiple of L this is not the first
@@ -1042,8 +1058,7 @@ core (16 pairs without a separating plane); the column tiling's cross-section sh
 covered by pentagons, and its three lateral faces on walls of a half-hexagon prism)? (2) Has the half-column only the one
 filling, up to slides along the axis? Obstacle: a neighbour enumeration across the eight faces of the piece for every member
 (two parameters, L and z9; the dihedral angles 60, 90, 120, 90 + alpha, 180 - 2 alpha, and the tent angles coincide at
-special alpha, so the list changes with the member), not attempted. Columns along another axis (Q1 above) belong to the same
-enumeration.
+special alpha, so the list changes with the member), not attempted.
 
 **Run** (compute host, scripts/): `python3 gen_x30_t1.py <Part III scripts>/gencert_core.py <outdir>` (about 1 min); Lean:
 one foreground `lean` run of T1X30.lean against the built Part VII library (about 70 s). With Claude (Anthropic).

@@ -10,6 +10,9 @@ Study `2026-12-28-goldberg-division-atlas`, README sections "Division completene
   fixing `c` carries a part containing `c` to a part containing `c`) this gives: in a division of a parent into parts that
   are images of one another under symmetries fixing the centre, any two parts are separated by a plane through the centre.
   Separation itself: Mathlib's geometric Hahn-Banach theorem (`geometric_hahn_banach_open_open`).
+* **The cover argument**, `part_eq_parent_inter_cone`, `parts_are_parent_cut_by_cones`: if a convex parent is the union
+  of countably many closed convex parts with non-empty, pairwise disjoint interiors, all containing `c`, then every part
+  is the parent cut by the cone `{x | f i j x ≤ f i j c, j ≠ i}` at `c` (Baire's theorem for the step `⊇`).
 * **Lemma 2 (Euler count)**, `euler_orbit_count`: for a tiling of the sphere by `|K| / |S|` tiles permuted transitively
   by a group `K` with tile stabiliser `S`, with vertex orbits of degree `d_i` and vertex stabiliser order `s_i`, Euler's
   `V - E + F = 2` is equivalent to `∑ (d_i / 2 - 1) / s_i = 1 / |S| - 2 / |K|`.
@@ -78,6 +81,117 @@ theorem parts_separated_by_central_plane {ι : Type*} {A : Set E} (c : E) (g : �
     exact Convex.affine_image (g k).toAffineEquiv.toAffineMap hA
   exact central_separation c (hc i) (hc j) hi hj hdisj (centre_mem_part c (g i) (hg i) hcA)
     (centre_mem_part c (g j) (hg j) hcA)
+
+
+/-- **Lemma 1, strict form.** As `central_separation`, and moreover `f c < f` on the interior of `B`. -/
+theorem central_separation_strict {A B : Set E} (c : E) (hA : Convex ℝ A) (hB : Convex ℝ B)
+    (hAi : (interior A).Nonempty) (hBi : (interior B).Nonempty) (hdisj : Disjoint (interior A) (interior B))
+    (hcA : c ∈ A) (hcB : c ∈ B) :
+    ∃ f : E →L[ℝ] ℝ, f ≠ 0 ∧ (∀ x ∈ A, f x ≤ f c) ∧ (∀ y ∈ interior B, f c < f y) := by
+  obtain ⟨f, u, hfA, hfB⟩ :=
+    geometric_hahn_banach_open_open hA.interior isOpen_interior hB.interior isOpen_interior hdisj
+  have hA' : ∀ x ∈ A, f x ≤ u := by
+    intro x hx
+    have hcl : closure (interior A) ⊆ {z | f z ≤ u} :=
+      closure_minimal (fun z hz => (hfA z hz).le) (isClosed_le f.continuous continuous_const)
+    rw [hA.closure_interior_eq_closure_of_nonempty_interior hAi] at hcl
+    exact hcl (subset_closure hx)
+  have hB' : ∀ y ∈ B, u ≤ f y := by
+    intro y hy
+    have hcl : closure (interior B) ⊆ {z | u ≤ f z} :=
+      closure_minimal (fun z hz => (hfB z hz).le) (isClosed_le continuous_const f.continuous)
+    rw [hB.closure_interior_eq_closure_of_nonempty_interior hBi] at hcl
+    exact hcl (subset_closure hy)
+  have hu : f c = u := le_antisymm (hA' c hcA) (hB' c hcB)
+  refine ⟨f, ?_, fun x hx => hu ▸ hA' x hx, fun y hy => hu ▸ hfB y hy⟩
+  intro h0
+  obtain ⟨a, ha⟩ := hAi
+  obtain ⟨b, hb⟩ := hBi
+  have h1 := hfA a ha
+  have h2 := hfB b hb
+  simp [h0] at h1 h2
+  linarith
+
+/-- **The cover argument.** Let a convex parent `P` be the union of closed parts `A j` (countably many) with non-empty,
+pairwise disjoint interiors, and let functionals `f i j` (`i ≠ j`) satisfy `f i j ≤ f i j c` on `A i` and
+`f i j c < f i j` on the interior of `A j`. Then every part is the parent cut by the cone at `c`:
+`A i = P ∩ {x | f i j x ≤ f i j c for every j ≠ i}`. Proof: `⊆` is the hypothesis. For `⊇`, the set `K` on the right is
+convex and contains `A i`, so it is the closure of its interior; a point of the interior of `K` outside the closed set `A i`
+has an open neighbourhood `V` in `K` missing `A i`; `V` lies in the union of the closed parts, so by Baire's theorem it meets
+the interior of some `A j`, `j ≠ i`, where `f i j > f i j c`, against `V ⊆ K`. -/
+theorem part_eq_parent_inter_cone [CompleteSpace E] {ι : Type*} [Countable ι] (P : Set E) (A : ι → Set E) (c : E)
+    (f : ι → ι → E →L[ℝ] ℝ) (hP : P = ⋃ j, A j) (hPc : Convex ℝ P) (hcl : ∀ j, IsClosed (A j))
+    (hint : ∀ j, (interior (A j)).Nonempty)
+    (hle : ∀ i j, i ≠ j → ∀ x ∈ A i, f i j x ≤ f i j c)
+    (hlt : ∀ i j, i ≠ j → ∀ y ∈ interior (A j), f i j c < f i j y) (i : ι) :
+    A i = P ∩ {x | ∀ j, j ≠ i → f i j x ≤ f i j c} := by
+  set K := P ∩ {x | ∀ j, j ≠ i → f i j x ≤ f i j c} with hK
+  have hsub : A i ⊆ K := fun x hx => ⟨hP ▸ Set.mem_iUnion.2 ⟨i, hx⟩, fun j hj => hle i j (Ne.symm hj) x hx⟩
+  refine le_antisymm hsub ?_
+  have hKc : Convex ℝ K := by
+    refine hPc.inter ?_
+    intro x hx y hy a b ha hb hab j hj
+    have h1 := mul_le_mul_of_nonneg_left (hx j hj) ha
+    have h2 := mul_le_mul_of_nonneg_left (hy j hj) hb
+    have h3 : (f i j) c = a * (f i j) c + b * (f i j) c := by rw [← add_mul, hab, one_mul]
+    simp only [map_add, map_smul, smul_eq_mul]
+    linarith
+  have hKi : (interior K).Nonempty := (hint i).mono (interior_mono hsub)
+  have hint_sub : interior K ⊆ A i := by
+    intro y hy
+    by_contra hyA
+    set V := interior K ∩ (A i)ᶜ
+    have hVo : IsOpen V := isOpen_interior.inter (hcl i).isOpen_compl
+    let g : Option ι → Set E := fun o => match o with | none => Vᶜ | some j => A j
+    have hgc : ∀ o, IsClosed (g o) := by
+      intro o; cases o with
+      | none => exact hVo.isClosed_compl
+      | some j => exact hcl j
+    have hgU : ⋃ o, g o = Set.univ := by
+      refine Set.eq_univ_of_forall fun x => ?_
+      by_cases hx : x ∈ V
+      · have hxK : x ∈ K := interior_subset hx.1
+        have hxP : x ∈ P := hxK.1
+        rw [hP] at hxP
+        obtain ⟨j, hj⟩ := Set.mem_iUnion.1 hxP
+        exact Set.mem_iUnion.2 ⟨some j, hj⟩
+      · exact Set.mem_iUnion.2 ⟨none, hx⟩
+    have hd := dense_iUnion_interior_of_closed hgc hgU
+    obtain ⟨z, hzV, hz⟩ := hd.inter_open_nonempty V hVo ⟨y, hy, hyA⟩
+    obtain ⟨o, ho⟩ := Set.mem_iUnion.1 hz
+    cases o with
+    | none => exact (interior_subset ho : z ∈ Vᶜ) hzV
+    | some j =>
+      have hzj : z ∈ interior (A j) := ho
+      by_cases hji : j = i
+      · subst hji; exact hzV.2 (interior_subset hzj)
+      · have h1 := hlt i j (Ne.symm hji) z hzj
+        have h2 := (interior_subset hzV.1 : z ∈ K).2 j hji
+        linarith
+  calc K ⊆ closure K := subset_closure
+    _ = closure (interior K) := (hKc.closure_interior_eq_closure_of_nonempty_interior hKi).symm
+    _ ⊆ A i := closure_minimal hint_sub (hcl i)
+
+/-- **Lemma 1, complete.** If a convex parent is the union of countably many closed convex parts with non-empty, pairwise
+disjoint interiors, all containing the centre `c` (for instance images of one part under isometries fixing `c`, see
+`centre_mem_part`), then there are non-zero functionals `f i j` such that every part is the parent cut by the cone
+`{x | f i j x ≤ f i j c, j ≠ i}` at `c`: a convex cone at the centre, polyhedral when there are finitely many parts. -/
+theorem parts_are_parent_cut_by_cones [CompleteSpace E] {ι : Type*} [Countable ι] (P : Set E) (A : ι → Set E) (c : E)
+    (hP : P = ⋃ j, A j) (hPc : Convex ℝ P) (hA : ∀ j, Convex ℝ (A j)) (hcl : ∀ j, IsClosed (A j))
+    (hint : ∀ j, (interior (A j)).Nonempty)
+    (hdisj : Pairwise fun i j => Disjoint (interior (A i)) (interior (A j))) (hc : ∀ j, c ∈ A j) :
+    ∃ f : ι → ι → E →L[ℝ] ℝ, (∀ i j, i ≠ j → f i j ≠ 0) ∧
+      ∀ i, A i = P ∩ {x | ∀ j, j ≠ i → f i j x ≤ f i j c} := by
+  classical
+  have h : ∀ i j, i ≠ j → ∃ f : E →L[ℝ] ℝ, f ≠ 0 ∧ (∀ x ∈ A i, f x ≤ f c) ∧ (∀ y ∈ interior (A j), f c < f y) :=
+    fun i j hij => central_separation_strict c (hA i) (hA j) (hint i) (hint j) (hdisj hij) (hc i) (hc j)
+  choose F hF0 hFle hFlt using h
+  let f : ι → ι → E →L[ℝ] ℝ := fun i j => if hij : i = j then 0 else F i j hij
+  have hf : ∀ i j (hij : i ≠ j), f i j = F i j hij := fun i j hij => by simp [f, hij]
+  refine ⟨f, fun i j hij => by rw [hf i j hij]; exact hF0 i j hij, fun i => ?_⟩
+  exact part_eq_parent_inter_cone P A c f hP hPc hcl hint
+    (fun i j hij x hx => by rw [hf i j hij]; exact hFle i j hij x hx)
+    (fun i j hij y hy => by rw [hf i j hij]; exact hFlt i j hij y hy) i
 
 end Separation
 
@@ -256,3 +370,6 @@ end GoldbergRevisited.T1
 #print axioms GoldbergRevisited.T1.euler_orbit_count
 #print axioms GoldbergRevisited.T1.one_free_orbit
 #print axioms GoldbergRevisited.T1.parity_hypothesis_needed
+#print axioms GoldbergRevisited.T1.central_separation_strict
+#print axioms GoldbergRevisited.T1.part_eq_parent_inter_cone
+#print axioms GoldbergRevisited.T1.parts_are_parent_cut_by_cones

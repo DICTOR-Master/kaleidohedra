@@ -1,0 +1,4 @@
+   coplanar, pairwise 60 degrees: ('x', 'tent+', 'tent-', 'm = sqrt(3)/3')
+   coplanar, pairwise 60 degrees: ('hex y', 'hex leg+', 'hex leg-', 'every m')
+   CONTROL with a z face normal added, new triples (must be non-empty): [('tent+', 'tent-', 'z (control)', 'm = sqrt(3)')]
+FINAL ok
