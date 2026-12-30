@@ -1,0 +1,212 @@
+{
+ "dodecahedron": [
+  {
+   "n": 0,
+   "pieces": 60,
+   "corners_closed": 212,
+   "genus_closed": 0,
+   "genus_open": 0,
+   "equals_20dec": true
+  },
+  {
+   "n": 1,
+   "pieces": 240,
+   "corners_closed": 932,
+   "genus_closed": 90,
+   "genus_open": 0,
+   "equals_20dec": true
+  },
+  {
+   "n": 2,
+   "pieces": 600,
+   "corners_closed": 2402,
+   "genus_closed": 390,
+   "genus_open": 90,
+   "equals_20dec": true
+  },
+  {
+   "n": 3,
+   "pieces": 1200,
+   "corners_closed": 4862,
+   "genus_closed": 1020,
+   "genus_open": 390,
+   "equals_20dec": true
+  },
+  {
+   "n": 4,
+   "pieces": 2100,
+   "corners_closed": 8552,
+   "genus_closed": 2100,
+   "genus_open": 1020,
+   "equals_20dec": true
+  }
+ ],
+ "icosahedron": [
+  {
+   "n": 0,
+   "pieces": 20,
+   "corners_closed": 72,
+   "genus_closed": 0,
+   "genus_open": 0,
+   "equals_20dec": true
+  },
+  {
+   "n": 1,
+   "pieces": 80,
+   "corners_closed": 312,
+   "genus_closed": 30,
+   "genus_open": 0,
+   "equals_20dec": true
+  },
+  {
+   "n": 2,
+   "pieces": 200,
+   "corners_closed": 802,
+   "genus_closed": 130,
+   "genus_open": 30,
+   "equals_20dec": true
+  },
+  {
+   "n": 3,
+   "pieces": 400,
+   "corners_closed": 1622,
+   "genus_closed": 340,
+   "genus_open": 130,
+   "equals_20dec": true
+  },
+  {
+   "n": 4,
+   "pieces": 700,
+   "corners_closed": 2852,
+   "genus_closed": 700,
+   "genus_open": 340,
+   "equals_20dec": true
+  }
+ ],
+ "cube": [
+  {
+   "n": 0,
+   "pieces": 24,
+   "corners_closed": 62,
+   "genus_closed": 0,
+   "genus_open": 0,
+   "equals_20dec": true
+  },
+  {
+   "n": 1,
+   "pieces": 96,
+   "corners_closed": 302,
+   "genus_closed": 36,
+   "genus_open": 0,
+   "equals_20dec": true
+  },
+  {
+   "n": 2,
+   "pieces": 240,
+   "corners_closed": 818,
+   "genus_closed": 156,
+   "genus_open": 36,
+   "equals_20dec": true
+  },
+  {
+   "n": 3,
+   "pieces": 480,
+   "corners_closed": 1706,
+   "genus_closed": 408,
+   "genus_open": 156,
+   "equals_20dec": true
+  },
+  {
+   "n": 4,
+   "pieces": 840,
+   "corners_closed": 3062,
+   "genus_closed": 840,
+   "genus_open": 408,
+   "equals_20dec": true
+  }
+ ],
+ "tetrahedron": [
+  {
+   "n": 0,
+   "pieces": 4,
+   "corners_closed": 16,
+   "genus_closed": 0,
+   "genus_open": 0,
+   "equals_20dec": true
+  },
+  {
+   "n": 1,
+   "pieces": 16,
+   "corners_closed": 64,
+   "genus_closed": 6,
+   "genus_open": 0,
+   "equals_20dec": true
+  },
+  {
+   "n": 2,
+   "pieces": 40,
+   "corners_closed": 162,
+   "genus_closed": 26,
+   "genus_open": 6,
+   "equals_20dec": true
+  },
+  {
+   "n": 3,
+   "pieces": 80,
+   "corners_closed": 326,
+   "genus_closed": 68,
+   "genus_open": 26,
+   "equals_20dec": true
+  },
+  {
+   "n": 4,
+   "pieces": 140,
+   "corners_closed": 572,
+   "genus_closed": 140,
+   "genus_open": 68,
+   "equals_20dec": true
+  }
+ ],
+ "octahedron": [
+  {
+   "n": 0,
+   "pieces": 8,
+   "corners_closed": 24,
+   "genus_closed": 0,
+   "genus_open": 0,
+   "equals_20dec": true
+  },
+  {
+   "n": 1,
+   "pieces": 32,
+   "corners_closed": 96,
+   "genus_closed": 12,
+   "genus_open": 0,
+   "equals_20dec": true
+  },
+  {
+   "n": 2,
+   "pieces": 80,
+   "corners_closed": 256,
+   "genus_closed": 52,
+   "genus_open": 12,
+   "equals_20dec": true
+  },
+  {
+   "n": 3,
+   "pieces": 160,
+   "corners_closed": 536,
+   "genus_closed": 136,
+   "genus_open": 52,
+   "equals_20dec": true
+  },
+  {
+   "n": 4,
+   "pieces": 280,
+   "corners_closed": 968,
+   "genus_closed": 280,
+   "genus_open": 136,
+   "equals_20dec": true
+  }
+ ]
+}

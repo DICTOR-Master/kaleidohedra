@@ -1,0 +1,2690 @@
+{
+ "dodecahedron": {
+  "corners_closed": {
+   "terms": [
+    212,
+    722,
+    1532,
+    2642,
+    4052,
+    5762,
+    7772,
+    10082
+   ],
+   "quadratic": [
+    "150",
+    "360",
+    "212"
+   ],
+   "formula": "150n\u00b2 + 360n + 212",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "corners_open": {
+   "terms": [
+    212,
+    722,
+    1532,
+    2642,
+    4052,
+    5762,
+    7772,
+    10082
+   ],
+   "quadratic": [
+    "150",
+    "360",
+    "212"
+   ],
+   "formula": "150n\u00b2 + 360n + 212",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "spikes_closed": {
+   "terms": [
+    92,
+    302,
+    632,
+    1082,
+    1652,
+    2342,
+    3152,
+    4082
+   ],
+   "quadratic": [
+    "60",
+    "150",
+    "92"
+   ],
+   "formula": "60n\u00b2 + 150n + 92",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "spikes_open": {
+   "terms": [
+    92,
+    302,
+    632,
+    1082,
+    1652,
+    2342,
+    3152,
+    4082
+   ],
+   "quadratic": [
+    "60",
+    "150",
+    "92"
+   ],
+   "formula": "60n\u00b2 + 150n + 92",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "pits_closed": {
+   "terms": [
+    120,
+    420,
+    900,
+    1560,
+    2400,
+    3420,
+    4620,
+    6000
+   ],
+   "quadratic": [
+    "90",
+    "210",
+    "120"
+   ],
+   "formula": "90n\u00b2 + 210n + 120",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "pits_open": {
+   "terms": [
+    120,
+    420,
+    900,
+    1560,
+    2400,
+    3420,
+    4620,
+    6000
+   ],
+   "quadratic": [
+    "90",
+    "210",
+    "120"
+   ],
+   "formula": "90n\u00b2 + 210n + 120",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "convex_closed": {
+   "terms": [
+    0,
+    60,
+    180,
+    360,
+    600,
+    900,
+    1260,
+    1680
+   ],
+   "quadratic": [
+    "30",
+    "30",
+    "0"
+   ],
+   "formula": "30n\u00b2 + 30n",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "convex_open": {
+   "terms": [
+    0,
+    60,
+    180,
+    360,
+    600,
+    900,
+    1260,
+    1680
+   ],
+   "quadratic": [
+    "30",
+    "30",
+    "0"
+   ],
+   "formula": "30n\u00b2 + 30n",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "dimple_closed": {
+   "terms": [
+    32,
+    122,
+    272,
+    482,
+    752,
+    1082,
+    1472,
+    1922
+   ],
+   "quadratic": [
+    "30",
+    "60",
+    "32"
+   ],
+   "formula": "30n\u00b2 + 60n + 32",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "dimple_open": {
+   "terms": [
+    32,
+    122,
+    272,
+    482,
+    752,
+    1082,
+    1472,
+    1922
+   ],
+   "quadratic": [
+    "30",
+    "60",
+    "32"
+   ],
+   "formula": "30n\u00b2 + 60n + 32",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "saddle_closed": {
+   "terms": [
+    180,
+    540,
+    1080,
+    1800,
+    2700,
+    3780,
+    5040,
+    6480
+   ],
+   "quadratic": [
+    "90",
+    "270",
+    "180"
+   ],
+   "formula": "90n\u00b2 + 270n + 180",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "saddle_open": {
+   "terms": [
+    180,
+    540,
+    1080,
+    1800,
+    2700,
+    3780,
+    5040,
+    6480
+   ],
+   "quadratic": [
+    "90",
+    "270",
+    "180"
+   ],
+   "formula": "90n\u00b2 + 270n + 180",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "tunnels_closed": {
+   "terms": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quadratic": [
+    "0",
+    "0",
+    "0"
+   ],
+   "formula": "0",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "tunnels_open": {
+   "terms": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quadratic": [
+    "0",
+    "0",
+    "0"
+   ],
+   "formula": "0",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "distinct_closed": {
+   "terms": [
+    5,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10
+   ],
+   "quadratic": [
+    "0",
+    "0",
+    "10"
+   ],
+   "formula": "10",
+   "from_n": 1,
+   "checked_on_n": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "distinct_open": {
+   "terms": [
+    5,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10
+   ],
+   "quadratic": [
+    "0",
+    "0",
+    "10"
+   ],
+   "formula": "10",
+   "from_n": 1,
+   "checked_on_n": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  }
+ },
+ "icosahedron": {
+  "corners_closed": {
+   "terms": [
+    72,
+    242,
+    512,
+    882,
+    1352,
+    1922,
+    2592,
+    3362,
+    4232,
+    5202
+   ],
+   "quadratic": [
+    "50",
+    "120",
+    "72"
+   ],
+   "formula": "50n\u00b2 + 120n + 72",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "corners_open": {
+   "terms": [
+    72,
+    242,
+    512,
+    882,
+    1352,
+    1922,
+    2592,
+    3362,
+    4232,
+    5202
+   ],
+   "quadratic": [
+    "50",
+    "120",
+    "72"
+   ],
+   "formula": "50n\u00b2 + 120n + 72",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "spikes_closed": {
+   "terms": [
+    72,
+    182,
+    332,
+    522,
+    752,
+    1022,
+    1332,
+    1682,
+    2072,
+    2502
+   ],
+   "quadratic": [
+    "20",
+    "90",
+    "72"
+   ],
+   "formula": "20n\u00b2 + 90n + 72",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "spikes_open": {
+   "terms": [
+    72,
+    182,
+    332,
+    522,
+    752,
+    1022,
+    1332,
+    1682,
+    2072,
+    2502
+   ],
+   "quadratic": [
+    "20",
+    "90",
+    "72"
+   ],
+   "formula": "20n\u00b2 + 90n + 72",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "pits_closed": {
+   "terms": [
+    0,
+    60,
+    180,
+    360,
+    600,
+    900,
+    1260,
+    1680,
+    2160,
+    2700
+   ],
+   "quadratic": [
+    "30",
+    "30",
+    "0"
+   ],
+   "formula": "30n\u00b2 + 30n",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "pits_open": {
+   "terms": [
+    0,
+    60,
+    180,
+    360,
+    600,
+    900,
+    1260,
+    1680,
+    2160,
+    2700
+   ],
+   "quadratic": [
+    "30",
+    "30",
+    "0"
+   ],
+   "formula": "30n\u00b2 + 30n",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "convex_closed": {
+   "terms": [
+    0,
+    20,
+    60,
+    120,
+    200,
+    300,
+    420,
+    560,
+    720,
+    900
+   ],
+   "quadratic": [
+    "10",
+    "10",
+    "0"
+   ],
+   "formula": "10n\u00b2 + 10n",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "convex_open": {
+   "terms": [
+    0,
+    20,
+    60,
+    120,
+    200,
+    300,
+    420,
+    560,
+    720,
+    900
+   ],
+   "quadratic": [
+    "10",
+    "10",
+    "0"
+   ],
+   "formula": "10n\u00b2 + 10n",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "dimple_closed": {
+   "terms": [
+    12,
+    42,
+    92,
+    162,
+    252,
+    362,
+    492,
+    642,
+    812,
+    1002
+   ],
+   "quadratic": [
+    "10",
+    "20",
+    "12"
+   ],
+   "formula": "10n\u00b2 + 20n + 12",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "dimple_open": {
+   "terms": [
+    12,
+    42,
+    92,
+    162,
+    252,
+    362,
+    492,
+    642,
+    812,
+    1002
+   ],
+   "quadratic": [
+    "10",
+    "20",
+    "12"
+   ],
+   "formula": "10n\u00b2 + 20n + 12",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "saddle_closed": {
+   "terms": [
+    60,
+    180,
+    360,
+    600,
+    900,
+    1260,
+    1680,
+    2160,
+    2700,
+    3300
+   ],
+   "quadratic": [
+    "30",
+    "90",
+    "60"
+   ],
+   "formula": "30n\u00b2 + 90n + 60",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "saddle_open": {
+   "terms": [
+    60,
+    180,
+    360,
+    600,
+    900,
+    1260,
+    1680,
+    2160,
+    2700,
+    3300
+   ],
+   "quadratic": [
+    "30",
+    "90",
+    "60"
+   ],
+   "formula": "30n\u00b2 + 90n + 60",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "tunnels_closed": {
+   "terms": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quadratic": [
+    "0",
+    "0",
+    "0"
+   ],
+   "formula": "0",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "tunnels_open": {
+   "terms": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quadratic": [
+    "0",
+    "0",
+    "0"
+   ],
+   "formula": "0",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "distinct_closed": {
+   "terms": [
+    2,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "quadratic": [
+    "0",
+    "0",
+    "5"
+   ],
+   "formula": "5",
+   "from_n": 1,
+   "checked_on_n": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "distinct_open": {
+   "terms": [
+    2,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "quadratic": [
+    "0",
+    "0",
+    "5"
+   ],
+   "formula": "5",
+   "from_n": 1,
+   "checked_on_n": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  }
+ },
+ "cube": {
+  "corners_closed": {
+   "terms": [
+    62,
+    242,
+    542,
+    962,
+    1502,
+    2162,
+    2942,
+    3842,
+    4862,
+    6002
+   ],
+   "quadratic": [
+    "60",
+    "120",
+    "62"
+   ],
+   "formula": "60n\u00b2 + 120n + 62",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "corners_open": {
+   "terms": [
+    62,
+    242,
+    542,
+    962,
+    1502,
+    2162,
+    2942,
+    3842,
+    4862,
+    6002
+   ],
+   "quadratic": [
+    "60",
+    "120",
+    "62"
+   ],
+   "formula": "60n\u00b2 + 120n + 62",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "spikes_closed": {
+   "terms": [
+    38,
+    122,
+    254,
+    434,
+    662,
+    938,
+    1262,
+    1634,
+    2054,
+    2522
+   ],
+   "quadratic": [
+    "24",
+    "60",
+    "38"
+   ],
+   "formula": "24n\u00b2 + 60n + 38",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "spikes_open": {
+   "terms": [
+    38,
+    122,
+    254,
+    434,
+    662,
+    938,
+    1262,
+    1634,
+    2054,
+    2522
+   ],
+   "quadratic": [
+    "24",
+    "60",
+    "38"
+   ],
+   "formula": "24n\u00b2 + 60n + 38",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "pits_closed": {
+   "terms": [
+    24,
+    120,
+    288,
+    528,
+    840,
+    1224,
+    1680,
+    2208,
+    2808,
+    3480
+   ],
+   "quadratic": [
+    "36",
+    "60",
+    "24"
+   ],
+   "formula": "36n\u00b2 + 60n + 24",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "pits_open": {
+   "terms": [
+    24,
+    120,
+    288,
+    528,
+    840,
+    1224,
+    1680,
+    2208,
+    2808,
+    3480
+   ],
+   "quadratic": [
+    "36",
+    "60",
+    "24"
+   ],
+   "formula": "36n\u00b2 + 60n + 24",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "convex_closed": {
+   "terms": [
+    0,
+    24,
+    72,
+    144,
+    240,
+    360,
+    504,
+    672,
+    864,
+    1080
+   ],
+   "quadratic": [
+    "12",
+    "12",
+    "0"
+   ],
+   "formula": "12n\u00b2 + 12n",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "convex_open": {
+   "terms": [
+    0,
+    24,
+    72,
+    144,
+    240,
+    360,
+    504,
+    672,
+    864,
+    1080
+   ],
+   "quadratic": [
+    "12",
+    "12",
+    "0"
+   ],
+   "formula": "12n\u00b2 + 12n",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "dimple_closed": {
+   "terms": [
+    14,
+    50,
+    110,
+    194,
+    302,
+    434,
+    590,
+    770,
+    974,
+    1202
+   ],
+   "quadratic": [
+    "12",
+    "24",
+    "14"
+   ],
+   "formula": "12n\u00b2 + 24n + 14",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "dimple_open": {
+   "terms": [
+    14,
+    50,
+    110,
+    194,
+    302,
+    434,
+    590,
+    770,
+    974,
+    1202
+   ],
+   "quadratic": [
+    "12",
+    "24",
+    "14"
+   ],
+   "formula": "12n\u00b2 + 24n + 14",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "saddle_closed": {
+   "terms": [
+    48,
+    168,
+    360,
+    624,
+    960,
+    1368,
+    1848,
+    2400,
+    3024,
+    3720
+   ],
+   "quadratic": [
+    "36",
+    "84",
+    "48"
+   ],
+   "formula": "36n\u00b2 + 84n + 48",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "saddle_open": {
+   "terms": [
+    48,
+    168,
+    360,
+    624,
+    960,
+    1368,
+    1848,
+    2400,
+    3024,
+    3720
+   ],
+   "quadratic": [
+    "36",
+    "84",
+    "48"
+   ],
+   "formula": "36n\u00b2 + 84n + 48",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "tunnels_closed": {
+   "terms": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quadratic": [
+    "0",
+    "0",
+    "0"
+   ],
+   "formula": "0",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "tunnels_open": {
+   "terms": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quadratic": [
+    "0",
+    "0",
+    "0"
+   ],
+   "formula": "0",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "distinct_closed": {
+   "terms": [
+    4,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9
+   ],
+   "quadratic": [
+    "0",
+    "0",
+    "9"
+   ],
+   "formula": "9",
+   "from_n": 1,
+   "checked_on_n": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "distinct_open": {
+   "terms": [
+    4,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9
+   ],
+   "quadratic": [
+    "0",
+    "0",
+    "9"
+   ],
+   "formula": "9",
+   "from_n": 1,
+   "checked_on_n": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  }
+ },
+ "tetrahedron": {
+  "corners_closed": {
+   "terms": [
+    16,
+    50,
+    104,
+    178,
+    272,
+    386,
+    520,
+    674,
+    848,
+    1042,
+    1256,
+    1490,
+    1744
+   ],
+   "quadratic": [
+    "10",
+    "24",
+    "16"
+   ],
+   "formula": "10n\u00b2 + 24n + 16",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "corners_open": {
+   "terms": [
+    16,
+    50,
+    104,
+    178,
+    272,
+    386,
+    520,
+    674,
+    848,
+    1042,
+    1256,
+    1490,
+    1744
+   ],
+   "quadratic": [
+    "10",
+    "24",
+    "16"
+   ],
+   "formula": "10n\u00b2 + 24n + 16",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "spikes_closed": {
+   "terms": [
+    16,
+    32,
+    56,
+    88,
+    128,
+    176,
+    232,
+    296,
+    368,
+    448,
+    536,
+    632,
+    736
+   ],
+   "quadratic": [
+    "4",
+    "12",
+    "16"
+   ],
+   "formula": "4n\u00b2 + 12n + 16",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "spikes_open": {
+   "terms": [
+    16,
+    32,
+    56,
+    88,
+    128,
+    176,
+    232,
+    296,
+    368,
+    448,
+    536,
+    632,
+    736
+   ],
+   "quadratic": [
+    "4",
+    "12",
+    "16"
+   ],
+   "formula": "4n\u00b2 + 12n + 16",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "pits_closed": {
+   "terms": [
+    0,
+    18,
+    48,
+    90,
+    144,
+    210,
+    288,
+    378,
+    480,
+    594,
+    720,
+    858,
+    1008
+   ],
+   "quadratic": [
+    "6",
+    "12",
+    "0"
+   ],
+   "formula": "6n\u00b2 + 12n",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "pits_open": {
+   "terms": [
+    0,
+    18,
+    48,
+    90,
+    144,
+    210,
+    288,
+    378,
+    480,
+    594,
+    720,
+    858,
+    1008
+   ],
+   "quadratic": [
+    "6",
+    "12",
+    "0"
+   ],
+   "formula": "6n\u00b2 + 12n",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "convex_closed": {
+   "terms": [
+    16,
+    32,
+    52,
+    76,
+    104,
+    136,
+    172,
+    212,
+    256,
+    304,
+    356,
+    412,
+    472
+   ],
+   "quadratic": [
+    "2",
+    "14",
+    "16"
+   ],
+   "formula": "2n\u00b2 + 14n + 16",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "convex_open": {
+   "terms": [
+    16,
+    32,
+    52,
+    76,
+    104,
+    136,
+    172,
+    212,
+    256,
+    304,
+    356,
+    412,
+    472
+   ],
+   "quadratic": [
+    "2",
+    "14",
+    "16"
+   ],
+   "formula": "2n\u00b2 + 14n + 16",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "dimple_closed": {
+   "terms": [
+    0,
+    0,
+    4,
+    12,
+    24,
+    40,
+    60,
+    84,
+    112,
+    144,
+    180,
+    220,
+    264
+   ],
+   "quadratic": [
+    "2",
+    "-2",
+    "0"
+   ],
+   "formula": "2n\u00b2 \u2212 2n",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "dimple_open": {
+   "terms": [
+    0,
+    0,
+    4,
+    12,
+    24,
+    40,
+    60,
+    84,
+    112,
+    144,
+    180,
+    220,
+    264
+   ],
+   "quadratic": [
+    "2",
+    "-2",
+    "0"
+   ],
+   "formula": "2n\u00b2 \u2212 2n",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "saddle_closed": {
+   "terms": [
+    0,
+    18,
+    48,
+    90,
+    144,
+    210,
+    288,
+    378,
+    480,
+    594,
+    720,
+    858,
+    1008
+   ],
+   "quadratic": [
+    "6",
+    "12",
+    "0"
+   ],
+   "formula": "6n\u00b2 + 12n",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "saddle_open": {
+   "terms": [
+    0,
+    18,
+    48,
+    90,
+    144,
+    210,
+    288,
+    378,
+    480,
+    594,
+    720,
+    858,
+    1008
+   ],
+   "quadratic": [
+    "6",
+    "12",
+    "0"
+   ],
+   "formula": "6n\u00b2 + 12n",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "tunnels_closed": {
+   "terms": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quadratic": [
+    "0",
+    "0",
+    "0"
+   ],
+   "formula": "0",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "tunnels_open": {
+   "terms": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quadratic": [
+    "0",
+    "0",
+    "0"
+   ],
+   "formula": "0",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "distinct_closed": {
+   "terms": [
+    2,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "quadratic": [
+    "0",
+    "0",
+    "4"
+   ],
+   "formula": "4",
+   "from_n": 1,
+   "checked_on_n": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "distinct_open": {
+   "terms": [
+    2,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "quadratic": [
+    "0",
+    "0",
+    "4"
+   ],
+   "formula": "4",
+   "from_n": 1,
+   "checked_on_n": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  }
+ },
+ "octahedron": {
+  "corners_closed": {
+   "terms": [
+    24,
+    80,
+    176,
+    312,
+    488,
+    704,
+    960,
+    1256,
+    1592,
+    1968,
+    2384,
+    2840,
+    3336
+   ],
+   "quadratic": [
+    "20",
+    "36",
+    "24"
+   ],
+   "formula": "20n\u00b2 + 36n + 24",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "corners_open": {
+   "terms": [
+    24,
+    80,
+    176,
+    312,
+    488,
+    704,
+    960,
+    1256,
+    1592,
+    1968,
+    2384,
+    2840,
+    3336
+   ],
+   "quadratic": [
+    "20",
+    "36",
+    "24"
+   ],
+   "formula": "20n\u00b2 + 36n + 24",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "spikes_closed": {
+   "terms": [
+    24,
+    56,
+    104,
+    168,
+    248,
+    344,
+    456,
+    584,
+    728,
+    888,
+    1064,
+    1256,
+    1464
+   ],
+   "quadratic": [
+    "8",
+    "24",
+    "24"
+   ],
+   "formula": "8n\u00b2 + 24n + 24",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "spikes_open": {
+   "terms": [
+    24,
+    56,
+    104,
+    168,
+    248,
+    344,
+    456,
+    584,
+    728,
+    888,
+    1064,
+    1256,
+    1464
+   ],
+   "quadratic": [
+    "8",
+    "24",
+    "24"
+   ],
+   "formula": "8n\u00b2 + 24n + 24",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "pits_closed": {
+   "terms": [
+    0,
+    24,
+    72,
+    144,
+    240,
+    360,
+    504,
+    672,
+    864,
+    1080,
+    1320,
+    1584,
+    1872
+   ],
+   "quadratic": [
+    "12",
+    "12",
+    "0"
+   ],
+   "formula": "12n\u00b2 + 12n",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "pits_open": {
+   "terms": [
+    0,
+    24,
+    72,
+    144,
+    240,
+    360,
+    504,
+    672,
+    864,
+    1080,
+    1320,
+    1584,
+    1872
+   ],
+   "quadratic": [
+    "12",
+    "12",
+    "0"
+   ],
+   "formula": "12n\u00b2 + 12n",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "convex_closed": {
+   "terms": [
+    24,
+    56,
+    96,
+    144,
+    200,
+    264,
+    336,
+    416,
+    504,
+    600,
+    704,
+    816,
+    936
+   ],
+   "quadratic": [
+    "4",
+    "28",
+    "24"
+   ],
+   "formula": "4n\u00b2 + 28n + 24",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "convex_open": {
+   "terms": [
+    24,
+    56,
+    96,
+    144,
+    200,
+    264,
+    336,
+    416,
+    504,
+    600,
+    704,
+    816,
+    936
+   ],
+   "quadratic": [
+    "4",
+    "28",
+    "24"
+   ],
+   "formula": "4n\u00b2 + 28n + 24",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "dimple_closed": {
+   "terms": [
+    0,
+    0,
+    8,
+    24,
+    48,
+    80,
+    120,
+    168,
+    224,
+    288,
+    360,
+    440,
+    528
+   ],
+   "quadratic": [
+    "4",
+    "-4",
+    "0"
+   ],
+   "formula": "4n\u00b2 \u2212 4n",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "dimple_open": {
+   "terms": [
+    0,
+    0,
+    8,
+    24,
+    48,
+    80,
+    120,
+    168,
+    224,
+    288,
+    360,
+    440,
+    528
+   ],
+   "quadratic": [
+    "4",
+    "-4",
+    "0"
+   ],
+   "formula": "4n\u00b2 \u2212 4n",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "saddle_closed": {
+   "terms": [
+    0,
+    24,
+    72,
+    144,
+    240,
+    360,
+    504,
+    672,
+    864,
+    1080,
+    1320,
+    1584,
+    1872
+   ],
+   "quadratic": [
+    "12",
+    "12",
+    "0"
+   ],
+   "formula": "12n\u00b2 + 12n",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "saddle_open": {
+   "terms": [
+    0,
+    24,
+    72,
+    144,
+    240,
+    360,
+    504,
+    672,
+    864,
+    1080,
+    1320,
+    1584,
+    1872
+   ],
+   "quadratic": [
+    "12",
+    "12",
+    "0"
+   ],
+   "formula": "12n\u00b2 + 12n",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "tunnels_closed": {
+   "terms": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quadratic": [
+    "0",
+    "0",
+    "0"
+   ],
+   "formula": "0",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "tunnels_open": {
+   "terms": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "quadratic": [
+    "0",
+    "0",
+    "0"
+   ],
+   "formula": "0",
+   "from_n": 0,
+   "checked_on_n": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "distinct_closed": {
+   "terms": [
+    1,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "quadratic": [
+    "0",
+    "0",
+    "3"
+   ],
+   "formula": "3",
+   "from_n": 1,
+   "checked_on_n": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  },
+  "distinct_open": {
+   "terms": [
+    1,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "quadratic": [
+    "0",
+    "0",
+    "3"
+   ],
+   "formula": "3",
+   "from_n": 1,
+   "checked_on_n": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "fails": [],
+   "status": "fit, not proved"
+  }
+ }
+}
