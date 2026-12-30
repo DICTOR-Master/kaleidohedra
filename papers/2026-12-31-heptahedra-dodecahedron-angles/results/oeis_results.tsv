@@ -1,0 +1,18 @@
+a(n) n=0..7	162,648,1596,2844,4788,7176,9624,12936	none
+a(n) n=1..8	648,1596,2844,4788,7176,9624,12936,16692	none
+a(n)/6 n=0..7	27,108,266,474,798,1196,1604,2156	none
+F(n) n=0..7	162,684,1668,2976,4992,7356,9972,13392	none
+F(n)/6 n=0..7	27,114,278,496,832,1226,1662,2232	none
+Psi(n) n=0..7	2,7,13,21,31,45,53,73	none
+X(n) n=1..8	36,72,132,204,180,348,456,420	none
+X(n)/12 n=1..8	3,6,11,17,15,29,38,35	none
+X_lin(n)/12 n=1..8	3,5,8,13,12,17,25,18	none
+(X-X_lin)(n)/12 n=2..9	1,3,4,3,12,13,17,13	none
+L(n) n=4..11	1,1,1,0,2,2,3,1	none
+A(n) n=7..14	1,1,1,2,2,1,4,3	A356320 Length of the common prefix in binary expansions of n and A332221(n) =
+B(n) n=3..10	1,3,4,4,6,6,8,10	none
+C(n) n=1..8	2,4,5,7,6,10,11,8	none
+E(n) n=3..10	1,2,1,1,4,1,3,3	A019474 Continued fraction expansion of W(1), where W(x) is the Lambert W func | A368202 Least k such that 6*n*k+1 is a prime. | A179616 Continued fraction for 5^(1/4).
+control squares	1,4,9,16,25,36,49,64	A000290 The squares: a(n) = n^2. | A003132 Sum of squares of digits of n. | A057147 a(n) = n times sum of digits of n. | A052041 Squares lacking the digit zero in their decimal expansion. | A061205 a(n) = n times R(n) where R(n) (A004086) is the digit reversal of n. | A048385 In base-10 notation replace digits of n with their squared values (Ver | A357632 Numbers k such that the skew-alternating sum of the prime indices of k | A052046 Squares whose digits occur with the same frequency. | A133819 Triangle whose rows are sequences of increasing squares: 1; 1,4; 1,4,9 | A078255 Squares with distinct digits. To make an infinite sequence, we also in
+A(n) n=7..20	1,1,1,2,2,1,4,3,3,6,5,4,6,5	none
+E(n) n=3..18	1,2,1,1,4,1,3,3,2,3,2,2,5,6,4,1	none
