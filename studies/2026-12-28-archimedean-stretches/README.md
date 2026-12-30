@@ -705,7 +705,7 @@ the partial first run, two families, until the queue job replaces it), tiling_le
 `summary/figures/` caps-platonic, caps-octahedral, caps-icosahedral, caps-leads; `summary/` UNFINISHED-archimedean-stretches-and-caps-3012-0215.pdf.
 Run (compute host, scripts/): `python angle_lemma.py ../results; python snub_dehn.py ../results; python chamfer.py ../results;
 python tiling_leads.py ../results; python tile_search_tetoct.py ../results 3; python check_tiling_row50.py ../results; python render_caps.py ../results ../figures` (families: see its section).
-30 Dec (tie T3): `scripts/t3_isohedral_search.py`, `results/t3_isohedral_search.log`. Run (compute host, scripts/): `T3_TIME=100 python t3_isohedral_search.py ../results 9 10 11 12 13 53 75 50`.
+30 Dec (tie T3): `scripts/t3_isohedral_search.py`, `results/t3_isohedral_search.log`. Run (compute host, scripts/): `T3_TIME=100 python t3_isohedral_search.py ../results 9 10 11 12 13 53 75 50`. Row 75 follow-up: `scripts/t3_row75.py`, `results/t3_row75.log`; run (compute host, scripts/, 26 s): `python t3_row75.py ../results`.
 
 ## T3 TIE: CAPS DECIDED (30 Dec)
 
@@ -713,8 +713,8 @@ PURPOSE. Tie T3 (DICTO 30 Dec, "yes to all ties"; Concordance candidate_ties n =
 parked as undecided for space filling (Concordance .parked.rows: "eight Dehn-zero cap solids undecided ... rows 9-13, 50 and 53,
 75"), possibility and impossibility.
 
-STATUS AT THE START. Row 50 was already decided on 30 Dec (section "Row 50 fills space": exact periodic tiling, confirmed
-independently; known since Damasceno-Engel-Glotzer 2012). Seven remain: rows 9-13 (cube, three caps), 53 (truncated tetrahedron,
+STATUS AT THE START. Row 50 is NOT a result of this tie: it was decided earlier on 30 Dec, before T3 began (section "Row 50
+fills space": exact periodic tiling, confirmed independently; known since Damasceno-Engel-Glotzer 2012). Seven remained for T3: rows 9-13 (cube, three caps), 53 (truncated tetrahedron,
 four caps, C3v, corner towards a hexagon), 75 (truncated octahedron, three caps, C3v). Every necessary test of 29 Dec passes for
 them (edge configurations, length balance, prism sections, Lemma 3).
 
@@ -744,15 +744,13 @@ VERDICTS.
 | 11 | cube, three caps, C2v, prism over an equilateral heptagon | OPEN; the same class EXCLUDED; all axes parallel excluded (29 Dec) |
 | 12 | cube, three caps, C2v, 16/26/12 | OPEN; the same class EXCLUDED |
 | 13 | cube, three caps, C2v, 14/24/12 | OPEN; the same class EXCLUDED |
-| 50 | truncated tetrahedron, four caps, Td | FILLS SPACE (decided 30 Dec, before this tie; known, Damasceno-Engel-Glotzer 2012) |
+| 50 | truncated tetrahedron, four caps, Td | not decided by T3: FILLS SPACE was settled before this tie began (section "Row 50 fills space"; known, Damasceno-Engel-Glotzer 2012) |
 | 53 | truncated tetrahedron, four caps, C3v, 18/30/14 | OPEN; the same class EXCLUDED |
-| 75 | truncated octahedron, three caps, C3v, 24/36/14 | OPEN; the same class EXCLUDED |
+| 75 | truncated octahedron, three caps, C3v, 24/36/14 | DOES NOT FILL SPACE, PROVED (follow-up section "T3 TIE: ROW 75 DECIDED") |
 
-OBSTACLE for the seven. The tilings outside the class are: non-face-to-face tilings (a face covered by parts of several faces, as
+OBSTACLE for rows 9-13 and 53 (row 75: see the follow-up section below). The tilings outside the class are: non-face-to-face tilings (a face covered by parts of several faces, as
 the merged 2e edges of these solids invite), tilings with two or more tile orbits, and stabilisers containing rotations. Each
-needs a neighbour (corona) enumeration with sliding contacts, which is not written; row 75's tilings are further restricted by
-Lemma 3 (every edge 109.47 + 2 x 125.26, as in the truncated octahedron's own tiling, and S has the truncated octahedron's
-14 face normals), a lead for a structural proof that was not completed.
+needs a neighbour (corona) enumeration with sliding contacts, which is not written. (Row 75 was finished from Lemma 3; next section.)
 
 LINK WITH ITEM 1 (corner-cut family, studies/2026-12-30-dodeca-icosa-heptahedra, section "T3 TIE: CORNER-CUT FAMILY"): no cap
 solid is a member of a corner-cut family (members have 7 faces, or 6 at the C and D square ends; the cap solids 8 to 14).
@@ -762,5 +760,43 @@ Delone"; "Minkowski sum of a cube and an equilateral triangle tiles space"): Tet
 covering with tetrahedra; ABCK icosahedral tilings; Gabbrielli-Jiao-Torquato 2012; undecidability of tiling 3D by translates of a
 polycube; multiple tilings in 3D; Garber 2019. Tilings by these seven solids: not found in the sources checked. Credit for the
 method: Poincare's polyhedron theorem; Delone's enumeration of isohedral tilings by face pairings.
+
+With Claude (Anthropic).
+
+## T3 TIE: ROW 75 DECIDED (30 Dec)
+
+PURPOSE. Finish the row 75 lead left open above (DICTO's rule: no incomplete agent work). VERDICT: row 75 (truncated octahedron,
+three caps, C3v, 24/36/14) DOES NOT FILL SPACE, in any way (any number of tile orbits, mirror copies allowed). PROVED: an exact
+local obstruction; the general corona enumeration was not needed.
+
+THE SOLID. S = TO + Delta (Minkowski sum), TO = conv(permutations of (0, +-1, +-2)) (edge e = sqrt 2), Delta the triangle
+(-2/3,1/3,1/3), (1/3,1/3,-2/3), (1/3,-2/3,1/3), whose sides are parallel to edges of TO. S has the 14 normals of TO, the same
+combinatorics (24/36/14) and the same dihedral angles: 109.47 (hexagon/hexagon, 12 edges) and 125.26 (hexagon/square,
+24 edges); 9 edges have length 2e. Faces: T+ and T- (normals +-(1,1,1)): hexagons with sides 2e, e, 2e, e, 2e, e; P (normals
+(1,1,-1) etc.): regular hexagons, side e; N (normals (1,-1,-1) etc.): hexagons with two opposite sides 2e; R (normals e_i):
+2e x e rectangles; Q (normals -e_i): squares, side e. Checked exactly congruent to caps.json row 75 (all 276 corner distances).
+
+PROOF (`scripts/t3_row75.py`, compute host, 26 s, log `results/t3_row75.log`, 17 PASS, FINAL ok).
+1. Lemma 3 (29 Dec, `scripts/angle_lemma.py`): every edge of a tiling by S is 109.47 + 125.26 + 125.26, three tiles.
+2. Face to face: an edge of one tile inside a face of another would carry 180 + 109.47 or 180 + 125.26, leaving less than
+   109.47 for the rest. So each face of S is exactly one face of exactly one neighbour.
+3. Candidates: across face f of S lies a copy gS + t whose congruent face lies on f, normals opposite. All such g (proper and
+   improper) are enumerated exactly (rational matrices). Filter (E): along each edge of f the two dihedral angles are not both
+   109.47 (step 1). Filter (O): the copy has no interior point in common with S. An overlap is removed only with an exact
+   rational point inside both solids (floating LP proposes the point; Fractions check every strict inequality).
+4. Rules: across each T face and each N face exactly ONE candidate remains (T: S -+ (2,2,2); N: a point reflection of S). Rules
+   are invariant under isometries, so they hold at every tile of any tiling.
+5. Forced patch: applying the rules outward from S forces 82 tiles (centres within two diameters of S); no two overlap.
+6. Obstruction: across each of the 9 other faces of S (3 P, 3 R, 3 Q) every candidate (3, 2 and 4 of them) shares an exact
+   interior point with a forced tile. One such face already suffices: the neighbour across it cannot exist, so no tiling
+   contains S.
+CONTROLS (same pipeline, must tile and do): the truncated octahedron (the rules force all 14 neighbours, which is exactly the
+bcc tiling; nothing excluded); TO + segment (1,-1,0) (a zonotope on the same six directions, a parallelohedron with the same
+normals, angles and 2e edges; 6 rules, nothing excluded, the lattice neighbour survives across every face). No known non-tiler
+with this normal fan was available as a negative control; the exclusion itself rests only on the exact interior points printed
+in the log, each checkable by hand.
+
+ROW 75 VERDICT. Does not fill space, PROVED (impossibility). The other cap rows of T3 (9-13, 53) stay OPEN as above. Prior art:
+tilings by this solid, or a proof that it does not tile, not found in the sources checked (library queries above).
 
 With Claude (Anthropic).

@@ -1,0 +1,136 @@
+S = TO + Delta (row 75), H-representation with the 14 normals of the truncated octahedron:
+  T+: (1, 1, 1): h = 3
+  T-: (-1, -1, -1): h = 3
+  P: (1, 1, -1): h = 13/3, (1, -1, 1): h = 13/3, (-1, 1, 1): h = 13/3
+  N: (1, -1, -1): h = 11/3, (-1, 1, -1): h = 11/3, (-1, -1, 1): h = 11/3
+  R: (1, 0, 0): h = 7/3, (0, 1, 0): h = 7/3, (0, 0, 1): h = 7/3
+  Q: (-1, 0, 0): h = 8/3, (0, -1, 0): h = 8/3, (0, 0, -1): h = 8/3
+PASS S: the 24 corners of the H-representation are exactly the extreme points of TO + Delta (hull of the 72 sums)
+PASS S: V/E/F = 24/36/14 (combinatorially the truncated octahedron)
+PASS S: congruent to caps.json row 75 up to scale (all 276 corner distances agree to 1e-6)
+  dihedral angles: cos^2 1/9 sign -1: 12 edges; cos^2 1/3 sign -1: 24 edges
+PASS S: dihedral angles only 109.47 (cos -1/3: hexagon/hexagon, 12 edges) and 125.26 (cos -1/sqrt3: hexagon/square, 24 edges)
+  edges of length 2e (|edge|^2 = 8): ['N/R', 'N/R', 'N/R', 'N/T-', 'N/T-', 'N/T-', 'R/T+', 'R/T+', 'R/T+']
+PASS S: the 9 long edges are exactly 3 x T+/R, 3 x N/T-, 3 x N/R
+  face T+ (1, 1, 1): 6 sides, |side|^2 = [Fraction(2, 1), Fraction(8, 1), Fraction(2, 1), Fraction(8, 1), Fraction(2, 1), Fraction(8, 1)]
+  face T- (-1, -1, -1): 6 sides, |side|^2 = [Fraction(2, 1), Fraction(8, 1), Fraction(2, 1), Fraction(8, 1), Fraction(2, 1), Fraction(8, 1)]
+  face P (1, 1, -1): 6 sides, |side|^2 = [Fraction(2, 1), Fraction(2, 1), Fraction(2, 1), Fraction(2, 1), Fraction(2, 1), Fraction(2, 1)]
+  face P (1, -1, 1): 6 sides, |side|^2 = [Fraction(2, 1), Fraction(2, 1), Fraction(2, 1), Fraction(2, 1), Fraction(2, 1), Fraction(2, 1)]
+  face P (-1, 1, 1): 6 sides, |side|^2 = [Fraction(2, 1), Fraction(2, 1), Fraction(2, 1), Fraction(2, 1), Fraction(2, 1), Fraction(2, 1)]
+  face N (1, -1, -1): 6 sides, |side|^2 = [Fraction(8, 1), Fraction(2, 1), Fraction(2, 1), Fraction(8, 1), Fraction(2, 1), Fraction(2, 1)]
+  face N (-1, 1, -1): 6 sides, |side|^2 = [Fraction(2, 1), Fraction(2, 1), Fraction(8, 1), Fraction(2, 1), Fraction(2, 1), Fraction(8, 1)]
+  face N (-1, -1, 1): 6 sides, |side|^2 = [Fraction(2, 1), Fraction(8, 1), Fraction(2, 1), Fraction(2, 1), Fraction(8, 1), Fraction(2, 1)]
+  face R (1, 0, 0): 4 sides, |side|^2 = [Fraction(8, 1), Fraction(2, 1), Fraction(8, 1), Fraction(2, 1)]
+  face R (0, 1, 0): 4 sides, |side|^2 = [Fraction(2, 1), Fraction(8, 1), Fraction(2, 1), Fraction(8, 1)]
+  face R (0, 0, 1): 4 sides, |side|^2 = [Fraction(8, 1), Fraction(2, 1), Fraction(8, 1), Fraction(2, 1)]
+  face Q (-1, 0, 0): 4 sides, |side|^2 = [Fraction(2, 1), Fraction(2, 1), Fraction(2, 1), Fraction(2, 1)]
+  face Q (0, -1, 0): 4 sides, |side|^2 = [Fraction(2, 1), Fraction(2, 1), Fraction(2, 1), Fraction(2, 1)]
+  face Q (0, 0, -1): 4 sides, |side|^2 = [Fraction(2, 1), Fraction(2, 1), Fraction(2, 1), Fraction(2, 1)]
+PASS S: every P, N, R, Q face is centrally symmetric (about its centre)
+PASS S: the T- face is the T+ face moved by -w, w = (2,2,2)  (so S - w across T-)
+PASS (T): S has symmetry group of order 6 (C3v); the in-plane symmetries of the 2,1,2,1,2,1 hexagon keeping its normal: 6, all symmetries of S
+  (the 2,1,2,1,2,1 hexagon has exactly 6 symmetries (D3, sides alternate 2e, e), so the full isometry group of its plane keeping it and its normal is these 6, all in O_h; any tile across T- is S + t with T+ + t = T-, t = -w)
+  N/R pairs with a 2e edge: [((1, -1, -1), (1, 0, 0)), ((-1, 1, -1), (0, 1, 0)), ((-1, -1, 1), (0, 0, 1))]
+PASS (N): both maps with n_N -> -n_N, e_R -> -e_R send S to -S (one is -I, the other -I times a mirror of S)
+  (any tile across an N face has its N face there and, at the face's 2e side shared with a T- face, its R face in the plane of the translate's R face, normal -e_R; so its linear part is one of these, up to the C3v of S, which permutes the N/R pairs)
+PASS CONTROL truncated octahedron: combinatorially the truncated octahedron, dihedral angles 109.47 and 125.26 only (so (L3), (F) apply)
+  CONTROL truncated octahedron face T+ (1, 1, 1): face maps after (E) 48, overlapping S (exact) 0, distinct candidate tiles 1
+  CONTROL truncated octahedron face P (1, 1, -1): face maps after (E) 48, overlapping S (exact) 0, distinct candidate tiles 1
+  CONTROL truncated octahedron face P (1, -1, 1): face maps after (E) 48, overlapping S (exact) 0, distinct candidate tiles 1
+  CONTROL truncated octahedron face N (1, -1, -1): face maps after (E) 48, overlapping S (exact) 0, distinct candidate tiles 1
+  CONTROL truncated octahedron face P (-1, 1, 1): face maps after (E) 48, overlapping S (exact) 0, distinct candidate tiles 1
+  CONTROL truncated octahedron face N (-1, 1, -1): face maps after (E) 48, overlapping S (exact) 0, distinct candidate tiles 1
+  CONTROL truncated octahedron face N (-1, -1, 1): face maps after (E) 48, overlapping S (exact) 0, distinct candidate tiles 1
+  CONTROL truncated octahedron face T- (-1, -1, -1): face maps after (E) 48, overlapping S (exact) 0, distinct candidate tiles 1
+  CONTROL truncated octahedron face R (1, 0, 0): face maps after (E) 48, overlapping S (exact) 0, distinct candidate tiles 1
+  CONTROL truncated octahedron face Q (-1, 0, 0): face maps after (E) 48, overlapping S (exact) 0, distinct candidate tiles 1
+  CONTROL truncated octahedron face R (0, 1, 0): face maps after (E) 48, overlapping S (exact) 0, distinct candidate tiles 1
+  CONTROL truncated octahedron face Q (0, -1, 0): face maps after (E) 48, overlapping S (exact) 0, distinct candidate tiles 1
+  CONTROL truncated octahedron face R (0, 0, 1): face maps after (E) 48, overlapping S (exact) 0, distinct candidate tiles 1
+  CONTROL truncated octahedron face Q (0, 0, -1): face maps after (E) 48, overlapping S (exact) 0, distinct candidate tiles 1
+  CONTROL truncated octahedron: rules (unique neighbour) for faces: T+(1, 1, 1), P(1, 1, -1), P(1, -1, 1), N(1, -1, -1), P(-1, 1, 1), N(-1, 1, -1), N(-1, -1, 1), T-(-1, -1, -1), R(1, 0, 0), Q(-1, 0, 0), R(0, 1, 0), Q(0, -1, 0), R(0, 0, 1), Q(0, 0, -1)
+  CONTROL truncated octahedron: forced patch (rules applied, tile centres within 2 diameters of S): 113 tiles; overlapping pairs: 0
+PASS CONTROL truncated octahedron (must tile): nothing excluded, no forced overlap, and the lattice neighbour S + 2(c_f - c_S) survives across every face  rules 14
+PASS CONTROL TO + segment (1,-1,0): combinatorially the truncated octahedron, dihedral angles 109.47 and 125.26 only (so (L3), (F) apply)
+  CONTROL TO + segment (1,-1,0) face T+ (1, 1, 1): face maps after (E) 8, overlapping S (exact) 0, distinct candidate tiles 1
+  CONTROL TO + segment (1,-1,0) face P (1, 1, -1): face maps after (E) 8, overlapping S (exact) 0, distinct candidate tiles 1
+  CONTROL TO + segment (1,-1,0) face P (1, -1, 1): face maps after (E) 24, overlapping S (exact) 0, distinct candidate tiles 3
+  CONTROL TO + segment (1,-1,0) face N (1, -1, -1): face maps after (E) 24, overlapping S (exact) 0, distinct candidate tiles 3
+  CONTROL TO + segment (1,-1,0) face P (-1, 1, 1): face maps after (E) 24, overlapping S (exact) 0, distinct candidate tiles 3
+  CONTROL TO + segment (1,-1,0) face N (-1, 1, -1): face maps after (E) 24, overlapping S (exact) 0, distinct candidate tiles 3
+  CONTROL TO + segment (1,-1,0) face N (-1, -1, 1): face maps after (E) 8, overlapping S (exact) 0, distinct candidate tiles 1
+  CONTROL TO + segment (1,-1,0) face T- (-1, -1, -1): face maps after (E) 8, overlapping S (exact) 0, distinct candidate tiles 1
+  CONTROL TO + segment (1,-1,0) face R (1, 0, 0): face maps after (E) 32, overlapping S (exact) 0, distinct candidate tiles 4
+  CONTROL TO + segment (1,-1,0) face Q (-1, 0, 0): face maps after (E) 32, overlapping S (exact) 0, distinct candidate tiles 4
+  CONTROL TO + segment (1,-1,0) face R (0, 1, 0): face maps after (E) 32, overlapping S (exact) 0, distinct candidate tiles 4
+  CONTROL TO + segment (1,-1,0) face Q (0, -1, 0): face maps after (E) 32, overlapping S (exact) 0, distinct candidate tiles 4
+  CONTROL TO + segment (1,-1,0) face R (0, 0, 1): face maps after (E) 8, overlapping S (exact) 0, distinct candidate tiles 1
+  CONTROL TO + segment (1,-1,0) face Q (0, 0, -1): face maps after (E) 8, overlapping S (exact) 0, distinct candidate tiles 1
+  CONTROL TO + segment (1,-1,0): rules (unique neighbour) for faces: T+(1, 1, 1), P(1, 1, -1), N(-1, -1, 1), T-(-1, -1, -1), R(0, 0, 1), Q(0, 0, -1)
+  CONTROL TO + segment (1,-1,0): forced patch (rules applied, tile centres within 2 diameters of S): 37 tiles; overlapping pairs: 0
+  CONTROL TO + segment (1,-1,0) face P (1, -1, 1): candidates 3, left after the forced patch 3
+  CONTROL TO + segment (1,-1,0) face N (1, -1, -1): candidates 3, left after the forced patch 3
+  CONTROL TO + segment (1,-1,0) face P (-1, 1, 1): candidates 3, left after the forced patch 3
+  CONTROL TO + segment (1,-1,0) face N (-1, 1, -1): candidates 3, left after the forced patch 3
+  CONTROL TO + segment (1,-1,0) face R (1, 0, 0): candidates 4, left after the forced patch 3
+  CONTROL TO + segment (1,-1,0) face Q (-1, 0, 0): candidates 4, left after the forced patch 3
+  CONTROL TO + segment (1,-1,0) face R (0, 1, 0): candidates 4, left after the forced patch 3
+  CONTROL TO + segment (1,-1,0) face Q (0, -1, 0): candidates 4, left after the forced patch 3
+PASS CONTROL TO + segment (1,-1,0) (must tile): nothing excluded, no forced overlap, and the lattice neighbour S + 2(c_f - c_S) survives across every face  rules 6
+PASS row 75: combinatorially the truncated octahedron, dihedral angles 109.47 and 125.26 only
+  row 75 face T+ (1, 1, 1): face maps after (E) 6, overlapping S (exact) 0, distinct candidate tiles 1
+  row 75 face P (1, 1, -1): face maps after (E) 18, overlapping S (exact) 0, distinct candidate tiles 3
+  row 75 face P (1, -1, 1): face maps after (E) 18, overlapping S (exact) 0, distinct candidate tiles 3
+  row 75 face N (1, -1, -1): face maps after (E) 6, overlapping S (exact) 0, distinct candidate tiles 1
+  row 75 face P (-1, 1, 1): face maps after (E) 18, overlapping S (exact) 0, distinct candidate tiles 3
+  row 75 face N (-1, 1, -1): face maps after (E) 6, overlapping S (exact) 0, distinct candidate tiles 1
+  row 75 face N (-1, -1, 1): face maps after (E) 6, overlapping S (exact) 0, distinct candidate tiles 1
+  row 75 face T- (-1, -1, -1): face maps after (E) 6, overlapping S (exact) 0, distinct candidate tiles 1
+  row 75 face R (1, 0, 0): face maps after (E) 12, overlapping S (exact) 0, distinct candidate tiles 2
+  row 75 face Q (-1, 0, 0): face maps after (E) 24, overlapping S (exact) 0, distinct candidate tiles 4
+  row 75 face R (0, 1, 0): face maps after (E) 12, overlapping S (exact) 0, distinct candidate tiles 2
+  row 75 face Q (0, -1, 0): face maps after (E) 24, overlapping S (exact) 0, distinct candidate tiles 4
+  row 75 face R (0, 0, 1): face maps after (E) 12, overlapping S (exact) 0, distinct candidate tiles 2
+  row 75 face Q (0, 0, -1): face maps after (E) 24, overlapping S (exact) 0, distinct candidate tiles 4
+  row 75: rules (unique neighbour) for faces: T+(1, 1, 1), N(1, -1, -1), N(-1, 1, -1), N(-1, -1, 1), T-(-1, -1, -1)
+  row 75: forced patch (rules applied, tile centres within 2 diameters of S): 82 tiles; overlapping pairs: 0
+    face P(1, 1, -1): candidate with X's face P(-1, 1, 1) on it shares the interior point ('2676784/991637', '29/6', '-8/3') with a forced tile
+    face P(1, 1, -1): candidate with X's face P(-1, 1, 1) on it shares the interior point ('7/3', '29/6', '-3273038/991637') with a forced tile
+    face P(1, 1, -1): candidate with X's face P(-1, 1, 1) on it shares the interior point ('7/3', '29/6', '-3273038/991637') with a forced tile
+  row 75 face P (1, 1, -1): candidates 3, left after the forced patch 0
+    face P(1, -1, 1): candidate with X's face P(-1, 1, 1) on it shares the interior point ('2676784/991637', '-31/6', '7/3') with a forced tile
+    face P(1, -1, 1): candidate with X's face P(-1, 1, 1) on it shares the interior point ('7/3', '-31/6', '408898/137801') with a forced tile
+    face P(1, -1, 1): candidate with X's face P(-1, 1, 1) on it shares the interior point ('7/3', '-31/6', '408898/137801') with a forced tile
+  row 75 face P (1, -1, 1): candidates 3, left after the forced patch 0
+    face P(-1, 1, 1): candidate with X's face P(-1, 1, 1) on it shares the interior point ('-8/3', '29/6', '408898/137801') with a forced tile
+    face P(-1, 1, 1): candidate with X's face P(-1, 1, 1) on it shares the interior point ('-417908/137801', '29/6', '7/3') with a forced tile
+    face P(-1, 1, 1): candidate with X's face P(-1, 1, 1) on it shares the interior point ('-8/3', '29/6', '408898/137801') with a forced tile
+  row 75 face P (-1, 1, 1): candidates 3, left after the forced patch 0
+    face R(1, 0, 0): candidate with X's face R(0, 0, 1) on it shares the interior point ('13/3', '0', '-1/3') with a forced tile
+    face R(1, 0, 0): candidate with X's face R(0, 0, 1) on it shares the interior point ('13/3', '0', '-1/3') with a forced tile
+  row 75 face R (1, 0, 0): candidates 2, left after the forced patch 0
+    face Q(-1, 0, 0): candidate with X's face Q(0, 0, -1) on it shares the interior point ('-693510/137801', '1/3', '-13/6') with a forced tile
+    face Q(-1, 0, 0): candidate with X's face Q(0, 0, -1) on it shares the interior point ('-693510/137801', '-13/6', '1/3') with a forced tile
+    face Q(-1, 0, 0): candidate with X's face Q(0, 0, -1) on it shares the interior point ('-693510/137801', '17/6', '1/3') with a forced tile
+    face Q(-1, 0, 0): candidate with X's face Q(0, 0, -1) on it shares the interior point ('-31/6', '128791/275602', '-13/6') with a forced tile
+  row 75 face Q (-1, 0, 0): candidates 4, left after the forced patch 0
+    face R(0, 1, 0): candidate with X's face R(0, 0, 1) on it shares the interior point ('1/3', '5541721/937577', '991637/564719') with a forced tile
+    face R(0, 1, 0): candidate with X's face R(0, 0, 1) on it shares the interior point ('0', '13/3', '-1/3') with a forced tile
+  row 75 face R (0, 1, 0): candidates 2, left after the forced patch 0
+    face Q(0, -1, 0): candidate with X's face Q(0, 0, -1) on it shares the interior point ('-13/6', '-693510/137801', '1/3') with a forced tile
+    face Q(0, -1, 0): candidate with X's face Q(0, 0, -1) on it shares the interior point ('164831/826806', '-31/6', '-13/6') with a forced tile
+    face Q(0, -1, 0): candidate with X's face Q(0, 0, -1) on it shares the interior point ('164831/826806', '-31/6', '-13/6') with a forced tile
+    face Q(0, -1, 0): candidate with X's face Q(0, 0, -1) on it shares the interior point ('-137801/564719', '-5709203/937577', '7/3') with a forced tile
+  row 75 face Q (0, -1, 0): candidates 4, left after the forced patch 0
+    face R(0, 0, 1): candidate with X's face R(0, 0, 1) on it shares the interior point ('1/3', '853836/937577', '3815232/564719') with a forced tile
+    face R(0, 0, 1): candidate with X's face R(0, 0, 1) on it shares the interior point ('0', '-1/3', '13/3') with a forced tile
+  row 75 face R (0, 0, 1): candidates 2, left after the forced patch 0
+    face Q(0, 0, -1): candidate with X's face Q(0, 0, -1) on it shares the interior point ('164831/826806', '-13/6', '-31/6') with a forced tile
+    face Q(0, 0, -1): candidate with X's face Q(0, 0, -1) on it shares the interior point ('-13/6', '1/3', '-693510/137801') with a forced tile
+    face Q(0, 0, -1): candidate with X's face Q(0, 0, -1) on it shares the interior point ('164831/826806', '17/6', '-31/6') with a forced tile
+    face Q(0, 0, -1): candidate with X's face Q(0, 0, -1) on it shares the interior point ('1/3', '-13/6', '-693510/137801') with a forced tile
+  row 75 face Q (0, 0, -1): candidates 4, left after the forced patch 0
+PASS row 75 RULES: the tile across each T face and each N face is unique
+PASS row 75: the forced patch has no overlapping pair (the rules are consistent with each other)
+PASS row 75 EXCLUDED: across the faces ['P(1, 1, -1)', 'P(1, -1, 1)', 'P(-1, 1, 1)', 'R(1, 0, 0)', 'Q(-1, 0, 0)', 'R(0, 1, 0)', 'Q(0, -1, 0)', 'R(0, 0, 1)', 'Q(0, 0, -1)'] of S every candidate tile shares an exact interior point with a forced tile; one such face suffices: S does not tile space  9 of 9 open faces dead
+FINAL ok
