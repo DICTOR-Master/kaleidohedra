@@ -1,5 +1,9 @@
-import Mathlib
-import HeptahedraLadder.FreeDiag
+module
+
+public import Mathlib
+public import HeptahedraLadder.FreeDiag
+
+@[expose] public section
 
 /-!
 # A second grouping of the truncated-octahedron tiling into clusters of eight (Proposition 3 of "From Cube to C60")

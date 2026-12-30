@@ -1,6 +1,10 @@
-import Mathlib
-import DehnCanon.DehnCanon1
-import HeptahedraLadder.C60Dehn
+module
+
+public import Mathlib
+public import DehnCanon.DehnCanon1
+public import HeptahedraLadder.C60Dehn
+
+@[expose] public section
 
 /-!
 # The flat T, C and D pieces have non-zero Dehn invariants (Theorem 6 of "From Cube to C60")

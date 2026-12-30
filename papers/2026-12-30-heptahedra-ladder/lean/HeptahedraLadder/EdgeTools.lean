@@ -1,5 +1,9 @@
-import Mathlib
-import DehnCanon.Dehn5Edges
+module
+
+public import Mathlib
+public import DehnCanon.Dehn5Edges
+
+@[expose] public section
 
 /-!
 # Tools for reading the edges of a convex solid from its corners and faces

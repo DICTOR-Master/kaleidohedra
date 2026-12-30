@@ -1,5 +1,9 @@
-import Mathlib
-import HeptahedraLadder.QSymm
+module
+
+public import Mathlib
+public import HeptahedraLadder.QSymm
+
+@[expose] public section
 
 /-!
 # Exact arithmetic in ℚ(√5) for certificates, and the DICTO Heptahedron of a tetrahedron

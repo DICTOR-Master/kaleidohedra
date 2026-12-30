@@ -1,0 +1,814 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+# formalization.yaml v0.4
+version: "v0.4"
+
+project:
+  name: "From Cube to C60: half-cubes and the lattice ladder Z^3, bcc, fcc; twenty C60 Heptahedra fill the truncated icosahedron; the C60 Heptahedron and five flat pieces have no lattice-periodic tiling"
+  description: >-
+    The statements of DICTO's paper From Cube to C60: Heptahedra That Fill
+    the Truncated Octahedron and the Truncated Icosahedron, in Lean 4 with
+    Mathlib, 109 compared theorems. The half-cube Q (the unit cube cut by the
+    hexagonal plane square to a body diagonal; Goldberg's 7-XVII in its cube
+    case): eight make the truncated octahedron, the Voronoi cell of the bcc
+    lattice B, and the cube tiling cut toward the corners in B is the
+    truncated-octahedron tiling; Q is achiral and its symmetries are the six
+    coordinate permutations; the free-diagonal tilings are uncountably many,
+    also up to congruence, and exactly four are face-to-face; a second
+    grouping into boxes; the grand cube [-1,1]^3 of sixteen halves; the
+    volumes. The ladder Z^3 > B > F (indices, quotients, B = 4F*, F = 4B*):
+    two T pieces make the primitive cell R4 of B and eight make the rhombic
+    dodecahedron, the Voronoi cell of F; no additive map carries (Z^3, B)
+    onto (B, F); the Bain map carries B onto F; the rhombic-dodecahedron
+    grouping is not a regrouping of the pair-hull tiling. For the cube,
+    icosahedron and dodecahedron pieces: no fourth vector (zonotope route);
+    the bodies are pitted, not convex and no Voronoi cell (corner route);
+    and no tiling by closed tiles, periodic or not, has every copy of a
+    piece both in a whole body round its kept corner and in a
+    parallelepiped with one other convex tile (Theorem 3). Twenty directly
+    congruent C60 Heptahedra make the truncated icosahedron (Theorem 4). The
+    Dehn invariants of the edge lists of the C60 Heptahedron and of the flat
+    T, C, D pieces (C and D at two depths) are not zero, and none of these
+    solids, at any size and in any position, has a lattice-periodic tiling
+    of space by congruent copies, mirror images allowed (Theorems 5 and 6,
+    periodic case). Not formalised: tilings of any kind, periodic or not,
+    which rest on Debrunner's theorem (1980). The definitions of filling
+    space are those of DICTO's Goldberg Revisited Part II entry, word for
+    word.
+  authors:
+    - "DICTO"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "DICTO"
+
+classification:
+  arxiv: ["math.MG"]
+  msc2020: ["52C22", "52B10", "52B45"]
+
+sources:
+  - title: "From Cube to C60: Heptahedra That Fill the Truncated Octahedron and the Truncated Icosahedron (draft of 30 December 2026; Propositions 1 to 5, Theorems 1 to 6, Corollary 1)"
+    authors:
+      - "DICTO"
+    type: "paper"
+    location: "not yet released (paper number, version and DICTO DOI to be added at release)"
+    relationship: "formalizes"
+    note: >-
+      Formalised: Propositions 1 to 5 (Proposition 5 by both routes, within
+      them), Theorems 1 to 4, Corollary 1, and Theorems 5 and 6 for
+      lattice-periodic tilings (correspondence table in README.md, every
+      claim in CLAIMS.md). Not formalised: tilings of any kind, periodic or
+      not (Debrunner's theorem); that each edge list is that of its solid is
+      a library lemma used in the proofs of the compared no-tiling theorems,
+      not compared; the identification of the free-diagonal tiles with the
+      halves of unit cubes (library); Proposition 4(a) for affine maps (by
+      hand from the additive statement); the corner, face and edge counts;
+      the volume and face count of the C60 Heptahedron; Propositions 6, 7
+      and 8.
+    license: "CC-BY-SA-4.0"
+    author_endorsement: "participated"
+  - title: "On the space-filling heptahedra"
+    authors:
+      - "M. Goldberg"
+    type: "paper"
+    location: "Geom. Dedicata 7 (1978) 175-184"
+    relationship: "background"
+    note: "7-XVI and 7-XVII: a plane through the centre of a parallelepiped divides it into two congruent space-fillers; the half-cube Q is 7-XVII in its cube case."
+    author_endorsement: "n/a"
+  - title: "The DICTO Heptahedra (paper #126)"
+    authors:
+      - "DICTO"
+    id: "doi:10.5281/zenodo.24698637"
+    type: "paper"
+    location: "https://doi.org/10.5281/zenodo.24698637"
+    relationship: "background"
+    note: "The pieces as halves of parallelepipeds; its Lean module Halves is carried over here (same definitions and proofs; namespace DictoHeptahedra)."
+    license: "CC-BY-SA-4.0"
+    author_endorsement: "participated"
+  - title: "Goldberg's Space-Fillers Revisited: Knowns and Unknowns. Part II: The Hexahedra (paper #134)"
+    authors:
+      - "DICTO"
+    id: "doi:10.5281/zenodo.24992920"
+    type: "paper"
+    location: "https://doi.org/10.5281/zenodo.24992920"
+    relationship: "background"
+    note: "The definitions of filling space and the theorem that a convex polytope with a lattice-periodic tiling by congruent copies has Dehn invariant zero (periodicTiling_dehnSet), copied unchanged."
+    license: "CC-BY-SA-4.0"
+    author_endorsement: "participated"
+  - title: "Über Zerlegungsgleichheit von Pflasterpolyedern mit Würfeln"
+    authors:
+      - "H. E. Debrunner"
+    id: "doi:10.1007/BF01235384"
+    type: "paper"
+    location: "Arch. Math. 35 (1980) 583-587"
+    relationship: "background"
+    note: "A polyhedron that tiles space, periodically or not, has Dehn invariant zero. The paper uses it for tilings of any kind; it is not formalised here, and the entry proves only the lattice-periodic case (through periodicTiling_dehnSet). DEBRUNNER-SCOPE.md sizes a formalisation."
+    author_endorsement: "n/a"
+  - title: "The nature of martensite"
+    authors:
+      - "E. C. Bain"
+    type: "paper"
+    location: "Trans. AIME 70 (1924) 25-47"
+    relationship: "background"
+    note: "The Bain map carrying bcc onto fcc (bain_B_onto_F)."
+    author_endorsement: "n/a"
+  - title: "Nouvelles applications des paramètres continus à la théorie des formes quadratiques"
+    authors:
+      - "G. Voronoi"
+    type: "paper"
+    location: "J. Reine Angew. Math. 134 (1908) 198-287"
+    relationship: "background"
+    note: "The truncated octahedron and the rhombic dodecahedron as Voronoi cells of the bcc and fcc lattices (with Fedorov 1885); TO_eq_voronoi and RD_eq_voronoi prove these instances."
+    author_endorsement: "n/a"
+
+related_formalizations:
+  - id: "PALOMAR-2026-12-12-000015"
+    relationship: "other"
+    note: "DICTO's Goldberg Revisited Part II entry (goldberg-revisited-part2-lean). Shared: the definitions Space, IsConvexBody and IsTiling, word for word, the hypotheses of its periodicTiling_dehnSet in the six no-tiling theorems, and that theorem with its definitions, copied unchanged into the library (compared there, not here). New here: the Dehn invariants of the C60 Heptahedron and the flat pieces and their no-tiling theorems."
+  - id: "PALOMAR-2026-12-06-000062"
+    relationship: "other"
+    note: "DICTO's Goldberg Revisited Part I entry (goldberg-revisited-lean), where IsConvexBody and IsTiling were first stated; carried here through Part II, unchanged."
+  - id: "PALOMAR-2026-11-20-000003"
+    relationship: "other"
+    note: "DICTO's entry on Hilbert's third problem (dehn-canon-lean). Shared: seventeen of its modules, unchanged in DehnCanon/ (the Dehn invariant of a set, its edge reading and the angle lemmas), used in the library. New here: the edge certificates of six solids and their Dehn invariants."
+  - id: "PALOMAR-2026-12-04-000069"
+    relationship: "other"
+    note: "DICTO's #126 entry (heptahedra-carbon-cages-lean). Shared: its module Halves (a parallelepiped is its two halves, the second the point reflection of the first), same definitions and proofs, namespace DictoHeptahedra. New here: the lattice ladder, the regroupings and the impossibility theorems."
+  - id: "PALOMAR-2026-12-18-000123"
+    relationship: "other"
+    note: "DICTO's #136 entry (dicto-heptahedra-networks-lean), on the same family of pieces; no definition or module is shared."
+
+status:
+  scope: >-
+    Formalised, 109 compared theorems in the namespace DictoCubeC60: index_B,
+    index_F, relIndex_F_B, quotB_nonempty, quotF_nonempty, quotients_not_iso,
+    B_eq_four_dual_F, F_eq_four_dual_B, no_ladder_map, bain_B_onto_F,
+    bain_Z3_not_B, TO_eq_iUnion, sQ_interior_disjoint, TO_eq_voronoi,
+    cube_corners, cubeZ_eq_halves, halves_interior_disjoint, TOat_eq_iUnion,
+    TOat_cover, TOat_interior_disjoint, perm_Q, Q_achiral,
+    half_directly_congruent, grandCube_eq_iUnion, grand_interior_disjoint,
+    inner_eq_sQ, outer_eq, vS_mem_B, outer_subset_TOat, F2F.theorem1_ncard,
+    F2F.theorem1_eq, C60Cover.TI_eq_iUnion, C60Cover.interior_disjoint,
+    C60Cover.directly_congruent, Dehn.theta1_eq, Dehn.theta2_eq,
+    Dehn.dehn_c60Heptahedron, Dehn.dehn_c60Heptahedron_ne_zero,
+    Dehn.dehn_flatT, Dehn.dehn_flatT_ne_zero, Dehn.dehn_flatC,
+    Dehn.dehn_flatC_ne_zero, Dehn.dehn_flatD, Dehn.dehn_flatD_ne_zero,
+    Dehn.theta2_not_ratPi, Dehn.dehn_flatCDeep, Dehn.dehn_flatCDeep_ne_zero,
+    Dehn.dehn_flatDDeep, Dehn.dehn_flatDDeep_ne_zero,
+    Tiling.c60Heptahedron_no_periodicTiling, Tiling.flatT_no_periodicTiling,
+    Tiling.flatC_no_periodicTiling, Tiling.flatD_no_periodicTiling,
+    Tiling.flatCDeep_no_periodicTiling, Tiling.flatDDeep_no_periodicTiling,
+    symm_Q_eq_perm, card_symm_Q, F2F.four_choices, F2F.tilings_uncountable,
+    F2F.uncountable_up_to_congruence, F2F.TO_cluster_forces, box_eq_iUnion,
+    box_halves_TO, box_eq_image, boxShift_eq, box_cover,
+    box_interior_disjoint, box_ne_TOat, box_lower, R4_eq_union,
+    R4_half2_eq_refl, d_basis_B, R4_cover, R4_interior_disjoint,
+    RD_eq_iUnion, tHalf_interior_disjoint, RD_eq_voronoi, rd_not_regrouping,
+    Bstar_eq, Z3_ne_smul_Bstar, volume_Q, volume_halfZ, volume_TO,
+    volume_TOat, outer_one_eighth, volume_box, volume_grandCube,
+    volume_grand_sum, volume_tHalf, volume_R4, volume_RD, no_fourth_C,
+    no_fourth_I, no_fourth_D, fourth_T, bodyD_pitted, bodyD_not_convex,
+    bodyD_ne_voronoi, bodyI_pitted, bodyI_not_convex, bodyI_ne_voronoi,
+    bodyC_pitted, bodyC_not_convex, bodyC_ne_voronoi, half_lemma_affine,
+    card_le_three_of_discrete, theorem3_D, theorem3_I, theorem3_C. Theorem 3
+    uses its own notion of tiling (closed tiles covering space, distinct
+    tiles with disjoint interiors; no convexity, countability or local
+    finiteness assumed); the no-tiling theorems use IsTiling of the Part II
+    entry (convex body, countably many isometric copies, cover, pairwise
+    disjoint interiors, locally finite), for every lattice basis, size and
+    position. Not formalised: tilings of any kind, periodic or not (Debrunner
+    1980); that each edge list is that of its solid (library lemmas
+    FlatEdges.dehnSet_c60, dehnSet_fT, dehnSet_fC, dehnSet_fC2, dehnSet_fD,
+    dehnSet_fD2, c60Set_eq_c60Heptahedron, used in the proofs of the compared
+    no-tiling theorems, which are stated for the solids); that the
+    free-diagonal tiles are halves of unit cubes (library lemmas
+    F2F.piece_true_eq_halfZ, F2F.piece_false_eq_halfZ); that no box is a
+    truncated octahedron beyond the box at the origin, and that [-1,1]^2 x
+    [0,1] is the image of the box [0,2]^2 x [0,1] under a tiling symmetry (by
+    hand); Proposition 4(a) for affine maps (by hand from no_ladder_map) and
+    that the rhombic-dodecahedron pieces of Proposition 4(b) tile space; the
+    corner, face and edge counts of the truncated octahedron and the rhombic
+    dodecahedron; the face and corner counts, volume and mirrors of the C60
+    Heptahedron; Propositions 6, 7 and 8; the flat dissections beyond their
+    Dehn invariants; other groupings of eight for C, I, D (open in the paper).  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["Claude Opus (Anthropic)"]
+      framework: "Claude Code (Opus)"
+      tool_setup: >-
+        A Claude Code agent wrote the Lean statements and proofs in a terminal
+        session, compiling with Lake against Mathlib v4.35.0-rc2 on a Linux
+        workstation; exact certificates over Q(sqrt 5) and Q(sqrt 2)
+        generated by Python scripts (gen/) and checked in Lean by
+        decide +kernel; plain Mathlib tactics otherwise.
+      cost:
+        wall_time: "30 and 31 December 2026"
+        spend_usd: "subscription-based"
+        hardware: "local Linux workstation"
+      prompting_notes: >-
+        DICTO set the project, the questions and the names; the agent
+        followed the paper statement by statement, with milestone builds and
+        negative controls.
+  spend_usd: "subscription-based"
+  notes: >-
+    DICTO directed the work; the Lean statements and proofs were written by
+    the agent. Every milestone was checked by a Lake build and by #print
+    axioms (only propext, Classical.choice and Quot.sound). No independent
+    human line-by-line audit of the Lean code has been made.
+
+fidelity:
+  divergences: >-
+    (1) Coordinates: Q = [0,1]^3 with x + y + z <= 3/2; TO = [-1,1]^3 with
+    |x| + |y| + |z| <= 3/2; B = the integer points with all coordinates of
+    one parity, F = the even points with coordinate sum divisible by 4; the
+    icosahedron with corners the cyclic permutations of (0, +-1, +-phi); the
+    paper's diagonals d1, ..., d4 are d 0, ..., d 3. (2) Face-to-face
+    (Theorem 1) is defined by exposed faces (the empty set counts); for
+    convex polytopes these are the faces. (3) Proposition 4(a) is stated for
+    additive maps with two hypotheses (d 0 is the image of an integer point;
+    B goes into F); the affine case follows by hand. (4) The Dehn statements
+    of Theorems 5 and 6 are about edge lists given as data (length, interior
+    dihedral angle); the no-tiling statements are about the solids, and the
+    link (the edge list of each solid) is a library lemma. (5) Theorems 5
+    and 6 are formalised for lattice-periodic tilings only: finitely many
+    placed copies moved by every vector of a lattice; Debrunner's theorem
+    for tilings of any kind is not formalised. (6) Theorem 3 is stated for
+    families of closed tiles covering space with disjoint interiors, any
+    index type, with at least one tile a copy of a piece (copies by any
+    isometry, mirror images allowed); a parallelepiped is the image of the
+    unit cube under an invertible affine map. (7) Proposition 5 (corner
+    route): for every set of sites and every site. (8) Proposition 3 is
+    proved for all boxes, where the paper's script checked 45.
+
+review:
+  status: "self-assessed"
+  reviewers:
+    - "none"
+  notes: >-
+    The statement file was compared with the paper (correspondence table in
+    README.md, every claim in CLAIMS.md). Negative controls in the library
+    (HeptahedraLadder/Controls.lean, proved in the build): the point
+    reflection of the unit cube is no symmetry of Q; Q does not have volume
+    1; an outer half is not a quarter of its truncated octahedron; the norm
+    test of Proposition 5 cannot exclude T, which has a fourth vector; the
+    box at 0 moved by (1,1,0), not in B, is no box; R4's own halves pass the
+    regrouping test of Proposition 4(b); the non-membership check of the
+    corner route rejects a point of the body (D and C); the O body is
+    convex; the hypotheses of Lemma (i) are met by Q and its point
+    reflection. The paper has not had human peer review.
+
+alignment:
+  namespace: "DictoCubeC60"
+  statements:
+    - source: "From Cube to C60, Theorem 2: the ladder"
+      lean: "DictoCubeC60.index_B"
+      module: "Challenge"
+      status: "proved"
+      note: "[Z^3 : B] = 4."
+    - source: "From Cube to C60, Theorem 2: the ladder"
+      lean: "DictoCubeC60.index_F"
+      module: "Challenge"
+      status: "proved"
+      note: "[Z^3 : F] = 16."
+    - source: "From Cube to C60, Theorem 2: the ladder"
+      lean: "DictoCubeC60.relIndex_F_B"
+      module: "Challenge"
+      status: "proved"
+      note: "[B : F] = 4."
+    - source: "From Cube to C60, Theorem 2: the ladder"
+      lean: "DictoCubeC60.quotB_nonempty"
+      module: "Challenge"
+      status: "proved"
+      note: "Z^3/B is isomorphic to Z/2 x Z/2."
+    - source: "From Cube to C60, Theorem 2: the ladder"
+      lean: "DictoCubeC60.quotF_nonempty"
+      module: "Challenge"
+      status: "proved"
+      note: "B/F is isomorphic to Z/4."
+    - source: "From Cube to C60, Theorem 2: the ladder"
+      lean: "DictoCubeC60.quotients_not_iso"
+      module: "Challenge"
+      status: "proved"
+      note: "Z^3/B and B/F are not isomorphic."
+    - source: "From Cube to C60, Theorem 2: B = 4F*"
+      lean: "DictoCubeC60.B_eq_four_dual_F"
+      module: "Challenge"
+      status: "proved"
+      note: "For every y in R^3: y . f in 4Z for all f in F iff y is in B."
+    - source: "From Cube to C60, Theorem 2: F = 4B*"
+      lean: "DictoCubeC60.F_eq_four_dual_B"
+      module: "Challenge"
+      status: "proved"
+      note: "For every y in R^3: b . y in 4Z for all b in B iff y is in F."
+    - source: "From Cube to C60, Proposition 4(a)"
+      lean: "DictoCubeC60.no_ladder_map"
+      module: "Challenge"
+      status: "proved"
+      note: "No additive map L of R^3 with L(y) = d 0 for some integer point y and L(B) in F. The step from an affine map (translation in F) is by hand."
+    - source: "From Cube to C60, Proposition 4(a): the Bain map"
+      lean: "DictoCubeC60.bain_B_onto_F"
+      module: "Challenge"
+      status: "proved"
+      note: "The Bain map carries B onto F exactly."
+    - source: "From Cube to C60, Proposition 4(a): the Bain map"
+      lean: "DictoCubeC60.bain_Z3_not_B"
+      module: "Challenge"
+      status: "proved"
+      note: "The Bain map does not carry Z^3 into B."
+    - source: "From Cube to C60, Proposition 1(a)"
+      lean: "DictoCubeC60.TO_eq_iUnion"
+      module: "Challenge"
+      status: "proved"
+      note: "TO is the union of the eight mirror images s Q."
+    - source: "From Cube to C60, Proposition 1(a)"
+      lean: "DictoCubeC60.sQ_interior_disjoint"
+      module: "Challenge"
+      status: "proved"
+      note: "For every s different from t, the interiors of s Q and t Q are disjoint."
+    - source: "From Cube to C60, Proposition 1(b)"
+      lean: "DictoCubeC60.TO_eq_voronoi"
+      module: "Challenge"
+      status: "proved"
+      note: "TO is the Voronoi cell of B at the origin."
+    - source: "From Cube to C60, Proposition 1(c)"
+      lean: "DictoCubeC60.cube_corners"
+      module: "Challenge"
+      status: "proved"
+      note: "Every unit cube has exactly one corner in 2Z^3 and one in 2Z^3 + (1,1,1), and they are opposite."
+    - source: "From Cube to C60, Proposition 1(c)"
+      lean: "DictoCubeC60.cubeZ_eq_halves"
+      module: "Challenge"
+      status: "proved"
+      note: "Every unit cube is the union of its two halves at two opposite corners."
+    - source: "From Cube to C60, Proposition 1(c)"
+      lean: "DictoCubeC60.halves_interior_disjoint"
+      module: "Challenge"
+      status: "proved"
+      note: "The two halves have disjoint interiors."
+    - source: "From Cube to C60, Proposition 1(c)"
+      lean: "DictoCubeC60.TOat_eq_iUnion"
+      module: "Challenge"
+      status: "proved"
+      note: "For every integer point p, p + TO is the union of the eight halves that hold p."
+    - source: "From Cube to C60, Proposition 1(c)"
+      lean: "DictoCubeC60.TOat_cover"
+      module: "Challenge"
+      status: "proved"
+      note: "The p + TO, p in B, cover space."
+    - source: "From Cube to C60, Proposition 1(c)"
+      lean: "DictoCubeC60.TOat_interior_disjoint"
+      module: "Challenge"
+      status: "proved"
+      note: "For p different from q in B, p + TO and q + TO have disjoint interiors."
+    - source: "From Cube to C60, Proposition 1(d)"
+      lean: "DictoCubeC60.perm_Q"
+      module: "Challenge"
+      status: "proved"
+      note: "Every permutation of the coordinates maps Q onto Q."
+    - source: "From Cube to C60, Proposition 1(d)"
+      lean: "DictoCubeC60.Q_achiral"
+      module: "Challenge"
+      status: "proved"
+      note: "An orthogonal map of determinant -1 maps Q onto Q."
+    - source: "From Cube to C60, Proposition 1(d), Proposition 2"
+      lean: "DictoCubeC60.half_directly_congruent"
+      module: "Challenge"
+      status: "proved"
+      note: "Every half of every unit cube is the image of Q under a rotation (orthogonal, determinant 1) and a translation."
+    - source: "From Cube to C60, Corollary 1"
+      lean: "DictoCubeC60.grandCube_eq_iUnion"
+      module: "Challenge"
+      status: "proved"
+      note: "[-1,1]^3 is the union of the sixteen halves of its eight unit cubes."
+    - source: "From Cube to C60, Corollary 1"
+      lean: "DictoCubeC60.grand_interior_disjoint"
+      module: "Challenge"
+      status: "proved"
+      note: "The sixteen halves have pairwise disjoint interiors."
+    - source: "From Cube to C60, Corollary 1"
+      lean: "DictoCubeC60.inner_eq_sQ"
+      module: "Challenge"
+      status: "proved"
+      note: "The inner half of the cube at s is s Q."
+    - source: "From Cube to C60, Corollary 1"
+      lean: "DictoCubeC60.outer_eq"
+      module: "Challenge"
+      status: "proved"
+      note: "The outer half of the cube at s is s - s Q."
+    - source: "From Cube to C60, Corollary 1"
+      lean: "DictoCubeC60.vS_mem_B"
+      module: "Challenge"
+      status: "proved"
+      note: "The outer corner s is in B."
+    - source: "From Cube to C60, Corollary 1"
+      lean: "DictoCubeC60.outer_subset_TOat"
+      module: "Challenge"
+      status: "proved"
+      note: "The outer half at s lies in s + TO."
+    - source: "From Cube to C60, Theorem 1"
+      lean: "DictoCubeC60.F2F.theorem1_ncard"
+      module: "Challenge"
+      status: "proved"
+      note: "Exactly four free-diagonal tilings are face-to-face (any two tiles meet in an exposed face of both, possibly empty)."
+    - source: "From Cube to C60, Theorem 1"
+      lean: "DictoCubeC60.F2F.theorem1_eq"
+      module: "Challenge"
+      status: "proved"
+      note: "They are the TO tiling and its translates by the three unit vectors."
+    - source: "From Cube to C60, Theorem 4"
+      lean: "DictoCubeC60.C60Cover.TI_eq_iUnion"
+      module: "Challenge"
+      status: "proved"
+      note: "The truncated icosahedron (cut out by its 32 face planes) is the union of the twenty C60 Heptahedra."
+    - source: "From Cube to C60, Theorem 4"
+      lean: "DictoCubeC60.C60Cover.interior_disjoint"
+      module: "Challenge"
+      status: "proved"
+      note: "Two different C60 Heptahedra have disjoint interiors."
+    - source: "From Cube to C60, Theorem 4"
+      lean: "DictoCubeC60.C60Cover.directly_congruent"
+      module: "Challenge"
+      status: "proved"
+      note: "Each C60 Heptahedron is the image of the piece of face 0 under a rotation."
+    - source: "From Cube to C60, Theorem 5"
+      lean: "DictoCubeC60.Dehn.theta1_eq"
+      module: "Challenge"
+      status: "proved"
+      note: "theta1 = alpha + beta."
+    - source: "From Cube to C60, Theorem 5"
+      lean: "DictoCubeC60.Dehn.theta2_eq"
+      module: "Challenge"
+      status: "proved"
+      note: "theta2 = 2 pi - alpha - 2 beta."
+    - source: "From Cube to C60, Theorem 5"
+      lean: "DictoCubeC60.Dehn.dehn_c60Heptahedron"
+      module: "Challenge"
+      status: "proved"
+      note: "The Dehn invariant of the C60 Heptahedron's edge list (data) is 1 (x) alpha, that is (3/2) a (x) alpha with a = 2/3."
+    - source: "From Cube to C60, Theorem 5"
+      lean: "DictoCubeC60.Dehn.dehn_c60Heptahedron_ne_zero"
+      module: "Challenge"
+      status: "proved"
+      note: "It is not zero."
+    - source: "From Cube to C60, Theorem 6"
+      lean: "DictoCubeC60.Dehn.dehn_flatT"
+      module: "Challenge"
+      status: "proved"
+      note: "Dehn invariant of the flat T piece's edge list (data), every edge a and every length of the edges at rational angles."
+    - source: "From Cube to C60, Theorem 6"
+      lean: "DictoCubeC60.Dehn.dehn_flatT_ne_zero"
+      module: "Challenge"
+      status: "proved"
+      note: "Not zero for a different from 0."
+    - source: "From Cube to C60, Theorem 6"
+      lean: "DictoCubeC60.Dehn.dehn_flatC"
+      module: "Challenge"
+      status: "proved"
+      note: "Dehn invariant of the flat C piece's edge list at 1/3 (data)."
+    - source: "From Cube to C60, Theorem 6"
+      lean: "DictoCubeC60.Dehn.dehn_flatC_ne_zero"
+      module: "Challenge"
+      status: "proved"
+      note: "Not zero for a different from 0."
+    - source: "From Cube to C60, Theorem 6"
+      lean: "DictoCubeC60.Dehn.dehn_flatD"
+      module: "Challenge"
+      status: "proved"
+      note: "Dehn invariant of the flat D piece's edge list at 1/3 (data)."
+    - source: "From Cube to C60, Theorem 6"
+      lean: "DictoCubeC60.Dehn.dehn_flatD_ne_zero"
+      module: "Challenge"
+      status: "proved"
+      note: "Not zero for a different from 0."
+    - source: "From Cube to C60, Theorem 6"
+      lean: "DictoCubeC60.Dehn.theta2_not_ratPi"
+      module: "Challenge"
+      status: "proved"
+      note: "The icosahedron's dihedral angle arccos(-sqrt 5/3) is not a rational multiple of pi."
+    - source: "From Cube to C60, Theorem 6"
+      lean: "DictoCubeC60.Dehn.dehn_flatCDeep"
+      module: "Challenge"
+      status: "proved"
+      note: "Dehn invariant of the deep flat C piece's edge list (cut at 1 - sqrt 2/2; data)."
+    - source: "From Cube to C60, Theorem 6"
+      lean: "DictoCubeC60.Dehn.dehn_flatCDeep_ne_zero"
+      module: "Challenge"
+      status: "proved"
+      note: "Not zero for a different from 0."
+    - source: "From Cube to C60, Theorem 6"
+      lean: "DictoCubeC60.Dehn.dehn_flatDDeep"
+      module: "Challenge"
+      status: "proved"
+      note: "Dehn invariant of the deep flat D piece's edge list (cut at (5 - sqrt 5)/10; data)."
+    - source: "From Cube to C60, Theorem 6"
+      lean: "DictoCubeC60.Dehn.dehn_flatDDeep_ne_zero"
+      module: "Challenge"
+      status: "proved"
+      note: "Not zero for a different from 0."
+    - source: "From Cube to C60, Theorem 5, lattice-periodic case"
+      lean: "DictoCubeC60.Tiling.c60Heptahedron_no_periodicTiling"
+      module: "Challenge"
+      status: "proved"
+      note: "The C60 Heptahedron of Theorem 4, at every size a > 0 and in every position, has no lattice-periodic tiling by congruent copies, mirror images allowed (every lattice basis, finitely many placed copies). Tilings of any kind: Debrunner, not formalised."
+    - source: "From Cube to C60, Theorem 6, lattice-periodic case"
+      lean: "DictoCubeC60.Tiling.flatT_no_periodicTiling"
+      module: "Challenge"
+      status: "proved"
+      note: "The flat T piece: as above."
+    - source: "From Cube to C60, Theorem 6, lattice-periodic case"
+      lean: "DictoCubeC60.Tiling.flatC_no_periodicTiling"
+      module: "Challenge"
+      status: "proved"
+      note: "The flat C piece at 1/3: as above."
+    - source: "From Cube to C60, Theorem 6, lattice-periodic case"
+      lean: "DictoCubeC60.Tiling.flatD_no_periodicTiling"
+      module: "Challenge"
+      status: "proved"
+      note: "The flat D piece at 1/3: as above."
+    - source: "From Cube to C60, Theorem 6, lattice-periodic case"
+      lean: "DictoCubeC60.Tiling.flatCDeep_no_periodicTiling"
+      module: "Challenge"
+      status: "proved"
+      note: "The deep flat C piece: as above."
+    - source: "From Cube to C60, Theorem 6, lattice-periodic case"
+      lean: "DictoCubeC60.Tiling.flatDDeep_no_periodicTiling"
+      module: "Challenge"
+      status: "proved"
+      note: "The deep flat D piece: as above."
+    - source: "From Cube to C60, Proposition 1(d)"
+      lean: "DictoCubeC60.symm_Q_eq_perm"
+      module: "Challenge"
+      status: "proved"
+      note: "Every map x -> A x + t with A orthogonal and image Q is a coordinate permutation."
+    - source: "From Cube to C60, Proposition 1(d)"
+      lean: "DictoCubeC60.card_symm_Q"
+      module: "Challenge"
+      status: "proved"
+      note: "There are six coordinate permutations."
+    - source: "From Cube to C60, Proposition 2"
+      lean: "DictoCubeC60.F2F.four_choices"
+      module: "Challenge"
+      status: "proved"
+      note: "The four diagonals give four different halves of each cube."
+    - source: "From Cube to C60, Proposition 2"
+      lean: "DictoCubeC60.F2F.tilings_uncountable"
+      module: "Challenge"
+      status: "proved"
+      note: "The free-diagonal tilings (as sets of tiles) are uncountably many."
+    - source: "From Cube to C60, Proposition 2"
+      lean: "DictoCubeC60.F2F.uncountable_up_to_congruence"
+      module: "Challenge"
+      status: "proved"
+      note: "No countable set of free-diagonal tilings holds a congruent copy (an isometry carrying the tiles onto the tiles) of every free-diagonal tiling."
+    - source: "From Cube to C60, Proposition 3"
+      lean: "DictoCubeC60.F2F.TO_cluster_forces"
+      module: "Challenge"
+      status: "proved"
+      note: "For every free-diagonal tiling, point p and set of tiles with union p + TO, every unit cube with corner p is cut on a diagonal through p."
+    - source: "From Cube to C60, Proposition 3"
+      lean: "DictoCubeC60.box_eq_iUnion"
+      module: "Challenge"
+      status: "proved"
+      note: "Every box [2i+k, 2i+k+2] x [2j+k, 2j+k+2] x [k, k+1] is the union of eight halves."
+    - source: "From Cube to C60, Proposition 3"
+      lean: "DictoCubeC60.box_halves_TO"
+      module: "Challenge"
+      status: "proved"
+      note: "Each of the eight is a half of the TO tiling (a half of a unit cube at a corner in B)."
+    - source: "From Cube to C60, Proposition 3"
+      lean: "DictoCubeC60.box_eq_image"
+      module: "Challenge"
+      status: "proved"
+      note: "Every box is the image of the box at the origin under a translation."
+    - source: "From Cube to C60, Proposition 3"
+      lean: "DictoCubeC60.boxShift_eq"
+      module: "Challenge"
+      status: "proved"
+      note: "The translations are by 2Z^3 and (1,1,1)."
+    - source: "From Cube to C60, Proposition 3"
+      lean: "DictoCubeC60.box_cover"
+      module: "Challenge"
+      status: "proved"
+      note: "The boxes cover space."
+    - source: "From Cube to C60, Proposition 3"
+      lean: "DictoCubeC60.box_interior_disjoint"
+      module: "Challenge"
+      status: "proved"
+      note: "Different boxes have disjoint interiors."
+    - source: "From Cube to C60, Proposition 3"
+      lean: "DictoCubeC60.box_ne_TOat"
+      module: "Challenge"
+      status: "proved"
+      note: "The box at the origin is no p + TO (that no box is one follows by hand from box_eq_image)."
+    - source: "From Cube to C60, Corollary 1"
+      lean: "DictoCubeC60.box_lower"
+      module: "Challenge"
+      status: "proved"
+      note: "[-1,1]^2 x [-1,0] is a box of Proposition 3."
+    - source: "From Cube to C60, Theorem 2, T part"
+      lean: "DictoCubeC60.R4_eq_union"
+      module: "Challenge"
+      status: "proved"
+      note: "Two T pieces make the rhombohedron R4."
+    - source: "From Cube to C60, Theorem 2, T part"
+      lean: "DictoCubeC60.R4_half2_eq_refl"
+      module: "Challenge"
+      status: "proved"
+      note: "The second is the point reflection of the first."
+    - source: "From Cube to C60, Theorem 2, T part"
+      lean: "DictoCubeC60.d_basis_B"
+      module: "Challenge"
+      status: "proved"
+      note: "The edges d 0, d 1, d 2 of R4 (the paper's d1, d2, d3) are a basis of B."
+    - source: "From Cube to C60, Theorem 2, T part"
+      lean: "DictoCubeC60.R4_cover"
+      module: "Challenge"
+      status: "proved"
+      note: "The translates b + R4, b in B, cover space."
+    - source: "From Cube to C60, Theorem 2, T part"
+      lean: "DictoCubeC60.R4_interior_disjoint"
+      module: "Challenge"
+      status: "proved"
+      note: "Different translates have disjoint interiors."
+    - source: "From Cube to C60, Theorem 2, T part"
+      lean: "DictoCubeC60.RD_eq_iUnion"
+      module: "Challenge"
+      status: "proved"
+      note: "The eight T halves make the rhombic dodecahedron {|x_a +- x_b| <= 2}."
+    - source: "From Cube to C60, Theorem 2, T part"
+      lean: "DictoCubeC60.tHalf_interior_disjoint"
+      module: "Challenge"
+      status: "proved"
+      note: "The eight have pairwise disjoint interiors."
+    - source: "From Cube to C60, Theorem 2, T part"
+      lean: "DictoCubeC60.RD_eq_voronoi"
+      module: "Challenge"
+      status: "proved"
+      note: "RD is the Voronoi cell of F at the origin."
+    - source: "From Cube to C60, Proposition 4(b)"
+      lean: "DictoCubeC60.rd_not_regrouping"
+      module: "Challenge"
+      status: "proved"
+      note: "For every placement c, some piece c + f + tHalf i b (f in F) is not a piece of T's pair-hull tiling. That these pieces tile space is not stated."
+    - source: "From Cube to C60, Proposition 4(c)"
+      lean: "DictoCubeC60.Bstar_eq"
+      module: "Challenge"
+      status: "proved"
+      note: "B* = F/4."
+    - source: "From Cube to C60, Proposition 4(c)"
+      lean: "DictoCubeC60.Z3_ne_smul_Bstar"
+      module: "Challenge"
+      status: "proved"
+      note: "For every lambda, Z^3 is not lambda B*."
+    - source: "From Cube to C60, Corollary 1: volumes"
+      lean: "DictoCubeC60.volume_Q"
+      module: "Challenge"
+      status: "proved"
+      note: "Q has volume 1/2."
+    - source: "From Cube to C60, Corollary 1: volumes"
+      lean: "DictoCubeC60.volume_halfZ"
+      module: "Challenge"
+      status: "proved"
+      note: "Every half of every unit cube has volume 1/2."
+    - source: "From Cube to C60, Corollary 1: volumes"
+      lean: "DictoCubeC60.volume_TO"
+      module: "Challenge"
+      status: "proved"
+      note: "TO has volume 4."
+    - source: "From Cube to C60, Corollary 1: volumes"
+      lean: "DictoCubeC60.volume_TOat"
+      module: "Challenge"
+      status: "proved"
+      note: "Every p + TO has volume 4."
+    - source: "From Cube to C60, Corollary 1: volumes"
+      lean: "DictoCubeC60.outer_one_eighth"
+      module: "Challenge"
+      status: "proved"
+      note: "Each outer half is one eighth of its truncated octahedron."
+    - source: "From Cube to C60, Corollary 1: volumes"
+      lean: "DictoCubeC60.volume_box"
+      module: "Challenge"
+      status: "proved"
+      note: "Every box of Proposition 3 has volume 4."
+    - source: "From Cube to C60, Corollary 1: volumes"
+      lean: "DictoCubeC60.volume_grandCube"
+      module: "Challenge"
+      status: "proved"
+      note: "[-1,1]^3 has volume 8."
+    - source: "From Cube to C60, Corollary 1: volumes"
+      lean: "DictoCubeC60.volume_grand_sum"
+      module: "Challenge"
+      status: "proved"
+      note: "It is the sum of the volumes of its sixteen halves, 1/2 each."
+    - source: "From Cube to C60, Theorem 2: volumes"
+      lean: "DictoCubeC60.volume_tHalf"
+      module: "Challenge"
+      status: "proved"
+      note: "Every T piece has volume 2."
+    - source: "From Cube to C60, Theorem 2: volumes"
+      lean: "DictoCubeC60.volume_R4"
+      module: "Challenge"
+      status: "proved"
+      note: "R4 has volume 4 = [Z^3 : B]."
+    - source: "From Cube to C60, Theorem 2: volumes"
+      lean: "DictoCubeC60.volume_RD"
+      module: "Challenge"
+      status: "proved"
+      note: "RD has volume 16."
+    - source: "From Cube to C60, Proposition 5, zonotope route"
+      lean: "DictoCubeC60.no_fourth_C"
+      module: "Challenge"
+      status: "proved"
+      note: "For every w, the three triples containing w are not all congruent to the C parallelepiped."
+    - source: "From Cube to C60, Proposition 5, zonotope route"
+      lean: "DictoCubeC60.no_fourth_I"
+      module: "Challenge"
+      status: "proved"
+      note: "The same for the I parallelepiped."
+    - source: "From Cube to C60, Proposition 5, zonotope route"
+      lean: "DictoCubeC60.no_fourth_D"
+      module: "Challenge"
+      status: "proved"
+      note: "The same for the D parallelepiped."
+    - source: "From Cube to C60, Proposition 5, control"
+      lean: "DictoCubeC60.fourth_T"
+      module: "Challenge"
+      status: "proved"
+      note: "The T parallelepiped has the fourth vector d 3 = (-1,-1,1) (the paper's d4)."
+    - source: "From Cube to C60, Proposition 5, corner route"
+      lean: "DictoCubeC60.bodyD_pitted"
+      module: "Challenge"
+      status: "proved"
+      note: "A point of the convex hull of the D body (60 pieces) is not in it."
+    - source: "From Cube to C60, Proposition 5, corner route"
+      lean: "DictoCubeC60.bodyD_not_convex"
+      module: "Challenge"
+      status: "proved"
+      note: "The D body is not convex."
+    - source: "From Cube to C60, Proposition 5, corner route"
+      lean: "DictoCubeC60.bodyD_ne_voronoi"
+      module: "Challenge"
+      status: "proved"
+      note: "For every set of sites S and site c, the D body is not the Voronoi cell of c."
+    - source: "From Cube to C60, Proposition 5, corner route"
+      lean: "DictoCubeC60.bodyI_pitted"
+      module: "Challenge"
+      status: "proved"
+      note: "The same for the I body (20 pieces)."
+    - source: "From Cube to C60, Proposition 5, corner route"
+      lean: "DictoCubeC60.bodyI_not_convex"
+      module: "Challenge"
+      status: "proved"
+      note: "The I body is not convex."
+    - source: "From Cube to C60, Proposition 5, corner route"
+      lean: "DictoCubeC60.bodyI_ne_voronoi"
+      module: "Challenge"
+      status: "proved"
+      note: "The I body is no Voronoi cell."
+    - source: "From Cube to C60, Proposition 5, corner route"
+      lean: "DictoCubeC60.bodyC_pitted"
+      module: "Challenge"
+      status: "proved"
+      note: "The same for the C body (24 pieces)."
+    - source: "From Cube to C60, Proposition 5, corner route"
+      lean: "DictoCubeC60.bodyC_not_convex"
+      module: "Challenge"
+      status: "proved"
+      note: "The C body is not convex."
+    - source: "From Cube to C60, Proposition 5, corner route"
+      lean: "DictoCubeC60.bodyC_ne_voronoi"
+      module: "Challenge"
+      status: "proved"
+      note: "The C body is no Voronoi cell."
+    - source: "From Cube to C60, Theorem 3, proof (i)"
+      lean: "DictoCubeC60.half_lemma_affine"
+      module: "Challenge"
+      status: "proved"
+      note: "For every invertible affine image of Q and every closed convex P' with disjoint interiors whose union with it is a parallelepiped, P' is the point reflection."
+    - source: "From Cube to C60, Theorem 3, proof (iii)"
+      lean: "DictoCubeC60.card_le_three_of_discrete"
+      module: "Challenge"
+      status: "proved"
+      note: "Every discrete subgroup of R^3 has at most three elements independent over Z."
+    - source: "From Cube to C60, Theorem 3"
+      lean: "DictoCubeC60.theorem3_D"
+      module: "Challenge"
+      status: "proved"
+      note: "For every tiling by closed tiles (cover, distinct tiles with disjoint interiors) with a copy of a D piece (any isometry, mirror images allowed), not every such copy lies both in a 60-piece cluster round its kept corner and in a parallelepiped made of it and one other convex tile."
+    - source: "From Cube to C60, Theorem 3"
+      lean: "DictoCubeC60.theorem3_I"
+      module: "Challenge"
+      status: "proved"
+      note: "The same for I with 20-piece clusters."
+    - source: "From Cube to C60, Theorem 3"
+      lean: "DictoCubeC60.theorem3_C"
+      module: "Challenge"
+      status: "proved"
+      note: "The same for C with 24-piece clusters."
+
+acknowledgements: >-
+  Mathlib and the Lean FRO toolchain; the Palomar template. Mathematical
+  credits as listed under sources: Goldberg (1978); Voronoi (1908) and
+  Fedorov (1885); Bain (1924); Debrunner (1980); DICTO's papers #126 and #134.

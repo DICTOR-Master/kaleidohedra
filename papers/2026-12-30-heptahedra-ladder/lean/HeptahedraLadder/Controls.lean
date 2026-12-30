@@ -1,9 +1,13 @@
-import Mathlib
-import HeptahedraLadder.QSymm
-import HeptahedraLadder.FreeDiag
-import HeptahedraLadder.Volumes
-import HeptahedraLadder.Prop5
-import HeptahedraLadder.Theorem3Bodies
+module
+
+public import Mathlib
+public import HeptahedraLadder.QSymm
+public import HeptahedraLadder.FreeDiag
+public import HeptahedraLadder.Volumes
+public import HeptahedraLadder.Prop5
+public import HeptahedraLadder.Theorem3Bodies
+
+@[expose] public section
 
 /-!
 # Negative controls for the second Lean pass of "From Cube to C60"

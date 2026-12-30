@@ -1,5 +1,9 @@
-import Mathlib
-import HeptahedraLadder.Q5Core
+module
+
+public import Mathlib
+public import HeptahedraLadder.Q5Core
+
+@[expose] public section
 
 /-!
 # Bodies of pieces round a kept corner, and their isometries (for Theorem 3 of "From Cube to C60")

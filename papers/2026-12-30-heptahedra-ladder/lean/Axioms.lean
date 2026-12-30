@@ -1,4 +1,8 @@
-import HeptahedraLadder
+module
+
+public import HeptahedraLadder
+
+@[expose] public section
 
 /-! Axiom report for every finished theorem of `HeptahedraLadder` (expected: propext, Classical.choice, Quot.sound). -/
 

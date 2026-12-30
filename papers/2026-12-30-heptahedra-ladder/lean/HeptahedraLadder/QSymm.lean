@@ -1,5 +1,9 @@
-import Mathlib
-import HeptahedraLadder.Regroup
+module
+
+public import Mathlib
+public import HeptahedraLadder.Regroup
+
+@[expose] public section
 
 /-!
 # The symmetries of the half-cube Q are the six coordinate permutations (Proposition 1(d) of "From Cube to C60")

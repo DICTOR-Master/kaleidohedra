@@ -1,6 +1,10 @@
-import Mathlib
-import HeptahedraLadder.Lattice
-import HeptahedraLadder.HalfCube
+module
+
+public import Mathlib
+public import HeptahedraLadder.Lattice
+public import HeptahedraLadder.HalfCube
+
+@[expose] public section
 
 /-!
 # Theorem 1 of "From Cube to C60": exactly four free-diagonal tilings are face-to-face

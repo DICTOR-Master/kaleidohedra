@@ -1,30 +1,34 @@
-import HeptahedraLadder.Lattice
-import HeptahedraLadder.HalfCube
-import HeptahedraLadder.Regroup
-import HeptahedraLadder.C60Dehn
-import HeptahedraLadder.C60Cover
-import HeptahedraLadder.FlatDehn
-import HeptahedraLadder.FaceToFace
-import HeptahedraLadder.FlatEdges
-import HeptahedraLadder.FlatEdgesD
-import HeptahedraLadder.FlatEdgesDeep
-import HeptahedraLadder.C60Edges
-import HeptahedraLadder.DehnPeriodic
-import HeptahedraLadder.NoTiling
-import HeptahedraLadder.QSymm
-import HeptahedraLadder.FreeDiag
-import HeptahedraLadder.Boxes
-import HeptahedraLadder.TLadder
-import HeptahedraLadder.Volumes
-import HeptahedraLadder.Prop5
-import HeptahedraLadder.Q5Core
-import HeptahedraLadder.PieceSymm
-import HeptahedraLadder.BodyDataC
-import HeptahedraLadder.BodyDataI
-import HeptahedraLadder.BodyDataD
-import HeptahedraLadder.CornerRoute
-import HeptahedraLadder.DiscreteRank
-import HeptahedraLadder.HalfLemma
-import HeptahedraLadder.Theorem3
-import HeptahedraLadder.Theorem3Bodies
-import HeptahedraLadder.Controls
+module
+
+public import HeptahedraLadder.Lattice
+public import HeptahedraLadder.HalfCube
+public import HeptahedraLadder.Regroup
+public import HeptahedraLadder.C60Dehn
+public import HeptahedraLadder.C60Cover
+public import HeptahedraLadder.FlatDehn
+public import HeptahedraLadder.FaceToFace
+public import HeptahedraLadder.FlatEdges
+public import HeptahedraLadder.FlatEdgesD
+public import HeptahedraLadder.FlatEdgesDeep
+public import HeptahedraLadder.C60Edges
+public import HeptahedraLadder.DehnPeriodic
+public import HeptahedraLadder.NoTiling
+public import HeptahedraLadder.QSymm
+public import HeptahedraLadder.FreeDiag
+public import HeptahedraLadder.Boxes
+public import HeptahedraLadder.TLadder
+public import HeptahedraLadder.Volumes
+public import HeptahedraLadder.Prop5
+public import HeptahedraLadder.Q5Core
+public import HeptahedraLadder.PieceSymm
+public import HeptahedraLadder.BodyDataC
+public import HeptahedraLadder.BodyDataI
+public import HeptahedraLadder.BodyDataD
+public import HeptahedraLadder.CornerRoute
+public import HeptahedraLadder.DiscreteRank
+public import HeptahedraLadder.HalfLemma
+public import HeptahedraLadder.Theorem3
+public import HeptahedraLadder.Theorem3Bodies
+public import HeptahedraLadder.Controls
+
+@[expose] public section

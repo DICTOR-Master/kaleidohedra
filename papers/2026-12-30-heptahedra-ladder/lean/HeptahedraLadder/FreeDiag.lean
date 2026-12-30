@@ -1,6 +1,10 @@
-import Mathlib
-import HeptahedraLadder.FaceToFace
-import HeptahedraLadder.QSymm
+module
+
+public import Mathlib
+public import HeptahedraLadder.FaceToFace
+public import HeptahedraLadder.QSymm
+
+@[expose] public section
 
 /-!
 # Uncountably many free-diagonal tilings, also up to congruence (Proposition 2 of "From Cube to C60")

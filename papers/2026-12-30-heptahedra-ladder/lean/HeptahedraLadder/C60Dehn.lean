@@ -1,5 +1,9 @@
-import Mathlib
-import DehnCanon.Dehn4Words
+module
+
+public import Mathlib
+public import DehnCanon.Dehn4Words
+
+@[expose] public section
 
 /-!
 # The Dehn invariant of the C60 Heptahedron is not zero

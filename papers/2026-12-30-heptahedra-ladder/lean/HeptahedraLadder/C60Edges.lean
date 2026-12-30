@@ -1,6 +1,10 @@
-import Mathlib
-import HeptahedraLadder.FlatEdges
-import HeptahedraLadder.C60Cover
+module
+
+public import Mathlib
+public import HeptahedraLadder.FlatEdges
+public import HeptahedraLadder.C60Cover
+
+@[expose] public section
 
 /-!
 # The edges of the C60 Heptahedron, read from its faces

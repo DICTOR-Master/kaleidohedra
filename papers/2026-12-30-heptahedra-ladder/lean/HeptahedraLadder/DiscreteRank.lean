@@ -1,6 +1,10 @@
-import Mathlib
-import HeptahedraLadder.BodyDataI
-import HeptahedraLadder.BodyDataD
+module
+
+public import Mathlib
+public import HeptahedraLadder.BodyDataI
+public import HeptahedraLadder.BodyDataD
+
+@[expose] public section
 
 /-!
 # A subgroup of ℝ³ with more than three independent elements is not discrete (Theorem 3 (iii))

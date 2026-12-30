@@ -1,5 +1,9 @@
-import Mathlib
-import HeptahedraLadder.FlatEdges
+module
+
+public import Mathlib
+public import HeptahedraLadder.FlatEdges
+
+@[expose] public section
 
 /-!
 # The edges of the flat D piece, read from its faces

@@ -1,8 +1,12 @@
-import Mathlib
-import HeptahedraLadder.Prop5
-import HeptahedraLadder.BodyDataC
-import HeptahedraLadder.BodyDataI
-import HeptahedraLadder.BodyDataD
+module
+
+public import Mathlib
+public import HeptahedraLadder.Prop5
+public import HeptahedraLadder.BodyDataC
+public import HeptahedraLadder.BodyDataI
+public import HeptahedraLadder.BodyDataD
+
+@[expose] public section
 
 /-!
 # Proposition 5, corner route: the C, I and D bodies are pitted, not convex, and no Voronoi cell

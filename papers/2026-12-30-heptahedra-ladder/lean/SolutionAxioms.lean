@@ -1,4 +1,8 @@
-import Solution
+module
+
+public import Solution
+
+@[expose] public section
 
 /-! Axiom report for every theorem of `Solution.lean` (expected: propext, Classical.choice, Quot.sound). -/
 

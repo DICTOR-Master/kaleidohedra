@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # The lattice ladder ℤ³ ⊃ B ⊃ F (Theorem 2 and Proposition 4(a) of "From Cube to C60")

@@ -1,6 +1,10 @@
--- Copied byte-for-byte below this line from DICTO, The DICTO Heptahedra (#126), Lean module DictoHeptahedra/Halves.lean
--- (~/lean/dicto-heptahedra, commit 35a7900); reused here for Proposition 1.
-import Mathlib
+module
+
+-- From DICTO's #126 entry (heptahedra-carbon-cages-lean, PALOMAR-2026-12-04-000069), module DictoHeptahedra/Halves.lean:
+-- the same definitions and proofs, here in the namespace DictoHeptahedra. Reused for Proposition 1.
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Every parallelepiped splits into two heptahedra

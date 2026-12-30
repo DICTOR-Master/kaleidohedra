@@ -1,7 +1,11 @@
-import Mathlib
-import HeptahedraLadder.CornerRoute
-import HeptahedraLadder.DiscreteRank
-import HeptahedraLadder.HalfLemma
+module
+
+public import Mathlib
+public import HeptahedraLadder.CornerRoute
+public import HeptahedraLadder.DiscreteRank
+public import HeptahedraLadder.HalfLemma
+
+@[expose] public section
 
 /-!
 # Theorem 3: no tiling in which every D (I, C) piece lies in a cluster and in a parallelepiped

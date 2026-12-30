@@ -1,5 +1,9 @@
-import Mathlib
-import HeptahedraLadder.Regroup
+module
+
+public import Mathlib
+public import HeptahedraLadder.Regroup
+
+@[expose] public section
 
 /-!
 # The tetrahedron's pieces on the ladder: the T part of Theorem 2 and Proposition 4(b), (c) of "From Cube to C60"

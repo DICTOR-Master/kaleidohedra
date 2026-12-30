@@ -1,6 +1,10 @@
-import Mathlib
-import HeptahedraLadder.Boxes
-import HeptahedraLadder.TLadder
+module
+
+public import Mathlib
+public import HeptahedraLadder.Boxes
+public import HeptahedraLadder.TLadder
+
+@[expose] public section
 
 /-!
 # The volumes of "From Cube to C60" (Corollary 1, Proposition 3, Theorem 2)

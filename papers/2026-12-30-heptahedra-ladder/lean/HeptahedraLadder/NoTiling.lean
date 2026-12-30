@@ -1,8 +1,12 @@
-import Mathlib
-import HeptahedraLadder.C60Edges
-import HeptahedraLadder.FlatEdgesD
-import HeptahedraLadder.FlatEdgesDeep
-import HeptahedraLadder.DehnPeriodic
+module
+
+public import Mathlib
+public import HeptahedraLadder.C60Edges
+public import HeptahedraLadder.FlatEdgesD
+public import HeptahedraLadder.FlatEdgesDeep
+public import HeptahedraLadder.DehnPeriodic
+
+@[expose] public section
 
 /-!
 # No lattice-periodic tiling for the C60 Heptahedron and the flat T, C and D pieces (C and D at both depths)

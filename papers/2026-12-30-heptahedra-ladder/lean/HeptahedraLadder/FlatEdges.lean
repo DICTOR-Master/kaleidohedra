@@ -1,6 +1,10 @@
-import Mathlib
-import HeptahedraLadder.EdgeTools
-import HeptahedraLadder.FlatDehn
+module
+
+public import Mathlib
+public import HeptahedraLadder.EdgeTools
+public import HeptahedraLadder.FlatDehn
+
+@[expose] public section
 
 /-!
 # The edges of the C60 Heptahedron and of the flat T, C and D pieces, read from their faces

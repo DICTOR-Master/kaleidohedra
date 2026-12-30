@@ -1,5 +1,9 @@
-import Mathlib
-import HeptahedraLadder.QSymm
+module
+
+public import Mathlib
+public import HeptahedraLadder.QSymm
+
+@[expose] public section
 
 /-!
 # Proposition 5, zonotope route: no fourth vector for the C, I and D parallelepipeds

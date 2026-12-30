@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # From Cube to C60 (DICTO): the statements
@@ -19,7 +23,8 @@ Paper claims and names (the Lean note of the paper lists what is formalised and 
 * Theorem 1 (exactly four free-diagonal tilings are face-to-face): `F2F.theorem1_ncard`, `F2F.theorem1_eq`;
 * Theorem 4 (twenty C60 Heptahedra fill the truncated icosahedron): `C60Cover.TI_eq_iUnion`,
   `C60Cover.interior_disjoint`, `C60Cover.directly_congruent`;
-* Theorems 5 and 6, Dehn invariants from the edge lists: `Dehn.theta1_eq`, `Dehn.theta2_eq`,
+* Theorems 5 and 6, Dehn invariants of edge lists given as data (that each is the edge list of its solid is the
+  library lemma `FlatEdges.dehnSet_*`, not compared; the no-tiling theorems are stated for the solids themselves): `Dehn.theta1_eq`, `Dehn.theta2_eq`,
   `Dehn.dehn_c60Heptahedron`, `Dehn.dehn_c60Heptahedron_ne_zero`, `Dehn.dehn_flatT`, `Dehn.dehn_flatT_ne_zero`,
   `Dehn.dehn_flatC`, `Dehn.dehn_flatC_ne_zero`, `Dehn.dehn_flatD`, `Dehn.dehn_flatD_ne_zero`, `Dehn.theta2_not_ratPi`,
   `Dehn.dehn_flatCDeep`, `Dehn.dehn_flatCDeep_ne_zero`, `Dehn.dehn_flatDDeep`, `Dehn.dehn_flatDDeep_ne_zero`;
@@ -40,6 +45,7 @@ Paper claims and names (the Lean note of the paper lists what is formalised and 
 * Proposition 5, corner route: `bodyD_pitted`, `bodyD_not_convex`, `bodyD_ne_voronoi` and the same for I and C;
 * Theorem 3: `theorem3_D`, `theorem3_I`, `theorem3_C`, with Lemma (i) `half_lemma_affine` and the rank bound of
   (iii) `card_le_three_of_discrete`.
+Not formalised: tilings of any kind, periodic or not (Debrunner's theorem), and the claims marked by hand in CLAIMS.md.
 -/
 
 open Set Matrix
@@ -78,7 +84,7 @@ def F : AddSubgroup Z3 where
     simp only [Set.mem_ofPred_eq, Pi.neg_apply] at *
     omega
 
-/-- The four body diagonals `(1,1,1), (1,−1,−1), (−1,1,−1), (−1,−1,1)`. -/
+/-- The four body diagonals `d 0, …, d 3` = `(1,1,1), (1,−1,−1), (−1,1,−1), (−1,−1,1)` (the paper's `d₁, …, d₄`). -/
 def d : Fin 4 → Z3 := ![![1, 1, 1], ![1, -1, -1], ![-1, 1, -1], ![-1, -1, 1]]
 
 /-- Dot product on ℝ³. -/
@@ -116,8 +122,9 @@ theorem B_eq_four_dual_F (y : Fin 3 → ℝ) :
 theorem F_eq_four_dual_B (y : Fin 3 → ℝ) :
     (∀ b ∈ B, ∃ k : ℤ, dotR (castZ b) y = 4 * k) ↔ ∃ f ∈ F, y = castZ f := by sorry
 
-/-- **Proposition 4(a)**: no additive map of ℝ³ (in particular no affine or linear map) carries the pair (ℤ³, B)
-onto (B, F); only "`d₁` is the image of an integer point" and "B goes into F" are used. -/
+/-- **Proposition 4(a)**: no additive map of ℝ³ (in particular no linear map) carries the pair (ℤ³, B) onto (B, F);
+only "`d 0` is the image of an integer point" and "B goes into F" are used. An affine map `x ↦ L x + t` carrying ℤ³
+onto B and B onto F is excluded as well (then `t ∈ F` and `L` meets both hypotheses); that step is by hand. -/
 theorem no_ladder_map (L : (Fin 3 → ℝ) →+ (Fin 3 → ℝ))
     (hZ : ∃ y : Z3, L (castZ y) = castZ (d 0))
     (hB : ∀ x ∈ B, ∃ f ∈ F, L (castZ x) = castZ f) : False := by sorry
@@ -306,7 +313,6 @@ namespace C60Cover
 /-- The golden ratio. -/
 noncomputable def φ : ℝ := (1 + √5) / 2
 
-
 def dot (x y : R3) : ℝ := x 0 * y 0 + x 1 * y 1 + x 2 * y 2
 
 def cross (x y : R3) : R3 := ![x 1 * y 2 - x 2 * y 1, x 2 * y 0 - x 0 * y 2, x 0 * y 1 - x 1 * y 0]
@@ -315,48 +321,14 @@ def cross (x y : R3) : R3 := ![x 1 * y 2 - x 2 * y 1, x 2 * y 0 - x 0 * y 2, x 0
 def det3 (a b c : R3) : ℝ := dot (cross a b) c
 
 /-- The 12 icosahedron corners: the cyclic permutations of `(0, ±1, ±φ)`. -/
-noncomputable def icoV : Fin 12 → R3 :=
-  ![![0, 1, φ],
-    ![1, φ, 0],
-    ![φ, 0, 1],
-    ![0, 1, -φ],
-    ![1, -φ, 0],
-    ![-φ, 0, 1],
-    ![0, -1, φ],
-    ![-1, φ, 0],
-    ![φ, 0, -1],
-    ![0, -1, -φ],
-    ![-1, -φ, 0],
-    ![-φ, 0, -1]]
+noncomputable def icoV : Fin 12 → R3 := ![![0, 1, φ], ![1, φ, 0], ![φ, 0, 1], ![0, 1, -φ], ![1, -φ, 0], ![-φ, 0, 1], ![0, -1, φ], ![-1, φ, 0], ![φ, 0, -1], ![0, -1, -φ], ![-1, -φ, 0], ![-φ, 0, -1]]
 
 /-- The 20 face normals (dodecahedron corners `(±1, ±1, ±1)` and cyclic permutations of `(0, ±φ, ±(φ − 1))`),
 scaled so that `D f · X = φ + 1` on the corners `X` of face `f`. -/
-noncomputable def D : Fin 20 → R3 :=
-  ![![1, 1, 1],
-    ![1, 1, -1],
-    ![1, -1, 1],
-    ![1, -1, -1],
-    ![-1, 1, 1],
-    ![-1, 1, -1],
-    ![-1, -1, 1],
-    ![-1, -1, -1],
-    ![0, φ, φ - 1],
-    ![φ, φ - 1, 0],
-    ![φ - 1, 0, φ],
-    ![0, φ, 1 - φ],
-    ![φ, 1 - φ, 0],
-    ![1 - φ, 0, φ],
-    ![0, -φ, φ - 1],
-    ![-φ, φ - 1, 0],
-    ![φ - 1, 0, -φ],
-    ![0, -φ, 1 - φ],
-    ![-φ, 1 - φ, 0],
-    ![1 - φ, 0, -φ]]
+noncomputable def D : Fin 20 → R3 := ![![1, 1, 1], ![1, 1, -1], ![1, -1, 1], ![1, -1, -1], ![-1, 1, 1], ![-1, 1, -1], ![-1, -1, 1], ![-1, -1, -1], ![0, φ, φ - 1], ![φ, φ - 1, 0], ![φ - 1, 0, φ], ![0, φ, 1 - φ], ![φ, 1 - φ, 0], ![1 - φ, 0, φ], ![0, -φ, φ - 1], ![-φ, φ - 1, 0], ![φ - 1, 0, -φ], ![0, -φ, 1 - φ], ![-φ, 1 - φ, 0], ![1 - φ, 0, -φ]]
 
 /-- The corners of face `f`, ordered so that `det (X₀, X₁, X₂) > 0`. -/
-def fv : Fin 20 → Fin 3 → Fin 12 :=
-  ![![1, 0, 2], ![3, 1, 8], ![4, 2, 6], ![8, 4, 9], ![5, 0, 7], ![7, 3, 11], ![6, 5, 10], ![9, 10, 11], ![0, 1, 7], ![1, 2, 8], ![2, 0, 6], ![1, 3, 7], ![2, 4, 8], ![0, 5, 6], ![4, 6, 10], ![5, 7, 11], ![3, 8, 9], ![9, 4, 10], ![10, 5, 11], ![3, 9, 11]]
-
+def fv : Fin 20 → Fin 3 → Fin 12 := ![![1, 0, 2], ![3, 1, 8], ![4, 2, 6], ![8, 4, 9], ![5, 0, 7], ![7, 3, 11], ![6, 5, 10], ![9, 10, 11], ![0, 1, 7], ![1, 2, 8], ![2, 0, 6], ![1, 3, 7], ![2, 4, 8], ![0, 5, 6], ![4, 6, 10], ![5, 7, 11], ![3, 8, 9], ![9, 4, 10], ![10, 5, 11], ![3, 9, 11]]
 
 /-- Corner `e` of face `f`. -/
 noncomputable def X (f : Fin 20) (e : Fin 3) : R3 := icoV (fv f e)
@@ -369,7 +341,6 @@ def cone (f : Fin 20) : Set R3 := {x | ∀ e : Fin 3, 0 ≤ det3 (X f e) (X f (e
 
 /-- **The C60 Heptahedron of face `f`**: the truncated icosahedron cut by the cone over `f`. -/
 def c60Heptahedron (f : Fin 20) : Set R3 := TI ∩ cone f
-
 
 /-- **Theorem 4**: the twenty C60 Heptahedra (the truncated icosahedron cut by the cones from its centre over the
 twenty faces of the icosahedron) make up the truncated icosahedron … -/
@@ -518,8 +489,7 @@ theorem theta2_not_ratPi : theta2 ∉ ratPi := by sorry
 
 /-- **Theorem 6, deep flat C piece**: `(2√2 − 2) a ⊗ [δ]` … -/
 theorem dehn_flatCDeep (a ℓ₁ ℓ₂ : ℝ) :
-    dehn (flatCDeepEdges a ℓ₁ ℓ₂) = ((2 * √2 - 2) * a) ⊗ₜ[ℚ] (Submodule.Quotient.mk tetDihedral : Angle) := by
-  sorry
+    dehn (flatCDeepEdges a ℓ₁ ℓ₂) = ((2 * √2 - 2) * a) ⊗ₜ[ℚ] (Submodule.Quotient.mk tetDihedral : Angle) := by sorry
 
 /-- … not zero for `a ≠ 0`. -/
 theorem dehn_flatCDeep_ne_zero {a : ℝ} (ha : a ≠ 0) (ℓ₁ ℓ₂ : ℝ) : dehn (flatCDeepEdges a ℓ₁ ℓ₂) ≠ 0 := by sorry
@@ -539,7 +509,7 @@ namespace Tiling
 
 open scoped Pointwise
 
-/-- Euclidean 3-space. -/
+/-- Euclidean 3-space -/
 abbrev Space := EuclideanSpace ℝ (Fin 3)
 
 /-- `P` is a convex body: compact, convex, with non-empty interior -/
@@ -560,137 +530,59 @@ then the face plane. Flat T on the tetrahedron `(1,1,1), (1,−1,−1), (−1,1,
 `[−1,1]³`; flat D on the dodecahedron with corners `(±1,±1,±1)` and the cyclic permutations of
 `(0, ±φ, ±1/φ)`. -/
 
-noncomputable def fTN : Fin 7 → Space :=
-  ![!₂[0, (-2), 2],
-    !₂[(-2), (-2), 0],
-    !₂[(-2), 0, 2],
-    !₂[1, 1, 1],
-    !₂[1, (-1), (-1)],
-    !₂[(-1), 1, (-1)],
-    !₂[1, 1, (-1)]]
-
-noncomputable def fTB : Fin 7 → ℝ :=
-  ![0, 0, 0, (5 / 3), (5 / 3), (5 / 3), 1]
-
-noncomputable def fCN : Fin 9 → Space :=
-  ![!₂[0, 2, (-2)],
-    !₂[(-2), 0, (-2)],
-    !₂[0, (-2), (-2)],
-    !₂[2, 0, (-2)],
-    !₂[1, 1, 1],
-    !₂[(-1), 1, 1],
-    !₂[(-1), (-1), 1],
-    !₂[1, (-1), 1],
-    !₂[0, 0, 1]]
-
-noncomputable def fCB : Fin 9 → ℝ :=
-  ![0, 0, 0, 0, (7 / 3), (7 / 3), (7 / 3), (7 / 3), 1]
-
-noncomputable def fDN : Fin 11 → Space :=
-  ![!₂[1, ((-1 / 2) + (1 / 2) * √5), ((-1 / 2) + (-1 / 2) * √5)],
-    !₂[(-1), ((-1 / 2) + (1 / 2) * √5), ((-1 / 2) + (-1 / 2) * √5)],
-    !₂[((-1 / 2) + (-1 / 2) * √5), (-1), ((1 / 2) + (-1 / 2) * √5)],
-    !₂[0, (-2), 0],
-    !₂[((1 / 2) + (1 / 2) * √5), (-1), ((1 / 2) + (-1 / 2) * √5)],
-    !₂[1, 1, 1],
-    !₂[0, ((1 / 2) + (1 / 2) * √5), ((-1 / 2) + (1 / 2) * √5)],
-    !₂[(-1), 1, 1],
-    !₂[((1 / 2) + (-1 / 2) * √5), 0, ((1 / 2) + (1 / 2) * √5)],
-    !₂[((-1 / 2) + (1 / 2) * √5), 0, ((1 / 2) + (1 / 2) * √5)],
-    !₂[0, 1, ((1 / 2) + (1 / 2) * √5)]]
-
-noncomputable def fDB : Fin 11 → ℝ :=
-  ![0, 0, 0, 0, 0, (2 + (1 / 3) * √5), (2 + (1 / 3) * √5), (2 + (1 / 3) * √5), (2 + (1 / 3) * √5), (2 + (1 / 3) * √5), ((3 / 2) + (1 / 2) * √5)]
-
-noncomputable def fC2N : Fin 9 → Space :=
-  ![!₂[0, 2, (-2)],
-    !₂[(-2), 0, (-2)],
-    !₂[0, (-2), (-2)],
-    !₂[2, 0, (-2)],
-    !₂[1, 1, 1],
-    !₂[(-1), 1, 1],
-    !₂[(-1), (-1), 1],
-    !₂[1, (-1), 1],
-    !₂[0, 0, 1]]
-
-noncomputable def fC2B : Fin 9 → ℝ :=
-  ![0, 0, 0, 0, (1 + √2), (1 + √2), (1 + √2), (1 + √2), 1]
-
-noncomputable def fD2N : Fin 11 → Space :=
-  ![!₂[1, ((-1 / 2) + (1 / 2) * √5), ((-1 / 2) + (-1 / 2) * √5)],
-    !₂[(-1), ((-1 / 2) + (1 / 2) * √5), ((-1 / 2) + (-1 / 2) * √5)],
-    !₂[((-1 / 2) + (-1 / 2) * √5), (-1), ((1 / 2) + (-1 / 2) * √5)],
-    !₂[0, (-2), 0],
-    !₂[((1 / 2) + (1 / 2) * √5), (-1), ((1 / 2) + (-1 / 2) * √5)],
-    !₂[1, 1, 1],
-    !₂[0, ((1 / 2) + (1 / 2) * √5), ((-1 / 2) + (1 / 2) * √5)],
-    !₂[(-1), 1, 1],
-    !₂[((1 / 2) + (-1 / 2) * √5), 0, ((1 / 2) + (1 / 2) * √5)],
-    !₂[((-1 / 2) + (1 / 2) * √5), 0, ((1 / 2) + (1 / 2) * √5)],
-    !₂[0, 1, ((1 / 2) + (1 / 2) * √5)]]
-
-noncomputable def fD2B : Fin 11 → ℝ :=
-  ![0, 0, 0, 0, 0, (1 + (4 / 5) * √5), (1 + (4 / 5) * √5), (1 + (4 / 5) * √5), (1 + (4 / 5) * √5), (1 + (4 / 5) * √5), ((3 / 2) + (1 / 2) * √5)]
-
+noncomputable def fTN : Fin 7 → Space := ![!₂[0, (-2), 2], !₂[(-2), (-2), 0], !₂[(-2), 0, 2], !₂[1, 1, 1], !₂[1, (-1), (-1)], !₂[(-1), 1, (-1)], !₂[1, 1, (-1)]]
+noncomputable def fTB : Fin 7 → ℝ := ![0, 0, 0, (5 / 3), (5 / 3), (5 / 3), 1]
+noncomputable def fCN : Fin 9 → Space := ![!₂[0, 2, (-2)], !₂[(-2), 0, (-2)], !₂[0, (-2), (-2)], !₂[2, 0, (-2)], !₂[1, 1, 1], !₂[(-1), 1, 1], !₂[(-1), (-1), 1], !₂[1, (-1), 1], !₂[0, 0, 1]]
+noncomputable def fCB : Fin 9 → ℝ := ![0, 0, 0, 0, (7 / 3), (7 / 3), (7 / 3), (7 / 3), 1]
+noncomputable def fDN : Fin 11 → Space := ![!₂[1, ((-1 / 2) + (1 / 2) * √5), ((-1 / 2) + (-1 / 2) * √5)], !₂[(-1), ((-1 / 2) + (1 / 2) * √5), ((-1 / 2) + (-1 / 2) * √5)], !₂[((-1 / 2) + (-1 / 2) * √5), (-1), ((1 / 2) + (-1 / 2) * √5)], !₂[0, (-2), 0], !₂[((1 / 2) + (1 / 2) * √5), (-1), ((1 / 2) + (-1 / 2) * √5)], !₂[1, 1, 1], !₂[0, ((1 / 2) + (1 / 2) * √5), ((-1 / 2) + (1 / 2) * √5)], !₂[(-1), 1, 1], !₂[((1 / 2) + (-1 / 2) * √5), 0, ((1 / 2) + (1 / 2) * √5)], !₂[((-1 / 2) + (1 / 2) * √5), 0, ((1 / 2) + (1 / 2) * √5)], !₂[0, 1, ((1 / 2) + (1 / 2) * √5)]]
+noncomputable def fDB : Fin 11 → ℝ := ![0, 0, 0, 0, 0, (2 + (1 / 3) * √5), (2 + (1 / 3) * √5), (2 + (1 / 3) * √5), (2 + (1 / 3) * √5), (2 + (1 / 3) * √5), ((3 / 2) + (1 / 2) * √5)]
+noncomputable def fC2N : Fin 9 → Space := ![!₂[0, 2, (-2)], !₂[(-2), 0, (-2)], !₂[0, (-2), (-2)], !₂[2, 0, (-2)], !₂[1, 1, 1], !₂[(-1), 1, 1], !₂[(-1), (-1), 1], !₂[1, (-1), 1], !₂[0, 0, 1]]
+noncomputable def fC2B : Fin 9 → ℝ := ![0, 0, 0, 0, (1 + √2), (1 + √2), (1 + √2), (1 + √2), 1]
+noncomputable def fD2N : Fin 11 → Space := ![!₂[1, ((-1 / 2) + (1 / 2) * √5), ((-1 / 2) + (-1 / 2) * √5)], !₂[(-1), ((-1 / 2) + (1 / 2) * √5), ((-1 / 2) + (-1 / 2) * √5)], !₂[((-1 / 2) + (-1 / 2) * √5), (-1), ((1 / 2) + (-1 / 2) * √5)], !₂[0, (-2), 0], !₂[((1 / 2) + (1 / 2) * √5), (-1), ((1 / 2) + (-1 / 2) * √5)], !₂[1, 1, 1], !₂[0, ((1 / 2) + (1 / 2) * √5), ((-1 / 2) + (1 / 2) * √5)], !₂[(-1), 1, 1], !₂[((1 / 2) + (-1 / 2) * √5), 0, ((1 / 2) + (1 / 2) * √5)], !₂[((-1 / 2) + (1 / 2) * √5), 0, ((1 / 2) + (1 / 2) * √5)], !₂[0, 1, ((1 / 2) + (1 / 2) * √5)]]
+noncomputable def fD2B : Fin 11 → ℝ := ![0, 0, 0, 0, 0, (1 + (4 / 5) * √5), (1 + (4 / 5) * √5), (1 + (4 / 5) * √5), (1 + (4 / 5) * √5), (1 + (4 / 5) * √5), ((3 / 2) + (1 / 2) * √5)]
 /-- The flat T piece. -/
 def fTSet : Set Space := {x | ∀ i, inner ℝ (fTN i) x ≤ fTB i}
-
 /-- The flat C piece. -/
 def fCSet : Set Space := {x | ∀ i, inner ℝ (fCN i) x ≤ fCB i}
-
 /-- The flat D piece. -/
 def fDSet : Set Space := {x | ∀ i, inner ℝ (fDN i) x ≤ fDB i}
-
 /-- The deep flat C piece (cube `[−1,1]³` cut at `1 − √2/2` of its edges). -/
 def fC2Set : Set Space := {x | ∀ i, inner ℝ (fC2N i) x ≤ fC2B i}
-
 /-- The deep flat D piece (dodecahedron cut at `(5 − √5)/10` of its edges). -/
 def fD2Set : Set Space := {x | ∀ i, inner ℝ (fD2N i) x ≤ fD2B i}
-
 /-- **Theorem 5, periodic case**: the C60 Heptahedron (the piece `C60Cover.c60Heptahedron 0` of Theorem 4), at
 any size `a > 0` and in any position `g`, has no lattice-periodic tiling of space by congruent copies, mirror
 images allowed: for no lattice basis `v` (with dual vectors `d`) and no finitely many isometries `G (k, 0)`,
 `k < m`, do the copies `G (k, x) '' P`, `G (k, x)` = (translation by `∑ x r • v r`) ∘ `G (k, 0)`, tile space. -/
 theorem c60Heptahedron_no_periodicTiling {a : ℝ} (ha : 0 < a) (g : Space ≃ᵃⁱ[ℝ] Space) (v d : Fin 3 → Space)
-    (hvd : ∀ r s, inner ℝ (d r) (v s) = if r = s then (1 : ℝ) else 0) {m : ℕ}
-    (G : Fin m × (Fin 3 → ℤ) → Space ≃ᵃⁱ[ℝ] Space)
+    (hvd : ∀ r s, inner ℝ (d r) (v s) = if r = s then (1 : ℝ) else 0) {m : ℕ} (G : Fin m × (Fin 3 → ℤ) → Space ≃ᵃⁱ[ℝ] Space)
     (hG : ∀ k x z, G (k, x) z = (∑ r, (x r : ℝ) • v r) + G (k, 0) z) :
     ¬ IsTiling (g '' (a • {x : Space | (fun i => x i) ∈ C60Cover.c60Heptahedron 0})) G := by sorry
 
 /-- **Theorem 6, periodic case, flat T piece.** -/
 theorem flatT_no_periodicTiling {a : ℝ} (ha : 0 < a) (g : Space ≃ᵃⁱ[ℝ] Space) (v d : Fin 3 → Space)
-    (hvd : ∀ r s, inner ℝ (d r) (v s) = if r = s then (1 : ℝ) else 0) {m : ℕ}
-    (G : Fin m × (Fin 3 → ℤ) → Space ≃ᵃⁱ[ℝ] Space)
-    (hG : ∀ k x z, G (k, x) z = (∑ r, (x r : ℝ) • v r) + G (k, 0) z) : ¬ IsTiling (g '' (a • fTSet)) G := by
-  sorry
+    (hvd : ∀ r s, inner ℝ (d r) (v s) = if r = s then (1 : ℝ) else 0) {m : ℕ} (G : Fin m × (Fin 3 → ℤ) → Space ≃ᵃⁱ[ℝ] Space)
+    (hG : ∀ k x z, G (k, x) z = (∑ r, (x r : ℝ) • v r) + G (k, 0) z) : ¬ IsTiling (g '' (a • fTSet)) G := by sorry
 
 /-- **Theorem 6, periodic case, flat C piece.** -/
 theorem flatC_no_periodicTiling {a : ℝ} (ha : 0 < a) (g : Space ≃ᵃⁱ[ℝ] Space) (v d : Fin 3 → Space)
-    (hvd : ∀ r s, inner ℝ (d r) (v s) = if r = s then (1 : ℝ) else 0) {m : ℕ}
-    (G : Fin m × (Fin 3 → ℤ) → Space ≃ᵃⁱ[ℝ] Space)
-    (hG : ∀ k x z, G (k, x) z = (∑ r, (x r : ℝ) • v r) + G (k, 0) z) : ¬ IsTiling (g '' (a • fCSet)) G := by
-  sorry
+    (hvd : ∀ r s, inner ℝ (d r) (v s) = if r = s then (1 : ℝ) else 0) {m : ℕ} (G : Fin m × (Fin 3 → ℤ) → Space ≃ᵃⁱ[ℝ] Space)
+    (hG : ∀ k x z, G (k, x) z = (∑ r, (x r : ℝ) • v r) + G (k, 0) z) : ¬ IsTiling (g '' (a • fCSet)) G := by sorry
 
 /-- **Theorem 6, periodic case, flat D piece.** -/
 theorem flatD_no_periodicTiling {a : ℝ} (ha : 0 < a) (g : Space ≃ᵃⁱ[ℝ] Space) (v d : Fin 3 → Space)
-    (hvd : ∀ r s, inner ℝ (d r) (v s) = if r = s then (1 : ℝ) else 0) {m : ℕ}
-    (G : Fin m × (Fin 3 → ℤ) → Space ≃ᵃⁱ[ℝ] Space)
-    (hG : ∀ k x z, G (k, x) z = (∑ r, (x r : ℝ) • v r) + G (k, 0) z) : ¬ IsTiling (g '' (a • fDSet)) G := by
-  sorry
+    (hvd : ∀ r s, inner ℝ (d r) (v s) = if r = s then (1 : ℝ) else 0) {m : ℕ} (G : Fin m × (Fin 3 → ℤ) → Space ≃ᵃⁱ[ℝ] Space)
+    (hG : ∀ k x z, G (k, x) z = (∑ r, (x r : ℝ) • v r) + G (k, 0) z) : ¬ IsTiling (g '' (a • fDSet)) G := by sorry
 
 /-- **Theorem 6, periodic case, deep flat C piece.** -/
 theorem flatCDeep_no_periodicTiling {a : ℝ} (ha : 0 < a) (g : Space ≃ᵃⁱ[ℝ] Space) (v d : Fin 3 → Space)
-    (hvd : ∀ r s, inner ℝ (d r) (v s) = if r = s then (1 : ℝ) else 0) {m : ℕ}
-    (G : Fin m × (Fin 3 → ℤ) → Space ≃ᵃⁱ[ℝ] Space)
-    (hG : ∀ k x z, G (k, x) z = (∑ r, (x r : ℝ) • v r) + G (k, 0) z) : ¬ IsTiling (g '' (a • fC2Set)) G := by
-  sorry
+    (hvd : ∀ r s, inner ℝ (d r) (v s) = if r = s then (1 : ℝ) else 0) {m : ℕ} (G : Fin m × (Fin 3 → ℤ) → Space ≃ᵃⁱ[ℝ] Space)
+    (hG : ∀ k x z, G (k, x) z = (∑ r, (x r : ℝ) • v r) + G (k, 0) z) : ¬ IsTiling (g '' (a • fC2Set)) G := by sorry
 
 /-- **Theorem 6, periodic case, deep flat D piece.** -/
 theorem flatDDeep_no_periodicTiling {a : ℝ} (ha : 0 < a) (g : Space ≃ᵃⁱ[ℝ] Space) (v d : Fin 3 → Space)
-    (hvd : ∀ r s, inner ℝ (d r) (v s) = if r = s then (1 : ℝ) else 0) {m : ℕ}
-    (G : Fin m × (Fin 3 → ℤ) → Space ≃ᵃⁱ[ℝ] Space)
-    (hG : ∀ k x z, G (k, x) z = (∑ r, (x r : ℝ) • v r) + G (k, 0) z) : ¬ IsTiling (g '' (a • fD2Set)) G := by
-  sorry
+    (hvd : ∀ r s, inner ℝ (d r) (v s) = if r = s then (1 : ℝ) else 0) {m : ℕ} (G : Fin m × (Fin 3 → ℤ) → Space ≃ᵃⁱ[ℝ] Space)
+    (hG : ∀ k x z, G (k, x) z = (∑ r, (x r : ℝ) • v r) + G (k, 0) z) : ¬ IsTiling (g '' (a • fD2Set)) G := by sorry
 
 end Tiling
 
@@ -699,12 +591,10 @@ end Tiling
 /-- **Proposition 1(d): the six permutations are all the symmetries of `Q`.** If `A` is orthogonal and
 `x ↦ A x + t` maps `Q` onto `Q`, it is `x ↦ x ∘ σ` for a permutation `σ` of the coordinates. -/
 theorem symm_Q_eq_perm (A : Matrix (Fin 3) (Fin 3) ℝ) (t : R3) (hA : A.transpose * A = 1)
-    (h : (fun x => A *ᵥ x + t) '' Q = Q) : ∃ σ : Equiv.Perm (Fin 3), ∀ x, A *ᵥ x + t = x ∘ σ := by
-  sorry
+    (h : (fun x => A *ᵥ x + t) '' Q = Q) : ∃ σ : Equiv.Perm (Fin 3), ∀ x, A *ᵥ x + t = x ∘ σ := by sorry
 
 /-- **… and there are six of them.** -/
-theorem card_symm_Q : Fintype.card (Equiv.Perm (Fin 3)) = 6 := by
-  sorry
+theorem card_symm_Q : Fintype.card (Equiv.Perm (Fin 3)) = 6 := by sorry
 
 /-! ## Free-diagonal tilings: the count (Proposition 2) and the TO clusters (Proposition 3) -/
 
@@ -725,24 +615,20 @@ def Congruent (σ σ' : Z3 → Diag) : Prop :=
     (fun T => (fun x => A *ᵥ x + t) '' T) '' tiles σ = tiles σ'
 
 /-- **Proposition 2: four choices per cube** (the four diagonals give four different halves). -/
-theorem four_choices (k : Z3) : Function.Injective fun d : Diag => piece k d true := by
-  sorry
+theorem four_choices (k : Z3) : Function.Injective fun d : Diag => piece k d true := by sorry
 
 /-- **Proposition 2: uncountably many free-diagonal tilings.** -/
-theorem tilings_uncountable : ¬ (Set.range tiles).Countable := by
-  sorry
+theorem tilings_uncountable : ¬ (Set.range tiles).Countable := by sorry
 
 /-- **Proposition 2: uncountably many up to congruence**: no countable set of free-diagonal tilings holds a
 congruent copy of every free-diagonal tiling. -/
 theorem uncountable_up_to_congruence (S : Set (Z3 → Diag)) (hS : S.Countable) :
-    ∃ σ, ∀ σ' ∈ S, ¬ Congruent σ' σ := by
-  sorry
+    ∃ σ, ∀ σ' ∈ S, ¬ Congruent σ' σ := by sorry
 
 /-- **Proposition 3, last part: a TO cluster `p + TO` made of tiles of a free-diagonal tiling forces every unit
 cube with corner `p` to be cut on a diagonal through `p`.** -/
 theorem TO_cluster_forces (σ : Z3 → Diag) (p : Z3) (S : Set (Z3 × Bool))
-    (hS : TOat p = ⋃ τ ∈ S, tile σ τ) (k : Z3) (hk : IsCorner k p) : p ∈ ends k (σ k) := by
-  sorry
+    (hS : TOat p = ⋃ τ ∈ S, tile σ τ) (k : Z3) (hk : IsCorner k p) : p ∈ ends k (σ k) := by sorry
 
 end F2F
 
@@ -754,51 +640,42 @@ def box (i j k : ℤ) : Set R3 :=
     ((2 * j + k : ℤ) : ℝ) ≤ x 1 ∧ x 1 ≤ ((2 * j + k + 2 : ℤ) : ℝ) ∧ (k : ℝ) ≤ x 2 ∧ x 2 ≤ ((k + 1 : ℤ) : ℝ)}
 
 /-- The unit cubes of the eight halves of the box at the origin (each cube twice). -/
-def boxCube : Fin 8 → Z3 :=
-  ![![0, 0, 0], ![0, 0, 0], ![1, 0, 0], ![1, 0, 0], ![0, 1, 0], ![0, 1, 0], ![1, 1, 0], ![1, 1, 0]]
+def boxCube : Fin 8 → Z3 := ![![0, 0, 0], ![0, 0, 0], ![1, 0, 0], ![1, 0, 0], ![0, 1, 0], ![0, 1, 0], ![1, 1, 0], ![1, 1, 0]]
 
 /-- The corners in `B` at which the eight halves are taken. -/
-def boxCorner : Fin 8 → Z3 :=
-  ![![0, 0, 0], ![1, 1, 1], ![2, 0, 0], ![1, 1, 1], ![0, 2, 0], ![1, 1, 1], ![2, 2, 0], ![1, 1, 1]]
+def boxCorner : Fin 8 → Z3 := ![![0, 0, 0], ![1, 1, 1], ![2, 0, 0], ![1, 1, 1], ![0, 2, 0], ![1, 1, 1], ![2, 2, 0], ![1, 1, 1]]
 
 /-- The translation taking the box at the origin to the box at `(i, j, k)`. -/
 def boxShift (i j k : ℤ) : Z3 := ![2 * i + k, 2 * j + k, k]
 
 /-- **Proposition 3: every box is the union of eight halves** … -/
 theorem box_eq_iUnion (i j k : ℤ) :
-    box i j k = ⋃ n, halfZ (boxCube n + boxShift i j k) (boxCorner n + boxShift i j k) := by
-  sorry
+    box i j k = ⋃ n, halfZ (boxCube n + boxShift i j k) (boxCorner n + boxShift i j k) := by sorry
 
 /-- … **each a half of the TO tiling** (a half of a unit cube, at a corner in `B`). -/
 theorem box_halves_TO (i j k : ℤ) (n : Fin 8) :
     IsCorner (boxCube n + boxShift i j k) (boxCorner n + boxShift i j k) ∧
-      boxCorner n + boxShift i j k ∈ B := by
-  sorry
+      boxCorner n + boxShift i j k ∈ B := by sorry
 
 /-- **Proposition 3: every box is the image of the dissected box at the origin under a translation** … -/
-theorem box_eq_image (i j k : ℤ) : box i j k = (fun x => x + castZ (boxShift i j k)) '' box 0 0 0 := by
-  sorry
+theorem box_eq_image (i j k : ℤ) : box i j k = (fun x => x + castZ (boxShift i j k)) '' box 0 0 0 := by sorry
 
 /-- … **by `2ℤ³` and `(1,1,1)`.** -/
-theorem boxShift_eq (i j k : ℤ) : boxShift i j k = (2 : ℤ) • ![i, j, 0] + k • ![1, 1, 1] := by
-  sorry
+theorem boxShift_eq (i j k : ℤ) : boxShift i j k = (2 : ℤ) • ![i, j, 0] + k • ![1, 1, 1] := by sorry
 
 /-- **Proposition 3: the boxes cover space** … -/
-theorem box_cover (x : R3) : ∃ i j k : ℤ, x ∈ box i j k := by
-  sorry
+theorem box_cover (x : R3) : ∃ i j k : ℤ, x ∈ box i j k := by sorry
 
 /-- … **with disjoint interiors.** -/
 theorem box_interior_disjoint {i j k i' j' k' : ℤ} (h : (i, j, k) ≠ (i', j', k')) :
-    Disjoint (interior (box i j k)) (interior (box i' j' k')) := by
-  sorry
+    Disjoint (interior (box i j k)) (interior (box i' j' k')) := by sorry
 
-/-- **Proposition 3: the box grouping is not the TO grouping.** -/
-theorem box_ne_TOat (p : Z3) : box 0 0 0 ≠ TOat p := by
-  sorry
+/-- **Proposition 3: the box at the origin is no truncated octahedron `p + TO`** (every box is its translate by a
+point of ℤ³, `box_eq_image`; that no box is a `p + TO` follows by hand). -/
+theorem box_ne_TOat (p : Z3) : box 0 0 0 ≠ TOat p := by sorry
 
 /-- **Corollary 1: `[−1,1]² × [−1,0]` is a box of Proposition 3.** -/
-theorem box_lower : box 0 0 (-1) = {x : R3 | |x 0| ≤ 1 ∧ |x 1| ≤ 1 ∧ -1 ≤ x 2 ∧ x 2 ≤ 0} := by
-  sorry
+theorem box_lower : box 0 0 (-1) = {x : R3 | |x 0| ≤ 1 ∧ |x 1| ≤ 1 ∧ -1 ≤ x 2 ∧ x 2 ≤ 0} := by sorry
 
 /-! ## The T part of Theorem 2, Proposition 4(b), (c) -/
 
@@ -828,16 +705,16 @@ end Halves
 /-- The body diagonals as points of `ℝ³`. -/
 def dR (i : Fin 4) : R3 := castZ (d i)
 
-/-- The three diagonals other than `d_i`, in increasing order. -/
+/-- The three diagonals other than `d i`, in increasing order. -/
 def others : Fin 4 → Fin 3 → Fin 4 := ![![1, 2, 3], ![0, 2, 3], ![0, 1, 3], ![0, 1, 2]]
 
-/-- The rhombohedron `R_i` on the `d_j`, `j ≠ i`, with corner `0`. -/
+/-- The rhombohedron `Rh i` (the paper's `R_(i+1)`) on the `d j`, `j ≠ i`, with corner `0`. -/
 def Rh (i : Fin 4) : Set R3 := par 0 (dR (others i 0)) (dR (others i 1)) (dR (others i 2))
 
-/-- `R4`: the rhombohedron on `d₁, d₂, d₃`. -/
+/-- `R4`: the rhombohedron on `d 0, d 1, d 2` (the paper's `d₁, d₂, d₃`). -/
 abbrev R4 : Set R3 := Rh 3
 
-/-- The two halves of `R_i`: `false` at the corner `0`, `true` at the three-valent corner `−d_i`. -/
+/-- The two halves of `Rh i`: `false` at the corner `0`, `true` at the three-valent corner `−d i`. -/
 def tHalf (i : Fin 4) (b : Bool) : Set R3 :=
   if b then half2 0 (dR (others i 0)) (dR (others i 1)) (dR (others i 2))
   else half1 0 (dR (others i 0)) (dR (others i 1)) (dR (others i 2))
@@ -860,101 +737,80 @@ def hullPieces : Set (Set R3) :=
 def Bstar : Set R3 := {y | ∀ b ∈ B, ∃ k : ℤ, dotR (castZ b) y = k}
 
 /-- **Theorem 2 (T): two pieces make `R4`** … -/
-theorem R4_eq_union : R4 = tHalf 3 false ∪ tHalf 3 true := by
-  sorry
+theorem R4_eq_union : R4 = tHalf 3 false ∪ tHalf 3 true := by sorry
 
 /-- … **the second the point reflection of the first** … -/
-theorem R4_half2_eq_refl : tHalf 3 true = refl 0 (dR 0) (dR 1) (dR 2) '' tHalf 3 false := by
-  sorry
+theorem R4_half2_eq_refl : tHalf 3 true = refl 0 (dR 0) (dR 1) (dR 2) '' tHalf 3 false := by sorry
 
-/-- … **`R4` is a primitive cell of `B`: its edges `d₀, d₁, d₂` are a basis of `B`** … -/
-theorem d_basis_B (x : Z3) (hx : x ∈ B) : ∃! c : Fin 3 → ℤ, x = c 0 • d 0 + c 1 • d 1 + c 2 • d 2 := by
-  sorry
+/-- … **`R4` is a primitive cell of `B`: its edges `d 0, d 1, d 2` are a basis of `B`** … -/
+theorem d_basis_B (x : Z3) (hx : x ∈ B) : ∃! c : Fin 3 → ℤ, x = c 0 • d 0 + c 1 • d 1 + c 2 • d 2 := by sorry
 
 /-- … **its translates by `B` cover space** … -/
-theorem R4_cover (x : R3) : ∃ b ∈ B, x ∈ R4at b := by
-  sorry
+theorem R4_cover (x : R3) : ∃ b ∈ B, x ∈ R4at b := by sorry
 
 /-- … **with disjoint interiors.** -/
 theorem R4_interior_disjoint {b b' : Z3} (hb : b ∈ B) (hb' : b' ∈ B) (hne : b ≠ b') :
-    Disjoint (interior (R4at b)) (interior (R4at b')) := by
-  sorry
+    Disjoint (interior (R4at b)) (interior (R4at b')) := by sorry
 
 /-- **Theorem 2 (T): the eight halves make the rhombic dodecahedron** … -/
-theorem RD_eq_iUnion : RD = ⋃ (i : Fin 4) (b : Bool), tHalf i b := by
-  sorry
+theorem RD_eq_iUnion : RD = ⋃ (i : Fin 4) (b : Bool), tHalf i b := by sorry
 
 /-- … **with disjoint interiors** … -/
 theorem tHalf_interior_disjoint {i i' : Fin 4} {b b' : Bool} (h : (i, b) ≠ (i', b')) :
-    Disjoint (interior (tHalf i b)) (interior (tHalf i' b')) := by
-  sorry
+    Disjoint (interior (tHalf i b)) (interior (tHalf i' b')) := by sorry
 
 /-- … **and RD is the Voronoi cell of `F`.** -/
-theorem RD_eq_voronoi : RD = {x : R3 | ∀ q ∈ F, dotR x x ≤ dotR (x - castZ q) (x - castZ q)} := by
-  sorry
+theorem RD_eq_voronoi : RD = {x : R3 | ∀ q ∈ F, dotR x x ≤ dotR (x - castZ q) (x - castZ q)} := by sorry
 
 /-- **Proposition 4(b): the rhombic-dodecahedron tiling by T pieces is not a regrouping of T's pair-hull
-tiling**: wherever it is placed, some of its pieces are not pieces of the pair-hull tiling. -/
-theorem rd_not_regrouping (c : R3) : ¬ rdPieces c ⊆ hullPieces := by
-  sorry
+tiling**: wherever it is placed, some of its pieces are not pieces of the pair-hull tiling. (Its pieces are the
+`c + f + tHalf i b`, `f ∈ F`; that they tile space, RD being the Voronoi cell of F, is not a compared statement.) -/
+theorem rd_not_regrouping (c : R3) : ¬ rdPieces c ⊆ hullPieces := by sorry
 
 /-- **Proposition 4(c): `B* = F/4`** … -/
-theorem Bstar_eq (y : R3) : y ∈ Bstar ↔ ∃ f ∈ F, (4 : ℝ) • y = castZ f := by
-  sorry
+theorem Bstar_eq (y : R3) : y ∈ Bstar ↔ ∃ f ∈ F, (4 : ℝ) • y = castZ f := by sorry
 
 /-- … **and `ℤ³` is no multiple of `B*`.** -/
-theorem Z3_ne_smul_Bstar (lam : ℝ) : Set.range castZ ≠ (fun y => lam • y) '' Bstar := by
-  sorry
+theorem Z3_ne_smul_Bstar (lam : ℝ) : Set.range castZ ≠ (fun y => lam • y) '' Bstar := by sorry
 
 /-! ## The volumes (Corollary 1, Theorem 2) -/
 
 /-- **Every half-cube has volume `1/2`**: `Q` … -/
-theorem volume_Q : MeasureTheory.volume Q = ENNReal.ofReal (1 / 2) := by
-  sorry
+theorem volume_Q : MeasureTheory.volume Q = ENNReal.ofReal (1 / 2) := by sorry
 
 /-- … and every half of every unit cube. -/
 theorem volume_halfZ {m p : Z3} (hp : IsCorner m p) :
-    MeasureTheory.volume (halfZ m p) = ENNReal.ofReal (1 / 2) := by
-  sorry
+    MeasureTheory.volume (halfZ m p) = ENNReal.ofReal (1 / 2) := by sorry
 
 /-- **Corollary 1: the truncated octahedron has volume `4`** … -/
-theorem volume_TO : MeasureTheory.volume TO = ENNReal.ofReal 4 := by
-  sorry
+theorem volume_TO : MeasureTheory.volume TO = ENNReal.ofReal 4 := by sorry
 
 /-- … and so has every `p + TO`. -/
-theorem volume_TOat (p : Z3) : MeasureTheory.volume (TOat p) = ENNReal.ofReal 4 := by
-  sorry
+theorem volume_TOat (p : Z3) : MeasureTheory.volume (TOat p) = ENNReal.ofReal 4 := by sorry
 
 /-- **Corollary 1: each outer half is one eighth of the neighbouring truncated octahedron.** -/
 theorem outer_one_eighth (s : Fin 3 → Bool) :
-    8 * MeasureTheory.volume (halfZ (mS s) (vS s)) = MeasureTheory.volume (TOat (vS s)) := by
-  sorry
+    8 * MeasureTheory.volume (halfZ (mS s) (vS s)) = MeasureTheory.volume (TOat (vS s)) := by sorry
 
 /-- **Corollary 1: every box of Proposition 3 (four cubes) has volume `4`.** -/
-theorem volume_box (i j k : ℤ) : MeasureTheory.volume (box i j k) = ENNReal.ofReal 4 := by
-  sorry
+theorem volume_box (i j k : ℤ) : MeasureTheory.volume (box i j k) = ENNReal.ofReal 4 := by sorry
 
 /-- **Corollary 1: the cube `[−1,1]³` has volume `8`** … -/
-theorem volume_grandCube : MeasureTheory.volume {x : R3 | ∀ i, |x i| ≤ 1} = ENNReal.ofReal 8 := by
-  sorry
+theorem volume_grandCube : MeasureTheory.volume {x : R3 | ∀ i, |x i| ≤ 1} = ENNReal.ofReal 8 := by sorry
 
 /-- … **the sum of the volumes of its sixteen halves, `1/2` each.** -/
 theorem volume_grand_sum :
     MeasureTheory.volume {x : R3 | ∀ i, |x i| ≤ 1} = ∑ k, MeasureTheory.volume (grandHalf k) ∧
-      ∀ k, MeasureTheory.volume (grandHalf k) = ENNReal.ofReal (1 / 2) := by
-  sorry
+      ∀ k, MeasureTheory.volume (grandHalf k) = ENNReal.ofReal (1 / 2) := by sorry
 
 /-- **Theorem 2: every T piece has volume `2`** … -/
-theorem volume_tHalf (i : Fin 4) (b : Bool) : MeasureTheory.volume (tHalf i b) = ENNReal.ofReal 2 := by
-  sorry
+theorem volume_tHalf (i : Fin 4) (b : Bool) : MeasureTheory.volume (tHalf i b) = ENNReal.ofReal 2 := by sorry
 
 /-- … **`R4` has volume `4`, the covolume (index) of `B`** … -/
-theorem volume_R4 : MeasureTheory.volume R4 = ENNReal.ofReal 4 ∧ (B.index : ℝ) = 4 := by
-  sorry
+theorem volume_R4 : MeasureTheory.volume R4 = ENNReal.ofReal 4 ∧ (B.index : ℝ) = 4 := by sorry
 
 /-- … **and RD has volume `16 = 8 × 2`.** -/
-theorem volume_RD : MeasureTheory.volume RD = ENNReal.ofReal 16 := by
-  sorry
+theorem volume_RD : MeasureTheory.volume RD = ENNReal.ofReal 16 := by sorry
 
 /-! ## Proposition 5, zonotope route -/
 
@@ -977,28 +833,22 @@ def cPar : Fin 3 → R3 := ![![1, 0, 0], ![1, 1, 1], ![1, 1, -1]]
 def iPar : Fin 3 → R3 := ![![0, 1, phiG], ![0, -1, phiG], ![phiG, 0, 1]]
 
 /-- The D parallelepiped of Proposition 6: `λX₁`, `μ(X₁+X₂+X₃)`, `μ(X₁+X₂+X₄)`, `λ = (2+φ)/5`, `μ = 2−φ`. -/
-def dPar : Fin 3 → R3 :=
-  ![((2 + phiG) / 5) • ![0, 1, phiG], (2 - phiG) • ![phiG, 0, 2 * phiG + 1], (2 - phiG) • ![-phiG, 0, 2 * phiG + 1]]
+def dPar : Fin 3 → R3 := ![((2 + phiG) / 5) • ![0, 1, phiG], (2 - phiG) • ![phiG, 0, 2 * phiG + 1], (2 - phiG) • ![-phiG, 0, 2 * phiG + 1]]
 
 /-- The T parallelepiped, on three body diagonals of the cube. -/
 def tPar : Fin 3 → R3 := ![![1, 1, 1], ![1, -1, -1], ![-1, 1, -1]]
 
 /-- **Proposition 5 (zonotope route), C: no fourth vector.** -/
-theorem no_fourth_C (w : R3) : ¬ FourthVector cPar w := by
-  sorry
+theorem no_fourth_C (w : R3) : ¬ FourthVector cPar w := by sorry
 
 /-- **Proposition 5 (zonotope route), I: no fourth vector.** -/
-theorem no_fourth_I (w : R3) : ¬ FourthVector iPar w := by
-  sorry
+theorem no_fourth_I (w : R3) : ¬ FourthVector iPar w := by sorry
 
 /-- **Proposition 5 (zonotope route), D: no fourth vector.** -/
-theorem no_fourth_D (w : R3) : ¬ FourthVector dPar w := by
-  sorry
+theorem no_fourth_D (w : R3) : ¬ FourthVector dPar w := by sorry
 
-/-- **Control: the T parallelepiped has the fourth vector `d₃ = (−1,−1,1)` (Theorem 2).** -/
-theorem fourth_T : FourthVector tPar ![-1, -1, 1] := by
-  sorry
-
+/-- **Control: the T parallelepiped has the fourth vector `d 3 = (−1,−1,1)` (the paper's `d₄`; Theorem 2).** -/
+theorem fourth_T : FourthVector tPar ![-1, -1, 1] := by sorry
 
 /-! ## Proposition 5, corner route -/
 
@@ -1008,104 +858,17 @@ def piece (A B C : R3) : Set R3 :=
     x = a • A + b • B + c • C}
 
 /-- Dodecahedron corners: `(±1, ±1, ±1)` and the cyclic permutations of `(0, ±φ, ±1/φ)`, `1/φ = φ − 1`. -/
-def dodVert : Fin 20 → R3 :=
-  ![![1, 1, 1],
-    ![1, 1, -1],
-    ![1, -1, 1],
-    ![1, -1, -1],
-    ![-1, 1, 1],
-    ![-1, 1, -1],
-    ![-1, -1, 1],
-    ![-1, -1, -1],
-    ![0, phiG, phiG - 1],
-    ![phiG, phiG - 1, 0],
-    ![phiG - 1, 0, phiG],
-    ![0, phiG, 1 - phiG],
-    ![phiG, 1 - phiG, 0],
-    ![1 - phiG, 0, phiG],
-    ![0, -phiG, phiG - 1],
-    ![-phiG, phiG - 1, 0],
-    ![phiG - 1, 0, -phiG],
-    ![0, -phiG, 1 - phiG],
-    ![-phiG, 1 - phiG, 0],
-    ![1 - phiG, 0, -phiG]]
-
+def dodVert : Fin 20 → R3 := ![![1, 1, 1], ![1, 1, -1], ![1, -1, 1], ![1, -1, -1], ![-1, 1, 1], ![-1, 1, -1], ![-1, -1, 1], ![-1, -1, -1], ![0, phiG, phiG - 1], ![phiG, phiG - 1, 0], ![phiG - 1, 0, phiG], ![0, phiG, 1 - phiG], ![phiG, 1 - phiG, 0], ![1 - phiG, 0, phiG], ![0, -phiG, phiG - 1], ![-phiG, phiG - 1, 0], ![phiG - 1, 0, -phiG], ![0, -phiG, 1 - phiG], ![-phiG, 1 - phiG, 0], ![1 - phiG, 0, -phiG]]
 /-- The twelve pentagons, each as its five corners in cyclic order. -/
-def dodFace : Fin 12 → Fin 5 → Fin 20 :=
-  ![![13, 10, 0, 8, 4],
-    ![11, 8, 0, 9, 1],
-    ![12, 9, 0, 10, 2],
-    ![5, 11, 1, 16, 19],
-    ![3, 12, 2, 14, 17],
-    ![6, 13, 4, 15, 18],
-    ![6, 14, 2, 10, 13],
-    ![5, 15, 4, 8, 11],
-    ![3, 16, 1, 9, 12],
-    ![19, 16, 3, 17, 7],
-    ![17, 14, 6, 18, 7],
-    ![18, 15, 5, 19, 7]]
-
-
+def dodFace : Fin 12 → Fin 5 → Fin 20 := ![![13, 10, 0, 8, 4], ![11, 8, 0, 9, 1], ![12, 9, 0, 10, 2], ![5, 11, 1, 16, 19], ![3, 12, 2, 14, 17], ![6, 13, 4, 15, 18], ![6, 14, 2, 10, 13], ![5, 15, 4, 8, 11], ![3, 16, 1, 9, 12], ![19, 16, 3, 17, 7], ![17, 14, 6, 18, 7], ![18, 15, 5, 19, 7]]
 /-- Icosahedron corners: the cyclic permutations of `(0, ±1, ±φ)`. -/
-def icoVert : Fin 12 → R3 :=
-  ![![0, 1, phiG],
-    ![1, phiG, 0],
-    ![phiG, 0, 1],
-    ![0, 1, -phiG],
-    ![1, -phiG, 0],
-    ![-phiG, 0, 1],
-    ![0, -1, phiG],
-    ![-1, phiG, 0],
-    ![phiG, 0, -1],
-    ![0, -1, -phiG],
-    ![-1, -phiG, 0],
-    ![-phiG, 0, -1]]
-
+def icoVert : Fin 12 → R3 := ![![0, 1, phiG], ![1, phiG, 0], ![phiG, 0, 1], ![0, 1, -phiG], ![1, -phiG, 0], ![-phiG, 0, 1], ![0, -1, phiG], ![-1, phiG, 0], ![phiG, 0, -1], ![0, -1, -phiG], ![-1, -phiG, 0], ![-phiG, 0, -1]]
 /-- The twenty triangles. -/
-def icoFace : Fin 20 → Fin 3 → Fin 12 :=
-  ![![0, 2, 1],
-    ![0, 1, 7],
-    ![0, 6, 2],
-    ![0, 5, 6],
-    ![0, 7, 5],
-    ![1, 2, 8],
-    ![1, 3, 7],
-    ![1, 8, 3],
-    ![2, 6, 4],
-    ![2, 4, 8],
-    ![3, 11, 7],
-    ![3, 8, 9],
-    ![3, 9, 11],
-    ![4, 6, 10],
-    ![4, 9, 8],
-    ![4, 10, 9],
-    ![5, 10, 6],
-    ![5, 7, 11],
-    ![5, 11, 10],
-    ![9, 10, 11]]
-
-
+def icoFace : Fin 20 → Fin 3 → Fin 12 := ![![0, 2, 1], ![0, 1, 7], ![0, 6, 2], ![0, 5, 6], ![0, 7, 5], ![1, 2, 8], ![1, 3, 7], ![1, 8, 3], ![2, 6, 4], ![2, 4, 8], ![3, 11, 7], ![3, 8, 9], ![3, 9, 11], ![4, 6, 10], ![4, 9, 8], ![4, 10, 9], ![5, 10, 6], ![5, 7, 11], ![5, 11, 10], ![9, 10, 11]]
 /-- Cube corners `(±1, ±1, ±1)`. -/
-def cubeVert : Fin 8 → R3 :=
-  ![![1, 1, 1],
-    ![1, 1, -1],
-    ![1, -1, 1],
-    ![1, -1, -1],
-    ![-1, 1, 1],
-    ![-1, 1, -1],
-    ![-1, -1, 1],
-    ![-1, -1, -1]]
-
+def cubeVert : Fin 8 → R3 := ![![1, 1, 1], ![1, 1, -1], ![1, -1, 1], ![1, -1, -1], ![-1, 1, 1], ![-1, 1, -1], ![-1, -1, 1], ![-1, -1, -1]]
 /-- The six squares, each as its four corners in cyclic order. -/
-def cubeFace : Fin 6 → Fin 4 → Fin 8 :=
-  ![![1, 0, 2, 3],
-    ![6, 4, 5, 7],
-    ![4, 0, 1, 5],
-    ![3, 2, 6, 7],
-    ![2, 0, 4, 6],
-    ![5, 1, 3, 7]]
-
-
+def cubeFace : Fin 6 → Fin 4 → Fin 8 := ![![1, 0, 2, 3], ![6, 4, 5, 7], ![4, 0, 1, 5], ![3, 2, 6, 7], ![2, 0, 4, 6], ![5, 1, 3, 7]]
 /-- The centre of dodecahedron face `f`. -/
 def dodCentre (f : Fin 12) : R3 := (1 / 5 : ℝ) • ∑ e, dodVert (dodFace f e)
 
@@ -1134,28 +897,19 @@ def bodyC : Set R3 := ⋃ p, cPiece p
 def voronoiCell (S : Set R3) (c : R3) : Set R3 := {x | ∀ q ∈ S, dotR (x - c) (x - c) ≤ dotR (x - q) (x - q)}
 
 /-- **Proposition 5 (corner route), D: the D body is pitted** (a point of its convex hull is not in it). -/
-theorem bodyD_pitted : ∃ x ∈ convexHull ℝ bodyD, x ∉ bodyD := by
-  sorry
+theorem bodyD_pitted : ∃ x ∈ convexHull ℝ bodyD, x ∉ bodyD := by sorry
 /-- **… hence not convex …** -/
-theorem bodyD_not_convex : ¬ Convex ℝ bodyD := by
-  sorry
+theorem bodyD_not_convex : ¬ Convex ℝ bodyD := by sorry
 /-- **… and no Voronoi cell.** -/
-theorem bodyD_ne_voronoi (S : Set R3) (c : R3) : bodyD ≠ voronoiCell S c := by
-  sorry
+theorem bodyD_ne_voronoi (S : Set R3) (c : R3) : bodyD ≠ voronoiCell S c := by sorry
 /-- **Proposition 5 (corner route), I.** -/
-theorem bodyI_pitted : ∃ x ∈ convexHull ℝ bodyI, x ∉ bodyI := by
-  sorry
-theorem bodyI_not_convex : ¬ Convex ℝ bodyI := by
-  sorry
-theorem bodyI_ne_voronoi (S : Set R3) (c : R3) : bodyI ≠ voronoiCell S c := by
-  sorry
+theorem bodyI_pitted : ∃ x ∈ convexHull ℝ bodyI, x ∉ bodyI := by sorry
+theorem bodyI_not_convex : ¬ Convex ℝ bodyI := by sorry
+theorem bodyI_ne_voronoi (S : Set R3) (c : R3) : bodyI ≠ voronoiCell S c := by sorry
 /-- **Proposition 5 (corner route), C.** -/
-theorem bodyC_pitted : ∃ x ∈ convexHull ℝ bodyC, x ∉ bodyC := by
-  sorry
-theorem bodyC_not_convex : ¬ Convex ℝ bodyC := by
-  sorry
-theorem bodyC_ne_voronoi (S : Set R3) (c : R3) : bodyC ≠ voronoiCell S c := by
-  sorry
+theorem bodyC_pitted : ∃ x ∈ convexHull ℝ bodyC, x ∉ bodyC := by sorry
+theorem bodyC_not_convex : ¬ Convex ℝ bodyC := by sorry
+theorem bodyC_ne_voronoi (S : Set R3) (c : R3) : bodyC ≠ voronoiCell S c := by sorry
 
 /-! ## Theorem 3 -/
 
@@ -1169,19 +923,18 @@ def IsParallelepiped (R : Set R3) : Prop :=
 /-- The other half of the unit cube, `𝟙 − Q`. -/
 def Qbar : Set R3 := {y | (∀ i, 0 ≤ y i ∧ y i ≤ 1) ∧ 3 / 2 ≤ y 0 + y 1 + y 2}
 
-/-- **Lemma (i)** for every affine image `Ψ(Q)` of the half-cube (every piece is one): if `Ψ(Q) ∪ P′` is a
-parallelepiped, `P′` closed and convex, interiors disjoint, then `P′ = Ψ(Qbar)`, the point reflection. -/
+/-- **Lemma (i)** for every affine image `Ψ(Q)` of the half-cube: if `Ψ(Q) ∪ P′` is a parallelepiped, `P′` closed and
+convex, interiors disjoint, then `P′ = Ψ(Qbar)`, the point reflection. Every corner-route piece `piece A B C` is such
+an image, under `y ↦ (2/3)(y₀ A + y₁ B + y₂ C)` (library lemma `Q5.piece_eq_image`, not compared). -/
 theorem half_lemma_affine (A : Matrix (Fin 3) (Fin 3) ℝ) (hA : A.det ≠ 0) (c : R3) {P' : Set R3}
     (hcl : IsClosed P') (hcv : Convex ℝ P')
     (hdis : Disjoint (interior ((fun y => A *ᵥ y + c) '' Q)) (interior P'))
     (hpar : IsParallelepiped ((fun y => A *ᵥ y + c) '' Q ∪ P')) :
-    P' = (fun y => A *ᵥ y + c) '' Qbar := by
-  sorry
+    P' = (fun y => A *ᵥ y + c) '' Qbar := by sorry
 
 /-- **(iii): a discrete subgroup of ℝ³ has at most three elements independent over ℤ** (any subgroup). -/
 theorem card_le_three_of_discrete (L : AddSubgroup R3) [DiscreteTopology L] {n : ℕ} (v : Fin n → R3)
-    (hv : ∀ i, v i ∈ L) (hli : LinearIndependent ℤ v) : n ≤ 3 := by
-  sorry
+    (hv : ∀ i, v i ∈ L) (hli : LinearIndependent ℤ v) : n ≤ 3 := by sorry
 
 /-- An orthogonal matrix. -/
 def Orth (g : Matrix (Fin 3) (Fin 3) ℝ) : Prop := g.transpose * g = 1
@@ -1189,7 +942,8 @@ def Orth (g : Matrix (Fin 3) (Fin 3) ℝ) : Prop := g.transpose * g = 1
 /-- The set `S` placed by the isometry `y ↦ c + g y`. -/
 def place (c : R3) (g : Matrix (Fin 3) (Fin 3) ℝ) (S : Set R3) : Set R3 := (fun y => c + g *ᵥ y) '' S
 
-/-- A tiling of space: closed tiles covering space, distinct tiles with disjoint interiors. -/
+/-- A tiling of space, for Theorem 3: closed tiles covering space, distinct tiles with disjoint interiors (weaker than
+`Tiling.IsTiling`: no convexity, countability or local finiteness is asked). -/
 def IsTiling {ι : Type} (T : ι → Set R3) : Prop :=
   (∀ i, IsClosed (T i)) ∧ ⋃ i, T i = univ ∧ ∀ i j, i ≠ j → Disjoint (interior (T i)) (interior (T j))
 
@@ -1208,21 +962,18 @@ def InParallelepiped {ι : Type} (T : ι → Set R3) (i : ι) : Prop :=
 def TwoGroupings {κ ι : Type} (P : κ → Set R3) (T : ι → Set R3) : Prop :=
   ∀ i, IsCopy P (T i) → InCluster P T i ∧ InParallelepiped T i
 
-/-- **Theorem 3, D**: no tiling with a copy of a D piece has every such copy both in a 60-piece cluster round its
-kept corner and in a parallelepiped made of it and one other convex tile. -/
+/-- **Theorem 3, D**: no tiling with a copy of a D piece (placed by any isometry, mirror images allowed) has every such
+copy both in a 60-piece cluster round its kept corner and in a parallelepiped made of it and one other convex tile. -/
 theorem theorem3_D {ι : Type} (T : ι → Set R3) (hT : IsTiling T) (h1 : ∃ i, IsCopy dPiece (T i)) :
-    ¬ TwoGroupings dPiece T := by
-  sorry
+    ¬ TwoGroupings dPiece T := by sorry
 
 /-- **Theorem 3, I** (20-piece clusters). -/
 theorem theorem3_I {ι : Type} (T : ι → Set R3) (hT : IsTiling T) (h1 : ∃ i, IsCopy iPiece (T i)) :
-    ¬ TwoGroupings iPiece T := by
-  sorry
+    ¬ TwoGroupings iPiece T := by sorry
 
 /-- **Theorem 3, C** (24-piece clusters). -/
 theorem theorem3_C {ι : Type} (T : ι → Set R3) (hT : IsTiling T) (h1 : ∃ i, IsCopy cPiece (T i)) :
-    ¬ TwoGroupings cPiece T := by
-  sorry
+    ¬ TwoGroupings cPiece T := by sorry
 
 end
 

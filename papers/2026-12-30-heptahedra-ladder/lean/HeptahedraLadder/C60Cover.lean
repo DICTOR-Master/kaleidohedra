@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-!
 # Twenty C60 Heptahedra fill the truncated icosahedron (Theorem 4 of "From Cube to C60")

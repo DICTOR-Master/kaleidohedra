@@ -1,5 +1,9 @@
-import Mathlib
-import HeptahedraLadder.Q5Core
+module
+
+public import Mathlib
+public import HeptahedraLadder.Q5Core
+
+@[expose] public section
 
 /-!
 # Lemma (i) of Theorem 3: a convex partner making a parallelepiped is the point reflection

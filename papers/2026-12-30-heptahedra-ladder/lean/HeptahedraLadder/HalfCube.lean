@@ -1,6 +1,10 @@
-import Mathlib
-import HeptahedraLadder.Halves
-import HeptahedraLadder.Lattice
+module
+
+public import Mathlib
+public import HeptahedraLadder.Halves
+public import HeptahedraLadder.Lattice
+
+@[expose] public section
 
 /-!
 # The half-cube and the truncated octahedron (Proposition 1 of "From Cube to C60")

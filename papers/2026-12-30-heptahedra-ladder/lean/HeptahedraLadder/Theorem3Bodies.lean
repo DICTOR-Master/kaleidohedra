@@ -1,5 +1,9 @@
-import Mathlib
-import HeptahedraLadder.Theorem3
+module
+
+public import Mathlib
+public import HeptahedraLadder.Theorem3
+
+@[expose] public section
 
 /-!
 # Theorem 3 for the D, I and C bodies

@@ -1,5 +1,9 @@
-import Mathlib
-import HeptahedraLadder.HalfCube
+module
+
+public import Mathlib
+public import HeptahedraLadder.HalfCube
+
+@[expose] public section
 
 /-!
 # The truncated-octahedron tiling is the cube tiling regrouped; the grand cube; the halves are directly congruent
