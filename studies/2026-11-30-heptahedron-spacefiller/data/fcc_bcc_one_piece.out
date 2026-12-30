@@ -1,0 +1,63 @@
+(1) RD = Voronoi cell of F; RD = 8 T-heptahedra; the two T tilings
+  ok   RD: 14 vertices, 12 faces
+  ok   the 12 faces bisect 0 and the 12 nearest F points (+-2,+-2,0)..
+  ok   every RD vertex is no nearer to any of the 18 F points with |q|^2 <= 4R^2 = 16 than to 0 (so RD = Voronoi cell, RD + F tiles)
+  ok   R1: edges d_j (j != 1) pairwise cos -1/3, far corner -d1, |det| = 4; halves 10 vertices, faces 3+3+1
+  ok   R2: edges d_j (j != 2) pairwise cos -1/3, far corner -d2, |det| = 4; halves 10 vertices, faces 3+3+1
+  ok   R3: edges d_j (j != 3) pairwise cos -1/3, far corner -d3, |det| = 4; halves 10 vertices, faces 3+3+1
+  ok   R4: edges d_j (j != 4) pairwise cos -1/3, far corner -d4, |det| = 4; halves 10 vertices, faces 3+3+1
+  ok   all 8 halves inside RD
+  ok   the 8 halves have pairwise disjoint interiors (exact separating planes, 28 pairs)
+  volumes: each half = |det|/2 = 2, eight = 16 = vol RD (cube [-1,1]^3 8 + six square pyramids 6 x 4/3)
+    R1 half at corner 0: hexagon normal (1, 1, 1); vertices [('-3/2', '-1/2', '1/2'), ('-3/2', '1/2', '-1/2'), ('-1', '-1', '1'), ('-1', '1', '-1'), ('-1/2', '-3/2', '1/2'), ('-1/2', '1/2', '-3/2'), ('0', '0', '0'), ('1/2', '-3/2', '-1/2'), ('1/2', '-1/2', '-3/2'), ('1', '-1', '-1')]
+    R1 half at corner -d1: hexagon normal (1, 1, 1); vertices [('-2', '0', '0'), ('-3/2', '-1/2', '1/2'), ('-3/2', '1/2', '-1/2'), ('-1', '-1', '-1'), ('-1/2', '-3/2', '1/2'), ('-1/2', '1/2', '-3/2'), ('0', '-2', '0'), ('0', '0', '-2'), ('1/2', '-3/2', '-1/2'), ('1/2', '-1/2', '-3/2')]
+    R2 half at corner 0: hexagon normal (1, -1, -1); vertices [('-3/2', '-1/2', '1/2'), ('-3/2', '1/2', '-1/2'), ('-1', '-1', '1'), ('-1', '1', '-1'), ('-1/2', '-1/2', '3/2'), ('-1/2', '3/2', '-1/2'), ('0', '0', '0'), ('1/2', '1/2', '3/2'), ('1/2', '3/2', '1/2'), ('1', '1', '1')]
+    R2 half at corner -d2: hexagon normal (1, -1, -1); vertices [('-2', '0', '0'), ('-3/2', '-1/2', '1/2'), ('-3/2', '1/2', '-1/2'), ('-1', '1', '1'), ('-1/2', '-1/2', '3/2'), ('-1/2', '3/2', '-1/2'), ('0', '0', '2'), ('0', '2', '0'), ('1/2', '1/2', '3/2'), ('1/2', '3/2', '1/2')]
+    R3 half at corner 0: hexagon normal (-1, 1, -1); vertices [('-1', '-1', '1'), ('-1/2', '-3/2', '1/2'), ('-1/2', '-1/2', '3/2'), ('0', '0', '0'), ('1/2', '-3/2', '-1/2'), ('1/2', '1/2', '3/2'), ('1', '-1', '-1'), ('1', '1', '1'), ('3/2', '-1/2', '-1/2'), ('3/2', '1/2', '1/2')]
+    R3 half at corner -d3: hexagon normal (-1, 1, -1); vertices [('-1/2', '-3/2', '1/2'), ('-1/2', '-1/2', '3/2'), ('0', '-2', '0'), ('0', '0', '2'), ('1/2', '-3/2', '-1/2'), ('1/2', '1/2', '3/2'), ('1', '-1', '1'), ('3/2', '-1/2', '-1/2'), ('3/2', '1/2', '1/2'), ('2', '0', '0')]
+    R4 half at corner 0: hexagon normal (-1, -1, 1); vertices [('-1', '1', '-1'), ('-1/2', '1/2', '-3/2'), ('-1/2', '3/2', '-1/2'), ('0', '0', '0'), ('1/2', '-1/2', '-3/2'), ('1/2', '3/2', '1/2'), ('1', '-1', '-1'), ('1', '1', '1'), ('3/2', '-1/2', '-1/2'), ('3/2', '1/2', '1/2')]
+    R4 half at corner -d4: hexagon normal (-1, -1, 1); vertices [('-1/2', '1/2', '-3/2'), ('-1/2', '3/2', '-1/2'), ('0', '0', '-2'), ('0', '2', '0'), ('1/2', '-1/2', '-3/2'), ('1/2', '3/2', '1/2'), ('1', '1', '-1'), ('3/2', '-1/2', '-1/2'), ('3/2', '1/2', '1/2'), ('2', '0', '0')]
+  ok   Gram(d2,d3,d4) = 2 Gram(study T hull edges): R_i = sqrt2 x the study's T hull, halves = sqrt2 x T (similar, as for O on 30 Dec)
+  ok   the RD refinement uses hexagon normals d1, d2, d3, d4 (4 directions)
+  ok   native T tiling (R_4 + B, hexagons all normal to d4): of 4 candidate translates RD + c, none is a union of pieces
+  ok   CONTROL: the RD refinement over F passes the same test (16 candidates, hit at 0)
+(2) the T hull and the reciprocal lattice
+  ok   B = Z-span(d1,d2,d3) equals 2Z^3 u (2Z^3+(1,1,1)): generators each way
+  ok   R_4 is a primitive cell of B (edges a basis of B, volume 4 = covolume of B)
+  ok   4 F* has basis [(1, 1, -1), (1, -1, 1), (-1, 1, 1)]; in the basis d1,d2,d3 an integer matrix of det +-1, so 4 F* = B (and F = 4 B*)
+  ok   Z^3/B invariant factors (1, 2, 2) = (Z/2)^2; B/F invariant factors (1, 1, 4) = Z/4; F in B index 4
+  ok   (1,1,1) has order 4 in B/F: (2,2,2) not in F, (4,4,4) in F
+  ok   Z^3 is no multiple of B* = F/4 (shortest vectors: 6 in Z^3, 12 in F)
+(3) one form, and C, I, D
+  ok   TO (30 Dec): 24 vertices, 14 faces; Voronoi cell of L = B (30 Dec (3)); 8 unit half cubes (hull lattice Z^3)
+  ONE FORM (exact, this frame): Z^3 > B > F, each of index 4.
+    O: hull (cube) = primitive cell of Z^3 (sc); 8 O pieces = TO = Voronoi cell of B (bcc).
+    T: hull (R_4)  = primitive cell of B (bcc);  8 T pieces = RD = Voronoi cell of F (fcc).
+    The bcc lattice B is the Voronoi lattice of O and the hull lattice of T. Duality: B = 4F*, F = 4B*; no such relation Z^3 ~ B*.
+  ok   dodecahedron face found exactly: 5 vertices, edge^2 6+-2r5
+  T: hull Gram diag ['3'], off ['-1']: fourth vectors with all four triples congruent to the hull: 2; of those, zonotope = Euclidean Voronoi cell: 2
+  ok   T: such 4-vector zonotopes exist and are Voronoi cells (the RD)
+  O: hull Gram diag ['1'], off ['0']: fourth vectors with all four triples congruent to the hull: 0; of those, zonotope = Euclidean Voronoi cell: 0
+  ok   O: none (four pairwise orthogonal vectors in R^3 impossible); O uses the corner route instead
+  C: hull Gram diag ['1', '3'], off ['1']: fourth vectors with all four triples congruent to the hull: 0; of those, zonotope = Euclidean Voronoi cell: 0
+  ok   C: no 4-vector zonotope of congruent hulls is a Voronoi cell
+  I: hull Gram diag ['5/2+1/2r5'], off ['1/2+1/2r5']: fourth vectors with all four triples congruent to the hull: 0; of those, zonotope = Euclidean Voronoi cell: 0
+  ok   I: no 4-vector zonotope of congruent hulls is a Voronoi cell
+  D: hull Gram diag ['1+2/5r5', '3'], off ['0+1r5', '1+2/5r5']: fourth vectors with all four triples congruent to the hull: 0; of those, zonotope = Euclidean Voronoi cell: 0
+  ok   D: no 4-vector zonotope of congruent hulls is a Voronoi cell
+  corner route (8 pieces round their common kept corner, as O -> TO): the body of a Platonic parent; T gives 4 (truncated
+  tetrahedron, not a parallelohedron); C, I, D bodies are pitted (CORRECTION 30 Nov), non-convex, so no Voronoi cell.
+(4) one affine map from the O grouping to the T grouping?
+  ok   TO has 14 faces, RD 12: no affine map takes the TO (or its tiling) to the RD (or its tiling)
+  ok   no linear map takes (Z^3, B) onto (B, F): the quotients (Z/2)^2 and Z/4 differ
+  ok   A (e_k -> d_k) maps Q onto the half of R_4 at corner 0 (a T piece) and Z^3 onto B
+  ok   of the 8 TO pieces s.Q, A sends only s = [(1, 1, 1), (-1, -1, -1)] to T pieces (edge lengths); the other 6 go to other halves of R-shapes
+  ok   A(B) contains A(1,1,1) = d1+d2+d3 = (1,1,-1), not in F: A does not take the bcc Voronoi lattice of O to F
+  ok   Bain map M = [[1,1,0],[1,-1,0],[0,0,2]]: M^T M = diag(2,2,4), so M = sqrt2 x (orthogonal) x stretch sqrt2 along z (c/a 1 -> sqrt2)
+  ok   M(B) = F (images of d1,d2,d3 in F, |det M| x covol B = 4 x 4 = 16 = covol F)
+  ok   M(Z^3) is not B (M(1,0,0) = (1,1,0)); M(TO) still has 14 faces, not the RD
+(5) against #130's centre cones
+  ok   the octant's 9 TO cones (6 over the hexagon, 3 over square quarters, faces split at their centres as in #130) lie in Q, are interior-disjoint, and have total volume 1/2 = vol Q: each O piece = 9 of #130's cones
+  ok   each T piece of the RD has its hexagon on a plane missing the centre 0, with centre -d_i/2 inside the open RD: no T piece is a union of #130's centre cones
+FINAL ok
+3.55 s
