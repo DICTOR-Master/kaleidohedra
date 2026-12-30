@@ -1,9 +1,15 @@
-# Lean note: The DICTO Heptahedra of the Deltahedra (30 December 2026)
+# Lean note: The DICTO Heptahedra of the Deltahedra (31 December 2026)
 
 Lake project (Lean 4 / Mathlib, toolchain v4.35.0-rc2). Build module by module: `lake build DeltahedraHeptahedra.Assembly`
-`DeltahedraHeptahedra.PieceDehn` `DeltahedraHeptahedra.Bipyramid` `DeltahedraHeptahedra.J51` (`step.sh` builds the vendored modules one at a time);
-axioms: `lake env lean Axioms.lean` (axioms.log: 48 theorems, `propext`, `Classical.choice`, `Quot.sound` only; no `sorry`,
-no axiom declared); controls: `controls.sh` (controls.log) and `check.sh` (check-part1..3.log, 29 Dec).
+`DeltahedraHeptahedra.PieceDehn` `DeltahedraHeptahedra.Bipyramid` `DeltahedraHeptahedra.J51` `DeltahedraHeptahedra.J51Hull`
+`DeltahedraHeptahedra.Plain` `Challenge` `Solution` (`step.sh` builds the vendored modules one at a time);
+axioms: `lake env lean Axioms.lean` (axioms.log: 65 library theorems, `propext`, `Classical.choice`, `Quot.sound` only; no
+`sorry`, no axiom declared); controls: `controls.sh` (controls.log, c1-c13) and `check.sh` (check-part1..3.log, 29 Dec).
+Palomar entry layout (31 Dec, draft, not submitted): `Challenge.lean` (40 statements, Mathlib only, the Dehn Canon's
+definitions of `dehnSet` copied), `Solution.lean`, `comparator.json`, `SolutionAxioms.lean` (solution-axioms.log: 40 of 40
+standard), `entry-check.sh` (entry-check.log: Challenge = Solution apart from proofs; controls e1-e4), `README.md`,
+`formalization.yaml`. Not yet run: `lake comparator` (the project shares a Mathlib build through a link, which the
+comparator's sandbox refuses), the final review.
 
 | Paper claim | Lean name | Status |
 |---|---|---|
@@ -19,6 +25,7 @@ no axiom declared); controls: `controls.sh` (controls.log) and `check.sh` (check
 | Prop 5, J12: two regular tetrahedra on a face; D = 2 D(T) ≠ 0 | `Bipyramid.bip_eq_union`, `dehnSet_bip`, `dehnSet_bip_ne_zero`, `bip_copy_ne_zero` | formalised |
 | Prop 5, tetrahedron, octahedron, icosahedron | `Bipyramid.tetra_ne_zero`, `oct_ne_zero`, `ico_ne_zero` | formalised (Dehn Canon) |
 | Prop 5, J51: the prism with equal edges has D = 0 (half a parallelepiped cut through its centre); J51 = prism + three half-octahedra with disjoint interiors; D(J51) = (3/2) D(octahedron) = −3 D(regular tetrahedron of the same edge) ≠ 0, every size and position | `TriPrism.dehnSet_prism`, `dehnSet_H`, `pyrA_corners`..`pyrC_corners`, `piece_disj`, `dehnLocal_J51`, `dehnLocal_J51_tetra`, `dehnLocal_J51_ne_zero`, `J51_copy_ne_zero` | formalised (invariant of the union, `dehnLocal`, Dehn Canon paper #113's union theorem) |
+| Prop 5, J51 is the convex solid bounded by its 14 face planes; D(J51) as `dehnSet` of that convex polytope | `TriPrism.Qc_other`, `mem_J51H`, `J51H_sub`, `J51_eq_faces`, `isPoly_J51`, `convex_J51`, `dehnSet_J51`, `dehnSet_J51_tetra`, `dehnSet_J51_ne_zero`, `dehnSet_J51_copy_ne_zero`; plain forms `Plain.J51Set_eq` and the rest | formalised (bridge `dehnLocal_eq_dehnSet` of the Dehn Canon, module `Dehn11Union`) |
 | Prop 5, J13, J84, J17 | none | by hand / exact computer algebra (paper, Section 7: obstacles) |
 | Lemma 3, Prop 4, Table 1, Thm 1 (c) | none | by hand / exact computer algebra |
 

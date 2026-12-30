@@ -2,6 +2,8 @@ import DeltahedraHeptahedra.Assembly
 import DeltahedraHeptahedra.PieceDehn
 import DeltahedraHeptahedra.Bipyramid
 import DeltahedraHeptahedra.J51
+import DeltahedraHeptahedra.J51Hull
+import DeltahedraHeptahedra.Plain
 import DehnTable.Heptahedra
 -- (a) counts
 #print axioms DeltaHepta.shell_pieces_count
@@ -56,3 +58,22 @@ import DehnTable.Heptahedra
 #print axioms DeltaHepta.TriPrism.dehnLocal_J51_ne_zero
 #print axioms DeltaHepta.TriPrism.dehnLocal_J51_copy
 #print axioms DeltaHepta.TriPrism.J51_copy_ne_zero
+-- (e) J51 as the convex solid bounded by its 14 face planes
+#print axioms DeltaHepta.TriPrism.Qc_other
+#print axioms DeltaHepta.TriPrism.mem_J51H
+#print axioms DeltaHepta.TriPrism.J51H_sub
+#print axioms DeltaHepta.TriPrism.J51_eq_faces
+#print axioms DeltaHepta.TriPrism.isPoly_J51
+#print axioms DeltaHepta.TriPrism.convex_J51
+#print axioms DeltaHepta.TriPrism.dehnSet_J51
+#print axioms DeltaHepta.TriPrism.dehnSet_J51_tetra
+#print axioms DeltaHepta.TriPrism.dehnSet_J51_ne_zero
+#print axioms DeltaHepta.TriPrism.dehnSet_J51_copy_ne_zero
+-- (f) the plain forms used by the Palomar entry (Challenge.lean, Solution.lean)
+#print axioms DeltaHepta.Plain.J51Set_eq
+#print axioms DeltaHepta.Plain.isPoly_J51Set
+#print axioms DeltaHepta.Plain.dehnSet_J51Set
+#print axioms DeltaHepta.Plain.dehnSet_J51Set_tetra
+#print axioms DeltaHepta.Plain.dehnSet_J51Set_ne_zero
+#print axioms DeltaHepta.Plain.J51Set_copy_ne_zero
+#print axioms DeltaHepta.Plain.bip_eq_union_plain

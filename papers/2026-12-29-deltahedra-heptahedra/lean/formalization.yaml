@@ -1,0 +1,261 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+# formalization.yaml v0.4
+# Draft of 31 December 2026: not submitted; repository, paper number and DICTO DOI to be assigned.
+version: "v0.4"
+
+project:
+  name: "The DICTO Heptahedra of the Deltahedra: counts of pieces and corners for every number of layers, and the Dehn invariants of the pieces, the triangular bipyramid and the triaugmented triangular prism"
+  description: >-
+    A convex deltahedron is cut from an inner point O into F tetrahedra, one
+    over each face, and each tetrahedron into DICTO heptahedra: the
+    tetrahedron with its three outer corners cut off a third of the way along
+    the edges (DICTO's paper #126). This entry proves, for every number n of
+    layers: whole shell n holds F (n + 1)^2 pieces and the filled build of
+    depth n holds F (n + 1)(n + 2)(2n + 3)/6; the corners in one closed cone,
+    on one closed wall and on one ray, as cardinalities of explicit finite sets
+    of triples; an inclusion-exclusion theorem over cones, walls and rays on
+    finite sets; and from it the corner counts of the builds,
+    F (8n^3 + 51n^2 + 85n + 42)/12 + 2n + 3 for the filled build and
+    F (9n^2 + 15n + 7)/2 + 4 for whole shell n >= 1 (7F/2 + 3 for n = 0), for
+    every F, E, V with 2E = 3F and F - E + V = 2, under stated hypotheses (the
+    corners of a build covered by the cones as stated) that are the geometry
+    of the cones of a convex solid and are not proved here. With the Dehn
+    invariant of DICTO's Dehn Canon, defined from the set alone: every piece
+    of every tetrahedron, in any 3-dimensional real inner product space, has
+    Dehn invariant zero; equal cuts at c give (1 - 3c) times the tetrahedron's
+    invariant, zero only at c = 1/3 when that invariant is not zero; the
+    triangular bipyramid J12 is the regular tetrahedron with its mirror image
+    in a face, with twice the tetrahedron's invariant; the triaugmented
+    triangular prism J51, given by its 14 face planes, is a convex polytope
+    with 3/2 the invariant of the regular octahedron of the same edge, that
+    is -3 times that of the regular tetrahedron of the same edge; no similar
+    copy of J12, J51 or of the regular tetrahedron, octahedron or icosahedron
+    has Dehn invariant zero. For J51 the library proves that the solid bounded
+    by the 14 face planes is the right triangular prism with equal edges (half
+    a parallelepiped cut through its centre, invariant zero) together with
+    three half regular octahedra placed on its square faces by isometries, and
+    reads the invariant through the Dehn Canon's union theorem and its bridge
+    to convex polytopes. Not formalized: the geometric hypotheses of the
+    corner counts; the Dehn invariants of the pentagonal bipyramid, the snub
+    disphenoid and the gyroelongated square bipyramid (exact computation in
+    the paper); that a polyhedron that tiles space has Dehn invariant zero
+    (Debrunner 1980).
+  authors:
+    - name: "DICTO"
+      orcid: "0009-0001-2620-2036"
+      github: "DICTOR-Master"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - name: "DICTO"
+      orcid: "0009-0001-2620-2036"
+      github: "DICTOR-Master"
+
+classification:
+  arxiv: ["math.MG", "math.CO"]
+  msc2020: ["52B45", "52B10", "52C22", "05A15", "03B35"]
+
+sources:
+  - title: "The DICTO Heptahedra of the Deltahedra: Every Convex Deltahedron Fills Space Through Its Heptahedra"
+    authors:
+      - name: "DICTO"
+        orcid: "0009-0001-2620-2036"
+        github: "DICTOR-Master"
+    type: "paper"
+    location: "Zenodo preprint, paper number and DICTO DOI to be assigned (draft of 31 December 2026); not peer reviewed"
+    relationship: "formalizes"
+    note: >-
+      DICTO's paper presenting this development: the counts of its Theorem 2
+      (with the hypotheses of the corner counts stated, not proved), its
+      Proposition 6 (a) for one piece and (d), and its Proposition 5 for the
+      tetrahedron, the triangular bipyramid, the octahedron, the triaugmented
+      triangular prism and the icosahedron are the forty statements of this
+      entry.
+    author_endorsement: "participated"
+  - title: "The DICTO Heptahedra: Every Tetrahedron Cut at Three Corners by a Third Fills Space"
+    authors:
+      - name: "DICTO"
+        orcid: "0009-0001-2620-2036"
+        github: "DICTOR-Master"
+    id: "doi:10.5281/zenodo.24698637"
+    type: "paper"
+    location: "Zenodo preprint (paper #126)"
+    relationship: "background"
+    note: >-
+      The pieces (Propositions 3 and 4, Corollary 2); its Lean development
+      (DICTOR-Master/heptahedra-carbon-cages-lean, commit 91f9b8f) is vendored,
+      with dehn_cut and cutTetC_third.
+    author_endorsement: "participated"
+  - title: "The Dehn Canon: Hilbert's Third Problem, Machine-Checked"
+    authors:
+      - name: "DICTO"
+        orcid: "0009-0001-2620-2036"
+        github: "DICTOR-Master"
+    id: "doi:10.5281/zenodo.24383552"
+    type: "paper"
+    location: "Zenodo (paper #113); its Lean development is the registered Palomar entry PALOMAR-2026-11-20-000003"
+    relationship: "background"
+    note: >-
+      The set-defined Dehn invariant, whose definitions the Challenge copies
+      character for character; the regular tetrahedron, octahedron and
+      icosahedron; the union theorem dehnLocal_iUnion and the bridge
+      dehnLocal_eq_dehnSet (public commit 5839a82), used in the library.
+    author_endorsement: "participated"
+  - title: "Ueber den Rauminhalt"
+    authors:
+      - "M. Dehn"
+    id: "doi:10.1007/BF01448001"
+    type: "paper"
+    location: "Mathematische Annalen 55 (1901) 465-478"
+    relationship: "background"
+    note: "Cited only. Dehn's invariant."
+    author_endorsement: "n/a"
+  - title: "The algebra of polyhedra and the Dehn-Sydler theorem"
+    authors:
+      - "B. Jessen"
+    id: "doi:10.7146/math.scand.a-10888"
+    type: "paper"
+    location: "Mathematica Scandinavica 22 (1968) 241-256"
+    relationship: "background"
+    note: "Cited only. The tensor form of the invariant."
+    author_endorsement: "n/a"
+  - title: "Convex polyhedra with regular faces"
+    authors:
+      - "N. W. Johnson"
+    type: "paper"
+    location: "Canadian Journal of Mathematics 18 (1966) 169-200"
+    relationship: "background"
+    note: "Cited only. The Johnson solids J12 and J51."
+    author_endorsement: "n/a"
+  - title: "Über Zerlegungsgleichheit von Pflasterpolyedern mit Würfeln"
+    authors:
+      - "H. E. Debrunner"
+    id: "doi:10.1007/BF01235384"
+    type: "paper"
+    location: "Archiv der Mathematik 35 (1980) 583-587"
+    relationship: "background"
+    note: "Cited only. A polyhedron that tiles space has Dehn invariant zero; not formalized here."
+    author_endorsement: "n/a"
+
+related_formalizations:
+  - id: "https://github.com/DICTOR-Master/dehn-canon-lean"
+    relationship: "other"
+    note: >-
+      The Dehn Canon entry (PALOMAR-2026-11-20-000003): the set-defined Dehn
+      invariant, vendored in DehnCanon/.
+  - id: "https://github.com/DICTOR-Master/heptahedra-carbon-cages-lean"
+    relationship: "other"
+    note: >-
+      The Lean of paper #126 (commit 91f9b8f): the pieces and their Dehn
+      invariant under cuts, vendored in DictoHeptahedra/.
+
+status:
+  scope: >-
+    Formalized (Challenge, forty theorems): the piece counts of whole shell n
+    and of the filled build; the corner counts in one closed cone, on one
+    closed wall and on one ray; inclusion-exclusion over cones, walls and
+    rays on finite sets and the corner counts of the builds from stated
+    hypotheses; the piece of every tetrahedron has Dehn invariant zero; equal
+    cuts; J12, J51 (by its 14 face planes) and the regular tetrahedron,
+    octahedron and icosahedron, non-zero for every similar copy. By hand: the
+    hypotheses of the corner counts (the geometry of the cones of a convex
+    solid). By exact computation, not formalized: the Dehn invariants of J13,
+    J84 and J17, the shapes of the pieces, the first terms of the sequences.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["Claude Opus (Anthropic)"]
+      framework: "Claude Code (Opus)"
+      tool_setup: >-
+        A Claude Code agent wrote the definitions, the statements and the
+        proofs, and ran the Lake builds against Mathlib v4.35.0-rc2 on Linux
+        machines; no native_decide.
+      cost:
+        wall_time: "29-31 December 2026"
+        spend_usd: "subscription-based"
+        hardware: "local Linux machines"
+      prompting_notes: >-
+        DICTO set the paper's results and the order of the work: the counts,
+        the piece, the solids, then the convexity of J51 and the entry layout.
+  spend_usd: "subscription-based"
+  notes: >-
+    DICTO posed the paper and directed the formalization; the Lean code was
+    written with Claude (Anthropic). Every build was checked with #print
+    axioms (only propext, Classical.choice and Quot.sound). No independent
+    human line-by-line audit of the Lean code has been made.
+
+fidelity:
+  divergences: >-
+    (1) Pieces and corners of a build are counted in the frame of one cone:
+    a point of the cone over a face is the triple t of whole numbers with
+    3 (X - O) = t1 (X1 - O) + t2 (X2 - O) + t3 (X3 - O); a piece is a face
+    and a position. The passage from the cones to the solid (which corners
+    are shared by which cones) is a hypothesis of the corner theorems. (2) The
+    Dehn invariant is the Dehn Canon's dehnSet, read from the set; the pieces
+    are given by barycentric inequalities in any 3-dimensional real inner
+    product space. (3) The solids are given by face inequalities in R^3: the
+    regular tetrahedron and octahedron and the icosahedron of the Dehn Canon;
+    J12 with corners (-1,-1,-1), (1,1,-1), (1,-1,1), (-1,1,1), (5/3,5/3,5/3);
+    J51 with edge sqrt 2 by its 14 face planes, with coefficients in
+    Q(sqrt 2, sqrt 3). A similar copy is a scaling by a > 0 followed by an
+    isometry.
+
+review:
+  status: "self-assessed"
+  reviewers:
+    - "none"
+  notes: >-
+    The Challenge copies the Dehn Canon's definitions and this library's
+    definitions character for character; the Solution is the Challenge word
+    for word with each proof transferred from the library (entry-check.sh
+    checks this, and four altered copies are each caught). Not yet done: a
+    run of lake comparator with Lean's kernel, NanoDa and con-ron, and the
+    final review before submission.
+
+alignment:
+  namespace: "DictoDeltahedra"
+  statements:
+    - source: "Theorem 2 (a): pieces of whole shell n"
+      lean: "DictoDeltahedra.shell_pieces_count"
+      module: "Challenge"
+      status: "proved"
+    - source: "Theorem 2 (b): pieces of the filled build"
+      lean: "DictoDeltahedra.filled_pieces_count"
+      module: "Challenge"
+      status: "proved"
+    - source: "Theorem 2 (c): corners of whole shell n, from stated hypotheses"
+      lean: "DictoDeltahedra.shell_corners_count"
+      module: "Challenge"
+      status: "proved"
+    - source: "Theorem 2 (d): corners of the filled build, from stated hypotheses"
+      lean: "DictoDeltahedra.filled_corners_count"
+      module: "Challenge"
+      status: "proved"
+    - source: "Proof of Theorem 2: inclusion-exclusion over cones, walls and rays"
+      lean: "DictoDeltahedra.incl_excl"
+      module: "Challenge"
+      status: "proved"
+    - source: "Proposition 6 (a): every piece has Dehn invariant zero"
+      lean: "DictoDeltahedra.piece_dehn_zero"
+      module: "Challenge"
+      status: "proved"
+    - source: "Proposition 6 (d): equal cuts"
+      lean: "DictoDeltahedra.equal_cut_zero_iff"
+      module: "Challenge"
+      status: "proved"
+    - source: "Proposition 5: the triangular bipyramid J12"
+      lean: "DictoDeltahedra.bip_copy_ne_zero"
+      module: "Challenge"
+      status: "proved"
+    - source: "Proposition 5: the triaugmented triangular prism J51"
+      lean: "DictoDeltahedra.J51_copy_ne_zero"
+      module: "Challenge"
+      status: "proved"
+
+acknowledgements: >-
+  Mathlib (finite sets, inner product spaces, Hausdorff measure, tensor
+  products); M. Dehn, B. Jessen and N. W. Johnson, whose invariant and solids
+  are used.

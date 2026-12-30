@@ -1,6 +1,6 @@
 name = "DeltahedraHeptahedra"
 version = "0.1.0"
-defaultTargets = ["DeltahedraHeptahedra"]
+defaultTargets = ["DeltahedraHeptahedra", "Challenge", "Solution"]
 
 [[require]]
 name = "mathlib"
@@ -22,3 +22,11 @@ globs = ["DeltahedraHeptahedra.+"]
 [[lean_lib]]
 name = "DictoHeptahedra"
 globs = ["DictoHeptahedra.+"]
+
+[[lean_lib]]
+name = "Challenge"
+roots = ["Challenge"]
+
+[[lean_lib]]
+name = "Solution"
+roots = ["Solution"]
