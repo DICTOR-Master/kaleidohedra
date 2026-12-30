@@ -1,6 +1,8 @@
 #!/bin/sh
 # paper.html -> DRAFT PDF on the print host (PRINT_HOST, the host with pypdf for the Author field): figcheck then print.mjs
-# Figures: scripts/fig_ladder.py and scripts/fig_dodeca_icosa.py, rendered on the compute host (python with matplotlib, scipy).
+# Figures (run in scripts/, python with matplotlib, scipy, Pillow; S = ../../../studies/2026-12-30-dodeca-icosa-heptahedra/scripts):
+#   fig_ladder.py ../figures ../../dicto-logo.png  (Figures 1, 2);  fig_dodeca_icosa.py $S ../figures ../../dicto-logo.png  (Figures 3, 4);
+#   fig_flat_five.py $S/flat_five_geom.json ../figures ../../dicto-logo.png  (Figure 5; the json is written by $S/flat_five.py). Kit: figkit.py.
 set -e
 cd "$(dirname "$0")"
 D=2026-12-30-heptahedra-ladder
