@@ -68,7 +68,7 @@ Each piece below is its centre tetrahedron with the three outer corners cut at a
 | A10 | The octahedron's piece; 8 of them. Up to scale it is the **half-cube**: a cube cut by the central plane square to a body diagonal (regular-hexagon section) | "DICTO Octahedron Heptahedron (O piece) … a half-cube" (From Cube to C60); "half-cube Q" (same paper, a second row for the same shape); "Octahedron's heptahedron" (app); "O-heptahedra" (spacefiller l.254); "half cube" (#126 l.49, 83; spacefiller l.231, 260); "half-cube" (From Cube to C60; dodeca-icosa README l.15, 87); Goldberg's 7-XVII in its cube case (Goldberg 1978; #126 [16] for 1977); "Steinhaus's half cube" (unread lead) | as A6. The shape is known: asterisk (20 Nov rule) | **K3** (one shape, several names; "half-cube" also used for the affine type, A12) | **DICTO Octahedron Heptahedron\*** (\* the half-cube, Goldberg 7-XVII cube case) |
 | A11 | The **regular heptahedron**: a regular tetrahedron cut at three corners by a third (not a centre tetrahedron) | "regular heptahedron" (#127 l.38, 89); "the regular piece" (#126 l.83); "regular (Conway–Torquato) heptahedron" (concordance l.1257, 2347); "Conway-Torquato piece" (spacefiller l.263) | none (a known shape: Conway and Torquato 2006, who gave it no name) | **K12** | "regular heptahedron (Conway and Torquato, 2006)" at first use |
 | A12 | Not one shape but a class: every DICTO Heptahedron, and every tetrahedron cut this way, is half a parallelepiped (an affine image of A10) | "stretched half cube" (#126 l.37); "affine half-cube" (spacefiller l.211); "**the half-cube**" in the frame of each cone (#136 l.37, 126); "half-parallelepiped heptahedron" (spacefiller l.471); Goldberg's 7-XVI / 7-XVII; Federico No. 12 | none | **K3** ("half-cube" is used both for the metric cube case and for the whole affine class) | "Goldberg's 7-XVI (half parallelepipeds)"; "half-cube" only for A10 |
-| A13 | **Cleo-IcosF**: the Cleo-Icos with its three outer corners cut square to their axes (at t = (2 + 1/√5)/3). Equivalently, the truncated icosahedron cut by the three planes of one face cone. 3 triangles, 3 pentagons, 1 hexagon; 20 direct copies fill the canonical C60 flat | **Cleo-IcosF** (From Cube to C60 l.75, 77, 82; term-cleo-icosf). Earlier labels: "flat face-cone piece", "flat piece", "one-type flat heptahedron" (dodeca-icosa README l.103–104, 136–152, 161–162, 170). "the I piece with its pits filled" (concordance l.8203) | **Cleo-IcosF** (30 Dec; hyphen, capital F, no space). Later on 30 Dec: "maybe C60 Heptahedra is best description" | **K1**; **C** (earlier labels; "pits" on the I piece); near-clash with "C60 GBFCK-Heptahedron" (A27) | **C60 Heptahedron** if K1 → 1a; else Cleo-IcosF |
+| A13 | **C60 Heptahedron** (earlier Cleo-IcosF): the Cleo-Icos with its three outer corners cut square to their axes (at t = (2 + 1/√5)/3). Equivalently, the truncated icosahedron cut by the three planes of one face cone. 3 triangles, 3 pentagons, 1 hexagon; 20 direct copies fill the canonical C60 flat | **Cleo-IcosF** (From Cube to C60 l.75, 77, 82; term-cleo-icosf). Earlier labels: "flat face-cone piece", "flat piece", "one-type flat heptahedron" (dodeca-icosa README l.103–104, 136–152, 161–162, 170). "the I piece with its pits filled" (concordance l.8203) | **C60 Heptahedron** (DICTO 30 Dec, decision 1a: "maybe C60 Heptahedra is best description"). Replaces **Cleo-IcosF** (his name from the morning of 30 Dec, now the earlier name) | **K1 decided 30 Dec**; **C** (earlier names and labels; "pits" on the I piece); near-clash with "C60 GBFCK-Heptahedron" (A27) | **C60 Heptahedron** (decided) |
 
 ### A14–A20. The other half and the pair hulls
 
@@ -101,7 +101,7 @@ A body is the pieces of one kind round their common kept corner (#126's defined 
 
 | # | Shape (plain) | Names in use (where) | His decided name (date, source) | Conflict | Proposed single name |
 |---|---|---|---|---|---|
-| A27 | The **GBFCK-Heptahedra**: heptahedra that carry Goldberg / fullerene / virus cages, one per atom. First member: the pentakis-dodecahedron piece with the real C60 bond ratio (apex t = (3 − φ)·139/145; 60 pieces) | "GBFCK group", "GBFCK-Heptahedra" (term-gbfck; concordance l.2349, 5292–5295; app `wiz.poly.famGbfck`); "**C60 GBFCK-Heptahedron**" (app `fullHepta.name.C60.K`, fullerene-kits.js l.9–11, since 6 Dec, commit 52a936acf); "**C60 (proportions) - Pentakis heptahedron**" and "Fullerene heptahedra (study)" (c60 study README l.1, 9, 106; term-gbfck "first member"; app commit c75ccef00, replaced the same day) | **GBFCK group / GBFCK-Heptahedra** (6 Dec) | **K9** (two names for the first member); **K10**; near-clash with "C60 Heptahedron" (K1) | **C60 GBFCK-Heptahedron** |
+| A27 | The **GBFCK-Heptahedra**: heptahedra that carry Goldberg / fullerene / virus cages, one per atom. First member: the pentakis-dodecahedron piece with the real C60 bond ratio (apex t = (3 − φ)·139/145; 60 pieces) | "GBFCK group", "GBFCK-Heptahedra" (term-gbfck; concordance l.2349, 5292–5295; app `wiz.poly.famGbfck`); "**C60 GBFCK-Heptahedron**" (app `fullHepta.name.C60.K`, fullerene-kits.js l.9–11, since 6 Dec, commit 52a936acf); "**C60 (proportions) - Pentakis heptahedron**" and "Fullerene heptahedra (study)" (c60 study README l.1, 9, 106; term-gbfck "first member"; app commit c75ccef00, replaced the same day) | **GBFCK group / GBFCK-Heptahedra** (6 Dec) | **K9** (two names for the first member); **K10**; near-clash with "C60 Heptahedron" (A13, decided) | **C60 GBFCK-Heptahedron** |
 | A28 | **Hydra-teeth** (singular Hydra-tooth): his nickname for the three-corner-cut heptahedra in general | "Hydra-teeth" (concordance concept entry l.5267–5270; Concordance paper l.871; reports/2026-12-08-overview l.31) | **Hydra-teeth**, 4 Dec: "CHAT ONLY for now; papers/app only after he says where" | **K11** | "Hydra-teeth", in chat only |
 | A29 | The heptahedra of the other solids: Catalan, Archimedean, Penta-die, rhombic triacontahedron, rhombic dodecahedron, TRD, Ogdoecontahedron | App labels "Truncated icosahedron heptahedron P / H", "Pentagonal hexecontahedron heptahedron S1–S3, L1, L2", "Penta-die heptahedron R, S, A, B (A′, B′)", "RT heptahedron" (DICTO 28 Dec), "RD heptahedron" (i18n l.2478–2516); "TRD heptahedra" (concordance l.6277); "DICTO Heptahedra of the … Catalan … solids" (#126) | "RT heptahedron" (28 Dec); the rest by the "named by solid" rule (4 Dec) | none found. If K2 → 2a, check whether these follow the same pattern | as now |
 | A30 | The **three-heptahedra solid**: three heptahedra making a convex 11-faced space-filler; the cell of hexagonal ice | "three-heptahedra solid" (concordance l.2348, #131); "hh cell" (concordance l.1330) | his (concordance: "DICTO's three-heptahedra solid") | none | "three-heptahedra solid" |
@@ -129,8 +129,8 @@ A body is the pieces of one kind round their common kept corner (#126's defined 
 ## Counts
 
 - **Rows: 43.** That is 37 shapes or groups of shapes, 1 class of shapes (A12), 1 retired name (A39), 1 set of role names (A43) and the 3 hull/body descriptions that carry no name of their own (A22–A24 hulls).
-- **Conflicts: 21.**
-  - 14 need a decision from him: K1–K14 in (B).
+- **Conflicts: 21** (14 sent to him; 1 decided since, so 13 open).
+  - 14 needed a decision from him: K1–K14 in (B). K1 was decided on 30 Dec (C60 Heptahedron); K2–K14 are open.
   - 7 break decisions he has already made, or are record errors: in (C), to fix after he decides.
 
 ---
@@ -139,13 +139,17 @@ A body is the pieces of one kind round their common kept corner (#126's defined 
 
 In each decision his names come first, and my recommendation is marked ★.
 
-**1. The name of the flat C60 piece (A13).** You named it Cleo-IcosF this morning. Later the same day you wrote: "maybe C60 Heptahedra is best description". Your memory note also said this audit might revisit the name, because Cleo-IcosF puts the Cleo-Icos name on a heptahedron, which your correction rules out for the I piece.
-- 1a ★. **"C60 Heptahedron"** (plural C60 Heptahedra) becomes the piece's name and replaces Cleo-IcosF. Cleo-IcosF is recorded as "earlier name, 30 Dec". This also ends the clash with your correction: no heptahedron then carries the Cleo-Icos name. One caution comes with this option (checked in the app, krp-core, papers and studies): the first GBFCK-Heptahedron is labelled **"C60 GBFCK-Heptahedron"**. That label appears in app/i18n.js at :2519 and :2521–2523, the same four keys in each of the other six languages, and krp-core/src/polyhedra/fullerene-hepta.js:6 and :81. That piece was first called "C60 (proportions) - Pentakis heptahedron". No paper uses either name, and no text anywhere uses "C60 Heptahedron" yet, so the name is free. The two pieces are different shapes:
-  - The C60 Heptahedron: 20 per cage. Each is a face-cone piece of the icosahedron, and together they fill the truncated icosahedron flat.
-  - The C60 GBFCK-Heptahedron: 60 per cage, one per atom. Each is a piece of the pentakis dodecahedron set at C60's real bond ratio.
+**1. The name of the flat C60 piece (A13): DECIDED by DICTO, 30 Dec 2026 (1a).** The piece is the **C60 Heptahedron** (plural C60 Heptahedra). This replaces Cleo-IcosF (his name from the morning of 30 Dec, now "earlier name"). No heptahedron now carries the Cleo-Icos name, which fits his correction of the same day. The paper draft "From Cube to C60" already uses the new name (commit 605e17f8f).
+- **GBFCK labels, checked for a clash.** The first GBFCK-Heptahedron is labelled **"C60 GBFCK-Heptahedron"**:
+  - app/i18n.js :2519 (`fullHepta.name.C60.K`) and :2521–2523 (the three kit labels "· body", "· body + flips", "· body + flips + shell 1"), with the same four keys in the other six languages (i18n.js :5121–5125, :7720–7724, :10319–10323, :12918–12922, :15517–15521, :18116–18120);
+  - app/fullerene-kits.js :9–11;
+  - krp-core/src/polyhedra/fullerene-hepta.js :6 and :81.
 
-  The real conflict is only that the two names differ by the one word "GBFCK", and "C60 heptahedra" could be read as "one heptahedron per C60 atom", which is the GBFCK meaning. With 1a, say at first use "twenty C60 Heptahedra fill the truncated icosahedron (C60); not the GBFCK-Heptahedra, one per atom". The app label "C60 GBFCK-Heptahedron" can stay as it is (decision 10).
-- 1b. Keep **Cleo-IcosF** as the name, and use "C60 heptahedron" only as its description. At first use: "Cleo-IcosF, a C60 heptahedron: a heptahedron cut from the Cleo-Icos, not the Cleo-Icos itself". The study labels "flat face-cone piece" and "flat piece" become "earlier label".
+  Its earlier name, "C60 (proportions) - Pentakis heptahedron", survives only in the c60 study README (:1, :9, :106) and the memory note term-gbfck. No paper uses either GBFCK name.
+- **The two are different shapes.**
+  - The C60 Heptahedron: 20 per cage. It is the face-cone piece of the truncated icosahedron, and 20 fill it flat.
+  - The C60 GBFCK-Heptahedron: 60 per cage, one per atom. It is the pentakis-dodecahedron piece set at C60's real bond ratio.
+- **The real clash.** The two names differ only by the word "GBFCK". "C60 Heptahedra" could also be read as "one heptahedron per C60 atom", which is the GBFCK meaning. Suggested first-use sentence: "twenty C60 Heptahedra fill the truncated icosahedron (C60); they are not the GBFCK-Heptahedra, which carry one heptahedron per atom of the cage". Nothing in the app needs to change for this: the app has no "C60 Heptahedron" label, so the two never appear side by side there yet.
 
 **2. The formal names of the five DICTO Heptahedra (A6–A10), and the app's labels.** Today you gave "the DICTO Icosahedron Heptahedron". On 4 Dec you had the app name pieces by their solid ("Icosahedron's heptahedron") and asked that "DICTO" appear only where it means you.
 - 2a. "the DICTO <Solid> Heptahedron" everywhere: papers, Concordance and app labels.
@@ -183,7 +187,7 @@ In each decision his names come first, and my recommendation is marked ★.
 - 9a ★. "C60 GBFCK-Heptahedron": in the app since 6 Dec, the later of your two names that day.
 - 9b. "C60 (proportions) - Pentakis heptahedron": your first name that day; the study README and the memory note term-gbfck still use it.
 
-**10. "C60" has four senses (A22, A27, the D network).** These are: the truncated icosahedron filled by Cleo-IcosF and hulling the I body; the C60 cage network carried by the 60 D pieces (#126 Theorem 8); the C60 GBFCK-Heptahedron; and your title "From Cube to C60". If decision 1 goes to 1a, "C60 Heptahedron" becomes a fifth sense, the 20-piece flat filling, kept apart from the GBFCK piece by the first-use sentence given in 1a.
+**10. "C60" has four senses (A22, A27, the D network).** These are: the truncated icosahedron filled by Cleo-IcosF and hulling the I body; the C60 cage network carried by the 60 D pieces (#126 Theorem 8); the C60 GBFCK-Heptahedron; and your title "From Cube to C60". Since decision 1 (30 Dec), "C60 Heptahedron" is a fifth sense: the 20-piece flat filling. It is kept apart from the GBFCK piece by the first-use sentence given under decision 1.
 - 10a ★. In running text write "the truncated icosahedron (C60)" for the solid and "the C60 cage" for the network. "C60 GBFCK-Heptahedron" stays as it is, and the title stays as you chose it.
 - 10b. Leave as now.
 
@@ -227,9 +231,14 @@ Published Zenodo versions are not edited: the fixes go into the next version of 
 **C2. "Heptahedrons"** (his correction 30 Nov: "DICTO Heptahedra").
 - studies/2026-11-30-heptahedron-spacefiller/README.md:153: a quotation of his first words. Keep the quotation and add "(his correction: Heptahedra)" if he agrees.
 
-**C3. Cleo-IcosF not yet named where it is described, and "pits" given to the I piece** (decisions of 30 Dec: Cleo-IcosF; the I piece has no pits).
+**C3. The C60 Heptahedron (decided 30 Dec, replacing Cleo-IcosF) not yet named where it is described, and "pits" given to the I piece** (decisions of 30 Dec: C60 Heptahedron; the I piece has no pits).
 - papers/dicto-concordance/concordance.json:8203: "the I piece with its pits filled", and the piece is unnamed.
 - studies/2026-12-30-dodeca-icosa-heptahedra/README.md:103–104, :136–152, :161–162, :170: "flat face-cone piece", "flat piece", "one-type flat heptahedron".
+- Cleo-IcosF still used as the name, where the text should now say "C60 Heptahedron" or mark Cleo-IcosF as the earlier name:
+  - studies/2026-12-30-dodeca-icosa-heptahedra/README.md:28, :180, :184, :190, :191, :194, :196, :202, :213, :218, :229, :233, :235, :240 (some may already be history notes; check each);
+  - scripts/flat_c60_dehn.py:1 and scripts/render_flat_c60.py:1, :125, :129, :131, :147 (titles in that study);
+  - papers/2026-12-30-heptahedra-ladder/scripts/fig_dodeca_icosa.py:62, :85 (figure labels; the paper text itself already says C60 Heptahedron, commit 605e17f8f);
+  - memory note term-cleo-icosf.md (its name and title).
 
 **C4. The tetrahedron body called "the Archimedean truncated tetrahedron"** (his correction 1 Dec).
 - studies/2026-11-30-heptahedron-spacefiller/README.md:146 and :253.
