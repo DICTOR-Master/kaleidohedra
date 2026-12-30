@@ -1,11 +1,11 @@
 #!/bin/bash
-# Compile DeltahedraCounts.lean against an existing Mathlib build, print first terms from the Lean definitions and run the
+# Compile DeltahedraHeptahedra/Counts.lean (until 29 Dec 2026: DeltahedraCounts.lean, the same text with its #print axioms lines) against an existing Mathlib build, print first terms from the Lean definitions and run the
 # controls (a changed coefficient must be rejected). Usage: PART=1|2|3 check.sh <dir of a lake project with Mathlib built>
 # (three parts so that each run stays short: 1 = compile, axioms, scan, first terms; 2 = controls 1-4; 3 = controls 5-8).
 # Pattern: studies/2026-12-29-heptahedra-pyramids/lean-pilot/check.sh. With Claude (Anthropic).
 set -u
 PROJ="$1"; HERE="$(cd "$(dirname "$0")" && pwd)"; TMP="$(mktemp -d)"; export PATH="$HOME/.elan/bin:$PATH"; bad=0
-F=DeltahedraCounts
+F=DeltahedraHeptahedra/Counts
 run() { (cd "$PROJ" && lake env lean "$1" 2>&1); }
 PART="${PART:-1}"
 if [ "$PART" = 1 ]; then

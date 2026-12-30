@@ -1,0 +1,24 @@
+name = "DeltahedraHeptahedra"
+version = "0.1.0"
+defaultTargets = ["DeltahedraHeptahedra"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.35.0-rc2"
+
+[[lean_lib]]
+name = "DehnCanon"
+globs = ["DehnCanon.+"]
+
+[[lean_lib]]
+name = "DehnTable"
+globs = ["DehnTable.+"]
+
+[[lean_lib]]
+name = "DeltahedraHeptahedra"
+globs = ["DeltahedraHeptahedra.+"]
+
+[[lean_lib]]
+name = "DictoHeptahedra"
+globs = ["DictoHeptahedra.+"]

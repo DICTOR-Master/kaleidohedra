@@ -180,6 +180,11 @@ For the double-ended tetrahedron the new sequences are therefore: corners per wh
 (27n² + 45n + 25 for n ≥ 1), corners of the filled build 24, 98, 247, 495, 866, 1384, ... ((8n³ + 51n² + 89n + 48)/2), and the
 distance count above; its piece counts 6n² and n(n + 1)(2n + 1) are in the OEIS. Candidates only.
 
+Re-search, 30 December 2026 (results/oeis_recheck_2026-12-30.txt; same JSON search by terms, generic user agent, 1 s between
+queries): for each of the five Johnson deltahedra the corners per whole shell, the corners of the filled build and the distinct
+distances per whole shell, each searched twice (8 terms from n = 0, terms 1 to 7): 30 searches, all no hits; positive control
+1, 4, 9, ... returns A000290 first. Nothing prepared for submission.
+
 ## 5. Does the growth fill all space?
 
 YES, all of space, for all eight, as for the Platonic builds. The cones from O over the faces of a convex solid with O inside
@@ -216,3 +221,14 @@ cone count. OEIS entries as numbered.
 Not done: the Dehn invariant of the single cones of J84, J51, J17 (section 2 (iii)); the skin networks of Theorem 8 rebuilt for
 the five new solids; angle sequences round an axis (the count of the 21 Dec study) for the new solids; formulas for the distance
 counts; any figure. Nothing proposed to the OEIS.
+
+## Lean (30 December 2026)
+
+The Lean of the paper is a lake project of its own in the paper's folder (papers/2026-12-29-deltahedra-heptahedra/lean; built on
+the compute host against an existing Mathlib build, v4.35.0-rc2): the four count formulas and the inclusion-exclusion step as
+a theorem about finite sets (DeltahedraHeptahedra/Counts.lean, Assembly.lean), the Dehn invariant zero of the piece of every
+tetrahedron and the equal-cut statement, from #126's `dehn_cut` (PieceDehn.lean), and the Dehn invariant of the triangular
+bipyramid, twice that of the regular tetrahedron and not zero, with the three Platonic deltahedra from the Dehn Canon
+(Bipyramid.lean). axioms.log: 36 theorems, standard axioms only; controls.log: six changed statements, all rejected.
+Rerun 30 December 2026 on the compute host: geometry.py 133 checks and counts.py 88 checks, FINAL ok; results/geometry.json and
+results/counts.json byte-identical to the stored ones.

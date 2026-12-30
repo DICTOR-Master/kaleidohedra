@@ -1,0 +1,42 @@
+OEIS re-search, 30 December 2026 (JSON search https://oeis.org/search?fmt=json&q=<terms>, generic user agent, 1 s between queries).
+Five Johnson deltahedra: corners per whole shell (shell), corners of the filled build (filled), distinct distances per whole shell (dist);
+two searches each: 8 terms from n = 0 (-0) and terms n = 1..7 (-1). 'no hits' = the OEIS returned null. Positive control: the squares.
+control -> A000290 A003132 A057147 A052041 A061205 
+J12-shell-0 -> no hits
+J12-shell-1 -> no hits
+J12-filled-0 -> no hits
+J12-filled-1 -> no hits
+J12-dist-0 -> no hits
+J12-dist-1 -> no hits
+J13-shell-0 -> no hits
+J13-shell-1 -> no hits
+J13-filled-0 -> no hits
+J13-filled-1 -> no hits
+J13-dist-0 -> no hits
+J13-dist-1 -> no hits
+J84-shell-0 -> no hits
+J84-shell-1 -> no hits
+J84-filled-0 -> no hits
+J84-filled-1 -> no hits
+J84-dist-0 -> no hits
+J84-dist-1 -> no hits
+J51-shell-0 -> no hits
+J51-shell-1 -> no hits
+J51-filled-0 -> no hits
+J51-filled-1 -> no hits
+J51-dist-0 -> no hits
+J51-dist-1 -> no hits
+J17-shell-0 -> no hits
+J17-shell-1 -> no hits
+J17-filled-0 -> no hits
+J17-filled-1 -> no hits
+J17-dist-0 -> no hits
+J17-dist-1 -> no hits
+31 searches: control A000290 first; all 30 sequence searches no hits.
+Terms searched (n = 0..7; the -1 search drops the first):
+J12 shell 24,97,223,403,637,925,1267,1663 | filled 24,98,247,495,866,1384,2073,2957 | dist 6,15,27,37,57,84,100,131
+J13 shell 38,159,369,669,1059,1539,2109,2769 | filled 38,160,407,819,1436,2298,3445,4917 | dist 6,18,34,55,80,110,144,183
+J84 shell 45,190,442,802,1270,1846,2530,3322 | filled 45,191,487,981,1721,2755,4131,5897 | dist 7,25,50,84,127,184,240,311
+J51 shell 52,221,515,935,1481,2153,2951,3875 | filled 52,222,567,1143,2006,3212,4817,6877 | dist 6,20,39,63,94,127,170,219
+J17 shell 59,252,588,1068,1692,2460,3372,4428 | filled 59,253,647,1305,2291,3669,5503,7857 | dist 6,20,39,63,94,132,170,219
+control 1,4,9,16,25,36,49,64 -> A000290 A003132 A057147 A052041 A061205
