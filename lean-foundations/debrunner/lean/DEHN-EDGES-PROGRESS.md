@@ -322,3 +322,6 @@ Size this pass: 19 lemmas and theorems in `Counting`, 1 in `Main`, 1 definition,
 **Debrunner's theorem is proved in Lean, sorry-free, from DICTO's `IsTiling` and the canon's `IsPoly` and
 `dehnSet`.** Remaining items are optional: the edge-reading items 1–2 of step 1 (relating `dehnSet` to an explicit
 edge list), and any restatement for a submission entry.
+
+## Local comparator, 31 December 2026
+Entry at k-research 4a72b0786, built with real package folders: "Your solution is okay"; Lean kernel, NanoDa and con-ron accept.
