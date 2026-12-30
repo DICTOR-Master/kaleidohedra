@@ -96,7 +96,21 @@
     "DictoCubeC60.no_fourth_C",
     "DictoCubeC60.no_fourth_I",
     "DictoCubeC60.no_fourth_D",
-    "DictoCubeC60.fourth_T"
+    "DictoCubeC60.fourth_T",
+    "DictoCubeC60.bodyD_pitted",
+    "DictoCubeC60.bodyD_not_convex",
+    "DictoCubeC60.bodyD_ne_voronoi",
+    "DictoCubeC60.bodyI_pitted",
+    "DictoCubeC60.bodyI_not_convex",
+    "DictoCubeC60.bodyI_ne_voronoi",
+    "DictoCubeC60.bodyC_pitted",
+    "DictoCubeC60.bodyC_not_convex",
+    "DictoCubeC60.bodyC_ne_voronoi",
+    "DictoCubeC60.half_lemma_affine",
+    "DictoCubeC60.card_le_three_of_discrete",
+    "DictoCubeC60.theorem3_D",
+    "DictoCubeC60.theorem3_I",
+    "DictoCubeC60.theorem3_C"
   ],
   "definition_names": [],
   "permitted_axioms": [

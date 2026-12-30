@@ -37,6 +37,9 @@ Paper claims and names (the Lean note of the paper lists what is formalised and 
   `outer_one_eighth`, `volume_box`, `volume_grandCube`, `volume_grand_sum`, `volume_tHalf`, `volume_R4`,
   `volume_RD`;
 * Proposition 5, zonotope route: `no_fourth_C`, `no_fourth_I`, `no_fourth_D`, with the control `fourth_T`.
+* Proposition 5, corner route: `bodyD_pitted`, `bodyD_not_convex`, `bodyD_ne_voronoi` and the same for I and C;
+* Theorem 3: `theorem3_D`, `theorem3_I`, `theorem3_C`, with Lemma (i) `half_lemma_affine` and the rank bound of
+  (iii) `card_le_three_of_discrete`.
 -/
 
 open Set Matrix
@@ -994,6 +997,231 @@ theorem no_fourth_D (w : R3) : ¬ FourthVector dPar w := by
 
 /-- **Control: the T parallelepiped has the fourth vector `d₃ = (−1,−1,1)` (Theorem 2).** -/
 theorem fourth_T : FourthVector tPar ![-1, -1, 1] := by
+  sorry
+
+
+/-! ## Proposition 5, corner route -/
+
+/-- **The piece of the tetrahedron `(O, A, B, C)`**: the three outer corners cut at 1/3, the corner `O` kept. -/
+def piece (A B C : R3) : Set R3 :=
+  {x | ∃ a b c : ℝ, 0 ≤ a ∧ 0 ≤ b ∧ 0 ≤ c ∧ a + b + c ≤ 1 ∧ a ≤ 2 / 3 ∧ b ≤ 2 / 3 ∧ c ≤ 2 / 3 ∧
+    x = a • A + b • B + c • C}
+
+/-- Dodecahedron corners: `(±1, ±1, ±1)` and the cyclic permutations of `(0, ±φ, ±1/φ)`, `1/φ = φ − 1`. -/
+def dodVert : Fin 20 → R3 :=
+  ![![1, 1, 1],
+    ![1, 1, -1],
+    ![1, -1, 1],
+    ![1, -1, -1],
+    ![-1, 1, 1],
+    ![-1, 1, -1],
+    ![-1, -1, 1],
+    ![-1, -1, -1],
+    ![0, phiG, phiG - 1],
+    ![phiG, phiG - 1, 0],
+    ![phiG - 1, 0, phiG],
+    ![0, phiG, 1 - phiG],
+    ![phiG, 1 - phiG, 0],
+    ![1 - phiG, 0, phiG],
+    ![0, -phiG, phiG - 1],
+    ![-phiG, phiG - 1, 0],
+    ![phiG - 1, 0, -phiG],
+    ![0, -phiG, 1 - phiG],
+    ![-phiG, 1 - phiG, 0],
+    ![1 - phiG, 0, -phiG]]
+
+/-- The twelve pentagons, each as its five corners in cyclic order. -/
+def dodFace : Fin 12 → Fin 5 → Fin 20 :=
+  ![![13, 10, 0, 8, 4],
+    ![11, 8, 0, 9, 1],
+    ![12, 9, 0, 10, 2],
+    ![5, 11, 1, 16, 19],
+    ![3, 12, 2, 14, 17],
+    ![6, 13, 4, 15, 18],
+    ![6, 14, 2, 10, 13],
+    ![5, 15, 4, 8, 11],
+    ![3, 16, 1, 9, 12],
+    ![19, 16, 3, 17, 7],
+    ![17, 14, 6, 18, 7],
+    ![18, 15, 5, 19, 7]]
+
+
+/-- Icosahedron corners: the cyclic permutations of `(0, ±1, ±φ)`. -/
+def icoVert : Fin 12 → R3 :=
+  ![![0, 1, phiG],
+    ![1, phiG, 0],
+    ![phiG, 0, 1],
+    ![0, 1, -phiG],
+    ![1, -phiG, 0],
+    ![-phiG, 0, 1],
+    ![0, -1, phiG],
+    ![-1, phiG, 0],
+    ![phiG, 0, -1],
+    ![0, -1, -phiG],
+    ![-1, -phiG, 0],
+    ![-phiG, 0, -1]]
+
+/-- The twenty triangles. -/
+def icoFace : Fin 20 → Fin 3 → Fin 12 :=
+  ![![0, 2, 1],
+    ![0, 1, 7],
+    ![0, 6, 2],
+    ![0, 5, 6],
+    ![0, 7, 5],
+    ![1, 2, 8],
+    ![1, 3, 7],
+    ![1, 8, 3],
+    ![2, 6, 4],
+    ![2, 4, 8],
+    ![3, 11, 7],
+    ![3, 8, 9],
+    ![3, 9, 11],
+    ![4, 6, 10],
+    ![4, 9, 8],
+    ![4, 10, 9],
+    ![5, 10, 6],
+    ![5, 7, 11],
+    ![5, 11, 10],
+    ![9, 10, 11]]
+
+
+/-- Cube corners `(±1, ±1, ±1)`. -/
+def cubeVert : Fin 8 → R3 :=
+  ![![1, 1, 1],
+    ![1, 1, -1],
+    ![1, -1, 1],
+    ![1, -1, -1],
+    ![-1, 1, 1],
+    ![-1, 1, -1],
+    ![-1, -1, 1],
+    ![-1, -1, -1]]
+
+/-- The six squares, each as its four corners in cyclic order. -/
+def cubeFace : Fin 6 → Fin 4 → Fin 8 :=
+  ![![1, 0, 2, 3],
+    ![6, 4, 5, 7],
+    ![4, 0, 1, 5],
+    ![3, 2, 6, 7],
+    ![2, 0, 4, 6],
+    ![5, 1, 3, 7]]
+
+
+/-- The centre of dodecahedron face `f`. -/
+def dodCentre (f : Fin 12) : R3 := (1 / 5 : ℝ) • ∑ e, dodVert (dodFace f e)
+
+/-- The centre of cube face `f`. -/
+def cubeCentre (f : Fin 6) : R3 := (1 / 4 : ℝ) • ∑ e, cubeVert (cubeFace f e)
+
+/-- The D pieces: tetrahedron `(O; centre of face f, corners e and e + 1 of face f)`, cut. -/
+def dPiece (p : Fin 12 × Fin 5) : Set R3 :=
+  piece (dodCentre p.1) (dodVert (dodFace p.1 p.2)) (dodVert (dodFace p.1 (p.2 + 1)))
+
+/-- The I pieces: tetrahedron `(O; the corners of face f)`, cut. -/
+def iPiece (f : Fin 20) : Set R3 := piece (icoVert (icoFace f 0)) (icoVert (icoFace f 1)) (icoVert (icoFace f 2))
+
+/-- The C pieces: tetrahedron `(O; centre of face f, corners e and e + 1 of face f)`, cut. -/
+def cPiece (p : Fin 6 × Fin 4) : Set R3 :=
+  piece (cubeCentre p.1) (cubeVert (cubeFace p.1 p.2)) (cubeVert (cubeFace p.1 (p.2 + 1)))
+
+/-- The D body: the 60 D pieces round their kept corner. -/
+def bodyD : Set R3 := ⋃ p, dPiece p
+/-- The I body: the 20 I pieces round their kept corner. -/
+def bodyI : Set R3 := ⋃ f, iPiece f
+/-- The C body: the 24 C pieces round their kept corner. -/
+def bodyC : Set R3 := ⋃ p, cPiece p
+
+/-- The Voronoi cell of the site `c` among the sites `S`. -/
+def voronoiCell (S : Set R3) (c : R3) : Set R3 := {x | ∀ q ∈ S, dotR (x - c) (x - c) ≤ dotR (x - q) (x - q)}
+
+/-- **Proposition 5 (corner route), D: the D body is pitted** (a point of its convex hull is not in it). -/
+theorem bodyD_pitted : ∃ x ∈ convexHull ℝ bodyD, x ∉ bodyD := by
+  sorry
+/-- **… hence not convex …** -/
+theorem bodyD_not_convex : ¬ Convex ℝ bodyD := by
+  sorry
+/-- **… and no Voronoi cell.** -/
+theorem bodyD_ne_voronoi (S : Set R3) (c : R3) : bodyD ≠ voronoiCell S c := by
+  sorry
+/-- **Proposition 5 (corner route), I.** -/
+theorem bodyI_pitted : ∃ x ∈ convexHull ℝ bodyI, x ∉ bodyI := by
+  sorry
+theorem bodyI_not_convex : ¬ Convex ℝ bodyI := by
+  sorry
+theorem bodyI_ne_voronoi (S : Set R3) (c : R3) : bodyI ≠ voronoiCell S c := by
+  sorry
+/-- **Proposition 5 (corner route), C.** -/
+theorem bodyC_pitted : ∃ x ∈ convexHull ℝ bodyC, x ∉ bodyC := by
+  sorry
+theorem bodyC_not_convex : ¬ Convex ℝ bodyC := by
+  sorry
+theorem bodyC_ne_voronoi (S : Set R3) (c : R3) : bodyC ≠ voronoiCell S c := by
+  sorry
+
+/-! ## Theorem 3 -/
+
+/-- The unit cube. -/
+def unitCube : Set R3 := {u | ∀ i, 0 ≤ u i ∧ u i ≤ 1}
+
+/-- A parallelepiped: the image of the unit cube under an invertible affine map. -/
+def IsParallelepiped (R : Set R3) : Prop :=
+  ∃ M : Matrix (Fin 3) (Fin 3) ℝ, M.det ≠ 0 ∧ ∃ r : R3, R = (fun u => M *ᵥ u + r) '' unitCube
+
+/-- The other half of the unit cube, `𝟙 − Q`. -/
+def Qbar : Set R3 := {y | (∀ i, 0 ≤ y i ∧ y i ≤ 1) ∧ 3 / 2 ≤ y 0 + y 1 + y 2}
+
+/-- **Lemma (i)** for every affine image `Ψ(Q)` of the half-cube (every piece is one): if `Ψ(Q) ∪ P′` is a
+parallelepiped, `P′` closed and convex, interiors disjoint, then `P′ = Ψ(Qbar)`, the point reflection. -/
+theorem half_lemma_affine (A : Matrix (Fin 3) (Fin 3) ℝ) (hA : A.det ≠ 0) (c : R3) {P' : Set R3}
+    (hcl : IsClosed P') (hcv : Convex ℝ P')
+    (hdis : Disjoint (interior ((fun y => A *ᵥ y + c) '' Q)) (interior P'))
+    (hpar : IsParallelepiped ((fun y => A *ᵥ y + c) '' Q ∪ P')) :
+    P' = (fun y => A *ᵥ y + c) '' Qbar := by
+  sorry
+
+/-- **(iii): a discrete subgroup of ℝ³ has at most three elements independent over ℤ** (any subgroup). -/
+theorem card_le_three_of_discrete (L : AddSubgroup R3) [DiscreteTopology L] {n : ℕ} (v : Fin n → R3)
+    (hv : ∀ i, v i ∈ L) (hli : LinearIndependent ℤ v) : n ≤ 3 := by
+  sorry
+
+/-- An orthogonal matrix. -/
+def Orth (g : Matrix (Fin 3) (Fin 3) ℝ) : Prop := g.transpose * g = 1
+
+/-- The set `S` placed by the isometry `y ↦ c + g y`. -/
+def place (c : R3) (g : Matrix (Fin 3) (Fin 3) ℝ) (S : Set R3) : Set R3 := (fun y => c + g *ᵥ y) '' S
+
+/-- A tiling of space: closed tiles covering space, distinct tiles with disjoint interiors. -/
+def IsTiling {ι : Type} (T : ι → Set R3) : Prop :=
+  (∀ i, IsClosed (T i)) ∧ ⋃ i, T i = univ ∧ ∀ i j, i ≠ j → Disjoint (interior (T i)) (interior (T j))
+
+/-- `S` is a placed copy of one of the body pieces. -/
+def IsCopy {κ : Type} (P : κ → Set R3) (S : Set R3) : Prop := ∃ c g k, Orth g ∧ S = place c g (P k)
+
+/-- Tile `i` lies in a cluster: the whole body placed round one kept corner, all its pieces tiles. -/
+def InCluster {κ ι : Type} (P : κ → Set R3) (T : ι → Set R3) (i : ι) : Prop :=
+  ∃ c g, Orth g ∧ (∀ m, ∃ j, T j = place c g (P m)) ∧ ∃ k, T i = place c g (P k)
+
+/-- Tile `i` lies in a parallelepiped made of it and one other convex tile. -/
+def InParallelepiped {ι : Type} (T : ι → Set R3) (i : ι) : Prop :=
+  ∃ j, j ≠ i ∧ Convex ℝ (T j) ∧ IsParallelepiped (T i ∪ T j)
+
+/-- Every tile that is a copy of a piece lies in a cluster and in a parallelepiped. -/
+def TwoGroupings {κ ι : Type} (P : κ → Set R3) (T : ι → Set R3) : Prop :=
+  ∀ i, IsCopy P (T i) → InCluster P T i ∧ InParallelepiped T i
+
+/-- **Theorem 3, D**: no tiling with a copy of a D piece has every such copy both in a 60-piece cluster round its
+kept corner and in a parallelepiped made of it and one other convex tile. -/
+theorem theorem3_D {ι : Type} (T : ι → Set R3) (hT : IsTiling T) (h1 : ∃ i, IsCopy dPiece (T i)) :
+    ¬ TwoGroupings dPiece T := by
+  sorry
+
+/-- **Theorem 3, I** (20-piece clusters). -/
+theorem theorem3_I {ι : Type} (T : ι → Set R3) (hT : IsTiling T) (h1 : ∃ i, IsCopy iPiece (T i)) :
+    ¬ TwoGroupings iPiece T := by
+  sorry
+
+/-- **Theorem 3, C** (24-piece clusters). -/
+theorem theorem3_C {ι : Type} (T : ι → Set R3) (hT : IsTiling T) (h1 : ∃ i, IsCopy cPiece (T i)) :
+    ¬ TwoGroupings cPiece T := by
   sorry
 
 end

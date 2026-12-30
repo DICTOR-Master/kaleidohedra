@@ -97,3 +97,17 @@ import Solution
 #print axioms DictoCubeC60.no_fourth_I
 #print axioms DictoCubeC60.no_fourth_D
 #print axioms DictoCubeC60.fourth_T
+#print axioms DictoCubeC60.bodyD_pitted
+#print axioms DictoCubeC60.bodyD_not_convex
+#print axioms DictoCubeC60.bodyD_ne_voronoi
+#print axioms DictoCubeC60.bodyI_pitted
+#print axioms DictoCubeC60.bodyI_not_convex
+#print axioms DictoCubeC60.bodyI_ne_voronoi
+#print axioms DictoCubeC60.bodyC_pitted
+#print axioms DictoCubeC60.bodyC_not_convex
+#print axioms DictoCubeC60.bodyC_ne_voronoi
+#print axioms DictoCubeC60.half_lemma_affine
+#print axioms DictoCubeC60.card_le_three_of_discrete
+#print axioms DictoCubeC60.theorem3_D
+#print axioms DictoCubeC60.theorem3_I
+#print axioms DictoCubeC60.theorem3_C

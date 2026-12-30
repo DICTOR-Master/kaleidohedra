@@ -17,4 +17,14 @@ import HeptahedraLadder.Boxes
 import HeptahedraLadder.TLadder
 import HeptahedraLadder.Volumes
 import HeptahedraLadder.Prop5
+import HeptahedraLadder.Q5Core
+import HeptahedraLadder.PieceSymm
+import HeptahedraLadder.BodyDataC
+import HeptahedraLadder.BodyDataI
+import HeptahedraLadder.BodyDataD
+import HeptahedraLadder.CornerRoute
+import HeptahedraLadder.DiscreteRank
+import HeptahedraLadder.HalfLemma
+import HeptahedraLadder.Theorem3
+import HeptahedraLadder.Theorem3Bodies
 import HeptahedraLadder.Controls
