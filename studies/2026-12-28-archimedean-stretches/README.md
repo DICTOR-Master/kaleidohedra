@@ -1,7 +1,7 @@
 # Archimedean stretches, first step: every Platonic and Archimedean solid stretched along every rotation axis (28 Dec 2026)
 
 Concordance gap #49, "Archimedean stretches and caps; prior art for the five-fold stretch" (open). DICTO, 28 Dec 2026: "yes ... try the stretches".
-With Claude (Anthropic). Status: stretches along symmetry axes done (28 Dec, exact); caps in symmetric positions done and the Dehn-zero stretches tested for space-filling (29 Dec, exact; two sections near the end). 29 Dec evening: general directions settled exactly by the angle bound (Lemma 3), one-parameter cap families (17 of 18 solids), tiling tests of the cap leads, snub caps' Dehn invariant proved nonzero, chamfered tetrahedron identity proved by corners, cap figures; draft UNFINISHED-archimedean-stretches-and-caps-3012-0215.pdf (three open items, section "Not done").
+With Claude (Anthropic). Status: stretches along symmetry axes done (28 Dec, exact); caps in symmetric positions done and the Dehn-zero stretches tested for space-filling (29 Dec, exact; two sections near the end). 29 Dec evening: general directions settled exactly by the angle bound (Lemma 3), one-parameter cap families (17 of 18 solids), tiling tests of the cap leads, snub caps' Dehn invariant proved nonzero, chamfered tetrahedron identity proved by corners, cap figures; draft UNFINISHED-archimedean-stretches-and-caps-3012-0934.pdf (two open items, section "Not done").
 
 **Known / new.** Known: the construction (P plus a segment, the Minkowski sum) is classical, and its use as a design tool on Platonic and
 Archimedean seeds is George Hart's *zonish polyhedra* (1998). Hart shows exactly one single-segment case: the icosidodecahedron plus one
@@ -367,7 +367,7 @@ octahedron 3-fold and 4-fold) are closed: they do not fill space, with or withou
 parallelohedron passes the edge-angle test; the four classical tilers get an exact lattice. Must fail, and do: the truncated cuboctahedron and truncated
 icosidodecahedron themselves (belts of 8; of 12; every dihedral angle without completion), which do not fill space alone.
 
-## Not done (named obstacles; updated 29 Dec, 23:00)
+## Not done (named obstacles; updated 30 Dec)
 - **Caps in three-parameter positions** (K turned freely). Obstacle: the walls in the rotation space of K are quadric surfaces; listing face
   structures needs an exact cell decomposition of an arrangement of real quadrics in projective 3-space (cylindrical algebraic decomposition or a
   sweep), not written. Done instead: the one-parameter families (K turned about one axis, section "Caps turned about an axis"), and space filling
@@ -375,15 +375,14 @@ icosidodecahedron themselves (belts of 8; of 12; every dihedral angle without co
   the cube's three caps and the truncated tetrahedron's four caps off the symmetric positions (Dehn-zero in every position).
 - **Seven Dehn-zero cap leads undecided** (caps.json rows 9, 10, 11, 12, 13, 53, 75; row 8 is excluded, row 50 fills space since 30 Dec). Obstacle: no
   general method decides whether one polyhedron tiles space; edge configurations, length balance, prism sections and Lemma 3 do not decide them.
-- **Hull cross-checks of the snub dodecahedron's families** (313 arc classes): not run (its family runs, archfam4, used hulls=0; with hull
-  checks a run exceeds one foreground call, so it needs the queue). Its face structures are exact by the overlay rule and its controls pass (6/6).
-  Closed 30 Dec: SD families (archfam4) and the hull cross-checks of SC D I ID TD TI RID TID (500/500, 690/690 over 17 solids; section "Caps turned about an axis").
-  30 Dec: SD 229/229 on 9 of 12 families (sdhull1). Open: families 2, 3, 10 (84 classes). Family 10's stop was a fault in exact_hull, now fixed; the slowness was caps.cap's face description.
-  Pilot 84/84 on the stored samples; queued as `scripts/queue_sd_hulls.sh` (hullmode=counts).
 - Exact coordinates of the equal-edged stretch itself (λ = e/|a|) are not stored for all 52 rows. Proposition 1 makes the face structure exact without
   them; `tiling.py` builds them exactly (field extended by √2 or √3) for the four tilers.
 - Closed 29 Dec evening: general directions (no exceptional set left), snub caps' Dehn invariant (exact proof), chamfered tetrahedron (exact corners),
   cap figures.
+- Closed 30 Dec: hull cross-checks of every arc class of all 18 solids, 1003/1003 (`results/families/SUMMARY.log`). Snub dodecahedron 313/313:
+  families 2, 3, 10 (84 checks) in counts mode (exact hull; V, E, F and 2e edges compared; face description skipped), the other 229 in full mode,
+  like the other 17 solids. The exact_hull step was corrected on the way (a near-flat pair of faces had been merged by a float step, then refused
+  by the exact test; RECHECK-LEDGER 30 Dec); the earlier results reproduce with the corrected step.
 
 ## General directions (sphere cells, 29 Dec)
 
@@ -535,7 +534,7 @@ SD families 4 (full and counts), 8 (counts), 9 (counts) rerun: logs identical to
 samples from SD.json, foreground calls of 160 s, `/tmp` diagnostic scripts, not study results): family 10 49/49 including class 15 (V 94, E 219,
 F 127, no 2e edge, as the rule says), family 3 18/18, family 2 17/17. **Queued** (`scripts/queue_sd_hulls.sh`, not run by an agent): families 2, 3 and
 10 with `hullmode=counts` through families.py itself (about 15 to 20 min each, mostly the family runs of SD.log: 724, 470, 450 s); expected total
-1003/1003, of which 84 checks in counts mode.
+1003/1003, of which 84 checks in counts mode. **Done 30 Dec:** families 2, 3, 10 17/17, 18/18, 49/49 (FINAL ok); total 1003/1003.
 
 ## Tiling tests of the cap leads (29 Dec evening)
 
