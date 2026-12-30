@@ -9,6 +9,8 @@ import CornerVariants.SetData
 import CornerVariants.Kinds
 import CornerVariants.Check4
 import CornerVariants.Kinds15
+import CornerVariants.ScreenCount
+import CornerVariants.Body
 
 -- #print axioms for every theorem and lemma of the new modules, and for #126's lemmas used (vendored).
 #print axioms CornerVariants.map_cpt
@@ -185,3 +187,98 @@ import CornerVariants.Kinds15
 #print axioms CornerVariants.check4_I_corner
 #print axioms CornerVariants.check4_I_edge
 #print axioms CornerVariants.check4_I_face
+
+-- Section 5 (Screen, Scr*, ScreenVals, ScreenCount) and the body volume (Body; #126's Stars, vendored).
+#print axioms CornerVariants.sqrt5_gt'
+#print axioms CornerVariants.sqrt5_lt'
+#print axioms CornerVariants.PSim.ssim
+#print axioms CornerVariants.perm3_zero
+#print axioms CornerVariants.SSim.refl
+#print axioms CornerVariants.PSim.refl
+#print axioms CornerVariants.SSim.symm
+#print axioms CornerVariants.PSim.symm
+#print axioms CornerVariants.SSim.trans
+#print axioms CornerVariants.PSim.trans
+#print axioms CornerVariants.det_rows
+#print axioms CornerVariants.gram_rows
+#print axioms CornerVariants.gram_map
+#print axioms CornerVariants.dt3_polar
+#print axioms CornerVariants.sqn_self_sub
+#print axioms CornerVariants.det3_perm
+#print axioms CornerVariants.sim_of_pairs
+#print axioms CornerVariants.ssim_of_pairs
+#print axioms CornerVariants.psign_even
+#print axioms CornerVariants.psim_of_pairs
+#print axioms CornerVariants.sqn_conf
+#print axioms CornerVariants.ssim_pairs
+#print axioms CornerVariants.ssum_eq
+#print axioms CornerVariants.zz_eq
+#print axioms CornerVariants.jinv_eq
+#print axioms CornerVariants.sg_mul_pos
+#print axioms CornerVariants.sg_neg
+#print axioms CornerVariants.kch_eq
+#print axioms CornerVariants.kinv_eq
+#print axioms CornerVariants.sg_of_pos
+#print axioms CornerVariants.sclasses_unique
+#print axioms CornerVariants.sclasses_of_inv
+#print axioms CornerVariants.det_pos_face
+#print axioms CornerVariants.apx_in
+#print axioms CornerVariants.tdet_pos
+#print axioms CornerVariants.fdet_pos
+#print axioms CornerVariants.SolidT.card
+#print axioms CornerVariants.SolidT.det_pos
+#print axioms CornerVariants.SolidT.cover
+#print axioms CornerVariants.SolidT.toT
+#print axioms CornerVariants.SolidC.card
+#print axioms CornerVariants.SolidC.det_pos
+#print axioms CornerVariants.SolidC.cover
+#print axioms CornerVariants.SolidC.toT
+#print axioms CornerVariants.SolidO.card
+#print axioms CornerVariants.SolidO.det_pos
+#print axioms CornerVariants.SolidO.cover
+#print axioms CornerVariants.SolidO.toT
+#print axioms CornerVariants.SolidD.card
+#print axioms CornerVariants.SolidD.det_pos
+#print axioms CornerVariants.SolidD.cover
+#print axioms CornerVariants.SolidD.toT
+#print axioms CornerVariants.SolidI.card
+#print axioms CornerVariants.SolidI.det_pos
+#print axioms CornerVariants.SolidI.cover
+#print axioms CornerVariants.SolidI.toT
+#print axioms CornerVariants.hvK
+#print axioms CornerVariants.hvJ
+#print axioms CornerVariants.vK_mono
+#print axioms CornerVariants.vJ_mono
+#print axioms CornerVariants.reg_OT
+#print axioms CornerVariants.coverA
+#print axioms CornerVariants.coverT
+#print axioms CornerVariants.kinj
+#print axioms CornerVariants.jinj
+#print axioms CornerVariants.memA_shared
+#print axioms CornerVariants.memT_shared
+#print axioms CornerVariants.screen_count
+#print axioms CornerVariants.screen_count_unique
+#print axioms CornerVariants.regCone_regular
+#print axioms CornerVariants.rA_reg
+#print axioms CornerVariants.rT_reg
+#print axioms CornerVariants.shared_apart
+#print axioms CornerVariants.shared_together
+#print axioms CornerVariants.no_other_shared
+#print axioms CornerVariants.body_eq_pieces
+#print axioms CornerVariants.tet_eq_tetra
+#print axioms CornerVariants.stdTet_compact
+#print axioms CornerVariants.stdCut_compact
+#print axioms CornerVariants.image_compact
+#print axioms CornerVariants.tetra_meas
+#print axioms CornerVariants.cutTet_meas
+#print axioms CornerVariants.cutTet_sub_tetra
+#print axioms CornerVariants.face_null
+#print axioms CornerVariants.tet_inter_null
+#print axioms CornerVariants.body_volume
+#print axioms CornerVariants.body_fifteen
+#print axioms DictoHeptahedra.volume_cutTet
+#print axioms DictoHeptahedra.tetra_eq_cut_union
+#print axioms DictoHeptahedra.tetra_eq_image
+#print axioms DictoHeptahedra.cutTet_eq_image
+#print axioms DictoHeptahedra.stdTet_closed
+#print axioms DictoHeptahedra.volume_stdCut
