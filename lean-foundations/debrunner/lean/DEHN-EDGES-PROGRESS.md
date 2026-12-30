@@ -171,3 +171,104 @@ vanishes wherever the tiles at `x` cover a neighbourhood and share the line (by 
 
 **Revised estimate of what remains for the theorem: about 60–95 lemmas** (before this pass: 65–105 for the
 remaining rows, plus 15–23 optional edge-reading items, which stay optional).
+
+# Step 3: the integral form, tilings, faces, and the cancellation (31 December 2026)
+
+Four new modules, `Debrunner.Integral`, `Debrunner.Tiling`, `Debrunner.Faces`, `Debrunner.Cancel`, with
+controls added to `Debrunner.Controls`. Same Mathlib and canon; no `sorry`, no new axioms, no `native_decide`;
+all 163 declarations in `axioms.log` depend only on `propext, Classical.choice, Quot.sound`.
+This pass: 63 lemmas and theorems, 9 control declarations, 8 definitions (and one `Fact` instance,
+`finrank Space = 3`). Items 1–3 of the Step 2 list are done, item 4 is done, and the limit of item 6 is done
+conditionally on the counting statement of item 5.
+
+## Definitions
+
+| Name | Meaning |
+|---|---|
+| `hDensity f hf P x` | the Hadwiger density: `f` of the canon's angle class `edgeAngle P x` (via `angleFun`); `f(dihedral (tcone P x))` at edge points, `0` elsewhere |
+| `Space`, `IsConvexBody`, `IsTiling` | **DICTO's**, word for word from the Lean entry of *Goldberg Revisited, Part II* (`Statement.lean`, as vendored in the heptahedra-ladder entry): copies `g i '' P` by isometries (mirror images allowed) of a convex body, countably many, covering, pairwise disjoint interiors, every bounded set meets finitely many. The definition has no periodicity in it (periodicity is a separate hypothesis of the periodic theorem there), so it is used unchanged |
+| `tilesAt T x` | the tiles containing `x` |
+| `LocFin T` | the local finiteness clause of `IsTiling`, for any family |
+| `LocallyConic C x` | near `x`, `C` coincides with `x + tcone C x` |
+| `boundaryTiles T F` | the tiles of the finite patch `F` that meet a tile outside `F` |
+
+## Item 1: integral form of Φ_f (`Integral.lean`)
+
+`edgeAngle_of_isEdgePoint`, `edgeAngle_of_not_isEdgePoint`, `hDensity_of_isEdgePoint`,
+`hDensity_of_not_isEdgePoint`, `hDensity_eq_indicator`, `isEdgePoint_iff_exists`, `measurableSet_isEdgePoint`,
+`hDensity_eq_sum` (on a polytope: a finite sum of constants on the edges), `edgeSet_measure_ne_top`,
+`integrable_edgeTerm`, `integrable_hDensity`, `hadwiger_dehnSet_eq_sum_cones`,
+**`hadwiger_dehnSet_eq_integral`** (`Φ_f(dehnSet P) = ∫ hDensity f hf P dH¹`),
+**`hadwiger_dehnSet_eq_setIntegral`** (`Φ_f(dehnSet P) = ∫ over the edge points x of P of f(dihedral (tcone P x)) dH¹`),
+`sum_hadwiger_eq_integral` (sum over finitely many polytopes). Congruent copies: `hDensity_image`,
+`hadwiger_dehnSet_image`, `integral_hDensity_image`, `sum_hadwiger_copies` (from the canon's `dehnSet_image`).
+
+## Item 2: tilings and tangent cones (`Tiling.lean`)
+
+`tilesAt_finite` (**finitely many tiles at a point**), `eventually_mem_imp` (near `x` every tile met contains `x`),
+`exists_mem_tcone`, **`iUnion_tcone_tilesAt`** (the tangent cones at `x` of the tiles containing `x` cover space),
+`locallyConic_sol`, `locallyConic_of_isPoly` (a polytope is locally conic at every point),
+`smul_mem_interior_tcone`, **`disjoint_interior_tcone`** (cones at a common point of locally conic sets with
+disjoint interiors have disjoint interiors), **`tiles_wedgeAngle_sum`** (angles round `K` add to 2π where every
+tile's cone contains `K` in its lineality space), **`tiles_dihedral_sum`** (dihedral angles add to 2π where every
+tile's cone has lineality space exactly `K`), `tiles_sum_hDensity_eq_zero`. For `IsTiling`: `IsTiling.locFin`,
+`IsTiling.cover`, `IsTiling.disj`, `IsTiling.tilesAt_finite`, `IsTiling.iUnion_tcone`,
+`IsTiling.disjoint_interior_tcone`, `IsTiling.dihedral_sum`, `IsTiling.wedgeAngle_sum`.
+
+## Item 3: faces at a point (`Faces.lean`)
+
+`interior_tcone_nonempty`, `interior_hyperplane`, **`cone_eq_halfSpace`** (a polyhedral cone with non-empty
+interior whose lineality space is a hyperplane is a half-space `{⟪c, v⟫ ≤ 0}`, `c ≠ 0` perpendicular to it),
+**`tcone_eq_halfSpace`** (the same for a tangent cone of a solid polytope), `wedgeAngle_tcone_face` (angle π round
+any line in it), `tcone_eq_univ_of_linSpace_eq_top`, `hDensity_eq_f_wedgeAngle` (3-space: where the cone contains
+the line `K`, the density is `f` of the angle round `K`; edge: dihedral angle, face: π, interior: 2π),
+**`tiles_sum_hDensity_eq_zero_of_le`** (where every tile's cone contains `K`, faces included, the densities add to
+zero), **`exc_line_null`** (on a line, the points where a polytope's cone does not contain the line in its
+lineality space have length zero: one crossing per facet plane not parallel to the line), `finrank_linSpace_edgeCone`,
+`edge_exc_null`, `edge_exc_tiles_null`, **`edge_sum_hDensity_null`** (on every edge of every tile of a tiling by
+solid polytopes, the points where the densities of the tiles do not add to zero have length zero),
+`interior_image_nonempty`, `IsTiling.edge_sum_hDensity_null`.
+
+The task statement asked for "a different lineality space"; the form proved is "does not contain the edge line".
+Points where another tile's cone contains the line but is a half-space (a face through the edge, angle π) or all
+of space are not exceptional: `tiles_sum_hDensity_eq_zero_of_le` handles them, since `f(π) = f(2π) = 0`.
+
+## Item 4: cancellation in a patch (`Cancel.lean`)
+
+`mem_boundaryTiles`, `boundaryTiles_subset`, `hDensity_of_notMem`, `sum_eq_sum_tilesAt`,
+`ae_sum_hDensity_eq_zero` (at points all of whose tiles lie in `F` the densities of `F` cancel almost everywhere),
+`abs_sum_le_boundary`, **`abs_sum_hadwiger_le`** (`|Σ_{i ∈ F} Φ_f(T i)| ≤ Σ over boundary tiles of ∫ |hDensity|`),
+`integral_abs_hDensity_image`, **`IsTiling.card_mul_abs_hadwiger_le`**
+(`#F · |Φ_f(P)| ≤ #∂F · ∫ |hDensity P| dH¹`), **`IsTiling.dehnSet_eq_zero_of_folner`**: if for every `ε > 0` some
+non-empty finite patch has `#∂F ≤ ε · #F`, then `dehnSet P = 0` (this is the limit of item 6, done here).
+
+## Controls (added to `Controls.lean`)
+
+* Integral form, positive: `control_integral_tetra` (some Φ_f integral of the regular tetrahedron is not zero),
+  `control_integral_cube` (zero for the cube).
+* Cones covering space, must fail: `control_tcone_cover_needs_cover` (without the cover, the single closed tile
+  `{0}` has cones not covering space). Positive twin: `control_tcone_cover_halfSpaces` (the two closed
+  half-spaces, by the theorem). Helper `isClosed_halfSpace'`.
+* Face cones, must fail: `control_face_needs_interior` (without non-empty interior, the cone of normals `n`, `−n`,
+  lineality space a plane, is the plane `n⊥`, not a half-space). Positive twin: `control_face_halfSpace` (the cone
+  of the single normal `n`, by the theorem). Helpers `interior_halfSpace_nonempty`, `finrank_orth_nrm`.
+
+## Next: item 5, counting (not started)
+
+One statement remains for **Debrunner's theorem** (`IsTiling P g → IsPoly P → dehnSet P = 0`): the hypothesis of
+`IsTiling.dehnSet_eq_zero_of_folner`. Take `F_R` = the tiles meeting the ball `B(0, R)` (finite by local
+finiteness), `D` = diameter of `P`:
+1. `vol P > 0` (non-empty interior), `vol (g '' P) = vol P` (isometries preserve volume);
+2. tiles meet in null sets (disjoint interiors, frontiers of convex sets null), so the volumes of finitely many
+   tiles add up to the volume of their union;
+3. cover: `vol B(0, R) ≤ #F_R · vol P`;
+4. a boundary tile of `F_R` meets a tile not meeting `B(0, R)`, so it lies in the shell `R − D ≤ |x| ≤ R + D`:
+   `#∂F_R · vol P ≤ vol(shell) = c((R + D)³ − (R − D)³)`;
+5. `vol B(0, r) = r³ · vol B(0, 1)` (`Measure.addHaar_ball`), so `#∂F_R / #F_R ≤ ((R+D)³ − (R−D)³) / R³ → 0`;
+6. assembly: `debrunner_dehnSet_eq_zero`.
+
+## Revised estimate
+
+Step 3 planned 32–53 for items 1–3; this pass proved 63 lemmas and theorems (items 1–4 and the limit of item 6).
+**Remaining for the theorem: about 14–22 lemmas** (item 5, counting, 12–18; final assembly, 2–4). The edge-reading
+items 1–2 of step 1 stay optional.

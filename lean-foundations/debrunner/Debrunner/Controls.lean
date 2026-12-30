@@ -16,6 +16,7 @@ public import Debrunner.DehnEdges
 public import DehnCanon.Dehn4Similar
 public import Debrunner.Hadwiger
 public import Debrunner.AngleSum
+public import Debrunner.Cancel
 
 @[expose] public section
 
@@ -193,5 +194,100 @@ theorem control_disjoint_needed :
     (Set.iUnion_const _)
   rw [Fin.sum_univ_two, wedgeAngle_univ] at this
   linarith [Real.pi_pos]
+
+/-! ### Controls for step 3 (`Integral`, `Tiling`, `Faces`, `Cancel`)
+
+* Integral form, positive: for some Hadwiger functional the integral of the density of the regular tetrahedron is
+  not zero (`control_integral_tetra`), so the integral form is not vacuous; for the cube it is zero
+  (`control_integral_cube`).
+* Cones covering space, must fail: without the cover hypothesis the tangent cones at a point need not cover
+  (`control_tcone_cover_needs_cover`: the single tile `{0}`, closed and locally finite).  Positive twin: the two
+  closed half-spaces `H`, `H'` (closed, finitely many, covering) have tangent cones at `0` covering space, by the
+  theorem (`control_tcone_cover_halfSpaces`).
+* Face cones, must fail: without non-empty interior a polyhedral cone whose lineality space is a plane need not be
+  a half-space (`control_face_needs_interior`: the cone of the normals `n`, `−n` is the plane `n⊥`).  Positive
+  twin: the cone of the single normal `n` satisfies the hypotheses, and the theorem gives the half-space
+  (`control_face_halfSpace`).
+-/
+
+theorem control_integral_tetra :
+    ∃ (f : ℝ →ₗ[ℚ] ℚ) (hf : f Real.pi = 0), ∫ x, hDensity f hf tetraSet x ∂MeasureTheory.Measure.hausdorffMeasure 1 ≠ 0 := by
+  obtain ⟨f, hf, h⟩ := control_hadwiger_tetra
+  exact ⟨f, hf, by rwa [← hadwiger_dehnSet_eq_integral f hf isPoly_tetra]⟩
+
+theorem control_integral_cube (f : ℝ →ₗ[ℚ] ℚ) (hf : f Real.pi = 0) :
+    ∫ x, hDensity f hf (cubeSet 1) x ∂MeasureTheory.Measure.hausdorffMeasure 1 = 0 := by
+  rw [← hadwiger_dehnSet_eq_integral f hf (isPoly_cube 1), control_hadwiger_cube]
+
+lemma isClosed_halfSpace' (c : R3) : IsClosed {v : R3 | ⟪c, v⟫ ≤ 0} :=
+  isClosed_le (by fun_prop) continuous_const
+
+/-- Must fail: the cover hypothesis cannot be dropped from `iUnion_tcone_tilesAt`. -/
+theorem control_tcone_cover_needs_cover :
+    ¬ ∀ T : Unit → Set R3, (∀ i, IsClosed (T i)) → LocFin T →
+      ⋃ i : tilesAt T 0, tcone (T i) 0 = Set.univ := by
+  intro h
+  have h1 := h (fun _ => {0}) (fun _ => isClosed_singleton) (fun _ _ => Set.toFinite _)
+  have h2 : nrm ∈ ⋃ i : tilesAt (fun _ : Unit => ({0} : Set R3)) 0, tcone ({0} : Set R3) 0 := by
+    rw [h1]; trivial
+  obtain ⟨_, ⟨-, t, ht, hmem⟩⟩ := Set.mem_iUnion.1 h2
+  rw [zero_add, Set.mem_singleton_iff, smul_eq_zero] at hmem
+  rcases hmem with h0 | h0
+  · exact ht.ne' h0
+  · exact nrm_ne_zero h0
+
+/-- Positive twin: the two closed half-spaces have tangent cones at `0` covering space, by the theorem. -/
+theorem control_tcone_cover_halfSpaces :
+    ⋃ i : tilesAt (![{v : R3 | ⟪nrm, v⟫ ≤ 0}, {v : R3 | ⟪-nrm, v⟫ ≤ 0}] : Fin 2 → Set R3) 0,
+      tcone ((![{v : R3 | ⟪nrm, v⟫ ≤ 0}, {v : R3 | ⟪-nrm, v⟫ ≤ 0}] : Fin 2 → Set R3) i) 0 = Set.univ := by
+  refine iUnion_tcone_tilesAt ?_ (fun _ _ => Set.toFinite _) halfSpaces_cover 0
+  intro i; fin_cases i
+  · exact isClosed_halfSpace' nrm
+  · exact isClosed_halfSpace' (-nrm)
+
+lemma interior_halfSpace_nonempty {c : R3} (hc : c ≠ 0) : (interior {v : R3 | ⟪c, v⟫ ≤ 0}).Nonempty := by
+  refine ⟨-c, interior_maximal (t := {v : R3 | ⟪c, v⟫ < 0}) (fun v (hv : ⟪c, v⟫ < 0) => (hv.le : ⟪c, v⟫ ≤ 0))
+    (isOpen_lt (by fun_prop) continuous_const) ?_⟩
+  show ⟪c, -c⟫ < 0
+  rw [inner_neg_right]
+  exact neg_neg_of_pos (real_inner_self_pos.2 hc)
+
+lemma finrank_orth_nrm : Module.finrank ℝ (ℝ ∙ nrm)ᗮ + 1 = Module.finrank ℝ R3 := by
+  have : Fact (Module.finrank ℝ R3 = 2 + 1) := ⟨finrank_euclideanSpace_fin⟩
+  rw [Submodule.finrank_orthogonal_span_singleton (n := 2) nrm_ne_zero, finrank_euclideanSpace_fin]
+
+/-- Must fail: the interior hypothesis cannot be dropped from `cone_eq_halfSpace`. -/
+theorem control_face_needs_interior :
+    ¬ ∀ a : Fin 2 → R3, Module.finrank ℝ (linCone a Set.univ) + 1 = Module.finrank ℝ R3 →
+      ∃ c : R3, c ≠ 0 ∧ cone a Set.univ = {v | ⟪c, v⟫ ≤ 0} := by
+  intro h
+  have hlin : linCone ![nrm, -nrm] Set.univ = (ℝ ∙ nrm)ᗮ := by
+    ext v
+    rw [mem_linCone_pair, Submodule.mem_orthogonal_singleton_iff_inner_right, inner_neg_left]
+    exact ⟨fun h => h.1, fun h => ⟨h, by rw [h, neg_zero]⟩⟩
+  obtain ⟨c, hc, heq⟩ := h ![nrm, -nrm] (by rw [hlin]; exact finrank_orth_nrm)
+  have hsub : cone ![nrm, -nrm] Set.univ ⊆ {v : R3 | ⟪nrm, v⟫ = 0} := by
+    intro v hv
+    rw [mem_cone_pair, inner_neg_left] at hv
+    show ⟪nrm, v⟫ = 0
+    linarith [hv.1, hv.2]
+  have h3 := interior_mono hsub
+  rw [interior_hyperplane nrm_ne_zero, heq] at h3
+  obtain ⟨v, hv⟩ := interior_halfSpace_nonempty hc
+  exact h3 hv
+
+/-- Positive twin: the cone of the single normal `n` has a plane as lineality space and non-empty interior; the
+theorem gives a half-space. -/
+theorem control_face_halfSpace :
+    ∃ c : R3, c ≠ 0 ∧ c ∈ (linCone (fun _ : Fin 1 => nrm) Set.univ)ᗮ ∧
+      cone (fun _ : Fin 1 => nrm) Set.univ = {v | ⟪c, v⟫ ≤ 0} := by
+  have hcone : cone (fun _ : Fin 1 => nrm) Set.univ = {v : R3 | ⟪nrm, v⟫ ≤ 0} :=
+    Set.ext fun v => ⟨fun h => h 0 (Set.mem_univ _), fun h _ _ => h⟩
+  have hlin : linCone (fun _ : Fin 1 => nrm) Set.univ = (ℝ ∙ nrm)ᗮ := by
+    ext v
+    rw [mem_linCone, Submodule.mem_orthogonal_singleton_iff_inner_right]
+    exact ⟨fun h => h 0 (Set.mem_univ _), fun h _ _ => h⟩
+  refine cone_eq_halfSpace _ _ (by rw [hlin]; exact finrank_orth_nrm) ?_
+  rw [hcone]; exact interior_halfSpace_nonempty nrm_ne_zero
 
 end Debrunner
