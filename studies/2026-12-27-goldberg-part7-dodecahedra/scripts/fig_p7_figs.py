@@ -2,7 +2,7 @@
   gallery  - Figure 6: the sixteen dodecahedra of Goldberg's 1981 table rebuilt exactly, one member of each construction (the members
              of Section 4), in the house style of Parts IV to VI (figs_part2_common.py of the 5 Dec study: render_cleo renderer,
              best_view, panel, sheet with the DICTO mark); tan where the overlay on Goldberg's drawing agrees line for line (Section
-             4.9, Table 2), pink where the drawing comparison is undecided (Section 6). Labels: Goldberg's numeral, a short form of his
+             4.9, Table 2), pink where it is close or not matched, grey where Goldberg gives no drawing (12-X-0). Labels: Goldberg's numeral, a short form of his
              description, the face-vertex formula of the solid.
   parents  - Figure 7: the parents, see-through, with the pieces in colour: the truncated octahedron with the 12-VIII cut (plane
              -x/4 + y = 0 through the 4-fold axis z, t = 1/4, the drawn member), 16-I with the three 12-IX wedges (t = 1/6, the
@@ -99,7 +99,13 @@ GAL = [('12-I', 'pencil cube', lambda: solidP(PENCIL), None),
        ('12-X-0', 'reduced modified type-3 prism', lambda: solidP(x_solid((F(1, 4), q, F(1, 4)), 1, 1)), trimetric(3))]
 CORRECTED = {'12-I': (10, 0), '12-VII-0': (6, 8)}     # Section 5: printed 2, 8 and 2, 12 are impossible
 VIEW = {'12-VI': (0.5, -0.7, 0.5), '12-VI-0': (0.9, 0.1, 0.4), '12-IX': (0.3, 0.8, 0.35)}   # chosen by eye (30 Dec); others best_view
-MATCH = {'12-I', '12-II', '12-II-0', '12-IV', '12-VI', '12-VI-0'}   # Table 2: overlay agrees line for line (12-VI, 12-VI-0: top and front)
+# Table 2 drawing verdicts (30 Dec 2026; README "REMAINING DRAWINGS BY THE PLAIN THREE VIEWS" and "12-V and 12-VII drawings"):
+# matched = overlay agrees line for line (12-VI, 12-VI-0: top and front); close = outline on his lines, inner lines not;
+# not matched; none = Goldberg gives no drawing
+MATCH = {'12-I': 'matched', '12-II': 'matched', '12-II-0': 'matched', '12-III': 'matched', '12-III-0': 'matched',
+         '12-IV': 'matched', '12-V': 'close', '12-V-0': 'close', '12-VI': 'matched', '12-VI-0': 'matched',
+         '12-VII': 'matched', '12-VII-0': 'matched', '12-VIII': 'matched', '12-IX': 'not matched',
+         '12-X': 'not matched', '12-X-0': 'none'}
 def fmt_printed(f, v):
     c = lambda n: str(n) if n < 10 else f'({n})'
     fs = list(f); fs = fs[next(i for i, x in enumerate(fs) if x):]; vs = list(v); vs = vs[next(i for i, x in enumerate(vs) if x):]
@@ -113,7 +119,11 @@ Image, ImageDraw = FC.Image, FC.ImageDraw
 def fl(V, mp=None): return np.array([mp(p) if mp else [float(x) for x in p] for p in V])
 
 if WHAT == 'gallery':
-    PINK = ((224, 158, 152), (150, 40, 35), 'drawing comparison undecided (Section 6)'); MARKTXT = 'drawing undecided (Section 6)'
+    PINK = ((224, 158, 152), (150, 40, 35), 'drawing close or not matched (Table 2)')
+    GREY = ((200, 200, 200), (90, 90, 90), 'no drawing by Goldberg')
+    TONE = {'close': PINK, 'not matched': PINK, 'none': GREY}
+    MARK = {'close': 'drawing close (Table 2)', 'not matched': 'drawing not matched (Table 2)', 'none': 'no drawing by Goldberg'}
+    assert len(MATCH) == 16 and set(MATCH.values()) <= {'matched', 'close', 'not matched', 'none'}
     cells = []; CELL = 340; meas = ImageDraw.Draw(Image.new('RGB', (10, 10)))
     for sym, desc, build, mp in GAL:
         V, Fs = build(); fc, dv, e, form, dg = row(V, Fs)
@@ -123,16 +133,17 @@ if WHAT == 'gallery':
         print(f'{sym:9s} faces {len(Fs)} by sides {fc} (printed {pf}) edges {e} (printed {pe}) vertices 4,3 {dv} (printed {pv}'
               f'{", corrected " + str(want_v) if sym in CORRECTED else ""}) formula {form}  {"ok" if ok else "FAIL"}', flush=True)
         assert ok, sym
-        Vf = fl(V, mp); tone = np.array(PAL[0] if sym in MATCH else np.array(PINK[0]) / 255)
+        Vf = fl(V, mp); ok_d = MATCH[sym] == 'matched'
+        tone = np.array(PAL[0] if ok_d else np.array(TONE[MATCH[sym]][0]) / 255)
         im = panel([(Vf, tone)], FC.view(VIEW[sym]) if sym in VIEW else best_view(Vf), size=700, pad=1.08)
         f2 = form + (f' (printed {fmt_printed(pf, pv)})' if sym in CORRECTED else '')
         l1 = f'{desc} · {f2}'
         lines = [l1] if meas.textlength(l1, font=font(15)) <= CELL - 14 else [desc, f2]
-        for t in lines + [MARKTXT.upper()]: assert meas.textlength(t, font=font(15)) <= CELL - 14, (sym, t)   # labels inside the cell
-        cells.append((im, sym, '\n'.join(lines)) + (() if sym in MATCH else ((MARKTXT, PINK[1]),)))
+        for t in lines + [m.upper() for m in MARK.values()]: assert meas.textlength(t, font=font(15)) <= CELL - 14, (sym, t)   # labels inside the cell
+        cells.append((im, sym, '\n'.join(lines)) + (() if ok_d else ((MARK[MATCH[sym]], TONE[MATCH[sym]][1]),)))
     note = 'One member of each construction (Section 4); formula of the solid, faces by sides then vertices by degree.'
     sheet(cells, 4, f"Goldberg's space-filling dodecahedra (1981), rebuilt exactly: {len(cells)} symbols", cell=CELL, lab=80, out=OUT,
-          note=note, key=[((201, 180, 138), (80, 80, 80), "agrees with Goldberg's drawing (Table 2)"), PINK])
+          note=note, key=[((201, 180, 138), (80, 80, 80), "agrees with Goldberg's drawing (Table 2)"), PINK, GREY])
     print('drawn', len(cells), 'to', OUT)
 
 elif WHAT == 'parents':
