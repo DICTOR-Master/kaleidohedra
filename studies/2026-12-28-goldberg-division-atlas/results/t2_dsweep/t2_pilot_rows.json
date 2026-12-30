@@ -1,0 +1,104 @@
+{
+ "8-XIII": {
+  "batch": "B4",
+  "drawing": "8-XIII",
+  "page": "t2/g8o-09.png",
+  "box": [
+   685,
+   255,
+   840,
+   415
+  ],
+  "own": "8-XIII",
+  "wrong": "8-XVI"
+ },
+ "8-XVIII": {
+  "batch": "B4",
+  "drawing": "8-XVIII",
+  "page": "t2/g8o-09.png",
+  "box": [
+   689,
+   1315,
+   837,
+   1540
+  ],
+  "own": "8-XVIII",
+  "wrong": "8-XIX"
+ },
+ "8-XXI": {
+  "batch": "B4",
+  "drawing": "8-XXI",
+  "page": "t2/g8o-10.png",
+  "box": [
+   678,
+   481,
+   923,
+   637
+  ],
+  "own": "8-XXI",
+  "wrong": "8-XXI-1"
+ },
+ "9-IV": {
+  "batch": "B5",
+  "drawing": "9-IV",
+  "page": "t2/g9m-05.png",
+  "box": [
+   690,
+   670,
+   832,
+   822
+  ],
+  "own": "9-IV",
+  "wrong": "9-V"
+ },
+ "9-VII": {
+  "batch": "B5",
+  "drawing": "9-VII",
+  "page": "t2/g9m-05.png",
+  "box": [
+   690,
+   1290,
+   850,
+   1450
+  ],
+  "own": "9-VII",
+  "wrong": "9-XII"
+ },
+ "9-XXI": {
+  "batch": "B5",
+  "drawing": "9-XXI",
+  "page": "t2/g9m-08.png",
+  "box": [
+   690,
+   585,
+   832,
+   727
+  ],
+  "own": "9-XXI",
+  "wrong": "9-XXI-1"
+ },
+ "10-XXII": {
+  "batch": "ctl",
+  "page": "p6draw/g10m-6-6.png",
+  "box": [
+   572,
+   0,
+   894,
+   316
+  ],
+  "own": "10-XXII",
+  "wrong": "10-XXVI"
+ },
+ "10-II": {
+  "batch": "ctl",
+  "page": "p6draw/g10m-4-4.png",
+  "box": [
+   585,
+   688,
+   838,
+   954
+  ],
+  "own": "10-II",
+  "wrong": "10-XXV"
+ }
+}

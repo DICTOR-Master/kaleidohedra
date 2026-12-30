@@ -1207,3 +1207,121 @@ dc_cells_TO.json out.json [noP|noT|noPT|noA|cyc]` (9 s), the same with P16, Td (
 dc_list_*.json out.json [nogroup]` (8 s, 0.4 s). Lean: one foreground `lean` run per file (T1Division.lean 7 s).
 **Credits.** As in the sections above; Lemma 3' corrects our own Lemma 3. Davies (1967) and Ueno and Agaoka (2002) for the
 triangle classification named in the obstacle. With Claude (Anthropic).
+
+## T2 TIE: DRAWING SWEEP PARTS IV AND V (30 Dec)
+Tie T2, approved by DICTO 30 Dec ("yes to all ties"). Purpose: the held batches B4 (Part IV, Goldberg 1981 Geom. Dedicata 11,
+table pp. 329-335) and B5 (Part V, Goldberg 1982 enneahedra, pp. 300-305), with one fitter and one method, each fit against
+a wrong-model control, under the rule of "Drawing sweep (29 Dec)" (drawing first; no margin stacking; exact models only).
+Scripts: scripts/dsweep_global.py (the fitter), dsweep_t2_models.py (model file with the Part V parents), dsweep_t2_rows.py
+(crop boxes, controls). Results: results/t2_dsweep/ (t2_results_all.json = every row with numbers and verdict; logs t2_b4.log,
+t2_b5.log, t2_rerun.log, t2_recover.log; crop montages c07-c13; overlays g-ROW-own-SYM.png and g-ROW-wrong-SYM.png, grey =
+Goldberg's ink, red = model). Fitter time on the compute host (8 cores): B5 6.0 min, B4 7.2 min, rerun of two rows 2 min.
+
+**Why the 29 Dec pilots failed, and the method change.** (1) The pose: dsweep_fit.py starts from corner triples found on
+the ink; on axis views (8-XIII, a plan along the 4-fold axis, top and bottom corners coincide) and on crowded in-parent
+drawings no triple gives the drawn pose, so the fit landed at wrong poses (8-XIII, 8-XVIII, 9-VII by eye). (2) The parents:
+9-IV and the other p. 301 drawings show the parent dashed, and the model file held no parent for them. Fixes, with NO new
+freedom of the model (still rigid: rotation, one scale, offset):
+- Global pose search instead of corner starts: every view direction of a Fibonacci grid on the whole sphere (1000, about 6.4
+  deg apart) plus the model's face normals, edge and corner directions (both senses), each turned in the image plane in 8 deg
+  steps; scale and offset from the ink's bounding box; each start scored by a sampled symmetric chamfer, the 60 best re-scored
+  with the sweep's exact chamfer, the 4 best distinct ones refined by Powell on it (as dsweep_readpose.refine). The control
+  gets the same search. Recovery test (synthetic views of random Part IV/V models at random poses, 1 px corner jitter): 6 of 6
+  at the final settings (scores 0.12-0.31 px, worst corner 1.8-2.7 px), 4 of 4 at the denser first settings.
+- Parents: 9-III, 9-IV, 9-V, 9-VI, 9-VII, 9-XII, 9-XII-0 take piece and parent from p5_inparent.py (exact, one frame; each
+  piece's row as Goldberg prints it, inside its parent, congruent with the models.json piece: all FINAL ok). Every model with
+  a parent is fitted in both readings (piece alone; piece plus the parent's hull edges), the better reported; the control is
+  then chosen with a parent too and gets both readings, so the readings cannot favour our model.
+- Rows: one per (drawing, symbol); one drawing may stand for several symbols (p. 329: one prism for 8-I, 8-II, 8-III; 8-I-s with
+  8-II-s, 8-III-s; 8-I-1 with 8-I-2; p. 330: 8-VII-1, -2, -3). Control, fixed before any fit: the model of the next drawing in
+  batch order, first with a model (and a parent, if ours has one). After the first run the rule gained one clause: never a
+  model congruent with ours. Two pairs are one solid in the model file: 8-XVI and 8-XVIII (Goldberg gives both as F117, 1214-28,
+  1/6 of the truncated octahedron, p. 331) and 9-I-3 and 9-II. Their two rows were refitted against the next control (8-XIX,
+  9-II-0). The first-run numbers (8-XVI 1.12 vs 1.12, 9-I-3 3.13 vs 3.13) were void.
+- Verdict rule, fixed before the full run: MATCHED = own <= 1.5 px, margin >= 1.5 px and the overlay line for line; CLOSE =
+  own <= 2.5 px, margin >= 0.5 px, outline on his lines (named misfits allowed, as 10-XXVI with corners 9-16 px off); NOT
+  MATCHED otherwise. This includes overlays that show the numbers passing at a pose that is not a view of his drawing.
+
+**Pilot (foreground, 2.4 min, 8 rows).** Controls of the method: 10-XXII, known CLOSE (read pose 1.33 vs 4.98 px): global
+search 1.32 vs 4.89 px, the same pose with no hand corners. 10-II, known NOT MATCHED (invariant): 3.73 vs 3.69 px, no margin.
+Batch rows: 8-XIII 2.78 vs 3.17 (29 Dec: 3.50 vs 3.65), 8-XVIII 1.88 vs 3.35 (29 Dec: 4.06 vs 4.87, wrong pose), 8-XXI 2.83 vs
+2.85; 9-IV 1.69 vs 2.31 (29 Dec: no pose), 9-VII 1.00 vs 2.93 (29 Dec: 3.29 vs 4.45), 9-XXI 0.86 vs 2.62. Passed: the two
+controls come out as known, and the failed pilot rows now reach his pose.
+
+**Counts.**
+
+| batch | symbols | fitted | matched | close | not matched | not fitted |
+|---|---|---|---|---|---|---|
+| B4 (Part IV) | 51 | 38 | 2 | 8 | 28 | 13: no model in the fitter file (8-II-s, 8-III-s, 8-II-s-0, 8-III-s-0, 8-XIV, 8-XV, 8-XVII, 8-XX, 8-XXVII, 8-XXVII-0, 8-XXVIII, 8-XXX); 8-I-1-0 has no drawing of its own on pp. 329-335 |
+| B5 (Part V) | 37 | 37 | 1 | 9 | 27 | 0 |
+
+**Per drawing** (own px vs control px; p = the parent reading won; every MATCHED and CLOSE overlay and every not-matched
+overlay inside the close numbers was looked at):
+
+| row | verdict | own | control | margin | what decides |
+|---|---|---|---|---|---|
+| 8-V | MATCHED | 0.84 | 8-VI 3.25 | +2.41 | every solid and dashed line on his lines |
+| 8-XXXV | MATCHED | 0.62 p | 8-I-s 4.44 | +3.83 | main view: outline, square and diagonal on his lines |
+| 8-II | CLOSE | 1.58 | 8-I-s 2.71 | +1.13 | outline on his lines, right side 3-5 px off; his middle line not drawn by the model |
+| 8-I-1 | CLOSE | 2.46 p | 8-IV 4.07 | +1.61 | long edges on his lines; left truncation 5-8 px off |
+| 8-IV | CLOSE | 2.27 p | 8-VII-1 3.27 | +1.00 | outline near his; lower outline and inner dashed lines 3-6 px off |
+| 8-XII | CLOSE | 1.10 p | 8-XIII 2.51 | +1.40 | outline and diagonals on his lines; one left cut line offset |
+| 8-XVI | CLOSE | 1.12 p | 8-XIX 2.39 | +1.26 | parent and cut on his lines; margin below 1.5 |
+| 8-XVIII | CLOSE | 1.88 | 8-XIX 3.35 | +1.46 | the same solid as 8-XVI; outline narrower, lower corners 5-8 px off |
+| 8-XXIX | CLOSE | 2.38 p | 8-XXXI 4.52 | +2.14 | outline on his lines; his dashed right-hand edges not on the model |
+| 8-XXXIV | CLOSE | 1.62 | 8-XXXV 3.66 | +2.04 | outline on his lines; inner top triangle 5-8 px off |
+| 8-I, 8-III | NOT MATCHED | 3.80, 3.93 | 8-I-s 2.71 | -1.09, -1.22 | above 2.5 px; on the same drawing 8-II fits at 1.58 |
+| 8-I-2 | NOT MATCHED | 2.88 p | 8-IV 4.07 | +1.18 | above 2.5 px |
+| 8-I-s, 8-I-s-0 | NOT MATCHED | 3.25 p, 4.16 p | 8-I-s-0 3.32, 8-I-1 2.42 | +0.07, -1.74 | above 2.5 px |
+| 8-VI, 8-VI-0 | NOT MATCHED | 3.26, 3.35 | 8-VI-0 5.95, 8-VII-1 2.38 | +2.69, -0.97 | above 2.5 px |
+| 8-VII-1, -2, -3 | NOT MATCHED | 2.63 p, 3.38 p, 3.79 p | 8-VIII 3.18 | +0.55, -0.20, -0.61 | above 2.5 px |
+| 8-VIII, 8-IX, 8-X, 8-XI | NOT MATCHED | 3.82 p, 4.23, 3.38 p, 4.58 p | 8-IX 3.53, 8-X 3.65, 8-XI 3.92, 8-XII 3.44 | -0.28, -0.57, +0.54, -1.14 | above 2.5 px |
+| 8-XIII | NOT MATCHED | 2.78 p | 8-XVI 3.17 | +0.39 | above 2.5 px; overlay: the plan's diagonals are not his |
+| 8-XIX | NOT MATCHED | 3.53 | 8-XXIV 3.43 | -0.09 | above 2.5 px |
+| 8-XXI, 8-XXI-1, 8-XXII, 8-XXII-1, 8-XXIII, 8-XXIII-1 | NOT MATCHED | 2.83, 3.22, 3.84, 4.05, 3.40, 3.61 | next join row 2.85, 4.01, 3.80, 4.20, 3.45, 4.48 | +0.02, +0.79, -0.04, +0.15, +0.06, +0.87 | above 2.5 px |
+| 8-XXIV, 8-XXV, 8-XXVI | NOT MATCHED | 4.19 p, 4.89 p, 3.55 p | 8-XXV 4.04, 8-XXVI 5.90, 8-XXIX 5.55 | -0.15, +1.02, +2.01 | above 2.5 px |
+| 8-XXXI, 8-XXXII, 8-XXXIII | NOT MATCHED | 4.39 p, 4.32 p, 3.28 p | 8-XXXII 3.78, 8-XXXIII 4.10, 8-XXXIV 3.27 | -0.62, -0.22, -0.01 | above 2.5 px |
+| 9-XXIII | MATCHED | 1.01 | 9-XXIV 3.00 | +1.99 | outline and every inner line on his lines |
+| 9-VII | CLOSE | 1.00 p | 9-XII 2.93 | +1.93 | parent on his lines; the piece's cut lines 3-5 px beside his |
+| 9-XXI | CLOSE | 0.86 | 9-XXI-1 2.62 | +1.76 | outline on his lines; hidden inner edges 2-4 px beside his |
+| 9-XXI-1 | CLOSE | 1.01 | 9-XXII 3.87 | +2.87 | outline on his lines; dashed inner edges 3-5 px beside his |
+| 9-XXII | CLOSE | 1.17 p | 9-XXII-1 2.71 | +1.54 | outline on his lines; right side and several inner lines 2-4 px beside his |
+| 9-VIII | CLOSE | 1.45 | 9-IX 2.89 | +1.44 | top and axis on his lines; lower side corners 5-8 px off |
+| 9-V | CLOSE | 1.41 p | 9-VI 2.22 | +0.81 | parent on his lines; the cut band near his, not line for line |
+| 9-IV | CLOSE | 1.69 p | 9-V 2.31 | +0.62 | parent on his lines; the piece's hidden edges 5-10 px off |
+| 9-X-2 | CLOSE | 1.15 | 9-XI-1 2.41 | +1.27 | outline and ridge on his lines; right end a few px off |
+| 9-XXV | CLOSE | 1.78 | 9-XXVI 2.77 | +1.00 | outline on his lines; inner lines near the apex not on his |
+| 9-III | NOT MATCHED | 2.05 p | 9-IV 3.00 | +0.95 | numbers within CLOSE; overlay: cut diagonal and right side 8-10 px off, not a view of his drawing |
+| 9-VI | NOT MATCHED | 2.01 p | 9-VII 3.17 | +1.15 | numbers within CLOSE; overlay: many of his lines with no model line |
+| 9-XVIII | NOT MATCHED | 2.04 | 9-XIX 2.69 | +0.65 | numbers within CLOSE; overlay: wrong view, lines elsewhere |
+| 9-XX | NOT MATCHED | 2.49 p | 9-XXII 3.32 | +0.83 | numbers within CLOSE; overlay: the piece's lines off his |
+| 9-XXVIII | NOT MATCHED | 1.61 p | 9-XXIX 4.67 | +3.06 | numbers within CLOSE; overlay: his inclined cut line is not in the model, which draws a horizontal line he does not |
+| 9-XI-0, 9-XII-0, 9-XIX, 9-XVII, 9-XXIV | NOT MATCHED | 1.42, 2.18 p, 2.32 p, 2.32, 1.85 | 9-XII 1.80, 9-XIX 2.46, 9-XX 2.13, 9-XVIII 2.30, 9-XXV 1.98 | +0.38, +0.28, -0.18, -0.02, +0.13 | fits within 2.5 px but no margin over the control: the drawing does not single out our member |
+| 9-I-1, 9-I-2, 9-I-3 | NOT MATCHED | 5.13, 3.90, 3.13 | 9-I-2 2.91, 9-I-3 5.54, 9-II-0 2.64 | -2.22, +1.63, -0.49 | above 2.5 px |
+| 9-II, 9-II-0 | NOT MATCHED | 2.85, 2.62 | 9-II-0 2.60, 9-III 2.52 | -0.25, -0.10 | above 2.5 px |
+| 9-IX, 9-IX-0, 9-X, 9-X-1 | NOT MATCHED | 3.27, 3.05, 3.32, 2.74 | 9-IX-0 2.99, 9-X 2.20, 9-X-1 3.01, 9-X-2 3.22 | -0.28, -0.85, -0.31, +0.48 | above 2.5 px |
+| 9-XI-1, 9-XI-2, 9-XII | NOT MATCHED | 3.20, 2.88, 2.95 | 9-XI-2 2.80, 9-XI-0 3.08, 9-XII-0 3.17 | -0.40, +0.20, +0.23 | above 2.5 px |
+| 9-XXII-1, 9-XXVI, 9-XXVII | NOT MATCHED | 2.82, 3.00, 2.61 | 9-XXVIII 2.57, 9-XXVII 3.53, 9-XXVIII 2.82 | -0.26, +0.53, +0.21 | above 2.5 px |
+| 9-XXIX, 9-XXX | NOT MATCHED | 6.07 p, 3.74 p | 9-XXX 5.43, 9-III 4.05 | -0.64, +0.31 | above 2.5 px |
+
+**Verdict changes.** Every one of these 75 rows was null (fit still needed) in drawing-sweep.json; none had an earlier
+verdict, so no verdict is reversed. 8-XXVII stays NOT MATCHED from the 30 Dec family fit (not refitted here: no model in the
+fitter file). Against the 29 Dec pilots: 8-XVIII and 9-VII (wrong poses) and 9-IV (no pose) are now CLOSE; 8-XIII is NOT MATCHED.
+
+**What NOT MATCHED says here.** No rigid view of our member at the build file's example values (the member drawn in the app)
+draws his figure within 2.5 px with a margin over the control. For rows built as families with free values ('sliders' in
+the build file: 8-I-1, 8-V, 8-VII-1, -2, -3, 8-IX, 8-XIII, 8-XXIV, 8-XXXII, 8-XXXIII), another member might fit; no member was
+fitted per drawing (no margin stacking). A family fit needs one value that explains several drawings and beats the control,
+as in the Part VI cap test. The single-view chamfer is coarse where Goldberg drew freehand: on the Part VI drawings, true views
+leave corners 9-16 px off. So a NOT MATCHED from numbers alone (above 2.5 px) is weaker than one from an invariant.
+
+**Left.** (1) The 12 B4 rows with no model in the fitter file (list above): their builds are in the Part IV study and the
+Lean entry, not yet in fitter form. (2) 8-I-1-0: no drawing of its own was found in the table. (3) 9-XXVIII and 9-XXIX are the
+widest crops (304 x 108, 390 x 201 px, the Koch rows on p. 305). The p5_drawcrops boxes were taken as they are; whether they
+hold more than the main view was not rechecked. (4) The 10 family rows above, if a family fit is wanted. (5) The model file
+gives 8-XVI and 8-XVIII one solid, and 9-I-3 and 9-II one solid. For 8-XVI and 8-XVIII this agrees with Goldberg's two
+descriptions (both F117, 1214-28, 1/6 of the truncated octahedron). For 9-I-3 and 9-II, whether the two are one solid was not
+checked against his rows.
+
+**Credits.** Pose solver, chamfer score and crops as in "Drawing sweep (29 Dec)" (Part VII's p7_cornerpose; Part VI's crops
+and read-pose refinement); Fibonacci sphere grid (standard). With Claude (Anthropic).

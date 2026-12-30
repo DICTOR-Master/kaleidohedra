@@ -420,9 +420,9 @@
    "app_build": "example",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part IV drawing once-over\": by eye; 8-XXX drawn ratios (123/627 -> z9 = -3/4); 8-XXXVI structure Q fits 14.4 px (not in the concordance)",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B4)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 3.796 px vs control 8-I-s 2.708 px, margin -1.089 px; overlay: best rigid view of our member above 2.5 px; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B4"
   },
   "8-II": {
@@ -436,9 +436,9 @@
    "app_build": "example",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part IV drawing once-over\": by eye; 8-XXX drawn ratios (123/627 -> z9 = -3/4); 8-XXXVI structure Q fits 14.4 px (not in the concordance)",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B4)",
-   "needs_fit": true,
+   "verdict": "close",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 1.579 px vs control 8-I-s 2.708 px, margin 1.129 px; overlay: outline on his lines, right side 3-5 px off; his middle line not drawn by the model; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B4"
   },
   "8-III": {
@@ -452,9 +452,9 @@
    "app_build": "example",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part IV drawing once-over\": by eye; 8-XXX drawn ratios (123/627 -> z9 = -3/4); 8-XXXVI structure Q fits 14.4 px (not in the concordance)",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B4)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 3.929 px vs control 8-I-s 2.708 px, margin -1.221 px; overlay: best rigid view of our member above 2.5 px; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B4"
   },
   "8-I-s": {
@@ -468,9 +468,9 @@
    "app_build": "example",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part IV drawing once-over\": by eye; 8-XXX drawn ratios (123/627 -> z9 = -3/4); 8-XXXVI structure Q fits 14.4 px (not in the concordance)",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B4)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 3.249 px (with parent) vs control 8-I-s-0 3.315 px, margin 0.066 px; overlay: best rigid view of our member above 2.5 px; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B4"
   },
   "8-I-s-0": {
@@ -484,9 +484,9 @@
    "app_build": "example",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part IV drawing once-over\": by eye; 8-XXX drawn ratios (123/627 -> z9 = -3/4); 8-XXXVI structure Q fits 14.4 px (not in the concordance)",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B4)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 4.162 px (with parent) vs control 8-I-1 2.423 px, margin -1.739 px; overlay: best rigid view of our member above 2.5 px; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B4"
   },
   "8-II-s": {
@@ -564,9 +564,9 @@
    "app_build": "sliders",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part IV drawing once-over\": by eye; 8-XXX drawn ratios (123/627 -> z9 = -3/4); 8-XXXVI structure Q fits 14.4 px (not in the concordance)",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B4)",
-   "needs_fit": true,
+   "verdict": "close",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 2.459 px (with parent) vs control 8-IV 4.066 px, margin 1.607 px; overlay: long edges on his lines; left truncation 5-8 px off; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B4"
   },
   "8-I-2": {
@@ -580,9 +580,9 @@
    "app_build": "example",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part IV drawing once-over\": by eye; 8-XXX drawn ratios (123/627 -> z9 = -3/4); 8-XXXVI structure Q fits 14.4 px (not in the concordance)",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B4)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 2.884 px (with parent) vs control 8-IV 4.066 px, margin 1.182 px; overlay: best rigid view of our member above 2.5 px; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B4"
   },
   "8-I-1-0": {
@@ -612,9 +612,9 @@
    "app_build": "example",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part IV drawing once-over\": by eye; 8-XXX drawn ratios (123/627 -> z9 = -3/4); 8-XXXVI structure Q fits 14.4 px (not in the concordance)",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B4)",
-   "needs_fit": true,
+   "verdict": "close",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 2.267 px (with parent) vs control 8-VII-1 3.268 px, margin 1.001 px; overlay: outline near his; lower outline and inner dashed lines 3-6 px off; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B4"
   },
   "8-V": {
@@ -628,9 +628,9 @@
    "app_build": "sliders",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part IV drawing once-over\": by eye; 8-XXX drawn ratios (123/627 -> z9 = -3/4); 8-XXXVI structure Q fits 14.4 px (not in the concordance)",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B4)",
-   "needs_fit": true,
+   "verdict": "matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 0.838 px vs control 8-VI 3.252 px, margin 2.414 px; overlay: every solid and dashed line on his lines; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B4"
   },
   "8-VI": {
@@ -644,9 +644,9 @@
    "app_build": "example",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part IV drawing once-over\": by eye; 8-XXX drawn ratios (123/627 -> z9 = -3/4); 8-XXXVI structure Q fits 14.4 px (not in the concordance)",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B4)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 3.257 px vs control 8-VI-0 5.949 px, margin 2.692 px; overlay: best rigid view of our member above 2.5 px; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B4"
   },
   "8-VI-0": {
@@ -660,9 +660,9 @@
    "app_build": "example",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part IV drawing once-over\": by eye; 8-XXX drawn ratios (123/627 -> z9 = -3/4); 8-XXXVI structure Q fits 14.4 px (not in the concordance)",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B4)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 3.353 px vs control 8-VII-1 2.381 px, margin -0.972 px; overlay: best rigid view of our member above 2.5 px; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B4"
   },
   "8-VII-1": {
@@ -676,9 +676,9 @@
    "app_build": "sliders",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part IV drawing once-over\": by eye; 8-XXX drawn ratios (123/627 -> z9 = -3/4); 8-XXXVI structure Q fits 14.4 px (not in the concordance)",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B4)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 2.627 px (with parent) vs control 8-VIII 3.177 px, margin 0.55 px; overlay: best rigid view of our member above 2.5 px; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B4"
   },
   "8-VII-2": {
@@ -692,9 +692,9 @@
    "app_build": "sliders",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part IV drawing once-over\": by eye; 8-XXX drawn ratios (123/627 -> z9 = -3/4); 8-XXXVI structure Q fits 14.4 px (not in the concordance)",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B4)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 3.381 px (with parent) vs control 8-VIII 3.177 px, margin -0.204 px; overlay: best rigid view of our member above 2.5 px; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B4"
   },
   "8-VII-3": {
@@ -708,9 +708,9 @@
    "app_build": "sliders",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part IV drawing once-over\": by eye; 8-XXX drawn ratios (123/627 -> z9 = -3/4); 8-XXXVI structure Q fits 14.4 px (not in the concordance)",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B4)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 3.788 px (with parent) vs control 8-VIII 3.177 px, margin -0.611 px; overlay: best rigid view of our member above 2.5 px; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B4"
   },
   "8-VIII": {
@@ -724,9 +724,9 @@
    "app_build": "example",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part IV drawing once-over\": by eye; 8-XXX drawn ratios (123/627 -> z9 = -3/4); 8-XXXVI structure Q fits 14.4 px (not in the concordance)",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B4)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 3.816 px (with parent) vs control 8-IX 3.534 px, margin -0.282 px; overlay: best rigid view of our member above 2.5 px; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B4"
   },
   "8-IX": {
@@ -740,9 +740,9 @@
    "app_build": "sliders",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part IV drawing once-over\": by eye; 8-XXX drawn ratios (123/627 -> z9 = -3/4); 8-XXXVI structure Q fits 14.4 px (not in the concordance)",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B4)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 4.225 px vs control 8-X 3.655 px, margin -0.57 px; overlay: best rigid view of our member above 2.5 px; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B4"
   },
   "8-X": {
@@ -756,9 +756,9 @@
    "app_build": "example",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part IV drawing once-over\": by eye; 8-XXX drawn ratios (123/627 -> z9 = -3/4); 8-XXXVI structure Q fits 14.4 px (not in the concordance)",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B4)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 3.378 px (with parent) vs control 8-XI 3.922 px, margin 0.545 px; overlay: best rigid view of our member above 2.5 px; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B4"
   },
   "8-XI": {
@@ -772,9 +772,9 @@
    "app_build": "example",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part IV drawing once-over\": by eye; 8-XXX drawn ratios (123/627 -> z9 = -3/4); 8-XXXVI structure Q fits 14.4 px (not in the concordance)",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B4)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 4.578 px (with parent) vs control 8-XII 3.442 px, margin -1.136 px; overlay: best rigid view of our member above 2.5 px; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B4"
   },
   "8-XII": {
@@ -788,9 +788,9 @@
    "app_build": "example",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part IV drawing once-over\": by eye; 8-XXX drawn ratios (123/627 -> z9 = -3/4); 8-XXXVI structure Q fits 14.4 px (not in the concordance)",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B4)",
-   "needs_fit": true,
+   "verdict": "close",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 1.103 px (with parent) vs control 8-XIII 2.505 px, margin 1.403 px; overlay: outline and diagonals on his lines; one left cut line doubled, offset; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B4"
   },
   "8-XIII": {
@@ -804,9 +804,9 @@
    "app_build": "sliders",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part IV drawing once-over\": by eye; 8-XXX drawn ratios (123/627 -> z9 = -3/4); 8-XXXVI structure Q fits 14.4 px (not in the concordance)",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B4)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 2.78 px (with parent) vs control 8-XVI 3.173 px, margin 0.393 px; overlay: best rigid view of our member above 2.5 px; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B4"
   },
   "8-XIV": {
@@ -852,9 +852,9 @@
    "app_build": "example",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part IV drawing once-over\": by eye; 8-XXX drawn ratios (123/627 -> z9 = -3/4); 8-XXXVI structure Q fits 14.4 px (not in the concordance)",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B4)",
-   "needs_fit": true,
+   "verdict": "close",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 1.125 px (with parent) vs control 8-XIX 2.387 px, margin 1.262 px; overlay: parent and cut on his lines (margin 1.26 < 1.5); atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B4"
   },
   "8-XVII": {
@@ -884,9 +884,9 @@
    "app_build": "example",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part IV drawing once-over\": by eye; 8-XXX drawn ratios (123/627 -> z9 = -3/4); 8-XXXVI structure Q fits 14.4 px (not in the concordance)",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B4)",
-   "needs_fit": true,
+   "verdict": "close",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 1.883 px vs control 8-XIX 3.348 px, margin 1.465 px; overlay: same solid as 8-XVI in the model file; outline narrower, lower corners 5-8 px off; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B4"
   },
   "8-XIX": {
@@ -900,9 +900,9 @@
    "app_build": "example",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part IV drawing once-over\": by eye; 8-XXX drawn ratios (123/627 -> z9 = -3/4); 8-XXXVI structure Q fits 14.4 px (not in the concordance)",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B4)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 3.529 px vs control 8-XXIV 3.435 px, margin -0.094 px; overlay: best rigid view of our member above 2.5 px; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B4"
   },
   "8-XXXI": {
@@ -916,9 +916,9 @@
    "app_build": "example",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part IV drawing once-over\": by eye; 8-XXX drawn ratios (123/627 -> z9 = -3/4); 8-XXXVI structure Q fits 14.4 px (not in the concordance)",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B4)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 4.393 px (with parent) vs control 8-XXXII 3.776 px, margin -0.617 px; overlay: best rigid view of our member above 2.5 px; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B4"
   },
   "8-XX": {
@@ -948,9 +948,9 @@
    "app_build": "example",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part IV drawing once-over\": by eye; 8-XXX drawn ratios (123/627 -> z9 = -3/4); 8-XXXVI structure Q fits 14.4 px (not in the concordance)",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B4)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 2.827 px vs control 8-XXI-1 2.849 px, margin 0.022 px; overlay: best rigid view of our member above 2.5 px; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B4"
   },
   "8-XXII": {
@@ -964,9 +964,9 @@
    "app_build": "example",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part IV drawing once-over\": by eye; 8-XXX drawn ratios (123/627 -> z9 = -3/4); 8-XXXVI structure Q fits 14.4 px (not in the concordance)",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B4)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 3.843 px vs control 8-XXII-1 3.803 px, margin -0.039 px; overlay: best rigid view of our member above 2.5 px; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B4"
   },
   "8-XXIII": {
@@ -980,9 +980,9 @@
    "app_build": "example",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part IV drawing once-over\": by eye; 8-XXX drawn ratios (123/627 -> z9 = -3/4); 8-XXXVI structure Q fits 14.4 px (not in the concordance)",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B4)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 3.398 px vs control 8-XXIII-1 3.455 px, margin 0.057 px; overlay: best rigid view of our member above 2.5 px; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B4"
   },
   "8-XXI-1": {
@@ -996,9 +996,9 @@
    "app_build": "example",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part IV drawing once-over\": by eye; 8-XXX drawn ratios (123/627 -> z9 = -3/4); 8-XXXVI structure Q fits 14.4 px (not in the concordance)",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B4)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 3.219 px vs control 8-XXII 4.006 px, margin 0.787 px; overlay: best rigid view of our member above 2.5 px; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B4"
   },
   "8-XXII-1": {
@@ -1012,9 +1012,9 @@
    "app_build": "example",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part IV drawing once-over\": by eye; 8-XXX drawn ratios (123/627 -> z9 = -3/4); 8-XXXVI structure Q fits 14.4 px (not in the concordance)",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B4)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 4.051 px vs control 8-XXIII 4.202 px, margin 0.151 px; overlay: best rigid view of our member above 2.5 px; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B4"
   },
   "8-XXIII-1": {
@@ -1028,9 +1028,9 @@
    "app_build": "example",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part IV drawing once-over\": by eye; 8-XXX drawn ratios (123/627 -> z9 = -3/4); 8-XXXVI structure Q fits 14.4 px (not in the concordance)",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B4)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 3.607 px vs control 8-XXIV 4.475 px, margin 0.869 px; overlay: best rigid view of our member above 2.5 px; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B4"
   },
   "8-XXIV": {
@@ -1044,9 +1044,9 @@
    "app_build": "sliders",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part IV drawing once-over\": by eye; 8-XXX drawn ratios (123/627 -> z9 = -3/4); 8-XXXVI structure Q fits 14.4 px (not in the concordance)",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B4)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 4.193 px (with parent) vs control 8-XXV 4.043 px, margin -0.15 px; overlay: best rigid view of our member above 2.5 px; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B4"
   },
   "8-XXV": {
@@ -1060,9 +1060,9 @@
    "app_build": "example",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part IV drawing once-over\": by eye; 8-XXX drawn ratios (123/627 -> z9 = -3/4); 8-XXXVI structure Q fits 14.4 px (not in the concordance)",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B4)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 4.885 px (with parent) vs control 8-XXVI 5.903 px, margin 1.017 px; overlay: best rigid view of our member above 2.5 px; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B4"
   },
   "8-XXVI": {
@@ -1076,9 +1076,9 @@
    "app_build": "example",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part IV drawing once-over\": by eye; 8-XXX drawn ratios (123/627 -> z9 = -3/4); 8-XXXVI structure Q fits 14.4 px (not in the concordance)",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B4)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 3.545 px (with parent) vs control 8-XXIX 5.554 px, margin 2.01 px; overlay: best rigid view of our member above 2.5 px; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B4"
   },
   "8-XXVII": {
@@ -1140,9 +1140,9 @@
    "app_build": "example",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part IV drawing once-over\": by eye; 8-XXX drawn ratios (123/627 -> z9 = -3/4); 8-XXXVI structure Q fits 14.4 px (not in the concordance)",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B4)",
-   "needs_fit": true,
+   "verdict": "close",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 2.38 px (with parent) vs control 8-XXXI 4.521 px, margin 2.141 px; overlay: outline on his lines; his dashed right-hand edges not on the model; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B4"
   },
   "8-XXXII": {
@@ -1156,9 +1156,9 @@
    "app_build": "sliders",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part IV drawing once-over\": by eye; 8-XXX drawn ratios (123/627 -> z9 = -3/4); 8-XXXVI structure Q fits 14.4 px (not in the concordance)",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B4)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 4.321 px (with parent) vs control 8-XXXIII 4.104 px, margin -0.217 px; overlay: best rigid view of our member above 2.5 px; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B4"
   },
   "8-XXXIII": {
@@ -1172,9 +1172,9 @@
    "app_build": "sliders",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part IV drawing once-over\": by eye; 8-XXX drawn ratios (123/627 -> z9 = -3/4); 8-XXXVI structure Q fits 14.4 px (not in the concordance)",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B4)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 3.278 px (with parent) vs control 8-XXXIV 3.268 px, margin -0.01 px; overlay: best rigid view of our member above 2.5 px; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B4"
   },
   "8-XXXIV": {
@@ -1188,9 +1188,9 @@
    "app_build": "example",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part IV drawing once-over\": by eye; 8-XXX drawn ratios (123/627 -> z9 = -3/4); 8-XXXVI structure Q fits 14.4 px (not in the concordance)",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B4)",
-   "needs_fit": true,
+   "verdict": "close",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 1.621 px vs control 8-XXXV 3.658 px, margin 2.036 px; overlay: outline on his lines; inner top triangle 5-8 px off; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B4"
   },
   "8-XXXV": {
@@ -1204,9 +1204,9 @@
    "app_build": "example",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part IV drawing once-over\": by eye; 8-XXX drawn ratios (123/627 -> z9 = -3/4); 8-XXXVI structure Q fits 14.4 px (not in the concordance)",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B4)",
-   "needs_fit": true,
+   "verdict": "matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 0.616 px (with parent) vs control 8-I-s 4.444 px, margin 3.828 px; overlay: outline, square, diagonal on his lines (main view; parent read); atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B4"
   },
   "8-XXX": {
@@ -1236,9 +1236,9 @@
    "app_build": "none",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part V - every rebuilt enneahedron matched\": p5_drawfit grid search with affine refinement, overlays read; no wrong-model control per drawing, and the same search failed its recovery test in Part VI (0.9-2.6 px off known answers): not a verdict",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B5)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 5.128 px vs control 9-I-2 2.908 px, margin -2.22 px; overlay: best rigid view of our member above 2.5 px; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B5"
   },
   "9-I-2": {
@@ -1252,9 +1252,9 @@
    "app_build": "none",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part V - every rebuilt enneahedron matched\": p5_drawfit grid search with affine refinement, overlays read; no wrong-model control per drawing, and the same search failed its recovery test in Part VI (0.9-2.6 px off known answers): not a verdict",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B5)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 3.904 px vs control 9-I-3 5.538 px, margin 1.634 px; overlay: best rigid view of our member above 2.5 px; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B5"
   },
   "9-I-3": {
@@ -1268,9 +1268,9 @@
    "app_build": "none",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part V - every rebuilt enneahedron matched\": p5_drawfit grid search with affine refinement, overlays read; no wrong-model control per drawing, and the same search failed its recovery test in Part VI (0.9-2.6 px off known answers): not a verdict",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B5)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 3.13 px vs control 9-II-0 2.639 px, margin -0.491 px; overlay: best rigid view of our member above 2.5 px; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B5"
   },
   "9-II": {
@@ -1284,9 +1284,9 @@
    "app_build": "none",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part V - every rebuilt enneahedron matched\": p5_drawfit grid search with affine refinement, overlays read; no wrong-model control per drawing, and the same search failed its recovery test in Part VI (0.9-2.6 px off known answers): not a verdict",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B5)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 2.853 px vs control 9-II-0 2.603 px, margin -0.251 px; overlay: best rigid view of our member above 2.5 px; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B5"
   },
   "9-II-0": {
@@ -1300,9 +1300,9 @@
    "app_build": "none",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part V - every rebuilt enneahedron matched\": p5_drawfit grid search with affine refinement, overlays read; no wrong-model control per drawing, and the same search failed its recovery test in Part VI (0.9-2.6 px off known answers): not a verdict",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B5)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 2.623 px vs control 9-III 2.519 px, margin -0.104 px; overlay: best rigid view of our member above 2.5 px; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B5"
   },
   "9-III": {
@@ -1316,9 +1316,9 @@
    "app_build": "none",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part V - every rebuilt enneahedron matched\": p5_drawfit grid search with affine refinement, overlays read; no wrong-model control per drawing, and the same search failed its recovery test in Part VI (0.9-2.6 px off known answers): not a verdict",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B5)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 2.046 px (with parent) vs control 9-IV 2.996 px, margin 0.95 px; overlay: numbers within close, overlay: cut diagonal and right side 8-10 px off: not a view; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B5"
   },
   "9-IV": {
@@ -1332,9 +1332,9 @@
    "app_build": "none",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part V - every rebuilt enneahedron matched\": p5_drawfit grid search with affine refinement, overlays read; no wrong-model control per drawing, and the same search failed its recovery test in Part VI (0.9-2.6 px off known answers): not a verdict",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B5)",
-   "needs_fit": true,
+   "verdict": "close",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 1.688 px (with parent) vs control 9-V 2.31 px, margin 0.623 px; overlay: parent on his lines; piece hidden edges 5-10 px off; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B5"
   },
   "9-V": {
@@ -1348,9 +1348,9 @@
    "app_build": "none",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part V - every rebuilt enneahedron matched\": p5_drawfit grid search with affine refinement, overlays read; no wrong-model control per drawing, and the same search failed its recovery test in Part VI (0.9-2.6 px off known answers): not a verdict",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B5)",
-   "needs_fit": true,
+   "verdict": "close",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 1.411 px (with parent) vs control 9-VI 2.221 px, margin 0.809 px; overlay: parent on his lines; the cut band near but not line for line; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B5"
   },
   "9-VI": {
@@ -1364,9 +1364,9 @@
    "app_build": "none",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part V - every rebuilt enneahedron matched\": p5_drawfit grid search with affine refinement, overlays read; no wrong-model control per drawing, and the same search failed its recovery test in Part VI (0.9-2.6 px off known answers): not a verdict",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B5)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 2.014 px (with parent) vs control 9-VII 3.165 px, margin 1.151 px; overlay: numbers within close, overlay: many of his lines with no model line; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B5"
   },
   "9-VII": {
@@ -1380,9 +1380,9 @@
    "app_build": "none",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part V - every rebuilt enneahedron matched\": p5_drawfit grid search with affine refinement, overlays read; no wrong-model control per drawing, and the same search failed its recovery test in Part VI (0.9-2.6 px off known answers): not a verdict",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B5)",
-   "needs_fit": true,
+   "verdict": "close",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 0.997 px (with parent) vs control 9-XII 2.928 px, margin 1.931 px; overlay: parent on his lines; the piece cut lines 3-5 px beside his; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B5"
   },
   "9-VIII": {
@@ -1396,9 +1396,9 @@
    "app_build": "none",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part V - every rebuilt enneahedron matched\": p5_drawfit grid search with affine refinement, overlays read; no wrong-model control per drawing, and the same search failed its recovery test in Part VI (0.9-2.6 px off known answers): not a verdict",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B5)",
-   "needs_fit": true,
+   "verdict": "close",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 1.448 px vs control 9-IX 2.888 px, margin 1.44 px; overlay: top and axis on his lines; lower side corners 5-8 px off; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B5"
   },
   "9-IX": {
@@ -1412,9 +1412,9 @@
    "app_build": "none",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part V - every rebuilt enneahedron matched\": p5_drawfit grid search with affine refinement, overlays read; no wrong-model control per drawing, and the same search failed its recovery test in Part VI (0.9-2.6 px off known answers): not a verdict",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B5)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 3.269 px vs control 9-IX-0 2.991 px, margin -0.278 px; overlay: best rigid view of our member above 2.5 px; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B5"
   },
   "9-IX-0": {
@@ -1428,9 +1428,9 @@
    "app_build": "none",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part V - every rebuilt enneahedron matched\": p5_drawfit grid search with affine refinement, overlays read; no wrong-model control per drawing, and the same search failed its recovery test in Part VI (0.9-2.6 px off known answers): not a verdict",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B5)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 3.052 px vs control 9-X 2.199 px, margin -0.853 px; overlay: best rigid view of our member above 2.5 px; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B5"
   },
   "9-X": {
@@ -1444,9 +1444,9 @@
    "app_build": "none",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part V - every rebuilt enneahedron matched\": p5_drawfit grid search with affine refinement, overlays read; no wrong-model control per drawing, and the same search failed its recovery test in Part VI (0.9-2.6 px off known answers): not a verdict",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B5)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 3.32 px vs control 9-X-1 3.008 px, margin -0.312 px; overlay: best rigid view of our member above 2.5 px; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B5"
   },
   "9-X-1": {
@@ -1460,9 +1460,9 @@
    "app_build": "none",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part V - every rebuilt enneahedron matched\": p5_drawfit grid search with affine refinement, overlays read; no wrong-model control per drawing, and the same search failed its recovery test in Part VI (0.9-2.6 px off known answers): not a verdict",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B5)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 2.737 px vs control 9-X-2 3.219 px, margin 0.481 px; overlay: best rigid view of our member above 2.5 px; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B5"
   },
   "9-X-2": {
@@ -1476,9 +1476,9 @@
    "app_build": "none",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part V - every rebuilt enneahedron matched\": p5_drawfit grid search with affine refinement, overlays read; no wrong-model control per drawing, and the same search failed its recovery test in Part VI (0.9-2.6 px off known answers): not a verdict",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B5)",
-   "needs_fit": true,
+   "verdict": "close",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 1.145 px vs control 9-XI-1 2.411 px, margin 1.266 px; overlay: outline and ridge on his lines; right end a few px off; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B5"
   },
   "9-XI-0": {
@@ -1492,9 +1492,9 @@
    "app_build": "none",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part V - every rebuilt enneahedron matched\": p5_drawfit grid search with affine refinement, overlays read; no wrong-model control per drawing, and the same search failed its recovery test in Part VI (0.9-2.6 px off known answers): not a verdict",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B5)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 1.422 px vs control 9-XII 1.803 px, margin 0.381 px; overlay: no margin over the control; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B5"
   },
   "9-XI-1": {
@@ -1508,9 +1508,9 @@
    "app_build": "none",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part V - every rebuilt enneahedron matched\": p5_drawfit grid search with affine refinement, overlays read; no wrong-model control per drawing, and the same search failed its recovery test in Part VI (0.9-2.6 px off known answers): not a verdict",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B5)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 3.201 px vs control 9-XI-2 2.803 px, margin -0.399 px; overlay: best rigid view of our member above 2.5 px; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B5"
   },
   "9-XI-2": {
@@ -1524,9 +1524,9 @@
    "app_build": "none",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part V - every rebuilt enneahedron matched\": p5_drawfit grid search with affine refinement, overlays read; no wrong-model control per drawing, and the same search failed its recovery test in Part VI (0.9-2.6 px off known answers): not a verdict",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B5)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 2.88 px vs control 9-XI-0 3.078 px, margin 0.197 px; overlay: best rigid view of our member above 2.5 px; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B5"
   },
   "9-XII": {
@@ -1540,9 +1540,9 @@
    "app_build": "none",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part V - every rebuilt enneahedron matched\": p5_drawfit grid search with affine refinement, overlays read; no wrong-model control per drawing, and the same search failed its recovery test in Part VI (0.9-2.6 px off known answers): not a verdict",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B5)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 2.949 px vs control 9-XII-0 3.174 px, margin 0.225 px; overlay: best rigid view of our member above 2.5 px; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B5"
   },
   "9-XII-0": {
@@ -1556,9 +1556,9 @@
    "app_build": "none",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part V - every rebuilt enneahedron matched\": p5_drawfit grid search with affine refinement, overlays read; no wrong-model control per drawing, and the same search failed its recovery test in Part VI (0.9-2.6 px off known answers): not a verdict",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B5)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 2.18 px (with parent) vs control 9-XIX 2.459 px, margin 0.279 px; overlay: no margin over the control; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B5"
   },
   "9-XIX": {
@@ -1572,9 +1572,9 @@
    "app_build": "none",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part V - every rebuilt enneahedron matched\": p5_drawfit grid search with affine refinement, overlays read; no wrong-model control per drawing, and the same search failed its recovery test in Part VI (0.9-2.6 px off known answers): not a verdict",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B5)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 2.317 px (with parent) vs control 9-XX 2.134 px, margin -0.183 px; overlay: no margin over the control; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B5"
   },
   "9-XX": {
@@ -1588,9 +1588,9 @@
    "app_build": "none",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part V - every rebuilt enneahedron matched\": p5_drawfit grid search with affine refinement, overlays read; no wrong-model control per drawing, and the same search failed its recovery test in Part VI (0.9-2.6 px off known answers): not a verdict",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B5)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 2.488 px (with parent) vs control 9-XXII 3.315 px, margin 0.827 px; overlay: numbers within close, overlay: piece lines off his; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B5"
   },
   "9-XXI": {
@@ -1604,9 +1604,9 @@
    "app_build": "none",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part V - every rebuilt enneahedron matched\": p5_drawfit grid search with affine refinement, overlays read; no wrong-model control per drawing, and the same search failed its recovery test in Part VI (0.9-2.6 px off known answers): not a verdict",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B5)",
-   "needs_fit": true,
+   "verdict": "close",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 0.864 px vs control 9-XXI-1 2.625 px, margin 1.761 px; overlay: outline on his lines; hidden inner edges 2-4 px beside his; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B5"
   },
   "9-XXI-1": {
@@ -1620,9 +1620,9 @@
    "app_build": "none",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part V - every rebuilt enneahedron matched\": p5_drawfit grid search with affine refinement, overlays read; no wrong-model control per drawing, and the same search failed its recovery test in Part VI (0.9-2.6 px off known answers): not a verdict",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B5)",
-   "needs_fit": true,
+   "verdict": "close",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 1.007 px vs control 9-XXII 3.874 px, margin 2.867 px; overlay: outline on his lines; dashed inner edges 3-5 px beside his; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B5"
   },
   "9-XXII": {
@@ -1636,9 +1636,9 @@
    "app_build": "none",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part V - every rebuilt enneahedron matched\": p5_drawfit grid search with affine refinement, overlays read; no wrong-model control per drawing, and the same search failed its recovery test in Part VI (0.9-2.6 px off known answers): not a verdict",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B5)",
-   "needs_fit": true,
+   "verdict": "close",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 1.166 px (with parent) vs control 9-XXII-1 2.708 px, margin 1.542 px; overlay: outline on his lines; right side and several inner lines 2-4 px beside his; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B5"
   },
   "9-XXII-1": {
@@ -1652,9 +1652,9 @@
    "app_build": "none",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part V - every rebuilt enneahedron matched\": p5_drawfit grid search with affine refinement, overlays read; no wrong-model control per drawing, and the same search failed its recovery test in Part VI (0.9-2.6 px off known answers): not a verdict",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B5)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 2.824 px vs control 9-XXVIII 2.568 px, margin -0.256 px; overlay: best rigid view of our member above 2.5 px; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B5"
   },
   "9-XXX": {
@@ -1668,9 +1668,9 @@
    "app_build": "none",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part V - every rebuilt enneahedron matched\": p5_drawfit grid search with affine refinement, overlays read; no wrong-model control per drawing, and the same search failed its recovery test in Part VI (0.9-2.6 px off known answers): not a verdict",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B5)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 3.742 px (with parent) vs control 9-III 4.049 px, margin 0.307 px; overlay: best rigid view of our member above 2.5 px; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B5"
   },
   "9-XVII": {
@@ -1684,9 +1684,9 @@
    "app_build": "none",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part V - every rebuilt enneahedron matched\": p5_drawfit grid search with affine refinement, overlays read; no wrong-model control per drawing, and the same search failed its recovery test in Part VI (0.9-2.6 px off known answers): not a verdict",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B5)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 2.316 px vs control 9-XVIII 2.297 px, margin -0.018 px; overlay: no margin over the control; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B5"
   },
   "9-XVIII": {
@@ -1700,9 +1700,9 @@
    "app_build": "none",
    "history": "studies/2026-12-05-goldberg-revisited/RECHECK-LEDGER.md \"Part V - every rebuilt enneahedron matched\": p5_drawfit grid search with affine refinement, overlays read; no wrong-model control per drawing, and the same search failed its recovery test in Part VI (0.9-2.6 px off known answers): not a verdict",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B5)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 2.036 px vs control 9-XIX 2.689 px, margin 0.652 px; overlay: numbers within close, overlay: wrong view: lines elsewhere; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B5"
   },
   "10-II": {
@@ -3797,9 +3797,9 @@
    "app_build": "absent",
    "history": "as Part V",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B5)",
-   "needs_fit": true,
+   "verdict": "matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 1.013 px vs control 9-XXIV 3.003 px, margin 1.99 px; overlay: outline and every inner line on his lines; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B5"
   },
   "9-XXIV": {
@@ -3813,9 +3813,9 @@
    "app_build": "absent",
    "history": "as Part V",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B5)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 1.847 px vs control 9-XXV 1.98 px, margin 0.134 px; overlay: no margin over the control; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B5"
   },
   "9-XXV": {
@@ -3829,9 +3829,9 @@
    "app_build": "absent",
    "history": "as Part V",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B5)",
-   "needs_fit": true,
+   "verdict": "close",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 1.777 px vs control 9-XXVI 2.773 px, margin 0.996 px; overlay: outline on his lines; inner lines near the apex not on his; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B5"
   },
   "9-XXVI": {
@@ -3845,9 +3845,9 @@
    "app_build": "absent",
    "history": "as Part V",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B5)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 3.001 px vs control 9-XXVII 3.532 px, margin 0.531 px; overlay: best rigid view of our member above 2.5 px; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B5"
   },
   "9-XXVII": {
@@ -3861,9 +3861,9 @@
    "app_build": "absent",
    "history": "as Part V",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B5)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 2.609 px vs control 9-XXVIII 2.822 px, margin 0.214 px; overlay: best rigid view of our member above 2.5 px; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B5"
   },
   "9-XXVIII": {
@@ -3877,9 +3877,9 @@
    "app_build": "absent",
    "history": "as Part V",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B5)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 1.614 px (with parent) vs control 9-XXIX 4.668 px, margin 3.055 px; overlay: numbers within close, overlay: his inclined cut line not in the model; model draws a horizontal line he does not; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B5"
   },
   "9-XXIX": {
@@ -3893,9 +3893,9 @@
    "app_build": "absent",
    "history": "as Part V",
    "concordance_before": null,
-   "verdict": null,
-   "verdict_source": "fit still needed (batch B5)",
-   "needs_fit": true,
+   "verdict": "not matched",
+   "verdict_source": "T2 sweep 30 Dec (scripts/dsweep_global.py, results/t2_dsweep/t2_results_all.json): own 6.067 px (with parent) vs control 9-XXX 5.427 px, margin -0.64 px; overlay: best rigid view of our member above 2.5 px; atlas README, T2 TIE",
+   "needs_fit": false,
    "batch": "B5"
   },
   "10-VI": {

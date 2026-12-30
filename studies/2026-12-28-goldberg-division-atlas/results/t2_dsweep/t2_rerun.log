@@ -1,0 +1,35 @@
+      start 3.36 -> 3.22 px
+      start 3.36 -> 3.29 px
+      start 3.36 -> 3.13 px
+      start 3.37 -> 3.21 px
+    9-I-3 piece alone: 3.13 px
+      start 2.92 -> 2.70 px
+      start 2.94 -> 2.65 px
+      start 3.01 -> 2.64 px
+      start 3.01 -> 2.76 px
+    9-II-0 piece alone: 2.64 px
+ROW 9-I-3 [B5] (108x75 px): own 9-I-3 3.13 px (piece alone); wrong 9-II-0 2.64 px (piece alone); margin -0.49 px (23 s)
+BEST 9-I-3: own 3.13 wrong 2.64
+      start 6.67 -> 6.29 px
+      start 6.70 -> 6.58 px
+      start 6.75 -> 6.16 px
+      start 6.90 -> 6.65 px
+    8-XVI piece alone: 6.16 px
+      start 2.17 -> 1.17 px
+      start 2.23 -> 1.17 px
+      start 2.28 -> 1.26 px
+      start 2.32 -> 1.12 px
+    8-XVI piece + parent: 1.12 px
+      start 6.61 -> 5.79 px
+      start 6.61 -> 6.08 px
+      start 6.63 -> 6.09 px
+      start 6.67 -> 4.81 px
+    8-XIX piece alone: 4.81 px
+      start 3.06 -> 2.39 px
+      start 3.11 -> 2.47 px
+      start 3.11 -> 2.39 px
+      start 3.12 -> 2.45 px
+    8-XIX piece + parent: 2.39 px
+ROW 8-XVI [B4] (192x190 px): own 8-XVI 1.12 px (with parent); wrong 8-XIX 2.39 px (with parent); margin +1.26 px (102 s)
+BEST 8-XVI: own 1.12 wrong 2.39
+FINAL ok
