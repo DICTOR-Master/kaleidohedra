@@ -15685,7 +15685,7 @@
      "8-XXX: hexagonal-prism columns"
     ],
     "would_be": "Goldberg division completeness closed",
-    "state": "APPROVED by DICTO 30 Dec (yes to all ties); queued 1st"
+    "state": "DONE 30 Dec (f032d47d7, 5dab5e519): machine enumeration confirms 163 and 73; Lemma 3 corrected (3 prime); Lean Lemmas 1, 2 and cover argument; RUNNER k >= 5 open for mirror or free corners (needs monohedral sphere-tiling classification); 8-XXX: no hexagonal column along any axis in the strip tiling; half-columns slide (infinitely many fillings)"
    },
    {
     "n": 10,
@@ -15694,7 +15694,7 @@
      "drawing sweep Part V (B5, 37 drawings)"
     ],
     "would_be": "one fitter run for every Goldberg drawing, wrong-model control",
-    "state": "APPROVED 30 Dec; queued 2nd"
+    "state": "DONE 30 Dec (2d2b2eaca, 950eefdb2): IV 50/51 fitted (2 matched, 9 close, 39 not), V 37 (1, 9, 27); 9-I-3 and 9-II one solid; next-version notes for Parts IV, V"
    },
    {
     "n": 11,
@@ -15703,7 +15703,7 @@
      "eight Dehn-zero Archimedean cap solids undecided"
     ],
     "would_be": "one study on corner-cut and cap solids: which fill space",
-    "state": "APPROVED 30 Dec; queued 3rd"
+    "state": "DONE in part 30 Dec (471553b22): corner-cut Dehn explicit; only the DICTO end has Dehn zero in the cases proved (T, I all irrational-ratio members, rational ratios to denominator 5000; C to 2000; D rational c to denominator 40); caps rows 9-13, 53, 75 open (isohedral face-to-face class has no tiling; class too narrow, row 50 fills outside it); row 50 already decided (fills space); row 75 lead being finished"
    },
    {
     "n": 12,
@@ -15712,7 +15712,7 @@
      "lattice ladder Z3 > bcc > fcc (From Cube to C60)"
     ],
     "would_be": "the bcc gap read through the ladder",
-    "state": "APPROVED 30 Dec; queued 4th"
+    "state": "DONE 30 Dec (47dc97387): G-prime repeats on the bcc rung but the ladder does not decide the fill; no fill by DICTO Heptahedra, pair hulls, C60 Heptahedron or the rhombic/golden solids (36 degree edge lemma); any golden fill needs an oblate 36 degree edge on every sharp edge; turned-oblate fill open"
    },
    {
     "n": 13,
