@@ -25,7 +25,7 @@ Coordinates: icosahedron vertices = cyclic permutations of (0, +-1, +-phi). Dode
 (0, +-phi, +-1/phi), so each dodecahedron face faces an icosahedron vertex (dual alignment, checked). Octahedron +-e_i;
 cube (+-1, +-1, +-1).
 
-> **Name (DICTO decision 1a, 30 Dec 2026):** the flat C60 piece is the **C60 Heptahedron**; earlier sections call it Cleo-IcosF, his name from earlier the same day.
+> **Name (DICTO decision 1a, 30 Dec 2026):** the flat C60 piece is the **C60 Heptahedron**; its earlier name was Cleo-IcosF, his name from earlier the same day (this README uses the new name since the naming decisions of 30 Dec).
 
 ## Q1. The D parallelepiped
 
@@ -102,8 +102,8 @@ EXCLUDED, within three-corner-cut tetrahedra assembled round their common uncut 
   mix. 360/144 is not an integer, so oblate alone is impossible. Prolate alone, five at a vertex, gives only the
   icosahedron's 20 face cones. So the only such cluster is the I body. No golden half builds the D body (whose cones span
   five-fold + three-fold axes).
-- For I there is a split. The I piece is half the golden rhombohedron and 1/20 of the PITTED truncated icosahedron. The flat
-  face-cone piece of Q6(e) is 1/20 of the truncated icosahedron itself. It has NO parallel faces (exact), so it is not half
+- For I there is a split. The I piece is half the golden rhombohedron and 1/20 of the PITTED truncated icosahedron. The C60
+  Heptahedron (the flat face-cone piece of Q6(e)) is 1/20 of the truncated icosahedron itself. It has NO parallel faces (exact), so it is not half
   of any parallelepiped. In the O case one piece does both jobs because the octahedron's axes are orthogonal: the 1/3 cut
   parallel to the opposite face and the cut perpendicular to the axis are the same plane. For I they differ (Q6(e)).
 
@@ -135,13 +135,13 @@ members are decagons + triangles; above it they are pentagons + hexagons (C60 ty
   need equal rho).
 - (d) CONTROL: same pattern. Cube 1/3 < C HULL 27/49 < cuboctahedron 3/4 < TRUNCATED OCTAHEDRON = O body 4/3 < octahedron 3.
   The C hull has the 14 directions of the truncated octahedron, but it is a truncated-cube type (octagons + triangles).
-- (e) ONE TYPE OF HEPTAHEDRON FILLS THE C60, FLAT: PROVED. Piece = the truncated icosahedron cut by the three planes
+- (e) ONE TYPE OF HEPTAHEDRON FILLS THE C60, FLAT: PROVED. Piece (the C60 Heptahedron) = the truncated icosahedron cut by the three planes
   (O, X_i, X_j) of an icosahedron face cone, that is, centre + 1 hexagon + three fifths of pentagons. It is exactly 7 faces:
   3 triangles (the pentagon fifths), 3 pentagons (the lateral planes, each through O, two pentagon centres and a hex-hex
   edge), 1 hexagon. It has 10 vertices, the face vector of the DICTO Heptahedra. 20 copies fill the truncated icosahedron
   exactly: 20 x (25/54 + 43sqrt5/270) = 250/27 + 86sqrt5/27. They are direct copies with no mirror images: the piece has the
   three mirrors of its face (checked), and the 60 rotations act transitively on the 20 faces. The I piece has no pits (DICTO 30 Dec: its three corners are cut by triangles, which
-  give the hexagon; the pits belong to the 20-piece body). The flat piece contains the I piece; the difference per piece is 3/5 of one of the body's pentagonal pits. Equivalently, it is the
+  give the hexagon; the pits belong to the 20-piece body). The C60 Heptahedron (this flat piece) contains the I piece; the difference per piece is 3/5 of one of the body's pentagonal pits. Equivalently, it is the
   icosahedron's face tetrahedron with each outer corner cut by the plane through the 1/3 points of the two outer edges, but
   PERPENDICULAR to the axis (it meets OX at t = (2 + 1/sqrt5)/3 = 0.8157) instead of parallel to the opposite face (t = 2/3).
   The same holds for other C60-type members (checked at pentagon depth x 97/100 and x 103/100: still 7 faces, 20 fill).
@@ -150,9 +150,9 @@ members are decagons + triangles; above it they are pentagons + hexagons (C60 ty
   Other candidates checked (exact): the 60-piece vertex cone (centre + 1/5 pentagon + two 1/6 hexagons) has 6 faces, all
   quadrilaterals (the coordinator's hand count is right); its 120 halves have 5 faces; the D-type cone in the truncated
   icosahedron (over one five-fold and two adjacent three-fold axes, 60 pieces) has 6. On the D side the flat piece of the
-  D hull (D hull cap the cone (C, v, v'), 60 pieces) has 6 faces, and so does the C-hull control. So the one-type flat
-  heptahedron exists only on the I (vertex-parent) side, as on the O side.
-  Not decided here: whether this flat piece fills space alone. Its Dehn invariant is 1/20 of the truncated icosahedron's,
+  D hull (D hull cap the cone (C, v, v'), 60 pieces) has 6 faces, and so does the C-hull control. So the one-type flat heptahedron
+  (the C60 Heptahedron) exists only on the I (vertex-parent) side, as on the O side.
+  Not decided here: whether this flat piece (the C60 Heptahedron) fills space alone. Its Dehn invariant is 1/20 of the truncated icosahedron's,
   which is nonzero only on the numerical PSLQ evidence of the 30 Nov study. The obstacle is the Q-independence of the two
   dihedral angles and pi.
 
@@ -160,8 +160,8 @@ members are decagons + triangles; above it they are pentagons + hexagons (C60 ty
 
 The cube/octahedron link splits into two different facts for D and I. (1) Parallelepipeds: the D piece's cell is spanned by
 one golden edge and two golden long diagonals (Q5), exactly as the C piece's cell is spanned by one cube edge and two cube body
-diagonals. (2) Bodies and C60: the I side carries the canonical C60. Twenty I pieces have it as hull, and twenty flat face-cone
-heptahedra of one type fill it exactly (Q6(e)), as the 8 half cubes fill the truncated octahedron. The D side lies on the
+diagonals. (2) Bodies and C60: the I side carries the canonical C60. Twenty I pieces have it as hull, and twenty C60 Heptahedra (flat face-cone
+heptahedra of one type) fill it exactly (Q6(e)), as the 8 half cubes fill the truncated octahedron. The D side lies on the
 truncated-dodecahedron side of the same 32-direction family. What does NOT carry over is the "same pieces grouped two ways in one
 filling": impossible for D and I (rank 6 module, Q3), possible only because the octahedron's lattice is a lattice (even C fails).
 
@@ -169,37 +169,37 @@ filling": impossible for D and I (rank 6 module, Q3), possible only because the 
 
 figures/dodeca-icosa-heptahedra.png (scripts/render_dodeca_icosa.py, see-through, D violet, I blue, DICTO mark). Seen: the
 60 D pieces with their decagon/triangle hull and the dark pits at face centres and vertices; the 20 I pieces with the
-truncated-icosahedron hull and 12 light pentagonal pits, hexagons full; one flat face-cone piece among 20 glass ones filling
+truncated-icosahedron hull and 12 light pentagonal pits, hexagons full; one C60 Heptahedron among 20 glass ones filling
 the truncated icosahedron; the D parallelepiped (thin, angles about 40 deg, hexagonal cut visible) and the prolate golden
-rhombohedron each as piece + grey reflection; the I piece inside the flat piece, the three small grey corner wedges being the
+rhombohedron each as piece + grey reflection; the I piece inside the C60 Heptahedron, the three small grey corner wedges being the
 pit fifths.
 
 ## FLAT C60 PIECE: RENDER AND SPACE TEST (30 Dec, DICTO "I would like to see a render and we should test whether the C60 heptahedra fills space"; "does it still fill space infinitely in shells?")
 
 Names (DICTO, 30 Dec). Cleo-Icos = the TETRAHEDRON (centre + one icosahedron face). The DICTO Icosahedron Heptahedron = the
-Cleo-Icos with its three outer corners cut parallel to the opposite faces at t = 2/3 (the I piece of this README). Cleo-IcosF = the
+Cleo-Icos with its three outer corners cut parallel to the opposite faces at t = 2/3 (the I piece of this README). The C60 Heptahedron (earlier Cleo-IcosF) = the
 flat C60 piece of Q6(e): the truncated icosahedron cut by the cone from its centre over one icosahedron face, which is the same
 Cleo-Icos with its three corners cut square to their axes at t = (2 + 1/sqrt5)/3 = 0.8157. It has 3 triangles, 3 pentagons and
 1 hexagon, with 10 corners, and 20 direct copies fill the canonical C60. The pits belong to the 20-piece body of DICTO Icosahedron
-Heptahedra (at the 12 five-fold vertices), not to any piece. Cleo-IcosF closes them: its 20 copies have no pits.
+Heptahedra (at the 12 five-fold vertices), not to any piece. The C60 Heptahedron closes them: its 20 copies have no pits.
 
 RENDER (scripts/render_flat_c60.py on the compute host, results/render_flat_c60.out; figures/cleo-icosf-render.png; see-through
 glass, icosahedron blue (58,112,205), the DICTO mark tinted in that blue; each panel drawn alone, cropped to its object and scaled
 to fill its cell; no panel touches its canvas edge (checked in the script). figcheck.mjs checks HTML/PDF pages, so it does not apply
 to a PNG. Looked at before these lines.) What each panel shows:
-(a) Cleo-IcosF alone from two views, the visible faces labelled. From outside: the hexagon, two of the triangles and a pentagon.
-From the centre side: the pentagons meeting at the centre. (b) Cleo-IcosF solid among the other 19 as faint glass, filling the
+(a) The C60 Heptahedron alone from two views, the visible faces labelled. From outside: the hexagon, two of the triangles and a pentagon.
+From the centre side: the pentagons meeting at the centre. (b) The C60 Heptahedron solid among the other 19 as faint glass, filling the
 C60. (c) The 20 pieces pulled apart from the centre. (d) Both cut from the Cleo-Icos tetrahedron, at one scale, in a side view along
 one corner axis (dashed: centre to corner X), with the cut triangles dark. Left: the DICTO Icosahedron Heptahedron, its cut
-slanting through t = 2/3. Right: Cleo-IcosF, its cut square to the axis at t = 0.816. (e) The two 20-piece bodies at an angle,
+slanting through t = 2/3. Right: the C60 Heptahedron, its cut square to the axis at t = 0.816. (e) The two 20-piece bodies at an angle,
 with the C60 outline in black. Left: 20 DICTO Icosahedron Heptahedra, the corner-cut triangles dark and sunk below the outline at
-the 12 five-fold vertices (the pits). Right: 20 Cleo-IcosF, flush with the outline (the C60 itself).
+the 12 five-fold vertices (the pits). Right: 20 C60 Heptahedra, flush with the outline (the C60 itself).
 
 SPACE TEST (scripts/flat_c60_dehn.py on the compute host, results/flat_c60_dehn.out: 17 PASS, FINAL ok, 3 s after the geometry).
 It is exact: the geometry is in Q(sqrt5) from dodeca_icosa.py; the angles are tested in sympy by minimal polynomials. A dihedral
 angle theta is a rational multiple of pi iff e^{i theta} is a root of unity, iff its minimal polynomial is cyclotomic. No floating
 point enters any decision.
-(A) DEHN INVARIANT: NON-ZERO, so Cleo-IcosF is EXCLUDED as a space-filler.
+(A) DEHN INVARIANT: NON-ZERO, so the C60 Heptahedron is EXCLUDED as a space-filler.
 - Its 15 edges, with the TI edge a (a^2 = 4/9 in these coordinates):
   - 3 hexagon-triangle edges: length a, the full TI hexagon-pentagon angle theta1 (cos^2 = (5 + 2sqrt5)/15, 142.62 deg).
   - 3 hexagon-pentagon edges: length a, theta2/2, where theta2 = the TI hexagon-hexagon angle = the icosahedron's dihedral angle
@@ -210,12 +210,12 @@ point enters any decision.
 - Basis: the Dehn Canon's two word angles, alpha = arccos(1/sqrt5) (wordAlpha) and beta = arccos((3 - sqrt5)/sqrt(3(10 - 2sqrt5)))
   (wordBeta). Exactly (cos and sin both checked): theta1 = alpha + beta (the Canon's eps kind) and theta2 = 2pi - alpha - 2beta (the
   icosa kind). Hence 2 theta1 + theta2 = 2pi + alpha, and e^{i(2 theta1 + theta2)} = (1 + 2i)/sqrt5, checked.
-- D(Cleo-IcosF) = a (x) (3 theta1 + (3/2) theta2) = (3/2) a (x) (2 theta1 + theta2) = (3/2) a (x) alpha  (mod Q pi).
+- D(C60 Heptahedron) = a (x) (3 theta1 + (3/2) theta2) = (3/2) a (x) (2 theta1 + theta2) = (3/2) a (x) alpha  (mod Q pi).
 - alpha is not a rational multiple of pi: 2 cos alpha = 2/sqrt5 has minimal polynomial x^2 - 4/5. That is not in Z[x], so 2 cos alpha
   is not an algebraic integer, and by Niven / Dehn 1901 alpha is not in Q pi. The root-of-unity test agrees. In Lean this is
   wordAlpha_not_ratPi (dicto-geometry-lean, lib/DehnCanon/Dehn4Words.lean). A tensor a (x) [alpha] with a != 0 and [alpha] != 0 in
   R/Q pi is non-zero (tensor over Q of two non-zero vectors), so D != 0.
-- Cross-check: D(TI) = a (x) (60 theta1 + 30 theta2) = 30 a (x) alpha = 20 D(Cleo-IcosF), as it must be, since 20 congruent copies
+- Cross-check: D(TI) = a (x) (60 theta1 + 30 theta2) = 30 a (x) alpha = 20 D(C60 Heptahedron), as it must be, since 20 congruent copies
   fill the TI. This also closes the obstacle left open in Q6(e): the TI's Dehn invariant is non-zero exactly, no longer only on the
   PSLQ evidence of the 30 Nov study. The two TI angles are not independent modulo pi: 2 theta1 + theta2 = alpha (mod pi).
 - Theorem used: a polytope that tiles space by congruent copies (mirror images allowed, periodic or not) has Dehn invariant zero
@@ -226,18 +226,18 @@ point enters any decision.
   hexagon edges, as recorded in this study (half the prolate golden rhombohedron, which tiles). The C and D pieces have Dehn 0. The
   truncated icosahedron has Dehn 30 a (x) alpha != 0.
 (B) TILING SEARCH: NOT RUN, because (A) excludes every tiling. No lattice, periodic or non-periodic tiling of space by congruent
-copies of Cleo-IcosF exists.
+copies of the C60 Heptahedron exists.
 SHELLS (DICTO: "does it still fill space infinitely in shells?"): NO.
 - (i) The shell rule of the 30 Nov study does not carry over. That rule moves copies by (2/3)(X - centre) for the three cut corners
   X, and within each sector the growth is the brick tiling, where a piece and its point reflection make one parallelepiped cell.
-  This needs the piece to be half of a parallelepiped. Cleo-IcosF has no parallel faces (exact, Q4), so it is half of no
+  This needs the piece to be half of a parallelepiped. The C60 Heptahedron has no parallel faces (exact, Q4), so it is half of no
   parallelepiped, and the rule's pairing cannot occur.
-- (ii) More strongly, since D(Cleo-IcosF) != 0 it fills space in NO way at all, shells included: infinite shell growth round the
+- (ii) More strongly, since D(C60 Heptahedron) != 0 it fills space in NO way at all, shells included: infinite shell growth round the
   C60 core would be a tiling of space by congruent copies, which Debrunner's theorem forbids. Only finite clusters remain, such
   as the 20-piece C60 core itself.
 - (iii) Not needed: the question is decided.
 - Contrast: the DICTO Icosahedron Heptahedron (Dehn 0) grows in shells 1, 3, 6, 10 x the body. Its corner cut at 2/3 (cut fractions
-  summing to 1) is what makes its Dehn invariant vanish (#126 Proposition 4, dehn_cut). Cleo-IcosF's square cut closes the pits of
+  summing to 1) is what makes its Dehn invariant vanish (#126 Proposition 4, dehn_cut). The C60 Heptahedron's square cut closes the pits of
   the body but brings back a non-zero Dehn invariant, so its C60 is a closed body and cannot be grown into space.
 
 ## FLAT HEPTAHEDRA FOR ALL FIVE (30 Dec, DICTO "so are there flat equivalent heptahedra for the Platonic solids too?")

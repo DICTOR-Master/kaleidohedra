@@ -1,0 +1,5 @@
+# #127 One Piece in Every Diamond Stacking: notes for the next version
+
+1. Names (DICTO's naming decisions of 30 Dec 2026: B1 1a, B2–B14 "all recommended"; papers/dicto-concordance/NAMES-AUDIT-2026-12-30.md, section B). Names only, no content change. Line numbers are paper.html; release-title/paper.html has the same sentences at the same line (22).
+   - l.22 (12a): "The heptahedron cut from a regular tetrahedron (three corners cut off a third of the way along the edges) tiles space" → "The regular heptahedron (Conway and Torquato, 2006), cut from a regular tetrahedron (three corners cut off a third of the way along the edges), tiles space"; then "It is the regular piece of [2]" → "It is the regular heptahedron of [2]" and "not the regular piece, make a convex 11-faced solid" → "not the regular heptahedron, make a convex 11-faced solid". Later uses already read "regular heptahedron" (l.38 and on).
+   - l.22 (2b): "and the DICTO Heptahedron T, from the tetrahedron's centre," → "and the DICTO Tetrahedron Heptahedron (T piece), from the tetrahedron's centre,".

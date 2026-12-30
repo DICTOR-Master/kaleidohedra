@@ -1,4 +1,4 @@
-# Cleo-IcosF (DICTO's name, 30 Dec), the flat C60 piece: exact Dehn invariant, space-filling test (30 Dec 2026, DICTO's ask of 30 Dec; with Claude (Anthropic)).
+# The C60 Heptahedron (DICTO's name, 30 Dec, decision 1a; earlier Cleo-IcosF), the flat C60 piece: exact Dehn invariant, space-filling test (30 Dec 2026, DICTO's ask of 30 Dec; with Claude (Anthropic)).
 # Piece = truncated icosahedron cut by the cone from its centre over one icosahedron face (README Q6(e)).
 # Geometry exact in Q(sqrt5) from dodeca_icosa.py; angles exact in sympy (minimal polynomials, no floating point in any decision).
 # Controls: the O piece (half cube, Dehn 0, tiles), the DICTO Icosahedron Heptahedron = I piece (Dehn 0, recorded in the study), the truncated icosahedron.

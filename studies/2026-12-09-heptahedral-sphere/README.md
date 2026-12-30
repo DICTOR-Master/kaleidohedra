@@ -42,7 +42,7 @@ r/R = inradius / circumradius of the outside. With S the kinds and pieces are th
 f = 3: two different face orbits (60 + 60) give one heptahedron kind, exactly: both triangles are isosceles with legs from the face centre to an
 edge point and a base between two edge points (2/3 of an icosahedron edge before the push, and all edge points have the same norm).
 
-**Recommended base piece: f = 1 with the pits filled**: 20 icosahedron heptahedra (#126's Cleo-Icos piece) + 12 pentagonal pyramids
+**Recommended base piece: f = 1 with the pits filled**: 20 icosahedron heptahedra (#126's I piece, the DICTO Icosahedron Heptahedron) + 12 pentagonal pyramids
 (apex 2X/3, depth R/(3√5)). It has the fewest kinds (2), every piece has a mirror plane, and its outside is the Archimedean truncated
 icosahedron: regular hexagons and pentagons with one edge length, so other builds can meet it face to face. r/R = 0.915 (the icosahedron with its stars put back: 0.795). When roundness matters more than few kinds:
 f = 3 with the pits filled (5 kinds, all with a mirror plane, r/R = 0.985; only 2 heptahedron kinds because of the coincidence above).

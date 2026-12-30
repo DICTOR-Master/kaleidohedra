@@ -405,7 +405,7 @@ dodecahedron + cube + tetrahedron 0.8660, icosahedron 0.9511 (= φ × 0.5878), i
 So ONE 4D figure, cast as a shadow along a vertex axis, holds all five Platonic solids as concentric shells, and the w = 1/2 shell is
 exactly EUCLID'S CUBE IN THE DODECAHEDRON (the roof relation), with the tetrahedron on alternate cube corners: the five 24-cells give the
 five cubes of the dodecahedron (the compound of five cubes) — classical (Coxeter, Regular Polytopes; to cite exactly), recomputed here.
-The innermost shell is the icosahedron: DICTO's "basis of Cleo-Icos inside the icosahedron" (20 Cleo-Icos pieces build it, pitted) is
+The innermost shell is the icosahedron: DICTO's "basis of Cleo-Icos inside the icosahedron" (20 I pieces build it: the icosahedron body, pitted) is
 the core of this shadow; "projecting outwards" = the next shells (dodecahedron with cube and tetrahedron, larger icosahedron,
 icosidodecahedron with octahedron); "cutting inwards" = the nesting chain inside each shell (as with the 60 D pieces above).
 Next (lead): build the shadow's shells from pieces: Cleo-Icos core; D pieces for the dodecahedron shell (its cube and tetrahedron cut

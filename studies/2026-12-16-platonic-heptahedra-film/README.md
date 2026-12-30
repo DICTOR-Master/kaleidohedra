@@ -10,7 +10,7 @@ For D, I, C, T, O (60, 60, 24, 12, 24 heptahedra; same circumradius): each piece
 ## Correction (20 Dec): the #126 pieces (scripts/gen_film_data.py, scripts/check_film_bodies.py)
 Steps 1-2 split every face at its centre (I 60, T 12, O 24 pieces): wrong for the triangle-faced solids. In #126
 (papers/2026-11-30-dicto-heptahedra) the icosahedron, tetrahedron and octahedron use the WHOLE face cone (O, X1, X2, X3) cut at a third
-(I 20 Cleo-Icos heptahedra, T 4, O 8); only the cube (24) and dodecahedron (60) split faces at the face centre. gen_film_data.py now
+(I 20 DICTO Icosahedron Heptahedra, T 4, O 8); only the cube (24) and dodecahedron (60) split faces at the face centre. gen_film_data.py now
 follows #126 (C and D unchanged) and gives each face its contact class. check_film_bodies.py (FINAL ok): for all five solids the core
 and shells 1, 2 built from film-data.json are exactly the angle-sequence bodies and shells (heptahedra-angle-sequence layer2.py), with
 (n+1)(n+2)/2 x core pieces per shell, no duplicates; I, T, O overlap-free through shell 2 (200, 40, 80 pieces; worst LP depth 4e-10).

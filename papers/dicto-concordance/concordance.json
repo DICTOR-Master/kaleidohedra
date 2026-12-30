@@ -1227,7 +1227,7 @@
    "version": 5,
    "notes": [
     "Published 1 Dec 2026 (Version 1, 10.5281/zenodo.24698638; folder papers/2026-11-30-dicto-heptahedra; study 2026-11-30-heptahedron-spacefiller, Lean modules Regular, Halves, Corollary, Shells). App: polyhedraverse.dictospheres.com/?open=kit:hepta.D_body.",
-    "Results: any tetrahedron cut at three corners a third of the way along its edges, the fourth kept, fills space (Corollary 2; the regular case is Conway and Torquato 2006, credited); the DICTO Heptahedra of the Platonic, seven triangle-faced Catalan and eleven non-snub Archimedean solids build a body round each centre and grow in shells whose windows the same pieces fill, each filled shell a square number of bodies (Theorem 7); Lean for Theorem 1, Proposition 3, Corollary 2 and Theorem 7's tiling and cone parts; Propositions 4–6 and 9; the Cleo-Icos heptahedron as half the prolate golden rhombohedron, so every 3D Penrose tiling is a non-periodic tiling by two heptahedra; 39 distinct pieces.",
+    "Results: any tetrahedron cut at three corners a third of the way along its edges, the fourth kept, fills space (Corollary 2; the regular case is Conway and Torquato 2006, credited); the DICTO Heptahedra of the Platonic, seven triangle-faced Catalan and eleven non-snub Archimedean solids build a body round each centre and grow in shells whose windows the same pieces fill, each filled shell a square number of bodies (Theorem 7); Lean for Theorem 1, Proposition 3, Corollary 2 and Theorem 7's tiling and cone parts; Propositions 4–6 and 9; the DICTO Icosahedron Heptahedron (I piece) as half the prolate golden rhombohedron, so every 3D Penrose tiling is a non-periodic tiling by two heptahedra; 39 distinct pieces.",
     "Version 2, 3 Dec 2026 (10.5281/zenodo.24769694; study 2026-12-03-heptahedra-goldberg): Theorem 8, the skins of the dodecahedron and icosahedron builds are carbon cages built from heptahedra, one heptahedron for each atom of a Goldberg polyhedron (C60, C240, C540, …; C20, C80, …) and one pentagon contact for each bond, and for every class (h, k), chiral classes included, a set of heptahedra does the same.",
     "Version 3, 4 Dec 2026 (10.5281/zenodo.24822634; studies 2026-12-04-star-law, 2026-12-03-heptahedra-goldberg, 2026-12-02-og-heptahedra at fixed commit a3e49fb8f): Proposition 10, the star law and the 1/9 law (in a honeycomb cut this way the corners cut at each vertex and at the centre of each face that is not a triangle form one solid star, the one-third copy of the tetrahedra round that point; heptahedra 8/9, stars 1/9; star surface one-third Vacuus fins (d), Voronoi vertices (e)), Lean module Stars (one-tetrahedron statements and the vertex star of the tetrahedral-octahedral honeycomb); Theorem 8 machine-checked in part (networks of the four builds at every depth, C20–C320 and C60–C960 by kernel-checked isomorphism, Goldberg–Coxeter operations cited); Figure 14 Ogdoecontahedron, Figure 16 stars; the pieces named by their solids; DICTO's route (#44, #8).",
     "Version 4, 4 Dec 2026 (10.5281/zenodo.24830778; studies 2026-12-03-heptahedra-goldberg and 2026-12-04-star-law at fixed commit cb2dbdb34): Section 8 credits the vertex star of the tetrahedral-octahedral honeycomb to #92 (the straight star; Main theorem, Lemma 4), reference [32] (cross-check of 4 Dec, C3). No result changes.",
@@ -1254,7 +1254,7 @@
    "version": 2,
    "notes": [
     "Published 4 Dec 2026 (Version 1, 10.5281/zenodo.24816786; concept 10.5281/zenodo.24816785; folder papers/2026-12-02-hepta-diamond-stacking; study 2026-12-02-hepta-diamond-stacking at fixed commit d5accbc08, with Lean modules DictoStacking; studies 2026-12-02-hepta-axis-rule, 2026-12-03-three-piece-solid).",
-    "Results: the regular (Conway-Torquato) heptahedron's tiling has three sets of free layer planes (Proposition 1); turning layers by 60 degrees about a diamond bond builds every stacking of diamond, any word in c and h, one- or two-sided, every bond a whole shared hexagon (Theorem 2); at h planes the cut triangles meet whole, at c planes a triangle lies on part of a pentagon (Proposition 3); every piece touches 10 pieces and its counts (distance 2; closed walks 3, 4) take six sets of values decided by the four nearest planes (Proposition 4); four new sequences (Section 6); three heptahedra of the triangular bipyramid make a convex 11-faced space-filler (Theorem 5).",
+    "Results: the regular heptahedron's (Conway and Torquato, 2006) tiling has three sets of free layer planes (Proposition 1); turning layers by 60 degrees about a diamond bond builds every stacking of diamond, any word in c and h, one- or two-sided, every bond a whole shared hexagon (Theorem 2); at h planes the cut triangles meet whole, at c planes a triangle lies on part of a pentagon (Proposition 3); every piece touches 10 pieces and its counts (distance 2; closed walks 3, 4) take six sets of values decided by the four nearest planes (Proposition 4); four new sequences (Section 6); three heptahedra of the triangular bipyramid make a convex 11-faced space-filler (Theorem 5).",
     "Lean (Palomar entry of 42 theorems, three kernels accept; submitted to Palomar 4 Dec 2026, repo heptahedron-diamond-stackings-lean, commit 27c0abb608360f2457bdd2a5c6d46fe067a4a7c4): Proposition 1, Theorem 2 (a)-(c) one- and two-sided, Proposition 3 set statements (shares 1/7, 6/7 as shoelace areas in the library only), Proposition 4 (a)-(c). Not in Lean: Section 6 beyond Proposition 4, Theorem 5.",
     "Registered on Palomar as PALOMAR-2026-12-04-000047 v1 (heptahedron-diamond-stackings-lean @ 27c0abb); id pasted by DICTO 5 Dec 2026. Cite at the next version.",
     "Version 2, 28 Dec 2026 (10.5281/zenodo.25718586): title shortened (DICTO 28 Dec: practical titles, his title and subtitle kept); no other change. Earlier title: One Piece in Every Diamond Stacking: One Piece Builds Every Cubic and Hexagonal Stacking of Diamond, Hexagon to Hexagon, and Each Piece Can Tell Its Own Layer"
@@ -2344,7 +2344,7 @@
     }
    ],
    "links": [
-    "#126 → #127: the regular (Conway–Torquato) heptahedron of #126 stacks in every c/h word of diamond (#127 Theorem 2).",
+    "#126 → #127: the regular heptahedron (Conway and Torquato, 2006) of #126 stacks in every c/h word of diamond (#127 Theorem 2).",
     "#126 → #131: the hexagonal-ice oxygen cell is DICTO's three-heptahedra solid (#131, similarity 2/3).",
     "Outside the papers (studies, 4–7 Dec 2026): the Penta-die (DICTO's name, 5 Dec) closes the loose step O ⊂ rTI of #35 and carries its own heptahedra; the GBFCK group (DICTO's name, 6 Dec) gathers the cage builds of #126 Theorem 8."
    ]
@@ -2555,9 +2555,9 @@
    "name": "Cleo-Icos",
    "by": "DICTO",
    "first": "#29",
-   "aka": "Oktaktis (as the OTT’s octahedral ray, #43); the icosahedron’s face pyramid (classical shape)",
-   "desc": "the face pyramid of the regular icosahedron with apex at its centre (Mackay's unit tetrahedron)",
-   "note": "#126: cut at three corners by a third it gives the Cleo-Icos heptahedron, the icosahedron's DICTO Heptahedron, half the prolate golden rhombohedron (credit line of #126 names Cleo-Icos as DICTO's)"
+   "aka": "Oktaktis (as the OTT’s octahedral ray, #43); the icosahedron’s centre tetrahedron (classical shape; the icosahedron’s face pyramid in #44)",
+   "desc": "the centre tetrahedron of the regular icosahedron (centre and one face); * Euclid, Elements XIII (the icosahedron); its twenty pyramids in Hypsicles' “Book XIV” (c. 150 BC); Mackay's unit tetrahedron (1962)",
+   "note": "#126: cut at three corners by a third it gives the DICTO Icosahedron Heptahedron (I piece), half the prolate golden rhombohedron (credit line of #126 names Cleo-Icos as DICTO's)"
   },
   {
    "name": "Crown Jewel",
@@ -3778,9 +3778,9 @@
   },
   {
    "name": "Tricap",
-   "by": "classical",
+   "by": "DICTO",
    "first": "#48",
-   "aka": "Mosseri–Sadoc tile t3",
+   "aka": "Mosseri–Sadoc tile t3 (scaled by 1/φ)",
    "desc": "Mosseri–Sadoc tetrahedral tile t3 of icosahedral tilings; used as key and dent shape in the golden-split pieces"
   },
   {
@@ -5262,18 +5262,6 @@
     "crystals"
    ],
    "by": "DICTO (name, 30 November 2026)"
-  },
-  {
-   "id": "hydra-teeth",
-   "name": "Hydra-teeth",
-   "sub": "DICTO's general nickname for the heptahedra",
-   "definition": "Hydra-teeth (singular Hydra-tooth): DICTO's general nickname for the three-corner-cut heptahedra, \"tooth shaped to some degree\"; DICTO Heptahedra stays the formal name of the five. Chat name only for now (DICTO, 4 December 2026): in no paper or app until he says where.",
-   "first": "—",
-   "used": [],
-   "strands": [
-    "heptahedra"
-   ],
-   "by": "DICTO (4 December 2026)"
   },
   {
    "id": "penta-die",
@@ -8200,7 +8188,7 @@
     "status": "waiting (Lean theorem not written; drawing not matched)"
    },
    {
-    "result": "Dodecahedron and icosahedron DICTO Heptahedra, the link like the cube-octahedron one (DICTO 30 Dec 2026; exact in Q(sqrt5), 71 checks, C/O control throughout): (1) the D parallelepiped is spanned by one five-fold and two three-fold axes, exactly C = lambda X1, v = mu(X1+X2+X3), v' = mu(phi X1 + phi X2 - X3) on the I piece's edges (one golden edge + the long diagonals of two prolate rhombohedra), as the C piece is (F, X1+X2+X3, X1+X2+X4) on the octahedron; it is a cell of no golden zonohedron, only of the 16-vector zonohedron on the dodecahedron's face-centre and vertex vectors (30 cells); (2) 60 D pieces: hull = dodecahedron cut at the 1/3 points of its edges (12 decagons + 20 triangles, not Archimedean), 12 face-centre and 20 vertex pits; on the truncated-dodecahedron side of the 32-direction (C60) family, the I hull (canonical C60) on the other side; C hull : TO = D hull : C60; (3) the same pieces grouped into parallelepipeds and into clusters in one filling is impossible for D and I (cluster centres forced into a rank-6 module, dense) and for C (density 24), possible only for O (bcc); (4) no golden half builds the D body (72/144 deg angles); (5) one type of heptahedron (3 triangles, 3 pentagons, 1 hexagon), the I piece with its pits filled (corners cut perpendicular to the axis at t = (2+1/sqrt5)/3), 20 direct copies, fills the canonical C60 exactly and flat, as 8 half cubes fill the truncated octahedron; the 60 vertex cones (6 faces) and 120 halves (5 faces) are not heptahedra. Open: whether that flat piece fills space alone (Dehn invariant nonzero only on numerical evidence)",
+    "result": "Dodecahedron and icosahedron DICTO Heptahedra, the link like the cube-octahedron one (DICTO 30 Dec 2026; exact in Q(sqrt5), 71 checks, C/O control throughout): (1) the D parallelepiped is spanned by one five-fold and two three-fold axes, exactly C = lambda X1, v = mu(X1+X2+X3), v' = mu(phi X1 + phi X2 - X3) on the I piece's edges (one golden edge + the long diagonals of two prolate rhombohedra), as the C piece is (F, X1+X2+X3, X1+X2+X4) on the octahedron; it is a cell of no golden zonohedron, only of the 16-vector zonohedron on the dodecahedron's face-centre and vertex vectors (30 cells); (2) 60 D pieces: hull = dodecahedron cut at the 1/3 points of its edges (12 decagons + 20 triangles, not Archimedean), 12 face-centre and 20 vertex pits; on the truncated-dodecahedron side of the 32-direction (C60) family, the I hull (the canonical truncated icosahedron, C60) on the other side; C hull : TO = D hull : C60; (3) the same pieces grouped into parallelepipeds and into clusters in one filling is impossible for D and I (cluster centres forced into a rank-6 module, dense) and for C (density 24), possible only for O (bcc); (4) no golden half builds the D body (72/144 deg angles); (5) one type of heptahedron (3 triangles, 3 pentagons, 1 hexagon), the C60 Heptahedron (DICTO's name, 30 Dec: the Cleo-Icos with its outer corners cut perpendicular to the axis at t = (2+1/sqrt5)/3; the I piece has no pits, they belong to the 20-piece I body), 20 direct copies, fills the canonical truncated icosahedron (C60) exactly and flat, as 8 half cubes fill the truncated octahedron; the 60 vertex cones (6 faces) and 120 halves (5 faces) are not heptahedra. Open: whether that flat piece fills space alone (Dehn invariant nonzero only on numerical evidence)",
     "study": "2026-12-30-dodeca-icosa-heptahedra",
     "goes_to": "not placed yet (DICTO to say); candidate: the DICTO Heptahedra thread (#135/#136 line)",
     "date": "2026-12-30",

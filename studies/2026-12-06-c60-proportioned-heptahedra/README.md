@@ -1,4 +1,4 @@
-# C60 (proportions) - Pentakis heptahedron (6 December 2026)
+# C60 GBFCK-Heptahedron (earlier "C60 (proportions) - Pentakis heptahedron") (6 December 2026)
 
 For DICTO, not for publication. Known: every tetrahedron with its three outer corners cut at a third (parallel to the
 opposite faces, one corner kept) fills space (#126, Corollary 2, Lean); the regular dodecahedron's 60 heptahedra as atoms
@@ -6,7 +6,7 @@ give bond ratio 6-5 / 6-6 = 3 − φ (studies/2026-12-06-atomic-correlation), fa
 study found by bisection, in double precision, that a pentakis dodecahedron with apex a = 1.324781 × the dodecahedron's
 inradius gives the real ratio. New here: the apex in closed form, t = a / inradius = (3 − φ) · 139/145, and the solid, its
 one piece, its contacts and its builds checked exactly in Q(√5); the first of DICTO's Fullerene heptahedra (DICTO 6 Dec:
-family "Fullerene heptahedra (study)", piece name "C60 (proportions) - Pentakis heptahedron"). Question answered: how many
+family "Fullerene heptahedra (study)", piece name "C60 (proportions) - Pentakis heptahedron"; now the C60 GBFCK-Heptahedron, DICTO decision 9a of 30 Dec). Question answered: how many
 kinds of piece, is it chiral, how do the pieces meet, and do the flips and the shell rule's first shell fit without
 overlaps? Answer: 60 pieces, 1 kind, achiral; 90 contacts in 2 classes, exactly one per C60 bond (60 6-5 bonds round the
 faces, 30 6-6 bonds across the dodecahedron edges); the 60 flips and the 180 pieces of shell 1 fit with no overlaps.
@@ -18,7 +18,7 @@ Computation, checking and drafting with Claude (Anthropic).
 > over every near pair, with dodecahedron controls and a negative control); the space filling is the theorem of #126 with a
 > numeric control. The bond ratio 1.45 / 1.39 is the rounded experimental ratio chosen in the earlier study; a is exact
 > for that chosen ratio. No paper changed. App: the family "Fullerene heptahedra (study)" on the app study branch
-> (penta-die-heptahedra), right after the Catalan heptahedra; names are placeholders by DICTO's choice.
+> (penta-die-heptahedra), right after the Catalan heptahedra; names are working names by DICTO's choice.
 
 ## The solid
 
@@ -103,7 +103,7 @@ exactly (no gaps), and shells beyond 1.
 
 New family "Fullerene heptahedra (study)" (symbol ⏣) right after the Catalan heptahedra; module fullerene-hepta.js with one
 entry per cage (C60 now; C80, C140 and others can be added as entries). Shapes: "Pentakis dodecahedron, C60 proportions" (the
-solid, a neutral tone) and "C60 (proportions) - Pentakis heptahedron" (the piece), names in seven languages, "C60" and
+solid, a neutral tone) and "C60 (proportions) - Pentakis heptahedron" (the piece; now the C60 GBFCK-Heptahedron), names in seven languages, "C60" and
 "Pentakis" kept as they are. True-contact colours (two, a neutral palette: sienna for the 6-5 contacts, slate blue-grey for
 the 6-6; none of the five solids' colours, none used by the other study families) and edge marks on the surface edge.
 Recipes: body (60), body + flips (120), body + flips + shell 1 (300). In the free build (DICTO 6 Dec, for all four study

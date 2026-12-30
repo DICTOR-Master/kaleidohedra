@@ -52,14 +52,14 @@ ax = fig.add_subplot(2, 3, 2, projection="3d"); lim2 = 1.45
 for H, Vt in PIECES['I']: draw(ax, piece_faces(H, Vt), BLUE, 0.28, lw=0.25)
 for f in ordered_faces(HULL['I'][0], HULL['I'][1]): ax.plot(*np.vstack([f, f[:1]]).T, color='k', lw=0.6)
 setup(ax, lim2); ax.set_title('20 I pieces (blue) in their hull:\nthe Archimedean truncated icosahedron (canonical C60);\nbody: 12 pentagonal pits where 5 pieces meet', fontsize=10)
-# (c) the face-cone piece: one solid, the other 19 faint
+# (c) the C60 Heptahedron (face-cone piece): one solid, the other 19 faint
 ax = fig.add_subplot(2, 3, 3, projection='3d')
 for t in TETS['I']:
     Hc, PVc, Fc_ = cone_piece(HTI, list(t))
     f = ordered_faces(Hc, PVc)
     if t == TETS['I'][0]: draw(ax, f, BLUE, 0.85, lw=0.6)
     else: draw(ax, f, GREY, 0.07, ec=(0.5, 0.5, 0.5), lw=0.2)
-setup(ax, lim2); ax.set_title('Cleo-IcosF: 20 congruent copies fill the truncated\nicosahedron (one shown): centre + 1 hexagon + 3 fifths of pentagons', fontsize=10)
+setup(ax, lim2); ax.set_title('C60 Heptahedron: 20 congruent copies fill the truncated\nicosahedron (one shown): centre + 1 hexagon + 3 fifths of pentagons', fontsize=10)
 # (d) one D parallelepiped = D piece + point reflection; (e) prolate rhombohedron = I piece + reflection
 def pair(ax, k, col, lim):
     H, Vt = PIECES[k][0]; t = TETS[k][0]
@@ -74,7 +74,7 @@ ax = fig.add_subplot(2, 3, 4, projection='3d'); pair(ax, 'D', VIOLET, 0.62); ax.
 ax.set_title('D piece + its point reflection = the D parallelepiped\nedges: one five-fold (2/3)C, two three-fold (2/3)v, (2/3)v\'\n37.38, 37.38, 41.81 deg', fontsize=10)
 ax = fig.add_subplot(2, 3, 5, projection='3d'); pair(ax, 'I', BLUE, 0.75); ax.view_init(elev=20, azim=60)
 ax.set_title('I piece + its point reflection = prolate golden rhombohedron\nedges: three five-fold axes, 63.43 deg', fontsize=10)
-# (f) the flat piece over the I piece
+# (f) the C60 Heptahedron over the I piece
 ax = fig.add_subplot(2, 3, 6, projection='3d')
 Hc, PVc, Fc_ = cone_piece(HTI, list(TETS['I'][0]))
 draw(ax, ordered_faces(Hc, PVc), GREY, 0.15, lw=0.5)
@@ -82,7 +82,7 @@ H, Vt = PIECES['I'][0]; draw(ax, piece_faces(H, Vt), BLUE, 0.7, lw=0.5)
 cen = np.array([float(x) for x in mean(list(PVc))]); l3 = 0.75
 ax.set_xlim(cen[0] - l3, cen[0] + l3); ax.set_ylim(cen[1] - l3, cen[1] + l3); ax.set_zlim(cen[2] - l3, cen[2] + l3)
 ax.set_box_aspect((1, 1, 1)); ax.set_axis_off(); ax.view_init(elev=25, azim=40)
-ax.set_title('I piece (blue) inside Cleo-IcosF (grey glass):\ncorners cut perpendicular to the axis at t = (2+1/sqrt5)/3\ninstead of parallel at 2/3; each grey wedge with 4 others\nfills one pentagonal pit of the 20-piece body', fontsize=10)
+ax.set_title('I piece (blue) inside the C60 Heptahedron (grey glass):\ncorners cut perpendicular to the axis at t = (2+1/sqrt5)/3\ninstead of parallel at 2/3; each grey wedge with 4 others\nfills one pentagonal pit of the 20-piece body', fontsize=10)
 fig.suptitle('Dodecahedron and icosahedron heptahedra (see-through)', fontsize=14)
 buf = io.BytesIO(); fig.savefig(buf, format='png', bbox_inches='tight'); buf.seek(0)
 im = Image.open(buf).convert('RGB'); lg = Image.open(LOGO).convert('RGBA'); lg.thumbnail((130, 52))

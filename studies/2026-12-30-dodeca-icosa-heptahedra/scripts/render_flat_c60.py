@@ -1,4 +1,4 @@
-# Renders of Cleo-IcosF (DICTO's name, 30 Dec), the flat C60 piece (30 Dec 2026, DICTO: "I would like to see a render"; with Claude (Anthropic)).
+# Renders of the C60 Heptahedron (DICTO's name, 30 Dec, decision 1a; earlier Cleo-IcosF), the flat C60 piece (30 Dec 2026, DICTO: "I would like to see a render"; with Claude (Anthropic)).
 # Geometry exact from dodeca_icosa.py (Q(sqrt5)); drawn in floating point only. Icosahedron element colour blue (58,112,205).
 # Each panel is drawn alone, cropped to its object and scaled to fill its cell; then composed with titles and the DICTO mark.
 # usage: python3 render_flat_c60.py OUT.png MARK.png
@@ -122,13 +122,13 @@ def body(Fs, dk):
         return np.vstack(allp)
     return fn
 
-P = [('(a) one Cleo-IcosF, from outside: the hexagon and the three triangles', lambda: panel(labelled, 38, 25)),
+P = [('(a) one C60 Heptahedron, from outside: the hexagon and the three triangles', lambda: panel(labelled, 38, 25)),
      ('(a) the same piece from the centre side: the three pentagons meet at the centre', lambda: panel(labelled, -42, 25)),
      ('(b) the piece among the 20 (faint glass): together they fill the canonical C60', lambda: panel(among, 20, 30)),
      ('(c) the 20 pieces pulled apart from the centre (exploded)', lambda: panel(exploded, 20, 30)),
-     ('(d) both cut from the Cleo-Icos tetrahedron (centre + icosahedron face); cut triangles dark; side view along a corner axis. Left: the DICTO Icosahedron Heptahedron, corner cut parallel to the opposite face at t = 2/3. Right: Cleo-IcosF, corner cut square to the axis at t = (2 + 1/\u221a5)/3 = 0.816',
+     ('(d) both cut from the Cleo-Icos tetrahedron (centre + icosahedron face); cut triangles dark; side view along a corner axis. Left: the DICTO Icosahedron Heptahedron, corner cut parallel to the opposite face at t = 2/3. Right: the C60 Heptahedron, corner cut square to the axis at t = (2 + 1/\u221a5)/3 = 0.816',
       lambda: pair(one_corner(cleo[0], 2 / 3, 't = 2/3'), one_corner(flat[0], TF, 't = 0.816'), 6, -90)),
-     ('(e) the two 20-piece bodies, seen at an angle (black: C60 outline; left, the corner-cut triangles dark, sunk below the outline). Left: 20 DICTO Icosahedron Heptahedra, pitted at the 12 five-fold vertices. Right: 20 Cleo-IcosF, no pits: the C60 itself',
+     ('(e) the two 20-piece bodies, seen at an angle (black: C60 outline; left, the corner-cut triangles dark, sunk below the outline). Left: 20 DICTO Icosahedron Heptahedra, pitted at the 12 five-fold vertices. Right: 20 C60 Heptahedra, no pits: the C60 itself',
       lambda: pair(body(cleo, True), body(flat, False), 24, 30))]
 
 cells = []; touched = []
@@ -144,7 +144,7 @@ try:
     fnt = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf', 18); big = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf', 28)
 except OSError:
     fnt = big = ImageFont.load_default()
-dr.multiline_text((W // 2, 14), 'Cleo-IcosF, the flat C60 piece: the truncated icosahedron cut by the cone from its centre over one icosahedron face\n3 triangles, 3 pentagons, 1 hexagon, 10 corners; 20 direct copies fill the truncated icosahedron (see-through)', fill='black', font=big, anchor='ma', align='center', spacing=6)
+dr.multiline_text((W // 2, 14), 'C60 Heptahedron, the flat C60 piece: the truncated icosahedron cut by the cone from its centre over one icosahedron face\n3 triangles, 3 pentagons, 1 hexagon, 10 corners; 20 direct copies fill the truncated icosahedron (see-through)', fill='black', font=big, anchor='ma', align='center', spacing=6)
 for k, (title, im) in enumerate(cells):
     r, c = divmod(k, 3); x0, y0 = c * CW, 100 + r * (CH + TH)
     lines = textwrap.wrap(title, 72)

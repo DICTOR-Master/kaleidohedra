@@ -147,5 +147,5 @@ has 12, 12, 60 at 1 : 2 : 2.606 and nothing where Bergman has its 20: same shell
 dodecahedron body (12, 20, 12, 20, 60, 60, 60 at 1 : 1.258 : 2 : 2.517 : ...) matches neither cluster. Its skin's cut corners number
 30k² + 2 (k = 1, 2, 3), the count 10T + 2 of the class (k, k) that Canestrari et al. call Bergman-type, but they lie on the flat
 faces of a dodecahedron: a match of network and count, not of positions. Quasicrystals: the link already in #126 Section 7 (the
-Cleo-Icos piece is half the prolate golden rhombohedron of the Ammann–Kramer–Neri tiling) stands; nothing further was verified.
+I piece (DICTO Icosahedron Heptahedron) is half the prolate golden rhombohedron of the Ammann–Kramer–Neri tiling) stands; nothing further was verified.
 Not done: no search of structure databases beyond the AFLOW papers named; nothing proposed or published.
