@@ -1,0 +1,29 @@
+Q: [0,1]^3 cap {x+y+z <= 3/2}
+  ok   10 vertices: True
+  ok   faces [3, 3, 3, 5, 5, 5, 6] = 3 triangles, 3 pentagons, 1 hexagon
+(1) Q and the octahedron's DICTO Heptahedron (study coordinates, octahedron edge 3, a = 3/sqrt2)
+  ok   8 faces of the octahedron: 8
+  ok   each study piece, scaled by 1/sqrt2 (true units), is s.Q for its octant sign vector s (piece + = Q itself)
+  => the study piece (edge 3) = sqrt2 * Q exactly: SIMILAR, ratio sqrt2; congruent to Q only for the octahedron of edge 3/sqrt2 (circumradius 3/2), where the piece in the positive octant IS Q (map: identity)
+(2) the 8 mirror images of Q and the truncated octahedron
+  ok   24 vertices, the permutations of (+-1, +-1/2, 0): 24
+  ok   faces: [4, 4, 4, 4, 4, 4, 6, 6, 6, 6, 6, 6, 6, 6] = 6 squares + 8 hexagons
+  ok   36 edges, all of squared length {Fraction(1, 2)}
+  ok   TO cap each closed octant = the mirror image s.Q (so TO = union of the 8, interiors disjoint by octants)
+  ok   the study's 8-piece octahedron body, scaled by 1/sqrt2, = these 8 pieces = TO (vertex sets piece by piece)
+(3) TO tiling at the bcc lattice = the cut cube tiling
+  ok   every TO vertex is at least as near 0 as to every lattice point within |q|^2 <= 5 (14 points): TO in Vor(0)
+  ok   each of the 14 TO planes is the bisector of 0 and a lattice point ((+-2,0,0) or (+-1,+-1,+-1)): Vor(0) in TO
+  => TO = Voronoi cell of the bcc lattice L, so its L-translates tile space (Voronoi cells of a lattice)
+  ok   each of the 64 cubes has exactly one corner in 2Z^3, one in 2Z^3+(1,1,1), and they are opposite
+  ok   piece sets coincide: 128 full-dimensional cube-cap-TO pieces = the 128 cut halves, half by half
+(4) Q's symmetries; free diagonals; face-to-face; groupings
+  ok   one vertex with faces (5,5,5): [(Fraction(0, 1), Fraction(0, 1), Fraction(0, 1))] -> fixed by every symmetry; its 3 neighbours (5,5,3) permuted
+  ok   symmetry group: all 6 coordinate permutations preserve Q (C3v: 3-fold axis (1,1,1), 3 mirrors x=y, y=z, z=x); dets [-1, -1, -1, 1, 1, 1]
+  => Q is ACHIRAL (it has mirror planes): its mirror image is a rotated copy
+  ok   each of the 8 halves of the unit cube (4 diagonals x 2 sides) = R(Q) + t with det R = +1 (direct congruence)
+  ok   2x2x1 box, all 256 diagonal choices, exact pairwise test: 4 face-to-face, = the 4 bcc patterns (the TO tiling and its translates by e1, e2, e3)
+  ok   3x3x3 box (54 pieces), the TO tiling's cuts: face-to-face
+  ok   CONTROL: the same with the centre cube's diagonal changed: NOT face-to-face
+  ok   second grouping: the 2x2x1 boxes [2i+k,2i+k+2]x[2j+k,2j+k+2]x[k,k+1] (8 pieces each) are translates of one dissected box
+FINAL ok

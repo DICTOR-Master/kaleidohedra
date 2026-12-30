@@ -489,3 +489,78 @@ Reasoning from the recorded shell rule (TWO SHELLS above: copies moved by (2/3)(
   force the shells and forbid periodicity. Scope: keys that are local (any fixed size), for the five DICTO heptahedra and their shell rule.
 - What a forcer would need: a growth whose every large region is non-periodic (orientation changing everywhere, not only at the seams
   between sectors). Not checked: whether neighbouring sectors (translates + flips) close exactly along their seams.
+
+## HALF-CUBE, TWO GROUPINGS (30 Dec 2026, DICTO's question of 30 Dec on the half-cube heptahedron)
+Q = the cube [0,1]^3 cut by x+y+z = 3/2 (through the centre, normal to a body diagonal; the section is a regular hexagon); Q = the
+half x+y+z <= 3/2: 10 vertices; 3 triangles, 3 pentagons, 1 hexagon. Exact, Fractions only: scripts/halfcube_two_groupings.py,
+run on the compute host, data/halfcube_two_groupings.out (FINAL ok, 101 s).
+ALREADY HERE BEFORE TODAY (not redone, only rechecked): LEAN M1 KEY FACT (every DICTO Heptahedron is an affine half cube);
+LEAN M2a (lean/Halves.lean: parallelepiped = half1 u half2, half2 = point reflection); HULLS, TWO PIECES (octahedron piece + its
+point reflection = a cube); CORRECTION 30 Nov (8 O-heptahedra = the truncated octahedron, flat, volume 11.313708); HALF-CUBE
+COMBINATIONS / SEARCH (1 Dec: the quarter, half and whole truncated octahedron as unions of half cubes, floating point); the
+Steinhaus lead (unverified) and Goldberg 1978 (7-XVI / 7-XVII). NEW TODAY: exact checks of (1)-(4) below, the symmetry and
+chirality of Q, the face-to-face classification, and a second grouping into congruent clusters of 8.
+(1) Q against the octahedron's DICTO Heptahedron (the study's own construction: octa_pits.py / layer2.py, octahedron edge 3,
+    vertices (+-a,0,0).., a = 3/sqrt2; kept exact as rational multiples of a). PROVED UP TO SCALE: the study piece in the positive
+    octant is {x,y,z >= 0, x+y+z <= a, each <= 2a/3} = sqrt2 * Q exactly (each of the 8 pieces = sqrt2 * s.Q, s its octant's
+    signs). So Q is SIMILAR (ratio 1 : sqrt2), not congruent at the study's size; congruent for the octahedron of edge 3/sqrt2
+    (circumradius 3/2), where the piece IS Q (map: the identity). "Half a cube" in HULLS stands: half the cube of edge sqrt2.
+(2) PROVED. TO = [-1,1]^3 cap {|x|+|y|+|z| <= 3/2}: 24 vertices = the permutations of (+-1, +-1/2, 0); faces 6 squares + 8 hexagons;
+    36 edges, all of length 1/sqrt2. TO cap each closed octant = the mirror image s.Q, so TO = the union of the 8 mirror images of Q
+    (interiors disjoint, by octants). The study's 8-piece octahedron body, scaled by 1/sqrt2, = these 8 pieces piece by piece:
+    the 30 Nov "O = exact truncated octahedron" confirmed exactly (it was floating point before).
+(3) PROVED. TO = the Voronoi cell of the bcc lattice L = 2Z^3 u (2Z^3+(1,1,1)): each of the 14 planes bisects 0 and (+-2,0,0) or
+    (+-1,+-1,+-1), and every TO vertex is at least as near 0 as to each of the 14 lattice points with |q|^2 <= 4 R^2 = 5 (the only
+    candidates), so the L-translates tile space. Every unit cube has exactly one corner in 2Z^3 and one in 2Z^3+(1,1,1), and they
+    are opposite (each coordinate has one even and one odd value; the all-even and all-odd choices are complementary; checked on
+    64 cubes). On the box {-2..1}^3 of cubes: the 128 full-dimensional pieces cube cap TO_p (p in L) are exactly the 128 halves
+    of the cubes cut by the hexagonal plane between the two lattice corners, half by half; every other cube cap TO_p is flat.
+(4) Symmetry and chirality of Q: PROVED. The origin is Q's only vertex where three pentagons meet, so every symmetry fixes it and
+    permutes its three neighbours (the only vertices with faces 5,5,3): the symmetries are the 6 coordinate permutations, all of
+    which keep Q. Group C3v, order 6: the 3-fold axis along (1,1,1) and the three mirrors x=y, y=z, z=x. Q is ACHIRAL. Each of the
+    8 halves of a cube (4 diagonals x 2 sides) is R(Q)+t with det R = +1: all copies are DIRECTLY congruent.
+    Free diagonals: cutting each cube of the cube tiling along any one of its 4 body diagonals, independently, gives a tiling by
+    directly congruent copies of Q: 4^(Z^3) choices, uncountably many tilings. Also uncountably many up to congruence (argument,
+    not computed): in each such tiling the tile covering a piece's hexagon is its cube partner, so the cube grid is recovered from
+    the tiling; a congruence between two of them preserves the grid, and the grid's symmetry group is countable.
+    Face-to-face: PROVED, exactly 4 of the choices are face-to-face, the TO tiling and its translates by (1,0,0), (0,1,0), (0,0,1)
+    (all congruent). Reason: a cube's cut meets each of its faces in a segment that cuts off the face corner opposite (in that
+    face) to the diagonal's endpoint on it; across a shared square the two triangles must coincide, so both diagonals end at the
+    same corner of the square; along face-adjacency this forces the diagonal endpoints to be one of the 4 sets
+    (2Z^3+a) u (2Z^3+a+(1,1,1)), a in {0,1}^3 (mod (1,1,1)); conversely those are face-to-face (cube edges with an endpoint in the
+    set are cut in none of their 4 cubes, the other edges at the midpoint in all 4). Exact checks: on a 2x2x1 box all 256 choices,
+    pairwise test "intersection = a face of both": exactly 4 pass, the 4 bcc patterns; the TO tiling's cuts on 3x3x3 (54 pieces)
+    pass; CONTROL: the centre cube's diagonal changed: fails. Every other free-diagonal tiling is NOT face-to-face.
+    Groupings: the TO grouping is ONE grouping into congruent clusters of 8, not the only one. In the TO tiling the 2x2x1 boxes
+    [2i+k,2i+k+2] x [2j+k,2j+k+2] x [k,k+1] (4 cubes = 8 pieces) are translates of one dissected box by symmetries of the tiling
+    (2Z^3 and (1,1,1)); checked exactly on 45 boxes. A TO cluster exists at a lattice point only where the 8 cubes round it are all
+    cut on diagonals through it, so in a general free-diagonal tiling the TO grouping is absent.
+PRIOR ART (sources checked, 30 Dec):
+- Goldberg 1978 (Geom. Dedicata 7, 175-184; library PDF, text read today): Section 4: "A rhombohedron (a rhombic prism, which may be
+  a rectangular parallelepiped or a cube) has a center of symmetry. A plane through this center divides the rhombohedron into two
+  congruent space-fillers. ... If it cuts all six faces, then two congruent heptahedra are formed, shown as 7-XVI." Table:
+  7-XVII "Ungulated triangular pyramid, F12, 15 edges, 1/2 of rhombohedron". Q is the cube case of 7-XVII (plane normal to the
+  3-fold axis; Part III's Lean goldberg7XVII_fillsSpace, normal a+b+e, covers it) and a member of 7-XVI. So the piece and its
+  2-per-cube tiling are Goldberg's (at the latest; see Steinhaus). Goldberg does not give the 8-per-TO grouping: his TO pieces
+  are 7-XXI (1/12) and 7-XXII, 7-XXII-0 (parts by other planes).
+- Goldberg Revisited Part III (ours, papers/2026-12-13-goldberg-revisited-part3): Table 1 row "7-XVI, 7-XVII halves of
+  parallelepipeds, of the rhombohedron"; Figure 6 draws 7-XVII at r = 3, s = 1, not the cube; the cube case is not named.
+- Steinhaus, Mathematical Snapshots (cube cut by the central hexagonal plane; eight halves make a truncated octahedron): NOT read;
+  known only second-hand via the Matematicas Visuales page "Hexagonal Section of a Cube" (lists Steinhaus as reference, states
+  the eight-halves-to-TO assembly) and MathWorld "Cube" (cites Steinhaus 1999 p. 170 for the hexagonal section). Edition, page
+  and first year still to check; if confirmed, the 8-per-TO grouping is at least Steinhaus's (first edition 1938).
+- Wikipedia "Truncated octahedron" (search summary only): a hinged dissection (attributed to Loeb) of eight half-cubes folding
+  into a TO or a cube. Not read.
+- Library (ask-library, 3 queries; manifest grep for Steinhaus, Torquato, Delgado, Goldberg): no Steinhaus, no Delgado-Friedrichs;
+  Fedorov 1885 ch. 13 (parallelohedra of order n by dividing a parallelohedron; no half-cube statement found); Gabbrielli-Jiao-
+  Torquato 2012 and Goldberg 1976: grep for cube/TO/hexagonal-section passages gave nothing on this piece.
+- Conway-Torquato 2006 (PNAS 103, 10612): web search found nothing on half cubes; the study's earlier credit for the regular
+  piece is unchanged and not rechecked today. Conway-Jiao-Torquato 2011 (SOURCES.md): tetrahedra and octahedra, not this piece.
+- Delgado-Friedrichs: not found in the library or the searches; not checked further.
+- Web: 3 searches (Steinhaus / half-cube TO; bitruncated cubic honeycomb with cut cubes and uncountably many tilings; Conway-
+  Torquato). Nothing found stating the free-diagonal family, its face-to-face classification, or the second grouping; these are
+  elementary and may well be folklore: say "not found in the sources checked", not "new".
+MISTAKES OF OURS FOUND: (a) the piece table's v2 "half cube, known: Steinhaus" credit should name Goldberg 1978 (7-XVII, with "or a
+cube" in his own text) as the space-filler source, Steinhaus only once read; (b) "the octahedron's DICTO Heptahedron is half a cube"
+is right up to scale only (cube edge sqrt2 at octahedron edge 3); no claim of congruence with the unit half cube should be made.
+Papers, app and names unchanged (DICTO weighing).
