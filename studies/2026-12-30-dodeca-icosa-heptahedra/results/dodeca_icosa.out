@@ -1,0 +1,156 @@
+PASS duality alignment: each of the 12 icosahedron vertex directions carries one dodecahedron face (5 vertices)
+PASS icosahedron: 12 vertices, 20 faces; dodecahedron: 20 vertices, 12 faces
+PASS tetrahedra per body: D 60, I 20, C 24, O 8
+PASS D: all tetrahedra congruent volume; piece = 8/9 of its tetrahedron
+PASS I: all tetrahedra congruent volume; piece = 8/9 of its tetrahedron
+PASS C: all tetrahedra congruent volume; piece = 8/9 of its tetrahedron
+PASS O: all tetrahedra congruent volume; piece = 8/9 of its tetrahedron
+
+=== Q1 / Q5: the D parallelepiped, axes, relation to the I parallelepiped ===
+dodecahedron vertices (+-1,+-1,+-1), cyclic (0,+-phi,+-1/phi); icosahedron vertices cyclic (0,+-1,+-phi)
+D tetrahedron  O, C = ((-1/2 - 3/10*sqrt5), 0, (-1/2 - 1/10*sqrt5)) , v = ((-1/2 - 1/2*sqrt5), (1/2 - 1/2*sqrt5), 0) , v' = ((-1/2 - 1/2*sqrt5), (-1/2 + 1/2*sqrt5), 0)
+D parallelepiped edges (2/3)C, (2/3)v, (2/3)v' : ((-1/3 - 1/5*sqrt5), 0, (-1/3 - 1/15*sqrt5)) ((-1/3 - 1/3*sqrt5), (1/3 - 1/3*sqrt5), 0) ((-1/3 - 1/3*sqrt5), (-1/3 + 1/3*sqrt5), 0)
+squared lengths |C|^2, |v|^2, |v'|^2 = [(1 + 2/5*sqrt5), 3, 3] = [1.894427, 3.0, 3.0]
+cos^2(C,v) = (1/3 + 2/15*sqrt5)  -> angle 37.3774 deg
+cos^2(C,v') = (1/3 + 2/15*sqrt5)  -> angle 37.3774 deg
+cos^2(v,v') = 5/9  -> angle 41.8103 deg
+PASS cos^2 angles exact: (C,v) = (C,v') = (5+2sqrt5)/15, (v,v') = 5/9
+PASS axes: C on a five-fold axis (an icosahedron vertex), v and v' on three-fold axes (icosahedron face centres)
+PASS not similar to a golden rhombohedron (its three edges are not equal: |C|^2 != |v|^2)
+I edges X1, X2, X3 = ((-1/2 - 1/2*sqrt5), 0, -1) ((-1/2 - 1/2*sqrt5), 0, 1) (-1, (-1/2 - 1/2*sqrt5), 0) ; X4 (across the edge X1X2) = (-1, (1/2 + 1/2*sqrt5), 0)
+X3 + X4 = c (X1 + X2) with c = (-1/2 + 1/2*sqrt5) 
+C = lambda X1, v = mu (X1+X2+X3), v' = mu (X1+X2+X4):  lambda = (1/2 + 1/10*sqrt5)  mu = (3/2 - 1/2*sqrt5)  mu' = (3/2 - 1/2*sqrt5)
+PASS Q5 relation: D edges = (lambda X1, mu(X1+X2+X3), mu((1+c)(X1+X2) - X3)) with lambda, mu, c in Q(sqrt5)
+PASS det(C, v, v') = -lambda mu^2 (2 + c) det(X1, X2, X3)  ratio (-1/2 + 1/10*sqrt5)
+volume ratio |det D| / |det I| (these coordinates) = 0.276393202250021 = (-1/2 + 1/10*sqrt5)
+PASS CONTROL C/O: C piece edges = (F, X1+X2+X3, X1+X2+X4) with X = octahedron vertices, X3 + X4 = 0 (c = 0)
+PASS CONTROL C/O: the O piece's parallelepiped is a cube (edges equal and orthogonal)
+PASS I piece's parallelepiped is the prolate golden rhombohedron: equal edges, cos = +1/sqrt5
+
+--- zonohedra: cells similar to the D parallelepiped (fine zonotopal tilings: one cell per independent triple) ---
+PASS star sizes: 6 five-fold, 10 three-fold, 15 two-fold axes
+  golden zonohedra on n five-fold axes, n = 3..6 (prolate rhombohedron, Bilinski RD, rhombic icosahedron, triacontahedron), every subset: D-similar cells 0 (of 160 cells over 42 zonohedra)
+PASS no D cell in: golden zonohedra on n five-fold axes, n = 3..6
+  Kepler rhombic dodecahedron (4 three-fold axes of an inscribed cube): D-similar cells 0 (of 4 cells over 1 zonohedra)
+PASS no D cell in: Kepler rhombic dodecahedron
+  zonohedron on the 10 three-fold axes (90 faces): D-similar cells 0 (of 120 cells over 1 zonohedra)
+PASS no D cell in: zonohedron on the 10 three-fold axes
+  zonohedron on the 15 two-fold axes: D-similar cells 0 (of 385 cells over 1 zonohedra)
+PASS no D cell in: zonohedron on the 15 two-fold axes
+  6 five-fold + 15 two-fold: D-similar cells 0 (of 1200 cells over 1 zonohedra)
+PASS no D cell in: 6 five-fold + 15 two-fold
+  10 three-fold + 15 two-fold: D-similar cells 0 (of 2140 cells over 1 zonohedra)
+PASS no D cell in: 10 three-fold + 15 two-fold
+  6 five-fold of length r (dodecahedron face centres) + 10 three-fold of length R (vertices): 30 D cells of 500
+PASS the mixed 16-axis zonohedron (face-centre and vertex vectors of the dodecahedron) has exactly 30 D cells = 60 D pieces
+PASS with the five-fold vectors at the icosahedron length instead, no D cell (the length ratio r/R is forced)  (0)
+
+=== Q2 / Q6: bodies of 60 D, 20 I, 24 C, 8 O pieces and their hulls ===
+D body: hull = 32 faces {3: 20, 10: 12} (face size: count), 60 vertices, 90 edges
+PASS D: every piece vertex inside the 32 candidate planes, and every vertex of that polytope is a piece vertex => hull exact
+I body: hull = 32 faces {5: 12, 6: 20} (face size: count), 60 vertices, 90 edges
+PASS I: every piece vertex inside the 32 candidate planes, and every vertex of that polytope is a piece vertex => hull exact
+C body: hull = 14 faces {3: 8, 8: 6} (face size: count), 24 vertices, 36 edges
+PASS C: every piece vertex inside the 14 candidate planes, and every vertex of that polytope is a piece vertex => hull exact
+O body: hull = 14 faces {4: 6, 6: 8} (face size: count), 24 vertices, 36 edges
+PASS O: every piece vertex inside the 14 candidate planes, and every vertex of that polytope is a piece vertex => hull exact
+D hull edge lengths^2: {'4/9': 60, '(2/3 - 2/9*sqrt5)': 30}
+PASS D hull = dodecahedron with each vertex cut by the plane through the 1/3 points of its three edges: 12 decagons + 20 triangles
+PASS decagon sides alternate a/3 (30 middle thirds of the dodecahedron edges) and phi a/3 (60 = the triangle sides): not the Archimedean truncated dodecahedron
+  (Archimedean truncation needs the cut at 1/(2+phi) = (1/2 - 1/10*sqrt5) of the edge, here 1/3)
+PASS I hull = the Archimedean truncated icosahedron (vertex set = 1/3 x the standard even permutations of (0,1,3phi), (1,2+phi,2phi), (phi,2,2phi+1))
+PASS CONTROL O: hull = truncated octahedron (6 squares + 8 hexagons, all edges equal)
+PASS CONTROL C: hull = cube cut at the 1/3 points of the edges: 6 octagons + 8 triangles, sides 2/3 and 2sqrt2/3 alternating (not Archimedean)
+
+--- volumes and pits (exact) ---
+  D: 12 pits at the face centre corners (5 pieces meet): volume (5/162 + 1/162*sqrt5) = 0.044667086
+  D: 20 pits at the vertex corners (6 pieces meet): volume 8/405*sqrt5 = 0.044169244
+  D: hull volume (250/27 + 182/81*sqrt5) = 14.283510764; body (80/9 + 16/9*sqrt5) = 12.864120849
+PASS D: hull - body = sum of the pits exactly
+  I: 12 pits at the vertex corners (5 pieces meet): volume (5/162 + 1/54*sqrt5) = 0.072272864
+  I: hull volume (250/27 + 86/27*sqrt5) = 16.381549854; body (80/9 + 80/27*sqrt5) = 15.514275489
+PASS I: hull - body = sum of the pits exactly
+  C: 6 pits at the face centre corners (4 pieces meet): volume 4/81 = 0.049382716
+  C: 8 pits at the vertex corners (6 pieces meet): volume 2/81 = 0.024691358
+  C: hull volume 616/81 = 7.604938272; body 64/9 = 7.111111111
+PASS C: hull - body = sum of the pits exactly
+  O: 6 pits at the vertex corners (4 pieces meet): volume 0 = 0.000000000
+  O: hull volume 32/27 = 1.185185185; body 32/27 = 1.185185185
+PASS O: hull - body = sum of the pits exactly
+PASS CONTROL O: body = hull (no pits): 8 O pieces ARE the truncated octahedron
+PASS I: pits only at the 12 vertices (the 20 hexagons are the pieces' own outer faces)
+  D: body / hull = (5112/4961 - 288/4961*sqrt5) = 0.900627
+  I: body / hull = (320/319 - 8/319*sqrt5) = 0.947058
+  C: body / hull = 72/77 = 0.935065
+D face-centre pit: a pentagonal pyramid, apex 2C/3, depth r/3 under the face plane; D vertex pit: tip 2v/3 under the hull triangle
+  vertex pit: squared heights along v: triangle plane (41/27 + 4/9*sqrt5) tip 4/3 -> depth 0.43033148291193535
+PASS D hull and I hull are NOT polar duals: faces 32 vs 32, vertices 60 vs 60 (duals swap faces and vertices)
+PASS C hull and O hull are NOT polar duals: faces 14 vs 14, vertices 24 vs 24 (duals swap faces and vertices)
+
+=== Q6: the family of solids with the 12 five-fold + 20 three-fold face planes (C60 directions) ===
+  dodecahedron                     support ratio^2 (five-fold / three-fold distance)^2 = (1/3 + 2/15*sqrt5) = 0.631476; ratio 0.794654; faces {5: 12}
+  D hull                           support ratio^2 (five-fold / three-fold distance)^2 = (459/961 + 594/4805*sqrt5) = 0.754053; ratio 0.868362; faces {10: 12, 3: 20}
+  icosidodecahedron                support ratio^2 (five-fold / three-fold distance)^2 = (3/2 - 3/10*sqrt5) = 0.829180; ratio 0.910593; faces {5: 12, 3: 20}
+  I hull = truncated icosahedron   support ratio^2 (five-fold / three-fold distance)^2 = (13/3 - 22/15*sqrt5) = 1.053767; ratio 1.026532; faces {5: 12, 6: 20}
+  icosahedron                      support ratio^2 (five-fold / three-fold distance)^2 = (15 - 6*sqrt5) = 1.583592; ratio 1.258409; faces {3: 20}
+PASS ordering of the support ratio: dodecahedron < D hull < icosidodecahedron < truncated icosahedron < icosahedron
+PASS the truncated icosahedron is canonical: all 90 edges at one distance from the centre (midsphere)
+PASS the D hull is not canonical: its edges lie at two distances  [2.549363545555462, 2.618033988749895]
+  => D hull lies on the truncated-DODECAHEDRON side of the icosidodecahedron (decagons + triangles), the I hull on the C60 side
+  scale D so its three-fold support equals the TI's (k = (39/62 + 9/62*sqrt5) ): five-fold support (81/62 + 33/62*sqrt5) vs TI (11/6 + 1/2*sqrt5) -> inside, touching only the 20 hexagon planes
+  scale D so its five-fold support equals the TI's (k = (3/2 - 1/6*sqrt5) ): three-fold support (49/18 + 1/6*sqrt5) vs TI (3/2 + 1/2*sqrt5) -> sticks out through the 20 hexagon planes
+PASS Q6(b,c): no single scale gives D and I bodies the same 32 support values (ratios differ)
+--- Q6(d) control: the 6 four-fold + 8 three-fold family ---
+  cube                             support ratio^2 = 1/3 = 0.333333; faces {4: 6}
+  C hull                           support ratio^2 = 27/49 = 0.551020; faces {8: 6, 3: 8}
+  cuboctahedron                    support ratio^2 = 3/4 = 0.750000; faces {4: 6, 3: 8}
+  O hull = truncated octahedron    support ratio^2 = 4/3 = 1.333333; faces {4: 6, 6: 8}
+  octahedron                       support ratio^2 = 3 = 3.000000; faces {3: 8}
+PASS CONTROL: cube < C hull < cuboctahedron < truncated octahedron < octahedron (same pattern as D, I)
+
+=== Q6(e): cones from the centre over symmetric regions of the truncated icosahedron ===
+  face cone (over one hexagon + three fifths of pentagons) = TI cap cone(X1,X2,X3): 7 faces {6: 1, 3: 3, 5: 3} 10 vertices
+PASS Q6(e) the face-cone piece is a heptahedron with 3 triangles, 3 pentagons, 1 hexagon, 10 vertices (the DICTO Heptahedron's face vector)
+PASS Q6(e) 20 congruent copies fill the truncated icosahedron exactly: 20 x volume = TI volume  (25/54 + 43/270*sqrt5) x 20 = (250/27 + 86/27*sqrt5)
+PASS Q6(e) the face-cone piece contains the I piece (DICTO Heptahedron)
+PASS Q6(e) face-cone piece = I piece + three fifths of a pentagonal pit (pits filled)
+  its corner cut at X: plane perpendicular to OX through the 1/3 points of the two outer edges; meets OX at t X with t = (2/3 + 1/15*sqrt5) = 0.8157378651666526 (the DICTO rule cuts at t = 2/3)
+PASS t = (2 + 1/sqrt5)/3
+PASS Q4: the flat face-cone piece has NO parallel faces, so it is not half of any parallelepiped (a 7-faced half keeps all 6 faces: 3 parallel pairs)
+PASS the face-cone piece has the three mirrors of its face (normals X_i - X_j; vertex set kept): 20 direct copies, no mirror images needed  (it is TI cap the cone over an icosahedron face; the rotation group of order 60 is transitive on the 20 faces)
+PASS other C60-type member (pentagon depth x 97/100): body {5: 12, 6: 20}; face-cone piece {3: 3, 6: 1, 5: 3}; 20 x piece = body
+PASS other C60-type member (pentagon depth x 103/100): body {5: 12, 6: 20}; face-cone piece {3: 3, 6: 1, 5: 3}; 20 x piece = body
+PASS CONTROL: TO cap octant = the O piece itself (same 10 vertices), 7 faces
+PASS each TI vertex: one pentagon + two hexagons
+  vertex cone (centre + 1/5 pentagon + two 1/6 hexagons): 6 faces {4: 6} ; 60 x volume = TI: True
+PASS Q6(e) vertex cone has 6 faces (not a heptahedron); 60 copies fill the TI
+PASS Q6(e) its half (cut by the mirror through the vertex) has 5 faces; 120 fill the TI  {4: 3, 3: 2}
+PASS Q6(e) the D-type cone (over a five-fold and two adjacent three-fold axes) in the TI: 60 fill it  faces 6 {4: 6}
+PASS flat D piece (D hull cap cone(C,v,v')): 60 fill the D hull  faces 6 {5: 2, 3: 2, 4: 2}
+PASS CONTROL flat C piece (C hull cap cone(F,v,v')): 24 fill the C hull  faces 6 {5: 2, 3: 2, 4: 2}
+
+=== Q3: cluster centres forced by the parallelepiped pairing ===
+  D: the 60 translations t = (2/3)(A+B+C) to the partner clusters span a Z-module of rank 6 over Q
+PASS D: rank 6 > 3 -> the forced cluster centres are dense -> impossible
+  I: the 20 translations t = (2/3)(A+B+C) to the partner clusters span a Z-module of rank 6 over Q
+PASS I: rank 6 > 3 -> the forced cluster centres are dense -> impossible
+  C: the 24 translations t = (2/3)(A+B+C) to the partner clusters span a Z-module of rank 3 over Q
+     lattice covolume 8/27; body volume 64/9; density of clusters on this lattice = 24
+     C: density 24 > 1: clusters on the forced lattice overlap -> no such tiling for C either
+  O: the 8 translations t = (2/3)(A+B+C) to the partner clusters span a Z-module of rank 3 over Q
+     lattice covolume 32/27; body volume 32/27; density of clusters on this lattice = 1
+PASS CONTROL O: rank 3, a lattice (bcc), cluster density exactly 1: the truncated-octahedron tiling
+--- lemma: two convex pieces making a parallelepiped are the M2a halves (parallel faces of each piece) ---
+PASS D piece: 7 faces; parallel face pairs = 3 (pentagon || triangle each); the hexagon parallel to none  [(5, 3), (5, 3), (5, 3)]
+PASS I piece: 7 faces; parallel face pairs = 3 (pentagon || triangle each); the hexagon parallel to none  [(5, 3), (5, 3), (5, 3)]
+PASS C piece: 7 faces; parallel face pairs = 3 (pentagon || triangle each); the hexagon parallel to none  [(5, 3), (5, 3), (5, 3)]
+PASS O piece: 7 faces; parallel face pairs = 3 (pentagon || triangle each); the hexagon parallel to none  [(5, 3), (5, 3), (5, 3)]
+
+=== Q4: dihedral angle at O of the golden tetrahedra (spherical-triangle angle) ===
+  prolate (I piece): cos^2 of the dihedral at edge OX = (3/8 - 1/8*sqrt5); sign 1 -> 72.0000 deg
+  oblate: cos^2 of the dihedral at edge OX = (3/8 + 1/8*sqrt5); sign -1 -> 144.0000 deg
+PASS prolate: dihedral 72 deg exactly (cos^2 = (3-sqrt5)/8, cos > 0)
+PASS oblate: dihedral 144 deg exactly (cos^2 = (3+sqrt5)/8, cos < 0)
+
+elapsed 30.5 s
+FINAL ok

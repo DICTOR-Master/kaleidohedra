@@ -8198,6 +8198,13 @@
     "goes_to": "#141 Goldberg Revisited Part VI next version (Sections 4.4 and 6: the tiling of 74-74 is no longer open)",
     "date": "2026-12-30",
     "status": "waiting (Lean theorem not written; drawing not matched)"
+   },
+   {
+    "result": "Dodecahedron and icosahedron DICTO Heptahedra, the link like the cube-octahedron one (DICTO 30 Dec 2026; exact in Q(sqrt5), 71 checks, C/O control throughout): (1) the D parallelepiped is spanned by one five-fold and two three-fold axes, exactly C = lambda X1, v = mu(X1+X2+X3), v' = mu(phi X1 + phi X2 - X3) on the I piece's edges (one golden edge + the long diagonals of two prolate rhombohedra), as the C piece is (F, X1+X2+X3, X1+X2+X4) on the octahedron; it is a cell of no golden zonohedron, only of the 16-vector zonohedron on the dodecahedron's face-centre and vertex vectors (30 cells); (2) 60 D pieces: hull = dodecahedron cut at the 1/3 points of its edges (12 decagons + 20 triangles, not Archimedean), 12 face-centre and 20 vertex pits; on the truncated-dodecahedron side of the 32-direction (C60) family, the I hull (canonical C60) on the other side; C hull : TO = D hull : C60; (3) the same pieces grouped into parallelepipeds and into clusters in one filling is impossible for D and I (cluster centres forced into a rank-6 module, dense) and for C (density 24), possible only for O (bcc); (4) no golden half builds the D body (72/144 deg angles); (5) one type of heptahedron (3 triangles, 3 pentagons, 1 hexagon), the I piece with its pits filled (corners cut perpendicular to the axis at t = (2+1/sqrt5)/3), 20 direct copies, fills the canonical C60 exactly and flat, as 8 half cubes fill the truncated octahedron; the 60 vertex cones (6 faces) and 120 halves (5 faces) are not heptahedra. Open: whether that flat piece fills space alone (Dehn invariant nonzero only on numerical evidence)",
+    "study": "2026-12-30-dodeca-icosa-heptahedra",
+    "goes_to": "not placed yet (DICTO to say); candidate: the DICTO Heptahedra thread (#135/#136 line)",
+    "date": "2026-12-30",
+    "status": "waiting"
    }
   ]
  },
