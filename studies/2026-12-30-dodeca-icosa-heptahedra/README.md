@@ -362,6 +362,65 @@ Goldberg 1974, Sommerville 1922 (space-filling tetrahedra); Kabai (demonstration
 solids into n flat face-cone pieces with corners cut square to the axes: not found in the sources checked. Credit: the half
 cube and the truncated octahedron (Goldberg 1978; Steinhaus lead), Debrunner 1980, Dehn 1901, Niven.
 
+### PRIOR ART: FLAT PIECES (30 Dec)
+
+PURPOSE. DICTO, 30 Dec: "the flat five seem like some of the shapes may be not found?!" A fuller search than the paragraph
+above (which had two library queries): 8 library queries, 6 web searches, the Goldberg papers read in the library, and a grep of
+DICTO's own papers. Absence from these sources is not a claim that a shape is new.
+
+VERDICTS.
+
+| shape | verdict | where |
+|---|---|---|
+| O, flat piece = half cube; 8 fill the truncated octahedron | KNOWN | Goldberg 1978, 7-XVII "ungulated triangular pyramid, 1/2 of rhombohedron" (library PDF, p. 178); eight half cubes make the truncated octahedron: #126 text line 49 cites it as known [4]; 1/8 of the truncated octahedron cut by the three coordinate planes |
+| T, 7 faces; 4 fill the truncated tetrahedron | NOT FOUND IN THE SOURCES CHECKED | nearest: #126 l.49 (the four T DICTO Heptahedra make the triakis truncated tetrahedron, with bumps; a different cut, t = 2/3, not 5/9); #78 Prop. 1 (the truncated tetrahedron's whole hexagonal pyramid, radial cuts, 7 faces but 6 triangles + 1 hexagon) |
+| I, C60 Heptahedron; 20 fill the truncated icosahedron | NOT FOUND IN THE SOURCES CHECKED | nearest: #78 (TI Star) Prop. 1, text line 32: the TI's hexagonal pyramid = the Cleo-Icos with its corners cut off by planes through the centre (not square to the axis); the C60 Heptahedron is that pyramid plus three fifths of pentagonal pyramids. #126 l.49: twenty I DICTO Heptahedra make the pitted truncated icosahedron. One lead NOT resolved: Kabai and Berczi, "Polyhedra Assembled from 20 Parts" (Wolfram Demonstrations, Sept 2007): 20 congruent parts build the rhombic triacontahedron "and other polyhedra with icosahedral symmetry"; the page is drawn by script and its snapshots could not be read here, so whether the truncated icosahedron is among them is unchecked |
+| C at 1/3, 9 faces; 6 fill the cube cut at 1/3 | NOT FOUND IN THE SOURCES CHECKED | Goldberg 1982 (space-filling enneahedra 9-I to 9-VIII) lists only space fillers; this piece has Dehn != 0, so it cannot be there, and none of his descriptions is it |
+| C at the Archimedean depth; 6 fill the truncated cube | NOT FOUND IN THE SOURCES CHECKED | Wikipedia "Truncated cube" gives only the cube + 6 square cupolae + 8 tetrahedra dissection |
+| D at 1/3, 11 faces; 12 fill the dodecahedron cut at 1/3 | NOT FOUND IN THE SOURCES CHECKED | — |
+| D at the Archimedean depth; 12 fill the truncated dodecahedron | NOT FOUND IN THE SOURCES CHECKED | — |
+| Dehn invariants of the flat T, C (both), I, D (both) pieces, all != 0, so none fills space | NOT FOUND IN THE SOURCES CHECKED | the inputs are KNOWN: Dehn invariants of the Archimedean solids (Conway-Radin-Sadun 1999, Table 3; Wikipedia "Dehn invariant"); Debrunner 1980. #117 (Dehn packets) and its blueprint treat whole centre pyramids against the truncated icosahedron and dodecahedron, not these pieces. The flat O piece's Dehn = 0 and its tiling are KNOWN (Goldberg 1978) |
+
+The whole face pyramids of the Platonic solids (#44) and of the truncated icosahedron and truncated tetrahedron (#78) are in
+DICTO's earlier papers; the flat pieces are cut differently (square to the corner axes), so they are not those pieces.
+
+SOURCES CHECKED.
+- Library (ask-library, 8 calls: one spent on a help flag, 7 queries): "pyramids from the centre over each face dissect an
+  Archimedean solid into congruent pieces"; "truncated tetrahedron dissected into four congruent pieces"; "truncated icosahedron
+  C60 dissected into twenty congruent pieces"; "truncated cube dissected into six pieces from the centre over the octagons";
+  "truncated dodecahedron dissected into twelve pieces decagon pyramids"; "Goldberg space-filling heptahedra and convex polyhedra
+  that fill space"; "face pyramids of Archimedean solids volume and Dehn invariant". Returned: Torquato-Jiao 2009 (dense packings
+  of the Platonic and Archimedean solids); Koca et al. 2020 (Mosseri-Sadoc tiles; icosahedral tilings); Al-Siyabi-Koca-Koca 2020;
+  Kepler 1619 p. 271 and p. 89; Pacioli 1509; Durer 1525 p. 158; Boole Stott 1900; Frettloh 2011; Koskinen 2011; Kramer 1982
+  (link only); Richter-Gebert 2026 ("An almost trivial observation about the icosahedron"); "Space-filling tetrahedra",
+  "Three infinite families of tetrahedral space-fillers", "Which tetrahedra fill space?"; Goldberg 1937; Grunbaum 2010;
+  Lagarias-Zong 2012; Duval 2022 (symmetric pyramids, trivial Dehn invariant); Dehn invariants of the Bricard octahedra;
+  Conway-Radin-Sadun 1999 pp. 8, 14; Hynd 2023; Fedorov 1885 ch. 13 (notes); Wikipedia "Goldberg polyhedron", "Rhombic
+  dodecahedron", "Tetrahedral-octahedral honeycomb". None gives any of the flat pieces.
+- Goldberg's papers in the library, text searched for truncated solids, centres and pyramids: 1976 (several new space-filling
+  polyhedra), 1978 (heptahedra; table read, 7-XVII and 7-XXI, 7-XXII "of truncated octahedron"), 1979 (more than twelve
+  faces), 1980 (overlooked space fillers), 1982 (enneahedra, 9-III to 9-VIII read). Only space fillers appear in them, so of the
+  flat pieces only O could, and does (7-XVII).
+- Web (6 searches): truncated tetrahedron into four congruent pieces; polyhedral cone dissection of the truncated icosahedron
+  into 20; Wolfram Demonstrations truncated octahedron into eight / Steinhaus; truncated cube into six; truncated dodecahedron
+  into twelve; Dehn invariants of the truncated solids. Pages returned: Wikipedia "Truncated tetrahedron", "Truncated cube",
+  "Truncated octahedron", "Truncated dodecahedron", "Truncated icosahedron", "Dehn invariant", "Space-filling polyhedron";
+  MathWorld "Truncated icosahedron", "Truncated dodecahedron", "Space-filling polyhedron", "Polyhedron dissection"; Wolfram
+  Demonstrations: "Dividing a Regular Tetrahedron into Four Congruent Pieces", "Dissection of Four Rhombic Dodecahedra into a
+  Truncated Tetrahedron and a Tetrahedron", "Dissection of Two Truncated Octahedra into a Cube" (Paterson 1988, Hanegraaf),
+  "Dissecting a Truncated Octahedron to a Rectangular Solid", "Dissection of a Truncated Octahedron into Hexagonal Skew Prisms
+  and Parallelepipeds", "Space-Filling Polyhedra Based on a Truncated Octahedron", "Polyhedra Assembled from 20 Parts" (Kabai,
+  Berczi 2007; the lead above), "Sixty Truncated Icosahedra", "Dissection of Truncated Icosidodecahedron"; Hill / Sydler /
+  Schobi tetrahedral dissections (arXiv 0710.3857). None gives the flat pieces; no web source names Steinhaus for the eight
+  half cubes (the attribution stays to secondary sources, as before).
+- DICTO's papers (grep of all 373 paper HTML files in papers/, tag-stripped): #44 Aristotle's Pyramid (whole face pyramids,
+  text lines 19, 25); #28 Hecatodihedron (tih/: pyramids raised on the TI's hexagons, outwards); #78 TI Star (spiked-ti/, Prop.
+  1, line 32); #126 DICTO Heptahedra (line 49, the bodies; Section 6, Archimedean pieces by the (O, face centre, v, v') rule);
+  #130 Heptahedra Lattices (truncated octahedron cells only); centre pyramids paper (2026-12-09, line 335, truncated octahedron
+  as a test cell only); heptahedra counts paper (2026-12-24: no truncated solid); #117 Dehn packets and its blueprint. The
+  draft From Cube to C60 (2026-12-30-heptahedra-ladder, unpublished, the paper this study feeds) has the C60 Heptahedron; it
+  is not an earlier paper.
+
 ## Sources checked
 
 Library (ask-library, three queries): Grunbaum 2010 (Bilinski dodecahedron, zonohedra); Senechal 2004 (golden rhombohedra,
