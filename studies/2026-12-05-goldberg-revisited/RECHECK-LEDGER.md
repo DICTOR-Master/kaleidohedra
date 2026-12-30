@@ -887,3 +887,7 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
 - Mistake: on 30 Dec I told DICTO "the tetrahedron heptahedra match MgCu2 (C15) exactly". The crystal study (studies/2026-12-29-heptahedra-pyramids, README (a), line "piece of the brief (#126 Theorem 1)") proves it for the piece of #126's Theorem 1 cut from the REGULAR tetrahedron's cone (the regular heptahedron of Conway and Torquato), not for #126's tetrahedron body piece (centre to face), which is flatter.
 - Found by: the counts-paper review (31 Dec), whose Remark 1 now says so.
 - Resolved: counts paper Remark 1 states the exact scope (eae4490c7); DICTO told in chat 31 Dec; any OEIS comment will name the regular heptahedron.
+
+## 31 Dec 2026 01:00 — local python3 started by an agent (rule: no compute on the interface machine)
+- Slip: the From Cube to C60 Lean pass 3 agent started `python3 -` locally; it waited on stdin, ran nothing, and was stopped. All computation ran on the compute host.
+- Guard: every agent brief already says "No python3 locally"; repeat it as the first line of compute briefs.
