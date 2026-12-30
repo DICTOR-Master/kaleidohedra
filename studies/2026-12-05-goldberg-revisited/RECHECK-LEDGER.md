@@ -851,3 +851,5 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
   the harness; stopped at once (no result used). Two foreground host runs (about 3.5 min, under `timeout 300`) were likewise moved
   to the background by the harness after 3 min and waited for; nothing else ran meanwhile. One `pkill -f` pattern matched its own
   ssh shell again (exit 255; no process of the study was running); later checks used bracketed `pgrep` patterns.
+
+- 2026-12-30 20:40 MISREAD: DICTO's "corner variants" (heptahedra grown from a corner, study 2026-12-21-heptahedra-any-apex, his 21 Dec name) read by me as the corner-cut slider family. He corrected by pasting his render caption. Resolved: paper drafted on the right family (papers/2026-12-30-heptahedra-corner-variants); the corner-cut gap agent rescoped as a T3 follow-up, no paper. Guard: grep the studies for his exact words before reading a term.
