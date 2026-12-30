@@ -1,5 +1,7 @@
 # Names audit: the heptahedra and their neighbours (30 December 2026)
 
+> **DECIDED 30 Dec 2026 (DICTO, 1a):** decision B1 is settled: the flat C60 piece is the **C60 Heptahedron** (replaces Cleo-IcosF; applied in the From Cube to C60 draft, 605e17f8f). Decisions B2 to B14 are still open.
+
 Asked by DICTO, 30 Dec 2026: "the Cleo-Icos is a tetrahedron; the heptahedron is just called the DICTO Icosahedron Heptahedron … maybe we need to clarify all names".
 
 This is a read-only audit: nothing was changed anywhere except this file.
