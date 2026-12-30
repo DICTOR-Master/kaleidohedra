@@ -53,3 +53,20 @@ open HeptahedraLadder
 #print axioms Flat.dehn_flatT_ne_zero
 #print axioms Flat.dehn_flatC
 #print axioms Flat.dehn_flatC_ne_zero
+-- Theorem 1: exactly four free-diagonal tilings are face-to-face
+#print axioms F2F.endUp_mem
+#print axioms F2F.eq_endUp
+#print axioms F2F.endUp_eq_endLow_iff
+#print axioms F2F.combF2F_iff
+#print axioms F2F.combF2F_ncard
+#print axioms F2F.pat_eq_shift
+#print axioms F2F.ends_subset_B_iff
+#print axioms F2F.ends_subset_shift_B_iff
+#print axioms F2F.piece_zero_eq_Q
+#print axioms F2F.endpoint_of_faces
+#print axioms F2F.neighbour_iff
+#print axioms F2F.pat_isFaceToFace
+#print axioms F2F.isFaceToFace_iff_combF2F
+#print axioms F2F.isFaceToFace_iff
+#print axioms F2F.theorem1_ncard
+#print axioms F2F.theorem1_eq
