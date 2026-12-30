@@ -25,6 +25,8 @@ Coordinates: icosahedron vertices = cyclic permutations of (0, +-1, +-phi). Dode
 (0, +-phi, +-1/phi), so each dodecahedron face faces an icosahedron vertex (dual alignment, checked). Octahedron +-e_i;
 cube (+-1, +-1, +-1).
 
+> **Name (DICTO decision 1a, 30 Dec 2026):** the flat C60 piece is the **C60 Heptahedron**; earlier sections call it Cleo-IcosF, his name from earlier the same day.
+
 ## Q1. The D parallelepiped
 
 PROVED. The tetrahedron is O, C (face centre), v, v' (adjacent vertices of that face). Example:
