@@ -15449,11 +15449,11 @@
     "last_looked": "2026-12-29 (one-parameter families step)"
    },
    {
-    "what": "Archimedean caps: four Dehn-zero cap solids undecided for space filling (caps.json rows 10, 11, 13 cube three-caps, 53 truncated-tetrahedron four-cap). Decided: row 8 does not fill space (length balance 29 Dec; forced neighbours 30 Dec); row 50 fills space (known, Damasceno-Engel-Glotzer 2012); row 75 does not (b3bf92fee); row 12 does not (10ef6cbdd, a cube face no tile can lie across); row 9 does not (b42490b77: copies forced into parallel alternating columns of S and -S, leaving a cube-sized hole at every third site; S, -S and the cube together tile space). Obstacle for the four: 90, 70.53 or 109.47 degree edges allow sliding partial face contacts; needs a corona enumeration with sliding contacts. Row 13 forced patch 45 tiles; row 53 consistent patch 33 tiles",
+    "what": "Archimedean caps: two Dehn-zero cap solids undecided for space filling (caps.json rows 10, 11: the cube with three caps in a mirror plane, right prisms of height e over a hexagon / heptagon). Decided 29-30 Dec: does NOT fill space rows 8, 9, 12, 13, 53, 75 (exact local obstructions: 75 b3bf92fee, 12 10ef6cbdd, 9 b42490b77, 13 and 53 2f2ee4e30 with a new corner lemma); FILLS SPACE row 50 (known, Damasceno-Engel-Glotzer 2012). Obstacle for 10, 11: no anchor face or lemma corner; side neighbours slide along the axis edges. Lead: plane tilings of the base polygon (convex heptagons never tile the plane; hexagon: Reinhardt types)",
     "where": "studies/2026-12-28-archimedean-stretches (README \"Tiling tests of the cap leads\", \"Not done\")",
     "since": "2026-12-29 (Claude, from the caps step of 29 Dec)",
     "why": "every necessary test passes (edge configurations, length balance, prism sections, angle bound, honeycomb search to period index 40); no general method decides whether one polyhedron tiles space",
-    "unpark_when": "a corona enumeration with sliding (interval) contacts is written",
+    "unpark_when": "the base-polygon lead is checked, or a sliding-contact enumeration is written",
     "last_looked": "2026-12-30"
    },
    {
