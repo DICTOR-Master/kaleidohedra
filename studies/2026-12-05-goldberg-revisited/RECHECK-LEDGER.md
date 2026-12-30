@@ -855,3 +855,5 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
 - 2026-12-30 20:40 MISREAD: DICTO's "corner variants" (heptahedra grown from a corner, study 2026-12-21-heptahedra-any-apex, his 21 Dec name) read by me as the corner-cut slider family. He corrected by pasting his render caption. Resolved: paper drafted on the right family (papers/2026-12-30-heptahedra-corner-variants); the corner-cut gap agent rescoped as a T3 follow-up, no paper. Guard: grep the studies for his exact words before reading a term.
 
 - 2026-12-30 21:22 UNASKED CONTENT: corner-variants draft carried PET-bottle material (one-bottle-length theorem, node A, PET build) because my brief said to include it; DICTO had not asked. Resolved: removed by agent, figure 3 re-rendered, reprinted. Guard: briefs list only his named content; extras offered by number (memory feedback-no-unasked-side-material).
+
+- 2026-12-30 21:25 LOCAL PYTHON SLIP (mine): a stray `python3 -c 1` ran on the local machine inside a shell edit command (no output, no effect). Rule: no python3 locally ever. Guard: no python3 in local shell lines; text edits with perl/sed only.
