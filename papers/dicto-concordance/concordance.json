@@ -15449,11 +15449,11 @@
     "last_looked": "2026-12-29 (one-parameter families step)"
    },
    {
-    "what": "Archimedean caps: six Dehn-zero cap solids undecided for space filling (caps.json rows 9-13 cube three-caps, 53 truncated-tetrahedron four-cap). Decided: row 8 excluded by length balance 29 Dec; row 50 fills space 30 Dec (known, Damasceno-Engel-Glotzer 2012); row 75 does not fill space 30 Dec (b3bf92fee: every edge 109.47+125.26+125.26 forces face to face, unique neighbours across T and N faces force 82 tiles, every candidate across the other 9 faces overlaps; exact interior points). Isohedral face-to-face class has no tiling for 9-13, 53 (471553b22) but misses real tilings",
+    "what": "Archimedean caps: five Dehn-zero cap solids undecided for space filling (caps.json rows 9, 10, 11, 13 cube three-caps, 53 truncated-tetrahedron four-cap). Decided: row 8 does not fill space (length balance 29 Dec; second proof by forced neighbours 30 Dec); row 50 fills space (known, Damasceno-Engel-Glotzer 2012); row 75 does not fill space (30 Dec, b3bf92fee); row 12 does not fill space (30 Dec, 10ef6cbdd: cube face x = 1 has four 112.21 degree edges, no tile can lie across it). Obstacle for the five: 90, 70.53 or 109.47 degree edges allow sliding partial face contacts; needs a corona enumeration with sliding contacts. Row 9 forced into columns S + k(1,1,1); row 13 forced patch 45 tiles; row 53 consistent patch 33 tiles",
     "where": "studies/2026-12-28-archimedean-stretches (README \"Tiling tests of the cap leads\", \"Not done\")",
     "since": "2026-12-29 (Claude, from the caps step of 29 Dec)",
     "why": "every necessary test passes (edge configurations, length balance, prism sections, angle bound, honeycomb search to period index 40); no general method decides whether one polyhedron tiles space",
-    "unpark_when": "the queued index-60 honeycomb search for row 50 ends (scripts/queue_families.sh), a corona (Heesch) search for a single convex solid exists, or DICTO asks for one of the eight",
+    "unpark_when": "a corona enumeration with sliding (interval) contacts is written",
     "last_looked": "2026-12-30"
    },
    {
