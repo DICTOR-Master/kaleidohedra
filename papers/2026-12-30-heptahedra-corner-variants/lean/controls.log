@@ -1,4 +1,5 @@
 p00 (Counts, unchanged copy): accepted, as expected
+p01 (KCcornerb, unchanged copy): accepted, as expected
 c01 (Counts): rejected, as expected
 c02 (Counts): rejected, as expected
 c03 (Counts): rejected, as expected
@@ -11,3 +12,12 @@ c09 (Shared): rejected, as expected
 c10 (Shared): rejected, as expected
 c11 (TetraCorner): rejected, as expected
 c12 (Fan): rejected, as expected
+c13 (SolidT): rejected, as expected
+c14 (SolidT): rejected, as expected
+c15 (SolidT): rejected, as expected
+c16 (SolidC): rejected, as expected
+c17 (SetData): rejected, as expected
+c18 (KCcornerb): rejected, as expected
+c19 (KCcornerb): rejected, as expected
+c20 (KCcornerb): rejected, as expected
+c21 (Check4): rejected, as expected

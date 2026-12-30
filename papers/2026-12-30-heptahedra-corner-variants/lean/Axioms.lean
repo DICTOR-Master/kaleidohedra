@@ -5,6 +5,10 @@ import CornerVariants.Corollary2
 import CornerVariants.Counts
 import CornerVariants.Shared
 import CornerVariants.TetraCorner
+import CornerVariants.SetData
+import CornerVariants.Kinds
+import CornerVariants.Check4
+import CornerVariants.Kinds15
 
 -- #print axioms for every theorem and lemma of the new modules, and for #126's lemmas used (vendored).
 #print axioms CornerVariants.map_cpt
@@ -72,3 +76,112 @@ import CornerVariants.TetraCorner
 #print axioms DictoHeptahedra.half1_shift_cone
 #print axioms DictoHeptahedra.half2_shift_cone
 #print axioms DictoHeptahedra.window_cover
+
+-- The fourteen other sets (SetData, Solid*), the kind counts (Kinds, K*, Kinds15) and Check 4 (Check4).
+#print axioms CornerVariants.ind_of_det
+#print axioms CornerVariants.seg_of_planes
+#print axioms CornerVariants.local_fan
+#print axioms CornerVariants.corollary2'
+#print axioms CornerVariants.aff3
+#print axioms CornerVariants.simplex_of_simplex3
+#print axioms CornerVariants.Geo.bdd
+#print axioms CornerVariants.face_fan
+#print axioms CornerVariants.fan_set
+#print axioms CornerVariants.tri_set
+#print axioms CornerVariants.ACong.symm
+#print axioms CornerVariants.ACong.trans
+#print axioms CornerVariants.PCong.symm
+#print axioms CornerVariants.PCong.trans
+#print axioms CornerVariants.sqn_orth
+#print axioms CornerVariants.acong_pairs
+#print axioms CornerVariants.sinv_eq
+#print axioms CornerVariants.chi_eq
+#print axioms CornerVariants.det3_mulVec
+#print axioms CornerVariants.classes_unique
+#print axioms CornerVariants.prop3
+#print axioms CornerVariants.table4
+#print axioms CornerVariants.prop5
+#print axioms CornerVariants.check4
+#print axioms CornerVariants.SolidT.hZ
+#print axioms CornerVariants.SolidT.geo
+#print axioms CornerVariants.SolidT.comb
+#print axioms CornerVariants.SolidT.mid
+#print axioms CornerVariants.SolidT.corner_set
+#print axioms CornerVariants.SolidT.edge_set
+#print axioms CornerVariants.SolidT.face_set
+#print axioms CornerVariants.SolidT.corner_card
+#print axioms CornerVariants.SolidT.edge_card
+#print axioms CornerVariants.SolidT.face_card
+#print axioms CornerVariants.SolidT.corner_kinds
+#print axioms CornerVariants.SolidT.edge_kinds
+#print axioms CornerVariants.SolidT.face_kinds
+#print axioms CornerVariants.SolidT.tcomb
+#print axioms CornerVariants.check4_T_corner
+#print axioms CornerVariants.check4_T_edge
+#print axioms CornerVariants.check4_T_face
+#print axioms CornerVariants.SolidC.hZ
+#print axioms CornerVariants.SolidC.geo
+#print axioms CornerVariants.SolidC.comb
+#print axioms CornerVariants.SolidC.mid
+#print axioms CornerVariants.SolidC.corner_set
+#print axioms CornerVariants.SolidC.edge_set
+#print axioms CornerVariants.SolidC.face_set
+#print axioms CornerVariants.SolidC.corner_card
+#print axioms CornerVariants.SolidC.edge_card
+#print axioms CornerVariants.SolidC.face_card
+#print axioms CornerVariants.SolidC.corner_kinds
+#print axioms CornerVariants.SolidC.edge_kinds
+#print axioms CornerVariants.SolidC.face_kinds
+#print axioms CornerVariants.check4_C_corner
+#print axioms CornerVariants.check4_C_edge
+#print axioms CornerVariants.check4_C_face
+#print axioms CornerVariants.SolidO.hZ
+#print axioms CornerVariants.SolidO.geo
+#print axioms CornerVariants.SolidO.comb
+#print axioms CornerVariants.SolidO.mid
+#print axioms CornerVariants.SolidO.corner_set
+#print axioms CornerVariants.SolidO.edge_set
+#print axioms CornerVariants.SolidO.face_set
+#print axioms CornerVariants.SolidO.corner_card
+#print axioms CornerVariants.SolidO.edge_card
+#print axioms CornerVariants.SolidO.face_card
+#print axioms CornerVariants.SolidO.corner_kinds
+#print axioms CornerVariants.SolidO.edge_kinds
+#print axioms CornerVariants.SolidO.face_kinds
+#print axioms CornerVariants.SolidO.tcomb
+#print axioms CornerVariants.check4_O_corner
+#print axioms CornerVariants.check4_O_edge
+#print axioms CornerVariants.check4_O_face
+#print axioms CornerVariants.SolidD.hZ
+#print axioms CornerVariants.SolidD.geo
+#print axioms CornerVariants.SolidD.comb
+#print axioms CornerVariants.SolidD.mid
+#print axioms CornerVariants.SolidD.corner_set
+#print axioms CornerVariants.SolidD.edge_set
+#print axioms CornerVariants.SolidD.face_set
+#print axioms CornerVariants.SolidD.corner_card
+#print axioms CornerVariants.SolidD.edge_card
+#print axioms CornerVariants.SolidD.face_card
+#print axioms CornerVariants.SolidD.corner_kinds
+#print axioms CornerVariants.SolidD.edge_kinds
+#print axioms CornerVariants.SolidD.face_kinds
+#print axioms CornerVariants.check4_D_corner
+#print axioms CornerVariants.check4_D_edge
+#print axioms CornerVariants.check4_D_face
+#print axioms CornerVariants.SolidI.hZ
+#print axioms CornerVariants.SolidI.geo
+#print axioms CornerVariants.SolidI.comb
+#print axioms CornerVariants.SolidI.mid
+#print axioms CornerVariants.SolidI.corner_set
+#print axioms CornerVariants.SolidI.edge_set
+#print axioms CornerVariants.SolidI.face_set
+#print axioms CornerVariants.SolidI.corner_card
+#print axioms CornerVariants.SolidI.edge_card
+#print axioms CornerVariants.SolidI.face_card
+#print axioms CornerVariants.SolidI.corner_kinds
+#print axioms CornerVariants.SolidI.edge_kinds
+#print axioms CornerVariants.SolidI.face_kinds
+#print axioms CornerVariants.SolidI.tcomb
+#print axioms CornerVariants.check4_I_corner
+#print axioms CornerVariants.check4_I_edge
+#print axioms CornerVariants.check4_I_face
