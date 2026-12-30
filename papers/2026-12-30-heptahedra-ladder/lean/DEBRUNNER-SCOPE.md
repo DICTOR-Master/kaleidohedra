@@ -1,5 +1,7 @@
 # Debrunner's theorem in Lean: scope (not started)
 
+**Update, 31 December 2026:** the theorem is now proved in Lean, in the DICTO foundations project `lean-foundations/debrunner` (k-research 4f6b84433, theorem `debrunner`: `IsTiling P g → IsPoly P → dehnSet P = 0`, tilings as in Goldberg Revisited II, standard axioms only). The route below was followed, with the cancellation read as an integral over edge points. Also on 31 December the local comparator accepted this entry at da6ac1742 (Lean kernel, NanoDa, con-ron).
+
 Status, 31 December 2026: **nothing of this is formalised and no work has started.** This note sizes the job.
 
 ## What is used, and what is already in Lean
