@@ -1,0 +1,2 @@
+cube inward_n contains outward_{n-1} and lies in outward_n for all n=1..40: True
+icosahedron n where an inclusion holds: [(1, True, False)]
