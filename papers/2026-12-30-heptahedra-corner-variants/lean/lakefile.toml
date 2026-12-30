@@ -1,6 +1,6 @@
 name = "CornerVariants"
 version = "0.1.0"
-defaultTargets = ["CornerVariants"]
+defaultTargets = ["CornerVariants", "Challenge", "Solution"]
 
 [[require]]
 name = "mathlib"
@@ -14,3 +14,11 @@ globs = ["DictoHeptahedra.+"]
 [[lean_lib]]
 name = "CornerVariants"
 globs = ["CornerVariants.+"]
+
+[[lean_lib]]
+name = "Challenge"
+roots = ["Challenge"]
+
+[[lean_lib]]
+name = "Solution"
+roots = ["Solution"]

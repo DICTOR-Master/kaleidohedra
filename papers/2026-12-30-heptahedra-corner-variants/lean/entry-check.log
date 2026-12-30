@@ -1,0 +1,11 @@
+Challenge = Solution apart from proofs: ok
+Challenge: 88 theorems, 88 sorry: ok
+Challenge size: 897 lines, 65565 bytes: ok
+comparator.json = Challenge theorems: ok
+scan (sorry, native_decide, axiom): ok
+axioms: 88 of 88 within the standard three: ok
+e1: rejected, as expected
+e2: rejected, as expected
+e3: rejected, as expected
+e4: rejected, as expected (a changed Challenge statement differs from the Solution)
+ENTRY CHECK FINAL ok

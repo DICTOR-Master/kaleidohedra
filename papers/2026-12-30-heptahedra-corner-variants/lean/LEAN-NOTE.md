@@ -43,6 +43,7 @@ cone (kept corner `o`, steps `a, b, c` in any real vector space).
 | `Scr<solid>`, `…o`, `…cv<k>`, `…cov`, `…inv<k>` | Section 5 for each solid: the cones, every cone similar to its representative, the representatives' invariants (generated) |
 | `ScreenVals`, `ScreenCount` | Section 5: all 1163 cones, the counts 223 and 142, the one shared class (generated) |
 | `Body` | the body is 8/9 of the solid, from the coning and #126's `volume_cutTet` |
+| `Plain` | the forms of the Palomar entry: the piece indexed by a triple, `regCone` in coordinates, the one shared shape without the list of representatives, the numbers of cones of Section 5 |
 
 ## Paper claim → Lean name
 
@@ -135,5 +136,14 @@ corner set; c22 222 classes with mirror images apart (223 is right); c23 143 wit
 false shared pair (another cone of the octahedron from its face centre claimed similar to the tetrahedron's corner cone); c25 the shared
 class claimed at another representative; c26 similarity with mirror images apart without an even order of the base; c27 the body
 7/9 of the solid. p01, an unchanged copy of the cube's kind module KCcornerb, and p02, an unchanged copy of ScreenCount: accepted.
+
+## Palomar entry
+
+`Challenge.lean` (88 theorems with all their definitions, every proof `sorry`; Mathlib only), `Solution.lean` (the
+same word for word, each proof taken from the library through `Plain`), `comparator.json`, `SolutionAxioms.lean`
+(`solution-axioms.log`: all 88 on the standard axioms, `cone_table` on `propext` alone), `entry-check.sh`
+(`entry-check.log`: FINAL ok, four altered copies caught), `README.md`, `formalization.yaml`, `LICENSE`. The four
+vendored modules are, apart from their headers and namespace, those of #126's public Lean (repository
+`DICTOR-Master/heptahedra-carbon-cages-lean`, commit 91f9b8f). Not yet done: `lake comparator` with the three kernels.
 
 With Claude (Anthropic).

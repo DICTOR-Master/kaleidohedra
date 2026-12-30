@@ -1,0 +1,577 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+# formalization.yaml v0.4
+# Draft of 31 December 2026: not submitted; repository, paper number and DICTO DOI to be assigned.
+version: "v0.4"
+
+project:
+  name: "DICTO Heptahedra grown from any common apex: coning a convex polytope from any of its points, growth without overlap, the fifteen corner, edge-midpoint and face-centre sets of the Platonic solids, their kinds, and the one shape shared by two solids"
+  description: >-
+    A DICTO Heptahedron is a tetrahedron A, X1, X2, X3 with its three outer
+    corners cut off at a third, the corner A kept (DICTO's paper #126). This
+    entry proves: for a bounded polytope given by its face planes, any point
+    A of it and simplices covering the faces not containing A, in any
+    dimension, the simplices from A cover the polytope, and with disjoint
+    relative interiors on each face and no simplex of a face on another face
+    not containing A their cones have disjoint interiors; growth from any
+    common apex: for tetrahedra with a common corner A, independent steps
+    and disjoint cone interiors, the moved and turned pieces of #126 never
+    overlap and the filled build of depth d contains each cone tetrahedron
+    scaled by 2(d + 1)/3 about A (Theorem 1), so for a convex polytope
+    (Corollary 2, with its stated hypotheses) the build contains the polytope
+    so scaled; the counts (d + 1)^2 N per whole shell and
+    N (d + 1)(d + 2)(2d + 3)/6 per filled build; for the five Platonic
+    solids given by exact face data in Q(sqrt 5), the fifteen sets from a
+    corner, an edge midpoint and a face centre satisfy Corollary 2 and
+    Theorem 1, with their cone numbers and Check 4 at depth 3; the numbers
+    of classes of cones under congruence apex to apex (Propositions 3 and 5
+    and the table of Section 4); Proposition 6 in the coordinates of its
+    proof; the 1163 cones of the paper's Section 5 fall into exactly 223
+    classes up to similarity apex to apex with mirror images apart and 142
+    with mirror images together, and in both exactly one class meets two
+    solids, that of the regular cone; and the body (the pieces keeping the
+    apex) is 8/9 of the solid. Interiors are read in coordinates. Not
+    formalized: that the interiors in coordinates are the topological ones; the symmetry
+    reduction to one corner, edge and face; that a piece fixes its cone and
+    apex (pieces to cones); the centre's one kind in Proposition 5;
+    Proposition 6 in other coordinates; that the data are the solids named.
+  authors:
+    - name: "DICTO"
+      orcid: "0009-0001-2620-2036"
+      github: "DICTOR-Master"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - name: "DICTO"
+      orcid: "0009-0001-2620-2036"
+      github: "DICTOR-Master"
+
+classification:
+  arxiv: ["math.MG", "math.CO"]
+  msc2020: ["52C22", "52B10", "52B11", "05A15", "03B35"]
+
+sources:
+  - title: "DICTO Heptahedra Grown from a Corner: the Corner Variants of the Five Platonic Solids"
+    authors:
+      - name: "DICTO"
+        orcid: "0009-0001-2620-2036"
+        github: "DICTOR-Master"
+    type: "paper"
+    location: "Zenodo preprint, paper number and DICTO DOI to be assigned (draft of 30 December 2026); not peer reviewed"
+    relationship: "formalizes"
+    note: >-
+      DICTO's paper presenting this development: Theorem 1, Corollary 2, the
+      counts and tables, the fifteen sets of Sections 3 and 4, Propositions 3,
+      5 and 6 (with the parts by hand listed in status.scope), Check 4, the
+      search of Section 5 and the body's 8/9 are the 88 statements of this
+      entry.
+    author_endorsement: "participated"
+  - title: "The DICTO Heptahedra: Every Tetrahedron Cut at Three Corners by a Third Fills Space"
+    authors:
+      - name: "DICTO"
+        orcid: "0009-0001-2620-2036"
+        github: "DICTOR-Master"
+    id: "doi:10.5281/zenodo.24698637"
+    type: "paper"
+    location: "Zenodo preprint (paper #126)"
+    relationship: "background"
+    note: >-
+      The pieces, the growth from the centre (one cone machine-checked), the
+      face split and volume_cutTet; its Lean modules Halves, Corollary,
+      Shells and Stars (DICTOR-Master/heptahedra-carbon-cages-lean, commit
+      91f9b8f) are vendored, headers and namespace changed.
+    author_endorsement: "participated"
+  - title: "Packing, tiling, and covering with tetrahedra"
+    authors:
+      - "J. H. Conway"
+      - "S. Torquato"
+    id: "doi:10.1073/pnas.0601389103"
+    type: "paper"
+    location: "PNAS 103 (2006) 10612-10617"
+    relationship: "background"
+    note: "Cited only. The regular tetrahedron cut at three corners by a third, and its tiling."
+    author_endorsement: "n/a"
+  - title: "Triangulations: Structures for Algorithms and Applications"
+    authors:
+      - "J. A. De Loera"
+      - "J. Rambau"
+      - "F. Santos"
+    type: "paper"
+    location: "Springer, 2010"
+    relationship: "background"
+    note: "Cited only, as stated by Manecke, Sanyal and So and by Winter: coning from a vertex gives a subdivision."
+    author_endorsement: "n/a"
+  - title: "S-hypersimplices, pulling triangulations, and monotone paths"
+    authors:
+      - "S. Manecke"
+      - "R. Sanyal"
+      - "J. So"
+    type: "paper"
+    location: "arXiv:1812.07491v2 (2019), Section 3"
+    relationship: "background"
+    note: "Cited only."
+    author_endorsement: "n/a"
+  - title: "A relation between Mahler volume and flag number for convex polytopes"
+    authors:
+      - "M. Winter"
+    type: "paper"
+    location: "arXiv:2610.09990 (2026), Section 2"
+    relationship: "background"
+    note: "Cited only."
+    author_endorsement: "n/a"
+  - title: "On the space-filling heptahedra"
+    authors:
+      - "M. Goldberg"
+    id: "doi:10.1007/BF00181630"
+    type: "paper"
+    location: "Geometriae Dedicata 7 (1978) 175-184"
+    relationship: "background"
+    note: "Cited only. Goldberg's class 7-XVI of halves of parallelepipeds."
+    author_endorsement: "n/a"
+
+related_formalizations:
+  - id: "https://github.com/DICTOR-Master/heptahedra-carbon-cages-lean"
+    relationship: "other"
+    note: >-
+      The Lean of paper #126 (PALOMAR-2026-12-04-000069, commit 91f9b8f).
+      Shared, vendored in DictoHeptahedra/: the halves of the
+      parallelepiped, the no-overlap and window lemmas of one cone and
+      volume_cutTet. New here: the coning from any point of a polytope, the
+      assembly over all cones from any common apex, the fifteen sets, the
+      kinds, the search of Section 5 and the body for every set.
+
+status:
+  scope: >-
+    Formalized (Challenge, 88 theorems): Step 3 and Corollary 2 in general;
+    Theorem 1 (a), (b) over all cones from a common apex; the counts and
+    tables; the fifteen sets with their cone numbers; the kind counts of
+    Propositions 3 and 5 and the table of Section 4 as classes of cones;
+    Check 4 at depth 3; Proposition 6 in the coordinates of its proof; the
+    1163 cones of Section 5, 223 and 142 classes, the one shared class; the
+    body's 8/9. By hand: (1) that the interiors in coordinates are the
+    topological interiors; (2) the symmetry reduction to one corner, edge
+    midpoint and face centre; (3) that a piece fixes its cone and apex, so
+    that kinds of piece are classes of cones (the other direction is
+    cutTet_map); (4) the centre's one kind in Proposition 5; (5)
+    Proposition 6 in other coordinates; (6) that the data are the regular
+    solids named, with the apexes as named. By computation alone: none.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["Claude Opus (Anthropic)"]
+      framework: "Claude Code (Opus)"
+      tool_setup: >-
+        A Claude Code agent wrote the definitions, the statements and the
+        proofs, and ran the Lake builds against Mathlib v4.35.0-rc2 on Linux
+        machines; certificate modules written by Python scripts (exact
+        Q(sqrt 5) arithmetic) and checked in Lean; no native_decide.
+      cost:
+        wall_time: "30-31 December 2026"
+        spend_usd: "subscription-based"
+        hardware: "local Linux machines"
+      prompting_notes: >-
+        DICTO set the paper's results and the order of the work: Theorem 1
+        and Corollary 2, the fifteen sets, the kinds, the search of Section 5,
+        then the entry layout.
+  spend_usd: "subscription-based"
+  notes: >-
+    DICTO posed the paper and directed the formalization; the Lean code was
+    written with Claude (Anthropic). Every build was checked with #print
+    axioms (only propext, Classical.choice and Quot.sound). No independent
+    human line-by-line audit of the Lean code has been made.
+
+fidelity:
+  divergences: >-
+    (1) Interiors are read in coordinates: the interior of a cone is the set
+    of points with all cone coordinates positive, the open part of a piece
+    the points with all its coordinates strict, as in #126's Lean. (2) A
+    piece is indexed by its cone, moved or turned, and its lattice vector;
+    different indices give pieces with disjoint, nonempty open parts. (3)
+    The five solids are data: face normals and heights, points, incidence
+    table, faces and centres in exact Q(sqrt 5) coordinates; one corner, one
+    edge midpoint and one face centre at it are the apexes. (4) Kinds and
+    shapes are classes of cones (apex and base corners) under orthogonal or
+    rotation maps, times a scale for shapes, apex to apex, in any order of
+    the base; the count of classes is stated as k representatives, every
+    cone related to one, no two related. (5) The one shared shape of
+    Section 5 is stated as: the regular cone is met by cones of two
+    solids, and any two similar cones of different solids are similar to
+    it. (6) Proposition 6 is stated for the octahedron with corners
+    plus-minus e_i and the tetrahedron (1, 1, 1), e_1, e_2, e_3, both of
+    edge sqrt 2.
+
+review:
+  status: "self-assessed"
+  reviewers:
+    - "none"
+  notes: >-
+    The Challenge copies the library's definitions (and those of #126's
+    vendored modules) with the piece indexed by a triple; the Solution is the
+    Challenge word for word with each proof taken from the library
+    (entry-check.sh checks this, and four altered copies are each caught).
+    Library controls (controls.sh): 27 changed statements rejected, three
+    unchanged copies accepted. Not yet done: a run of lake comparator with
+    Lean's kernel, NanoDa and con-ron.
+
+alignment:
+  namespace: "DictoCornerVariants"
+  statements:
+    - source: "Step 3 and Corollary 2: the coning"
+      lean: "DictoCornerVariants.tet_subset_poly"
+      module: "Challenge"
+      status: "proved"
+    - source: "Step 3 and Corollary 2: the coning"
+      lean: "DictoCornerVariants.coning_cover"
+      module: "Challenge"
+      status: "proved"
+    - source: "Step 3 and Corollary 2: the coning"
+      lean: "DictoCornerVariants.coning_eq_union"
+      module: "Challenge"
+      status: "proved"
+    - source: "Step 3 and Corollary 2: the coning"
+      lean: "DictoCornerVariants.coning_disjoint"
+      module: "Challenge"
+      status: "proved"
+    - source: "Step 3 and Corollary 2: the coning"
+      lean: "DictoCornerVariants.cone_indep"
+      module: "Challenge"
+      status: "proved"
+    - source: "Theorem 1 (a)"
+      lean: "DictoCornerVariants.piece_open_scone"
+      module: "Challenge"
+      status: "proved"
+    - source: "Theorem 1 (a)"
+      lean: "DictoCornerVariants.growth_disjoint"
+      module: "Challenge"
+      status: "proved"
+    - source: "Theorem 1 (a)"
+      lean: "DictoCornerVariants.pieceOpen_nonempty"
+      module: "Challenge"
+      status: "proved"
+    - source: "Theorem 1, Step 4 (closed region)"
+      lean: "DictoCornerVariants.window_cover_closed"
+      module: "Challenge"
+      status: "proved"
+    - source: "Theorem 1 (b)"
+      lean: "DictoCornerVariants.growth_cover"
+      module: "Challenge"
+      status: "proved"
+    - source: "Corollary 2"
+      lean: "DictoCornerVariants.corollary2"
+      module: "Challenge"
+      status: "proved"
+    - source: "Theorem 1 (c): the counts"
+      lean: "DictoCornerVariants.mem_layer"
+      module: "Challenge"
+      status: "proved"
+    - source: "Theorem 1 (c): the counts"
+      lean: "DictoCornerVariants.card_layer"
+      module: "Challenge"
+      status: "proved"
+    - source: "Theorem 1 (c): the counts"
+      lean: "DictoCornerVariants.card_tlayer"
+      module: "Challenge"
+      status: "proved"
+    - source: "Theorem 1 (c): the counts"
+      lean: "DictoCornerVariants.mem_shellSet"
+      module: "Challenge"
+      status: "proved"
+    - source: "Theorem 1 (c): the counts"
+      lean: "DictoCornerVariants.card_shellSet"
+      module: "Challenge"
+      status: "proved"
+    - source: "Theorem 1 (c): the counts"
+      lean: "DictoCornerVariants.mem_buildSet"
+      module: "Challenge"
+      status: "proved"
+    - source: "Theorem 1 (c): the counts"
+      lean: "DictoCornerVariants.card_buildSet"
+      module: "Challenge"
+      status: "proved"
+    - source: "Theorem 1 (c): the counts"
+      lean: "DictoCornerVariants.card_build3"
+      module: "Challenge"
+      status: "proved"
+    - source: "Theorem 1 (c): the counts"
+      lean: "DictoCornerVariants.card_build1"
+      module: "Challenge"
+      status: "proved"
+    - source: "Theorem 1 (c): the counts"
+      lean: "DictoCornerVariants.card_body"
+      module: "Challenge"
+      status: "proved"
+    - source: "Sections 3 and 4: the tables"
+      lean: "DictoCornerVariants.cone_table"
+      module: "Challenge"
+      status: "proved"
+    - source: "Sections 3 and 4: the tables"
+      lean: "DictoCornerVariants.shell_table"
+      module: "Challenge"
+      status: "proved"
+    - source: "Sections 3 and 4: the tables"
+      lean: "DictoCornerVariants.build3_table"
+      module: "Challenge"
+      status: "proved"
+    - source: "Sections 3 and 4: the corner set of the tetrahedron"
+      lean: "DictoCornerVariants.SolidT.corner_set"
+      module: "Challenge"
+      status: "proved"
+    - source: "Sections 3 and 4: the cone number of the corner set of the tetrahedron"
+      lean: "DictoCornerVariants.SolidT.corner_card"
+      module: "Challenge"
+      status: "proved"
+    - source: "Sections 3 and 4: the edge set of the tetrahedron"
+      lean: "DictoCornerVariants.SolidT.edge_set"
+      module: "Challenge"
+      status: "proved"
+    - source: "Sections 3 and 4: the cone number of the edge set of the tetrahedron"
+      lean: "DictoCornerVariants.SolidT.edge_card"
+      module: "Challenge"
+      status: "proved"
+    - source: "Sections 3 and 4: the face set of the tetrahedron"
+      lean: "DictoCornerVariants.SolidT.face_set"
+      module: "Challenge"
+      status: "proved"
+    - source: "Sections 3 and 4: the cone number of the face set of the tetrahedron"
+      lean: "DictoCornerVariants.SolidT.face_card"
+      module: "Challenge"
+      status: "proved"
+    - source: "Sections 3 and 4: the corner set of the cube"
+      lean: "DictoCornerVariants.SolidC.corner_set"
+      module: "Challenge"
+      status: "proved"
+    - source: "Sections 3 and 4: the cone number of the corner set of the cube"
+      lean: "DictoCornerVariants.SolidC.corner_card"
+      module: "Challenge"
+      status: "proved"
+    - source: "Sections 3 and 4: the edge set of the cube"
+      lean: "DictoCornerVariants.SolidC.edge_set"
+      module: "Challenge"
+      status: "proved"
+    - source: "Sections 3 and 4: the cone number of the edge set of the cube"
+      lean: "DictoCornerVariants.SolidC.edge_card"
+      module: "Challenge"
+      status: "proved"
+    - source: "Sections 3 and 4: the face set of the cube"
+      lean: "DictoCornerVariants.SolidC.face_set"
+      module: "Challenge"
+      status: "proved"
+    - source: "Sections 3 and 4: the cone number of the face set of the cube"
+      lean: "DictoCornerVariants.SolidC.face_card"
+      module: "Challenge"
+      status: "proved"
+    - source: "Sections 3 and 4: the corner set of the octahedron"
+      lean: "DictoCornerVariants.SolidO.corner_set"
+      module: "Challenge"
+      status: "proved"
+    - source: "Sections 3 and 4: the cone number of the corner set of the octahedron"
+      lean: "DictoCornerVariants.SolidO.corner_card"
+      module: "Challenge"
+      status: "proved"
+    - source: "Sections 3 and 4: the edge set of the octahedron"
+      lean: "DictoCornerVariants.SolidO.edge_set"
+      module: "Challenge"
+      status: "proved"
+    - source: "Sections 3 and 4: the cone number of the edge set of the octahedron"
+      lean: "DictoCornerVariants.SolidO.edge_card"
+      module: "Challenge"
+      status: "proved"
+    - source: "Sections 3 and 4: the face set of the octahedron"
+      lean: "DictoCornerVariants.SolidO.face_set"
+      module: "Challenge"
+      status: "proved"
+    - source: "Sections 3 and 4: the cone number of the face set of the octahedron"
+      lean: "DictoCornerVariants.SolidO.face_card"
+      module: "Challenge"
+      status: "proved"
+    - source: "Sections 3 and 4: the corner set of the dodecahedron"
+      lean: "DictoCornerVariants.SolidD.corner_set"
+      module: "Challenge"
+      status: "proved"
+    - source: "Sections 3 and 4: the cone number of the corner set of the dodecahedron"
+      lean: "DictoCornerVariants.SolidD.corner_card"
+      module: "Challenge"
+      status: "proved"
+    - source: "Sections 3 and 4: the edge set of the dodecahedron"
+      lean: "DictoCornerVariants.SolidD.edge_set"
+      module: "Challenge"
+      status: "proved"
+    - source: "Sections 3 and 4: the cone number of the edge set of the dodecahedron"
+      lean: "DictoCornerVariants.SolidD.edge_card"
+      module: "Challenge"
+      status: "proved"
+    - source: "Sections 3 and 4: the face set of the dodecahedron"
+      lean: "DictoCornerVariants.SolidD.face_set"
+      module: "Challenge"
+      status: "proved"
+    - source: "Sections 3 and 4: the cone number of the face set of the dodecahedron"
+      lean: "DictoCornerVariants.SolidD.face_card"
+      module: "Challenge"
+      status: "proved"
+    - source: "Sections 3 and 4: the corner set of the icosahedron"
+      lean: "DictoCornerVariants.SolidI.corner_set"
+      module: "Challenge"
+      status: "proved"
+    - source: "Sections 3 and 4: the cone number of the corner set of the icosahedron"
+      lean: "DictoCornerVariants.SolidI.corner_card"
+      module: "Challenge"
+      status: "proved"
+    - source: "Sections 3 and 4: the edge set of the icosahedron"
+      lean: "DictoCornerVariants.SolidI.edge_set"
+      module: "Challenge"
+      status: "proved"
+    - source: "Sections 3 and 4: the cone number of the edge set of the icosahedron"
+      lean: "DictoCornerVariants.SolidI.edge_card"
+      module: "Challenge"
+      status: "proved"
+    - source: "Sections 3 and 4: the face set of the icosahedron"
+      lean: "DictoCornerVariants.SolidI.face_set"
+      module: "Challenge"
+      status: "proved"
+    - source: "Sections 3 and 4: the cone number of the face set of the icosahedron"
+      lean: "DictoCornerVariants.SolidI.face_card"
+      module: "Challenge"
+      status: "proved"
+    - source: "Proposition 3, proof: congruent cones give congruent pieces"
+      lean: "DictoCornerVariants.cutTet_map"
+      module: "Challenge"
+      status: "proved"
+    - source: "Proposition 3"
+      lean: "DictoCornerVariants.prop3"
+      module: "Challenge"
+      status: "proved"
+    - source: "Section 4: the kinds table"
+      lean: "DictoCornerVariants.table4"
+      module: "Challenge"
+      status: "proved"
+    - source: "Propositions 3 and 5: the count of classes is determined"
+      lean: "DictoCornerVariants.classes_unique"
+      module: "Challenge"
+      status: "proved"
+    - source: "Proposition 5"
+      lean: "DictoCornerVariants.prop5"
+      module: "Challenge"
+      status: "proved"
+    - source: "Check 4"
+      lean: "DictoCornerVariants.check4_T_corner"
+      module: "Challenge"
+      status: "proved"
+    - source: "Check 4"
+      lean: "DictoCornerVariants.check4_T_edge"
+      module: "Challenge"
+      status: "proved"
+    - source: "Check 4"
+      lean: "DictoCornerVariants.check4_T_face"
+      module: "Challenge"
+      status: "proved"
+    - source: "Check 4"
+      lean: "DictoCornerVariants.check4_C_corner"
+      module: "Challenge"
+      status: "proved"
+    - source: "Check 4"
+      lean: "DictoCornerVariants.check4_C_edge"
+      module: "Challenge"
+      status: "proved"
+    - source: "Check 4"
+      lean: "DictoCornerVariants.check4_C_face"
+      module: "Challenge"
+      status: "proved"
+    - source: "Check 4"
+      lean: "DictoCornerVariants.check4_O_corner"
+      module: "Challenge"
+      status: "proved"
+    - source: "Check 4"
+      lean: "DictoCornerVariants.check4_O_edge"
+      module: "Challenge"
+      status: "proved"
+    - source: "Check 4"
+      lean: "DictoCornerVariants.check4_O_face"
+      module: "Challenge"
+      status: "proved"
+    - source: "Check 4"
+      lean: "DictoCornerVariants.check4_D_corner"
+      module: "Challenge"
+      status: "proved"
+    - source: "Check 4"
+      lean: "DictoCornerVariants.check4_D_edge"
+      module: "Challenge"
+      status: "proved"
+    - source: "Check 4"
+      lean: "DictoCornerVariants.check4_D_face"
+      module: "Challenge"
+      status: "proved"
+    - source: "Check 4"
+      lean: "DictoCornerVariants.check4_I_corner"
+      module: "Challenge"
+      status: "proved"
+    - source: "Check 4"
+      lean: "DictoCornerVariants.check4_I_edge"
+      module: "Challenge"
+      status: "proved"
+    - source: "Check 4"
+      lean: "DictoCornerVariants.check4_I_face"
+      module: "Challenge"
+      status: "proved"
+    - source: "Proposition 6"
+      lean: "DictoCornerVariants.octa_cone_regular"
+      module: "Challenge"
+      status: "proved"
+    - source: "Proposition 6"
+      lean: "DictoCornerVariants.octa_face_centre"
+      module: "Challenge"
+      status: "proved"
+    - source: "Proposition 6"
+      lean: "DictoCornerVariants.tetra_regular"
+      module: "Challenge"
+      status: "proved"
+    - source: "Proposition 6"
+      lean: "DictoCornerVariants.prop6"
+      module: "Challenge"
+      status: "proved"
+    - source: "Section 5: the search for shared shapes"
+      lean: "DictoCornerVariants.screen_cones"
+      module: "Challenge"
+      status: "proved"
+    - source: "Section 5: the search for shared shapes"
+      lean: "DictoCornerVariants.regCone_regular"
+      module: "Challenge"
+      status: "proved"
+    - source: "Section 5: the search for shared shapes"
+      lean: "DictoCornerVariants.screen_count"
+      module: "Challenge"
+      status: "proved"
+    - source: "Section 5: the search for shared shapes"
+      lean: "DictoCornerVariants.screen_count_unique"
+      module: "Challenge"
+      status: "proved"
+    - source: "Section 5: the search for shared shapes"
+      lean: "DictoCornerVariants.shared_apart"
+      module: "Challenge"
+      status: "proved"
+    - source: "Section 5: the search for shared shapes"
+      lean: "DictoCornerVariants.no_other_shared"
+      module: "Challenge"
+      status: "proved"
+    - source: "Section 5: the search for shared shapes"
+      lean: "DictoCornerVariants.shared_together"
+      module: "Challenge"
+      status: "proved"
+    - source: "Section 5: the search for shared shapes"
+      lean: "DictoCornerVariants.reg_OT"
+      module: "Challenge"
+      status: "proved"
+    - source: "Section 3: the body is 8/9 of the solid"
+      lean: "DictoCornerVariants.body_volume"
+      module: "Challenge"
+      status: "proved"
+    - source: "Section 3: the body is 8/9 of the solid"
+      lean: "DictoCornerVariants.body_fifteen"
+      module: "Challenge"
+      status: "proved"
+
+acknowledgements: >-
+  Mathlib (finite sets, linear algebra, matrices, Lebesgue measure); J. H.
+  Conway and S. Torquato, M. Goldberg, and the authors cited for the
+  coning, whose results are used or cited.
