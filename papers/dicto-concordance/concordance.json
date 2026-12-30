@@ -15449,7 +15449,7 @@
     "last_looked": "2026-12-29 (one-parameter families step)"
    },
    {
-    "what": "Archimedean caps: two Dehn-zero cap solids undecided for space filling (caps.json rows 10, 11: the cube with three caps in a mirror plane, right prisms of height e over a hexagon / heptagon). Decided 29-30 Dec: does NOT fill space rows 8, 9, 12, 13, 53, 75 (exact local obstructions: 75 b3bf92fee, 12 10ef6cbdd, 9 b42490b77, 13 and 53 2f2ee4e30 with a new corner lemma); FILLS SPACE row 50 (known, Damasceno-Engel-Glotzer 2012). Obstacle for 10, 11: no anchor face or lemma corner; side neighbours slide along the axis edges. Lead: plane tilings of the base polygon (convex heptagons never tile the plane; hexagon: Reinhardt types)",
+    "what": "Archimedean caps: one Dehn-zero cap solid undecided for space filling: caps.json row 10, the right prism of height e over the hexagon with angles 90, 150, 120, 120, 150, 90 (rectangle e x 2e plus half a regular hexagon). The hexagon does not tile the plane; any tiling needs perpendicular copies along almost every 150 degree edge (proved); that case is being decided. Decided 29-30 Dec: does NOT fill space rows 8, 9, 11, 12, 13, 53, 75 (11: 99f1e93a1, right-angle edge supply count); FILLS SPACE row 50 (known)",
     "where": "studies/2026-12-28-archimedean-stretches (README \"Tiling tests of the cap leads\", \"Not done\")",
     "since": "2026-12-29 (Claude, from the caps step of 29 Dec)",
     "why": "every necessary test passes (edge configurations, length balance, prism sections, angle bound, honeycomb search to period index 40); no general method decides whether one polyhedron tiles space",
