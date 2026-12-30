@@ -272,3 +272,53 @@ finiteness), `D` = diameter of `P`:
 Step 3 planned 32–53 for items 1–3; this pass proved 63 lemmas and theorems (items 1–4 and the limit of item 6).
 **Remaining for the theorem: about 14–22 lemmas** (item 5, counting, 12–18; final assembly, 2–4). The edge-reading
 items 1–2 of step 1 stay optional.
+
+# Step 4: counting, and Debrunner's theorem assembled (31 December 2026)
+
+Two new modules, `Debrunner.Counting` (route item 5) and `Debrunner.Main` (assembly), with controls in the new
+`Debrunner.CountingControls`. Same Mathlib and canon; no `sorry`, no new axioms, no `native_decide`; all 185
+declarations in `axioms.log` depend only on `propext, Classical.choice, Quot.sound` (the 22 new ones also in
+`lean/counting-axioms.log`).
+
+**`debrunner`** (`Main.lean`): `IsTiling P g → IsPoly P → dehnSet P = 0`. No further hypotheses: DICTO's
+`IsTiling` already makes `P` a convex body (compact, convex, non-empty interior). Proof:
+`h.dehnSet_eq_zero_of_folner hP (h.folner)`.
+
+## Definition
+
+| Name | Meaning |
+|---|---|
+| `IsTiling.ballPatch h R` | the tiles meeting the closed ball `B(0, R)`; a `Finset` by local finiteness |
+
+## Item 5: counting (`Counting.lean`), `D = diam P`
+
+* Volumes: `isometryEquiv_measurePreserving` (every isometry of `Space` preserves volume, by Mazur–Ulam:
+  a linear isometry followed by a translation), `volume_isometry_image`, **`IsTiling.volume_tile`**
+  (`vol(g i '' P) = vol P`), `IsTiling.isCompact_tile`, `IsTiling.convex_tile`, **`IsTiling.volume_inter`**
+  (two tiles meet in a null set: the intersection lies in the two frontiers, `Convex.addHaar_frontier`),
+  **`IsTiling.card_mul_le_volume`** (`k` tiles inside `B`: `k · vol P ≤ vol B`), `IsTiling.volume_le_card_mul`
+  (a set covered by `k` tiles: `vol ≤ k · vol P`), `IsTiling.volume_pos` (`0 < vol P < ∞`).
+* The patch: `IsTiling.mem_ballPatch`, `IsTiling.closedBall_subset_patch`, `IsTiling.ballPatch_nonempty`,
+  `IsTiling.volume_ball_le_card` (`vol B(0, R) ≤ #F_R · vol P`), `IsTiling.card_ball_mul_ge`
+  (reals: `R³ · vol B(0, 1) ≤ #F_R · vol P`).
+* The boundary: `IsTiling.dist_le_diam`, **`IsTiling.boundaryTiles_subset_shell`** (every boundary tile of `F_R`
+  lies in `R − D < |x| ≤ R + D`), `volume_shell_add` (shell volume from `Measure.addHaar_ball`,
+  `addHaar_closedBall`), **`IsTiling.card_boundary_mul_le`** (`#∂F_R · vol P ≤ ((R+D)³ − (R−D)³) · vol B(0, 1)`
+  for `R ≥ D`).
+* **`IsTiling.folner`**: for every `ε > 0` there is a non-empty patch with `#∂F ≤ ε · #F` (take
+  `R = max(1, D, 8D/ε)`, using `(R+D)³ − (R−D)³ ≤ 8DR²`); this is exactly the hypothesis of
+  `IsTiling.dehnSet_eq_zero_of_folner`.
+
+## Controls (`CountingControls.lean`)
+
+* Must fail: `control_overlap_fails` (without disjointness, two copies of the unit ball inside the unit ball break
+  `2 · v ≤ vol B`). Positive twin: `control_disjoint_holds` (two disjoint unit balls, centres 3 apart, give
+  `2 · v ≤ vol(union)`).
+
+Size this pass: 19 lemmas and theorems in `Counting`, 1 in `Main`, 1 definition, 2 controls.
+
+## Status
+
+**Debrunner's theorem is proved in Lean, sorry-free, from DICTO's `IsTiling` and the canon's `IsPoly` and
+`dehnSet`.** Remaining items are optional: the edge-reading items 1–2 of step 1 (relating `dehnSet` to an explicit
+edge list), and any restatement for a submission entry.
