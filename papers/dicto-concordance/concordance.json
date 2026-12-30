@@ -15703,7 +15703,7 @@
      "eight Dehn-zero Archimedean cap solids undecided"
     ],
     "would_be": "one study on corner-cut and cap solids: which fill space",
-    "state": "DONE 30 Dec (471553b22, b3bf92fee): corner-cut Dehn explicit; only the DICTO end has Dehn zero in the cases proved (T, I: every irrational-ratio member, rational ratios to denominator 5000; C to 2000; D rational c to denominator 40); caps: row 75 does NOT fill space (exact local obstruction); rows 9-13, 53 open; row 50 decided earlier (fills space)"
+    "state": "DONE 30 Dec (471553b22, 09d0f160e, b3bf92fee, 10ef6cbdd, b42490b77, 2f2ee4e30): corner-cut family: T, I, C PROVED for every member, Dehn zero only at the DICTO end (Case A by Mann; Case B by Kronecker in a CM field of degree <= 8 plus exact certificates below the bound); D: Dehn zero only at c = 0 among rational c with denominator <= 40 and all transcendental c, algebraic irrational c OPEN. Caps: rows 8, 9, 12, 13, 53, 75 do not fill space; 50 fills; 10, 11 open"
    },
    {
     "n": 12,
