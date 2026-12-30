@@ -1,0 +1,25 @@
+STRIP 12-II: 746 of 12946 ink px removed; panel 478 x 416
+BOXES 12-II: top (np.int64(34), np.int64(15), np.int64(247), np.int64(126)), front (np.int64(33), np.int64(168), np.int64(250), np.int64(391)), side (np.int64(323), np.int64(168), np.int64(440), np.int64(391))
+ROW 12-II:rect: 32 starts in the read pose, start scores 4.69 to 17.30 px; refining the best 6 (0 s)
+PROGRESS 12-II:rect: start 0 -> 1.23 px (31 s)
+PROGRESS 12-II:rect: start 1 -> 1.36 px (58 s)
+PROGRESS 12-II:rect: start 2 -> 1.23 px (89 s)
+PARTIAL 12-II:rect: deadline at start 3 (best so far there 2.05 px); state saved, run again
+FINAL PARTIAL (run again to continue)
+STRIP 12-II: 746 of 12946 ink px removed; panel 478 x 416
+BOXES 12-II: top (np.int64(34), np.int64(15), np.int64(247), np.int64(126)), front (np.int64(33), np.int64(168), np.int64(250), np.int64(391)), side (np.int64(323), np.int64(168), np.int64(440), np.int64(391))
+ROW 12-II:rect: resumed at start 3 of 6
+PROGRESS 12-II:rect: start 3 -> 0.79 px (39 s)
+PROGRESS 12-II:rect: start 4 -> 1.37 px (85 s)
+PARTIAL 12-II:rect: deadline at start 5 (best so far there 2.38 px); state saved, run again
+FINAL PARTIAL (run again to continue)
+STRIP 12-II: 746 of 12946 ink px removed; panel 478 x 416
+BOXES 12-II: top (np.int64(34), np.int64(15), np.int64(247), np.int64(126)), front (np.int64(33), np.int64(168), np.int64(250), np.int64(391)), side (np.int64(323), np.int64(168), np.int64(440), np.int64(391))
+ROW 12-II:rect: resumed at start 5 of 6
+PROGRESS 12-II:rect: start 5 -> 0.68 px (40 s)
+MODEL 12-II:rect: 0.68 px; shape [0.5119 0.2481 0.3132 0.4924]; rot [ 1.00e-03 -1.40e-02  3.14e+00], tilt -0.005, turn -1.558, scale 106.1; 18 corners, faces [6, 6, 6, 6, 4, 4, 4, 4, 4, 4, 4, 4]
+  MISFIT 12-II:rect: drawn line with no model edge: top view, upper middle, 22 px long, up to 5.0 px off (at 134, 34)
+  VIEW 12-II:rect: top 0.75 px
+  VIEW 12-II:rect: front 0.65 px
+  VIEW 12-II:rect: side 0.62 px
+RESULT 12-II:rect: 0.68 px (refined starts: 1.23, 1.36, 1.23, 0.79, 1.37, 0.68)

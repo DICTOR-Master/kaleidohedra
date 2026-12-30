@@ -1,0 +1,29 @@
+STRIP 12-IV: 997 of 15993 ink px removed; panel 528 x 590
+BOXES 12-IV: top (np.int64(30), np.int64(22), np.int64(226), np.int64(249)), front (np.int64(28), np.int64(301), np.int64(222), np.int64(575)), side (np.int64(293), np.int64(310), np.int64(510), np.int64(575))
+ROW 12-IV:vi: 144 starts in the read pose, start scores 4.19 to 18.46 px; refining the best 6 (1 s)
+PROGRESS 12-IV:vi: start 0 -> 2.81 px (27 s)
+PROGRESS 12-IV:vi: start 1 -> 2.75 px (51 s)
+PROGRESS 12-IV:vi: start 2 -> 2.77 px (69 s)
+PROGRESS 12-IV:vi: start 3 -> 2.81 px (82 s)
+PARTIAL 12-IV:vi: deadline at start 4 (best so far there 2.85 px); state saved, run again
+FINAL PARTIAL (run again to continue)
+STRIP 12-IV: 997 of 15993 ink px removed; panel 528 x 590
+BOXES 12-IV: top (np.int64(30), np.int64(22), np.int64(226), np.int64(249)), front (np.int64(28), np.int64(301), np.int64(222), np.int64(575)), side (np.int64(293), np.int64(310), np.int64(510), np.int64(575))
+ROW 12-IV:vi: resumed at start 4 of 6
+PROGRESS 12-IV:vi: start 4 -> 2.85 px (8 s)
+PROGRESS 12-IV:vi: start 5 -> 2.85 px (35 s)
+MODEL 12-IV:vi: 2.75 px; shape [0.8583 0.3385]; rot [2.074 3.16  3.139], tilt -0.004, turn 1.545, scale 109.6; 14 corners, faces [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]
+  MISFIT 12-IV:vi: drawn line with no model edge: front view, lower middle, 560 px long, up to 33.8 px off (at 123, 530)
+  MISFIT 12-IV:vi: drawn line with no model edge: side view, lower left, 518 px long, up to 30.2 px off (at 324, 542)
+  MISFIT 12-IV:vi: drawn line with no model edge: side view, lower right, 551 px long, up to 25.3 px off (at 445, 534)
+  MISFIT 12-IV:vi: drawn line with no model edge: front view, upper middle, 708 px long, up to 11.4 px off (at 139, 319)
+  MISFIT 12-IV:vi: model edge with no drawn line: side view, lower left, 242 px long, up to 24.5 px off (at 354, 532)
+  MISFIT 12-IV:vi: model edge with no drawn line: side view, lower right, 205 px long, up to 28.3 px off (at 487, 539)
+  MISFIT 12-IV:vi: drawn line with no model edge: front view, lower right, 181 px long, up to 23.8 px off (at 193, 504)
+  MISFIT 12-IV:vi: drawn line with no model edge: side view, lower middle, 174 px long, up to 23.0 px off (at 375, 509)
+  MISFIT 12-IV:vi: drawn line with no model edge: front view, lower left, 172 px long, up to 21.0 px off (at 53, 506)
+  MISFIT 12-IV:vi: model edge with no drawn line: front view, upper middle, 180 px long, up to 8.2 px off (at 144, 324)
+  VIEW 12-IV:vi: top 0.80 px
+  VIEW 12-IV:vi: front 3.03 px
+  VIEW 12-IV:vi: side 3.94 px
+RESULT 12-IV:vi: 2.75 px (refined starts: 2.81, 2.75, 2.77, 2.81, 2.85, 2.85)

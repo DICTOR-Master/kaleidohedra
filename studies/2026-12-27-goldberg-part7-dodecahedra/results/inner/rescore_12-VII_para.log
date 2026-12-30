@@ -1,0 +1,19 @@
+STRIP 12-VII: 799 of 9520 ink px removed; panel 404 x 320
+BOXES 12-VII: top (np.int64(10), np.int64(16), np.int64(244), np.int64(111)), front (np.int64(10), np.int64(174), np.int64(247), np.int64(314)), side (np.int64(292), np.int64(175), np.int64(390), np.int64(317))
+ROW 12-VII:para: 48 starts in the read pose, start scores 1.60 to 15.18 px; refining the best 6 (0 s)
+PROGRESS 12-VII:para: start 0 -> 0.80 px (12 s)
+PROGRESS 12-VII:para: start 1 -> 0.91 px (17 s)
+PROGRESS 12-VII:para: start 2 -> 0.80 px (29 s)
+PROGRESS 12-VII:para: start 3 -> 0.91 px (34 s)
+PROGRESS 12-VII:para: start 4 -> 1.05 px (42 s)
+PROGRESS 12-VII:para: start 5 -> 1.03 px (56 s)
+MODEL 12-VII:para: 0.80 px; shape [0.2619 0.4885 0.1964 0.2877 0.2627]; rot [-0.     3.14   3.141], tilt 0.007, turn 1.562, scale 93.3; 18 corners, faces [6, 6, 6, 6, 4, 4, 4, 4, 4, 4, 4, 4]
+  MISFIT 12-VII:para: drawn line with no model edge: side view, lower right, 51 px long, up to 5.8 px off (at 376, 301)
+  MISFIT 12-VII:para: drawn line with no model edge: top view, lower middle, 41 px long, up to 5.4 px off (at 105, 92)
+  MISFIT 12-VII:para: drawn line with no model edge: front view, upper middle, 30 px long, up to 5.0 px off (at 104, 192)
+  MISFIT 12-VII:para: drawn line with no model edge: top view, upper middle, 22 px long, up to 5.0 px off (at 138, 33)
+  VIEW 12-VII:para: top 0.72 px
+  VIEW 12-VII:para: front 0.93 px
+  VIEW 12-VII:para: side 0.70 px
+RESULT 12-VII:para: 0.80 px (refined starts: 0.80, 0.91, 0.80, 0.91, 1.05, 1.03)
+FINAL ok

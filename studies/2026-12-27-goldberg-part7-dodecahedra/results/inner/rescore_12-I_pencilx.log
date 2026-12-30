@@ -1,0 +1,17 @@
+STRIP 12-I: 626 of 8822 ink px removed; panel 498 x 366
+BOXES 12-I: top (np.int64(51), np.int64(47), np.int64(270), np.int64(164)), front (np.int64(54), np.int64(216), np.int64(267), np.int64(329)), side (np.int64(345), np.int64(216), np.int64(459), np.int64(332))
+ROW 12-I:pencilx: 32 starts in the read pose, start scores 2.00 to 16.13 px; refining the best 6 (0 s)
+PROGRESS 12-I:pencilx: start 0 -> 0.80 px (6 s)
+PROGRESS 12-I:pencilx: start 1 -> 0.86 px (14 s)
+PROGRESS 12-I:pencilx: start 2 -> 0.79 px (20 s)
+PROGRESS 12-I:pencilx: start 3 -> 0.83 px (29 s)
+PROGRESS 12-I:pencilx: start 4 -> 0.93 px (35 s)
+PROGRESS 12-I:pencilx: start 5 -> 0.81 px (42 s)
+MODEL 12-I:pencilx: 0.79 px; shape []; rot [3.145 3.114 3.141], tilt 0.000, turn -1.573, scale 53.9; 10 corners, faces [4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3]
+  MISFIT 12-I:pencilx: drawn line with no model edge: top view, lower middle, 85 px long, up to 5.0 px off (at 170, 164)
+  MISFIT 12-I:pencilx: drawn line with no model edge: side view, lower right, 33 px long, up to 5.0 px off (at 437, 314)
+  MISFIT 12-I:pencilx: drawn line with no model edge: front view, mid-height left, 22 px long, up to 5.7 px off (at 65, 278)
+  VIEW 12-I:pencilx: top 0.95 px
+  VIEW 12-I:pencilx: front 0.80 px
+  VIEW 12-I:pencilx: side 0.61 px
+RESULT 12-I:pencilx: 0.79 px (refined starts: 0.80, 0.86, 0.79, 0.83, 0.93, 0.81)

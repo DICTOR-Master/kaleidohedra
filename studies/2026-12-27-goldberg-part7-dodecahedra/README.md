@@ -740,3 +740,81 @@ and the 12-X layer argument (p7_x_tiling.py), both written for the mirror-image 
 FINAL (conditional on DICTO's read of the overlays): 12-III, 12-III-0, 12-VII-0, 12-VIII MATCHED; 12-V-0 CLOSE; 12-IX NOT MATCHED
 (top view matched; front and side heights off); 12-X NOT MATCHED with the model as built (CLOSE at 1.83 px if Goldberg's unequal caps
 are adopted, his decision); 12-X-0 NO DRAWING. No row is UNDECIDED any more.
+
+## OLD SIX ROWS UNDER THE FIXED RULE (30 Dec)
+
+Purpose: put the six oldest drawing verdicts of Table 2 (12-I, 12-II, 12-II-0, 12-IV of Fig. 6, p. 84; 12-VI, 12-VI-0 of Fig. 7,
+p. 85), accepted on 27-28 Dec "where the overlay agrees line for line" with p7_fig6_fit.py, p7_fig6_fixed.py, p7_vi_fit.py,
+p7_fixedpose.py and the axis-locked 12-IV fit, under the one standard of the section above. Script scripts/p7_rescore_old6.py: it
+runs p7_remaining.py unchanged (same Panel6 score, same strip step, same starts with the main axis upright, spins, both side senses,
+upside down; Powell twice on the best 6 starts; same named-misfit listing) and only adds the six panels (Fig. 6 boxes of
+p7_fig6_fit.py; Fig. 7 boxes read from page 85 at 300 dpi), models and controls. Every host call under 110 s (state carried between
+calls), new folder on the host. Overlays (grey = drawing, red = model, light blue = ink removed as projection lines; twice panel size)
+and logs: results/inner/rescore_PANEL_MODEL.png / .log. Strip counts equal the 29 Dec table (12-I 626 of 8822 px, 12-IV 997 of 15993
+px); masks looked at for all six panels: only the projection lines go, every edge of the three views kept.
+Method check: 12-VII rerun with p7_remaining.py in the new folder gives 0.80 px (29 and 30 Dec: 0.80 px; rescore_12-VII_para.log).
+
+No compression, stretch or other quantity is added. Parameters per model, all already in the model as built:
+- 12-I: Goldberg's pencil cube (cube with square pyramids of height half the side on two opposite faces), NO parameter. His text, p. 79:
+  "A compression or an expansion along the direction of the line x = y = z will deform all the cells in the same way. Hence, the
+  pencil cube is a member of an infinite family of such space-fillers. See Figures 1 and 6." The family member was run beside it as a
+  diagnostic (pencilxc).
+- 12-II rectangle cell (B, H, rt, rb), 12-II-0 the same with H = 0 (as 12-III / 12-III-0 in the section above).
+- 12-IV: the rhombic dodecahedron with one zone lengthened (RDhex, sweep s; s = 0 the regular one). Goldberg p. 83: "the regular
+  rhombic dodecahedron is a special case of 12-IV"; s is the member's own quantity. The regular RD (no parameter) run for reference.
+- 12-VI double bee-cell (regular hexagon, L, d; p7_vi_fit.py's solid), 12-VI-0 with d = L.
+
+Controls (never congruent to the own model): 12-I the 12-II rectangle cell (28 edges against 20); 12-II the 12-V cell and 12-II-0 the
+12-V-0 cell (as 12-III / 12-III-0); 12-IV the 12-VI bee cell (lateral faces trapezoids, RDhex's parallelograms); 12-VI and 12-VI-0
+RDhex (bottom cap half-turned against the bee cell's mirror image; as 12-VIII / 12-X).
+
+| row | own model (parameters it already had) | own | control (wrong model) | control | margin | old verdict | new verdict |
+|---|---|---|---|---|---|---|---|
+| 12-I | pencil cube, no parameter | 0.79 px | 12-II rectangle cell | 6.32 px | +5.53 | match (1.92 px, compressed 0.929) | MATCHED |
+| 12-II | rectangle cell: B 0.512, H 0.248, rises 0.313 / 0.492 | 0.68 px | 12-V cell | 7.34 px | +6.66 | match (1.90 px) | MATCHED |
+| 12-II-0 | rectangle cell, H = 0: B 0.516, rises 0.464 / 0.276 | 0.62 px | 12-V-0 | 7.20 px | +6.58 | match (1.60 px) | MATCHED |
+| 12-IV | RD with one zone lengthened: sweep 0.503 (zone sqrt 3 = 1.73 to 2.23) | 1.07 px | 12-VI bee cell | 2.75 px | +1.68 | match (1.97 px) | MATCHED |
+| 12-VI | bee cell: L 0.651, d 0.482 | 2.33 px | RDhex | 3.31 px | +0.98 | match, top and front (1.22, 2.39 px) | CLOSE |
+| 12-VI-0 | reduced bee cell: L = d = 0.483 | 2.61 px | RDhex | 4.12 px | +1.51 | match, top and front (1.44, 2.73 px) | NOT MATCHED |
+
+Per view (own model): 12-I top 0.95, front 0.80, side 0.61 px; 12-II 0.75, 0.65, 0.62; 12-II-0 0.53, 0.61, 0.76; 12-IV 0.79, 1.33,
+1.03; 12-VI 0.46, 0.88, 5.20; 12-VI-0 0.34, 2.38, 4.76.
+
+References and diagnostics (no verdict from them):
+- 12-I with his family's compression free (p. 79): 0.80 px at lam = 1.024 (a 2.4 % expansion, not the old 0.929 compression); no
+  better than the plain cube. The drawn 12-I is the plain pencil cube.
+- 12-IV as the regular rhombic dodecahedron (s = 0): 4.47 px (front and side bands not drawn by it). The lengthened zone is in the drawing.
+- 12-VI and 12-VI-0 with the third view dropped (drawing and model blanked right of the front view; models vins, vi0ns, RDhexns):
+  12-VI 0.40 px (top 0.43, front 0.38; L 0.673, d 0.500) against RDhex 1.82 px, margin +1.42; 12-VI-0 0.40 px (top 0.35, front 0.45;
+  L = d = 0.517) against RDhex 2.40 px, margin +2.00. Both overlays line for line in top and front; the front views are seen from
+  about 17-19 degrees above (tilt 0.30-0.33 rad), as the 27 Dec fit found. Under the fixed rule with two views these would be CLOSE
+  (12-VI: margin under 1.5) and MATCHED (12-VI-0); recorded only, since the standard scores all three views.
+
+Named misfits (overlays looked at, one by one):
+- 12-I: line for line in all three views; the plan's lower edge and the front's left pyramid edge drawn up to 5-6 px off. MATCHED.
+- 12-II: line for line; one stretch of the plan's middle line 5 px off. MATCHED.
+- 12-II-0: line for line; the side view's middle ridge and the plan's middle line up to 6 px off. MATCHED.
+- 12-IV: top and side views line for line; front view line for line except its top outline (the upper cap's far edges), drawn about
+  8 px higher than the model over 570 px, and the lowest left edge (up to 8 px). MATCHED, margin +1.68 over a 1.5 px bar.
+- 12-VI: top and front views line for line (0.46, 0.88 px). The third view is not the side elevation: Goldberg draws it as a pictorial
+  view from another direction (the best pose turns it only 23 degrees from the front, and still its left part, about 500 px of model
+  edge, lies up to 29 px from his lines). The control fails there alike (5.56 px) and in its bottom cap (front up to 31 px off). CLOSE.
+- 12-VI-0: top view line for line (0.34 px); the joint pose tilts the front to suit the pictorial third view, so the front's top apex
+  is drawn about 10-12 px higher than the model and the inner crossing lines up to 9 px off (front 2.38 px); third view 4.76 px,
+  model edges up to 35 px from his lines. NOT MATCHED by the rule (2.61 px > 2.5).
+
+Why the verdicts of 12-VI and 12-VI-0 change: the 27 Dec fit (p7_vi_fit.py) scored the top and front views only, with the front fitted
+separately as the top view tilted, and left the third view out ("not fitted", Table 2 caption). Under the one standard all three
+views are scored together in one pose, and Goldberg's third views of these two drawings are pictorial, not the plain side
+elevation; no plain-three-view pose reproduces them, for the own model and the control alike. The solids are unchanged and their top
+and front views still agree line for line (diagnostic above); what is lost is the claim that the whole drawing matches. 12-I, 12-II,
+12-II-0 and 12-IV keep their verdicts at tighter scores (0.62-1.07 px against 1.60-1.97 px), and the compression of 12-I is no longer
+used: it was not carrying the match (the free family member is no better).
+
+Siblings (one study rule): no solid changed. 12-VI and 12-VI-0 are parents of Part IV 8-VIII and Part VI 10-XII, 10-XIV, 10-XV, 10-XVI,
+10-XVII; neither paper cites a drawing verdict of 12-VI or 12-VI-0 (checked by text search of both paper.html files), so nothing
+there changes. In the Part VII draft the 12-VI / 12-VI-0 drawing words (abstract "line for line" list, Table 1 "drawing matches (top,
+front)", Table 2 rows and caption, Figure 5 caption, Figure 6 colours) and the 12-I row's compression are DICTO's to apply.
+
+FINAL (conditional on DICTO's read of the overlays): 12-I, 12-II, 12-II-0, 12-IV MATCHED; 12-VI CLOSE; 12-VI-0 NOT MATCHED (top and
+front line for line; the pictorial third view is what fails the rule).

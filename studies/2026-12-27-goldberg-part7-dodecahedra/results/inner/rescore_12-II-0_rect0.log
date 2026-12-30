@@ -1,0 +1,21 @@
+STRIP 12-II-0: 791 of 10782 ink px removed; panel 468 x 376
+BOXES 12-II-0: top (np.int64(28), np.int64(28), np.int64(243), np.int64(141)), front (np.int64(28), np.int64(181), np.int64(242), np.int64(341)), side (np.int64(323), np.int64(188), np.int64(434), np.int64(341))
+ROW 12-II-0:rect0: 32 starts in the read pose, start scores 4.85 to 13.37 px; refining the best 6 (0 s)
+PROGRESS 12-II-0:rect0: start 0 -> 0.62 px (24 s)
+PROGRESS 12-II-0:rect0: start 1 -> 1.47 px (36 s)
+PROGRESS 12-II-0:rect0: start 2 -> 0.62 px (59 s)
+PROGRESS 12-II-0:rect0: start 3 -> 1.47 px (71 s)
+PARTIAL 12-II-0:rect0: deadline at start 4 (best so far there 0.66 px); state saved, run again
+FINAL PARTIAL (run again to continue)
+STRIP 12-II-0: 791 of 10782 ink px removed; panel 468 x 376
+BOXES 12-II-0: top (np.int64(28), np.int64(28), np.int64(243), np.int64(141)), front (np.int64(28), np.int64(181), np.int64(242), np.int64(341)), side (np.int64(323), np.int64(188), np.int64(434), np.int64(341))
+ROW 12-II-0:rect0: resumed at start 4 of 6
+PROGRESS 12-II-0:rect0: start 4 -> 0.66 px (6 s)
+PROGRESS 12-II-0:rect0: start 5 -> 1.11 px (33 s)
+MODEL 12-II-0:rect0: 0.62 px; shape [0.5159 0.4643 0.276 ]; rot [-3.000e-03  3.142e+00  3.138e+00], tilt 0.004, turn 1.568, scale 105.3; 14 corners, faces [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]
+  MISFIT 12-II-0:rect0: drawn line with no model edge: side view, mid-height middle, 37 px long, up to 6.4 px off (at 384, 245)
+  MISFIT 12-II-0:rect0: drawn line with no model edge: top view, upper middle, 33 px long, up to 6.0 px off (at 129, 65)
+  VIEW 12-II-0:rect0: top 0.53 px
+  VIEW 12-II-0:rect0: front 0.61 px
+  VIEW 12-II-0:rect0: side 0.76 px
+RESULT 12-II-0:rect0: 0.62 px (refined starts: 0.62, 1.47, 0.62, 1.47, 0.66, 1.11)

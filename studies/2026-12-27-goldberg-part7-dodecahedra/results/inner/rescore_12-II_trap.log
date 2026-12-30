@@ -1,0 +1,34 @@
+STRIP 12-II: 746 of 12946 ink px removed; panel 478 x 416
+BOXES 12-II: top (np.int64(34), np.int64(15), np.int64(247), np.int64(126)), front (np.int64(33), np.int64(168), np.int64(250), np.int64(391)), side (np.int64(323), np.int64(168), np.int64(440), np.int64(391))
+ROW 12-II:trap: 32 starts in the read pose, start scores 10.24 to 19.59 px; refining the best 6 (1 s)
+PROGRESS 12-II:trap: start 0 -> 7.53 px (26 s)
+PROGRESS 12-II:trap: start 1 -> 7.71 px (68 s)
+PARTIAL 12-II:trap: deadline at start 2 (best so far there 7.41 px); state saved, run again
+FINAL PARTIAL (run again to continue)
+STRIP 12-II: 746 of 12946 ink px removed; panel 478 x 416
+BOXES 12-II: top (np.int64(34), np.int64(15), np.int64(247), np.int64(126)), front (np.int64(33), np.int64(168), np.int64(250), np.int64(391)), side (np.int64(323), np.int64(168), np.int64(440), np.int64(391))
+ROW 12-II:trap: resumed at start 2 of 6
+PROGRESS 12-II:trap: start 2 -> 7.41 px (14 s)
+PROGRESS 12-II:trap: start 3 -> 8.13 px (40 s)
+PROGRESS 12-II:trap: start 4 -> 7.43 px (73 s)
+PARTIAL 12-II:trap: deadline at start 5 (best so far there 7.36 px); state saved, run again
+FINAL PARTIAL (run again to continue)
+STRIP 12-II: 746 of 12946 ink px removed; panel 478 x 416
+BOXES 12-II: top (np.int64(34), np.int64(15), np.int64(247), np.int64(126)), front (np.int64(33), np.int64(168), np.int64(250), np.int64(391)), side (np.int64(323), np.int64(168), np.int64(440), np.int64(391))
+ROW 12-II:trap: resumed at start 5 of 6
+PROGRESS 12-II:trap: start 5 -> 7.34 px (13 s)
+MODEL 12-II:trap: 7.34 px; shape [1.5481 0.8439 0.8008 0.401  0.3948]; rot [3.14  3.691 3.141], tilt 0.045, turn 1.555, scale 63.2; 18 corners, faces [6, 6, 6, 6, 4, 4, 4, 4, 4, 4, 4, 4]
+  MISFIT 12-II:trap: drawn line with no model edge: front view, upper middle, 1002 px long, up to 47.0 px off (at 136, 240)
+  MISFIT 12-II:trap: drawn line with no model edge: side view, lower right, 934 px long, up to 33.7 px off (at 408, 320)
+  MISFIT 12-II:trap: drawn line with no model edge: front view, lower middle, 657 px long, up to 34.0 px off (at 142, 349)
+  MISFIT 12-II:trap: drawn line with no model edge: front view, lower right, 410 px long, up to 31.8 px off (at 238, 345)
+  MISFIT 12-II:trap: drawn line with no model edge: front view, lower left, 360 px long, up to 27.5 px off (at 41, 346)
+  MISFIT 12-II:trap: drawn line with no model edge: top view, upper left, 320 px long, up to 30.0 px off (at 43, 31)
+  MISFIT 12-II:trap: drawn line with no model edge: top view, mid-height left, 267 px long, up to 34.7 px off (at 80, 71)
+  MISFIT 12-II:trap: drawn line with no model edge: top view, upper right, 318 px long, up to 28.3 px off (at 238, 32)
+  MISFIT 12-II:trap: drawn line with no model edge: front view, upper left, 308 px long, up to 26.1 px off (at 43, 227)
+  MISFIT 12-II:trap: drawn line with no model edge: top view, lower middle, 263 px long, up to 25.8 px off (at 136, 90)
+  VIEW 12-II:trap: top 6.14 px
+  VIEW 12-II:trap: front 8.68 px
+  VIEW 12-II:trap: side 6.10 px
+RESULT 12-II:trap: 7.34 px (refined starts: 7.53, 7.71, 7.41, 8.13, 7.43, 7.34)

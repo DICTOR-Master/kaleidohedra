@@ -1,0 +1,24 @@
+STRIP 12-II-0: 791 of 10782 ink px removed; panel 468 x 376
+BOXES 12-II-0: top (np.int64(28), np.int64(28), np.int64(243), np.int64(141)), front (np.int64(28), np.int64(181), np.int64(242), np.int64(341)), side (np.int64(323), np.int64(188), np.int64(434), np.int64(341))
+ROW 12-II-0:trap0: 32 starts in the read pose, start scores 11.12 to 13.75 px; refining the best 6 (1 s)
+PROGRESS 12-II-0:trap0: start 0 -> 7.59 px (26 s)
+PROGRESS 12-II-0:trap0: start 1 -> 8.87 px (39 s)
+PROGRESS 12-II-0:trap0: start 2 -> 8.18 px (51 s)
+PROGRESS 12-II-0:trap0: start 3 -> 8.12 px (69 s)
+PROGRESS 12-II-0:trap0: start 4 -> 7.20 px (83 s)
+PROGRESS 12-II-0:trap0: start 5 -> 8.79 px (91 s)
+MODEL 12-II-0:trap0: 7.20 px; shape [1.7143 0.386  0.387 ]; rot [-0.01   3.066  3.14 ], tilt -0.252, turn -1.591, scale 69.5; 14 corners, faces [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]
+  MISFIT 12-II-0:trap0: drawn line with no model edge: top view, lower left, 565 px long, up to 49.2 px off (at 41, 112)
+  MISFIT 12-II-0:trap0: drawn line with no model edge: top view, lower right, 529 px long, up to 49.8 px off (at 229, 114)
+  MISFIT 12-II-0:trap0: drawn line with no model edge: front view, lower right, 353 px long, up to 28.8 px off (at 217, 310)
+  MISFIT 12-II-0:trap0: drawn line with no model edge: side view, lower right, 339 px long, up to 27.5 px off (at 414, 314)
+  MISFIT 12-II-0:trap0: drawn line with no model edge: front view, mid-height left, 341 px long, up to 25.2 px off (at 62, 265)
+  MISFIT 12-II-0:trap0: drawn line with no model edge: side view, mid-height middle, 244 px long, up to 33.0 px off (at 397, 254)
+  MISFIT 12-II-0:trap0: drawn line with no model edge: front view, lower left, 365 px long, up to 21.5 px off (at 60, 317)
+  MISFIT 12-II-0:trap0: model edge with no drawn line: side view, upper left, 209 px long, up to 34.8 px off (at 324, 205)
+  MISFIT 12-II-0:trap0: model edge with no drawn line: top view, lower middle, 274 px long, up to 24.7 px off (at 138, 159)
+  MISFIT 12-II-0:trap0: model edge with no drawn line: top view, lower right, 262 px long, up to 25.1 px off (at 196, 110)
+  VIEW 12-II-0:trap0: top 7.95 px
+  VIEW 12-II-0:trap0: front 5.91 px
+  VIEW 12-II-0:trap0: side 6.38 px
+RESULT 12-II-0:trap0: 7.20 px (refined starts: 7.59, 8.87, 8.18, 8.12, 7.20, 8.79)

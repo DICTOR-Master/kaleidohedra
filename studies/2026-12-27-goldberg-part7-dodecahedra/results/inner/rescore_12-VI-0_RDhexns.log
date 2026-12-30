@@ -1,0 +1,24 @@
+STRIP 12-VI-0: 787 of 9171 ink px removed; panel 430 x 454
+NOSIDE 12-VI-0: drawing and model blanked at x >= 226 (third view dropped; diagnostic)
+BOXES 12-VI-0: top (np.int64(11), np.int64(11), np.int64(181), np.int64(208)), front (np.int64(11), np.int64(251), np.int64(184), np.int64(442)), side (np.int64(236), np.int64(254), np.int64(417), np.int64(437))
+ROW 12-VI-0:RDhexns: 144 starts in the read pose, start scores 9.19 to 12.83 px; refining the best 6 (1 s)
+PROGRESS 12-VI-0:RDhexns: start 0 -> 2.44 px (8 s)
+PROGRESS 12-VI-0:RDhexns: start 1 -> 2.53 px (22 s)
+PROGRESS 12-VI-0:RDhexns: start 2 -> 2.44 px (28 s)
+PROGRESS 12-VI-0:RDhexns: start 3 -> 2.53 px (42 s)
+PROGRESS 12-VI-0:RDhexns: start 4 -> 2.41 px (51 s)
+PROGRESS 12-VI-0:RDhexns: start 5 -> 2.40 px (57 s)
+MODEL 12-VI-0:RDhexns: 2.40 px; shape [0.0116]; rot [3.938 3.153 3.149], tilt -2.712, turn 1.980, scale 58.5; 14 corners, faces [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]
+  MISFIT 12-VI-0:RDhexns: drawn line with no model edge: front view, lower left, 250 px long, up to 36.2 px off (at 57, 393)
+  MISFIT 12-VI-0:RDhexns: drawn line with no model edge: front view, lower right, 234 px long, up to 38.0 px off (at 138, 390)
+  MISFIT 12-VI-0:RDhexns: model edge with no drawn line: front view, lower middle, 97 px long, up to 26.9 px off (at 97, 408)
+  MISFIT 12-VI-0:RDhexns: drawn line with no model edge: front view, lower middle, 158 px long, up to 13.6 px off (at 72, 430)
+  MISFIT 12-VI-0:RDhexns: drawn line with no model edge: front view, mid-height right, 191 px long, up to 9.2 px off (at 128, 353)
+  MISFIT 12-VI-0:RDhexns: model edge with no drawn line: front view, upper middle, 206 px long, up to 8.5 px off (at 102, 277)
+  MISFIT 12-VI-0:RDhexns: model edge with no drawn line: front view, lower middle, 86 px long, up to 14.9 px off (at 71, 442)
+  MISFIT 12-VI-0:RDhexns: model edge with no drawn line: front view, mid-height middle, 125 px long, up to 8.1 px off (at 116, 352)
+  MISFIT 12-VI-0:RDhexns: drawn line with no model edge: front view, lower middle, 101 px long, up to 9.4 px off (at 116, 436)
+  MISFIT 12-VI-0:RDhexns: model edge with no drawn line: front view, lower middle, 58 px long, up to 11.0 px off (at 116, 445)
+  VIEW 12-VI-0:RDhexns: top 0.45 px
+  VIEW 12-VI-0:RDhexns: front 4.10 px
+RESULT 12-VI-0:RDhexns: 2.40 px (refined starts: 2.44, 2.53, 2.44, 2.53, 2.41, 2.40)

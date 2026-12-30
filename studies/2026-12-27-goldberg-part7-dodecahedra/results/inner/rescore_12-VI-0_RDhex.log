@@ -1,0 +1,24 @@
+STRIP 12-VI-0: 787 of 9171 ink px removed; panel 430 x 454
+BOXES 12-VI-0: top (np.int64(11), np.int64(11), np.int64(181), np.int64(208)), front (np.int64(11), np.int64(251), np.int64(184), np.int64(442)), side (np.int64(236), np.int64(254), np.int64(417), np.int64(437))
+ROW 12-VI-0:RDhex: 144 starts in the read pose, start scores 10.91 to 16.08 px; refining the best 6 (1 s)
+PROGRESS 12-VI-0:RDhex: start 0 -> 4.12 px (14 s)
+PROGRESS 12-VI-0:RDhex: start 1 -> 4.12 px (28 s)
+PROGRESS 12-VI-0:RDhex: start 2 -> 4.29 px (38 s)
+PROGRESS 12-VI-0:RDhex: start 3 -> 7.68 px (47 s)
+PROGRESS 12-VI-0:RDhex: start 4 -> 7.34 px (58 s)
+PROGRESS 12-VI-0:RDhex: start 5 -> 7.68 px (68 s)
+MODEL 12-VI-0:RDhex: 4.12 px; shape [0.0129]; rot [1.839 3.168 3.142], tilt -2.702, turn -0.178, scale 57.9; 14 corners, faces [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]
+  MISFIT 12-VI-0:RDhex: drawn line with no model edge: front view, mid-height right, 470 px long, up to 36.9 px off (at 135, 370)
+  MISFIT 12-VI-0:RDhex: drawn line with no model edge: side view, lower middle, 455 px long, up to 35.0 px off (at 308, 410)
+  MISFIT 12-VI-0:RDhex: model edge with no drawn line: side view, upper left, 354 px long, up to 30.5 px off (at 266, 306)
+  MISFIT 12-VI-0:RDhex: drawn line with no model edge: front view, lower left, 246 px long, up to 36.0 px off (at 57, 393)
+  MISFIT 12-VI-0:RDhex: drawn line with no model edge: side view, lower right, 158 px long, up to 34.8 px off (at 394, 390)
+  MISFIT 12-VI-0:RDhex: model edge with no drawn line: side view, lower left, 204 px long, up to 17.5 px off (at 280, 419)
+  MISFIT 12-VI-0:RDhex: drawn line with no model edge: side view, mid-height middle, 290 px long, up to 10.8 px off (at 310, 333)
+  MISFIT 12-VI-0:RDhex: model edge with no drawn line: side view, lower right, 135 px long, up to 21.0 px off (at 376, 434)
+  MISFIT 12-VI-0:RDhex: drawn line with no model edge: side view, mid-height right, 156 px long, up to 18.0 px off (at 378, 359)
+  MISFIT 12-VI-0:RDhex: drawn line with no model edge: side view, lower right, 173 px long, up to 15.3 px off (at 379, 418)
+  VIEW 12-VI-0:RDhex: top 0.68 px
+  VIEW 12-VI-0:RDhex: front 4.23 px
+  VIEW 12-VI-0:RDhex: side 7.36 px
+RESULT 12-VI-0:RDhex: 4.12 px (refined starts: 4.12, 4.12, 4.29, 7.68, 7.34, 7.68)

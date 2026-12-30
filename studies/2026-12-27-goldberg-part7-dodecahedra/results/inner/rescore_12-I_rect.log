@@ -1,0 +1,24 @@
+STRIP 12-I: 626 of 8822 ink px removed; panel 498 x 366
+BOXES 12-I: top (np.int64(51), np.int64(47), np.int64(270), np.int64(164)), front (np.int64(54), np.int64(216), np.int64(267), np.int64(329)), side (np.int64(345), np.int64(216), np.int64(459), np.int64(332))
+ROW 12-I:rect: 64 starts in the read pose, start scores 12.63 to 25.93 px; refining the best 6 (1 s)
+PROGRESS 12-I:rect: start 0 -> 6.32 px (18 s)
+PROGRESS 12-I:rect: start 1 -> 7.12 px (33 s)
+PROGRESS 12-I:rect: start 2 -> 6.32 px (49 s)
+PROGRESS 12-I:rect: start 3 -> 7.12 px (63 s)
+PROGRESS 12-I:rect: start 4 -> 7.28 px (72 s)
+PROGRESS 12-I:rect: start 5 -> 7.08 px (86 s)
+MODEL 12-I:rect: 6.32 px; shape [0.6403 0.0978 0.4439 0.4003]; rot [3.549 0.374 3.028], tilt -0.830, turn 0.841, scale 79.9; 18 corners, faces [6, 6, 6, 6, 4, 4, 4, 4, 4, 4, 4, 4]
+  MISFIT 12-I:rect: model edge with no drawn line: top view, mid-height middle, 395 px long, up to 48.0 px off (at 169, 105)
+  MISFIT 12-I:rect: model edge with no drawn line: front view, mid-height middle, 355 px long, up to 34.0 px off (at 150, 282)
+  MISFIT 12-I:rect: drawn line with no model edge: side view, mid-height middle, 368 px long, up to 26.8 px off (at 416, 275)
+  MISFIT 12-I:rect: drawn line with no model edge: top view, lower right, 326 px long, up to 25.6 px off (at 215, 148)
+  MISFIT 12-I:rect: drawn line with no model edge: top view, upper right, 336 px long, up to 17.5 px off (at 209, 54)
+  MISFIT 12-I:rect: drawn line with no model edge: top view, mid-height left, 208 px long, up to 21.0 px off (at 59, 104)
+  MISFIT 12-I:rect: drawn line with no model edge: front view, mid-height left, 176 px long, up to 24.0 px off (at 108, 279)
+  MISFIT 12-I:rect: drawn line with no model edge: top view, mid-height right, 187 px long, up to 21.0 px off (at 261, 104)
+  MISFIT 12-I:rect: drawn line with no model edge: top view, mid-height left, 188 px long, up to 19.9 px off (at 107, 112)
+  MISFIT 12-I:rect: drawn line with no model edge: front view, mid-height right, 182 px long, up to 20.0 px off (at 259, 268)
+  VIEW 12-I:rect: top 7.96 px
+  VIEW 12-I:rect: front 6.25 px
+  VIEW 12-I:rect: side 4.31 px
+RESULT 12-I:rect: 6.32 px (refined starts: 6.32, 7.12, 6.32, 7.12, 7.28, 7.08)

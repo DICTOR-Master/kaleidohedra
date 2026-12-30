@@ -1,0 +1,29 @@
+STRIP 12-VI: 891 of 10455 ink px removed; panel 434 x 490
+BOXES 12-VI: top (np.int64(9), np.int64(17), np.int64(184), np.int64(214)), front (np.int64(9), np.int64(258), np.int64(184), np.int64(477)), side (np.int64(236), np.int64(261), np.int64(418), np.int64(477))
+ROW 12-VI:RDhex: 144 starts in the read pose, start scores 8.86 to 14.36 px; refining the best 6 (1 s)
+PROGRESS 12-VI:RDhex: start 0 -> 4.26 px (15 s)
+PROGRESS 12-VI:RDhex: start 1 -> 4.26 px (29 s)
+PROGRESS 12-VI:RDhex: start 2 -> 4.26 px (43 s)
+PROGRESS 12-VI:RDhex: start 3 -> 3.79 px (64 s)
+PROGRESS 12-VI:RDhex: start 4 -> 3.79 px (87 s)
+PARTIAL 12-VI:RDhex: deadline at start 5 (best so far there 3.31 px); state saved, run again
+FINAL PARTIAL (run again to continue)
+STRIP 12-VI: 891 of 10455 ink px removed; panel 434 x 490
+BOXES 12-VI: top (np.int64(9), np.int64(17), np.int64(184), np.int64(214)), front (np.int64(9), np.int64(258), np.int64(184), np.int64(477)), side (np.int64(236), np.int64(261), np.int64(418), np.int64(477))
+ROW 12-VI:RDhex: resumed at start 5 of 6
+PROGRESS 12-VI:RDhex: start 5 -> 3.31 px (4 s)
+MODEL 12-VI:RDhex: 3.31 px; shape [0.2012]; rot [6.01  3.156 3.141], tilt 0.446, turn -0.246, scale 59.5; 14 corners, faces [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]
+  MISFIT 12-VI:RDhex: drawn line with no model edge: side view, lower right, 307 px long, up to 27.5 px off (at 378, 409)
+  MISFIT 12-VI:RDhex: model edge with no drawn line: side view, upper left, 249 px long, up to 28.8 px off (at 263, 315)
+  MISFIT 12-VI:RDhex: drawn line with no model edge: front view, lower right, 214 px long, up to 31.0 px off (at 130, 426)
+  MISFIT 12-VI:RDhex: drawn line with no model edge: front view, lower left, 201 px long, up to 29.5 px off (at 63, 428)
+  MISFIT 12-VI:RDhex: drawn line with no model edge: side view, lower middle, 188 px long, up to 29.2 px off (at 323, 433)
+  MISFIT 12-VI:RDhex: model edge with no drawn line: side view, mid-height left, 163 px long, up to 27.0 px off (at 265, 384)
+  MISFIT 12-VI:RDhex: model edge with no drawn line: front view, upper middle, 338 px long, up to 12.5 px off (at 101, 295)
+  MISFIT 12-VI:RDhex: drawn line with no model edge: side view, mid-height right, 226 px long, up to 15.8 px off (at 416, 387)
+  MISFIT 12-VI:RDhex: drawn line with no model edge: front view, lower left, 235 px long, up to 14.8 px off (at 28, 449)
+  MISFIT 12-VI:RDhex: drawn line with no model edge: front view, lower right, 223 px long, up to 13.9 px off (at 164, 450)
+  VIEW 12-VI:RDhex: top 0.53 px
+  VIEW 12-VI:RDhex: front 3.34 px
+  VIEW 12-VI:RDhex: side 5.56 px
+RESULT 12-VI:RDhex: 3.31 px (refined starts: 4.26, 4.26, 4.26, 3.79, 3.79, 3.31)

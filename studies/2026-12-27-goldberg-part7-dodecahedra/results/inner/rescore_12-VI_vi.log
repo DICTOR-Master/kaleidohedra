@@ -1,0 +1,24 @@
+STRIP 12-VI: 891 of 10455 ink px removed; panel 434 x 490
+BOXES 12-VI: top (np.int64(9), np.int64(17), np.int64(184), np.int64(214)), front (np.int64(9), np.int64(258), np.int64(184), np.int64(477)), side (np.int64(236), np.int64(261), np.int64(418), np.int64(477))
+ROW 12-VI:vi: 144 starts in the read pose, start scores 6.99 to 17.14 px; refining the best 6 (1 s)
+PROGRESS 12-VI:vi: start 0 -> 2.33 px (18 s)
+PROGRESS 12-VI:vi: start 1 -> 2.34 px (30 s)
+PROGRESS 12-VI:vi: start 2 -> 3.27 px (41 s)
+PROGRESS 12-VI:vi: start 3 -> 3.17 px (58 s)
+PROGRESS 12-VI:vi: start 4 -> 3.28 px (71 s)
+PROGRESS 12-VI:vi: start 5 -> 3.23 px (83 s)
+MODEL 12-VI:vi: 2.33 px; shape [0.6514 0.4822]; rot [2.076 0.016 3.152], tilt 0.264, turn -0.398, scale 97.9; 14 corners, faces [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]
+  MISFIT 12-VI:vi: model edge with no drawn line: side view, upper left, 324 px long, up to 27.3 px off (at 256, 325)
+  MISFIT 12-VI:vi: model edge with no drawn line: side view, mid-height left, 173 px long, up to 29.0 px off (at 268, 383)
+  MISFIT 12-VI:vi: drawn line with no model edge: side view, lower middle, 423 px long, up to 10.3 px off (at 316, 442)
+  MISFIT 12-VI:vi: drawn line with no model edge: side view, upper right, 283 px long, up to 11.3 px off (at 387, 309)
+  MISFIT 12-VI:vi: drawn line with no model edge: side view, mid-height left, 161 px long, up to 19.2 px off (at 252, 360)
+  MISFIT 12-VI:vi: model edge with no drawn line: side view, mid-height right, 199 px long, up to 15.0 px off (at 426, 348)
+  MISFIT 12-VI:vi: drawn line with no model edge: side view, mid-height right, 163 px long, up to 11.2 px off (at 416, 370)
+  MISFIT 12-VI:vi: model edge with no drawn line: side view, lower left, 163 px long, up to 9.4 px off (at 283, 457)
+  MISFIT 12-VI:vi: drawn line with no model edge: side view, mid-height right, 105 px long, up to 9.0 px off (at 372, 396)
+  MISFIT 12-VI:vi: model edge with no drawn line: side view, lower middle, 101 px long, up to 8.5 px off (at 319, 426)
+  VIEW 12-VI:vi: top 0.46 px
+  VIEW 12-VI:vi: front 0.88 px
+  VIEW 12-VI:vi: side 5.20 px
+RESULT 12-VI:vi: 2.33 px (refined starts: 2.33, 2.34, 3.27, 3.17, 3.28, 3.23)

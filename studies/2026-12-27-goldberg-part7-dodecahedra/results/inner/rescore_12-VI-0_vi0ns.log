@@ -1,0 +1,14 @@
+STRIP 12-VI-0: 787 of 9171 ink px removed; panel 430 x 454
+NOSIDE 12-VI-0: drawing and model blanked at x >= 226 (third view dropped; diagnostic)
+BOXES 12-VI-0: top (np.int64(11), np.int64(11), np.int64(181), np.int64(208)), front (np.int64(11), np.int64(251), np.int64(184), np.int64(442)), side (np.int64(236), np.int64(254), np.int64(417), np.int64(437))
+ROW 12-VI-0:vi0ns: 144 starts in the read pose, start scores 4.97 to 11.97 px; refining the best 6 (1 s)
+PROGRESS 12-VI-0:vi0ns: start 0 -> 0.40 px (8 s)
+PROGRESS 12-VI-0:vi0ns: start 1 -> 0.44 px (16 s)
+PROGRESS 12-VI-0:vi0ns: start 2 -> 0.44 px (24 s)
+PROGRESS 12-VI-0:vi0ns: start 3 -> 0.45 px (28 s)
+PROGRESS 12-VI-0:vi0ns: start 4 -> 0.41 px (35 s)
+PROGRESS 12-VI-0:vi0ns: start 5 -> 0.44 px (43 s)
+MODEL 12-VI-0:vi0ns: 0.40 px; shape [0.5165]; rot [ 2.071 -0.007  3.155], tilt 0.297, turn 1.021, scale 96.6; 11 corners, faces [4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3]
+  VIEW 12-VI-0:vi0ns: top 0.35 px
+  VIEW 12-VI-0:vi0ns: front 0.45 px
+RESULT 12-VI-0:vi0ns: 0.40 px (refined starts: 0.40, 0.44, 0.44, 0.45, 0.41, 0.44)

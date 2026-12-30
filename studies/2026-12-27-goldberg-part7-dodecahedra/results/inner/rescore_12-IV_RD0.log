@@ -1,0 +1,24 @@
+STRIP 12-IV: 997 of 15993 ink px removed; panel 528 x 590
+BOXES 12-IV: top (np.int64(30), np.int64(22), np.int64(226), np.int64(249)), front (np.int64(28), np.int64(301), np.int64(222), np.int64(575)), side (np.int64(293), np.int64(310), np.int64(510), np.int64(575))
+ROW 12-IV:RD0: 48 starts in the read pose, start scores 9.25 to 10.98 px; refining the best 6 (0 s)
+PROGRESS 12-IV:RD0: start 0 -> 4.47 px (9 s)
+PROGRESS 12-IV:RD0: start 1 -> 4.47 px (17 s)
+PROGRESS 12-IV:RD0: start 2 -> 4.86 px (31 s)
+PROGRESS 12-IV:RD0: start 3 -> 4.82 px (47 s)
+PROGRESS 12-IV:RD0: start 4 -> 4.83 px (63 s)
+PROGRESS 12-IV:RD0: start 5 -> 4.81 px (82 s)
+MODEL 12-IV:RD0: 4.47 px; shape []; rot [3.928 3.167 3.156], tilt -0.014, turn 1.548, scale 67.8; 14 corners, faces [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]
+  MISFIT 12-IV:RD0: drawn line with no model edge: side view, lower middle, 1399 px long, up to 31.6 px off (at 405, 537)
+  MISFIT 12-IV:RD0: drawn line with no model edge: front view, lower middle, 1181 px long, up to 35.3 px off (at 117, 549)
+  MISFIT 12-IV:RD0: drawn line with no model edge: side view, lower middle, 470 px long, up to 25.6 px off (at 369, 506)
+  MISFIT 12-IV:RD0: drawn line with no model edge: front view, upper middle, 633 px long, up to 9.8 px off (at 147, 319)
+  MISFIT 12-IV:RD0: drawn line with no model edge: front view, lower right, 358 px long, up to 16.2 px off (at 173, 512)
+  MISFIT 12-IV:RD0: drawn line with no model edge: front view, lower left, 364 px long, up to 12.1 px off (at 76, 514)
+  MISFIT 12-IV:RD0: model edge with no drawn line: side view, lower middle, 140 px long, up to 24.6 px off (at 380, 533)
+  MISFIT 12-IV:RD0: model edge with no drawn line: side view, lower middle, 125 px long, up to 27.5 px off (at 401, 489)
+  MISFIT 12-IV:RD0: model edge with no drawn line: front view, lower left, 118 px long, up to 27.7 px off (at 78, 485)
+  MISFIT 12-IV:RD0: model edge with no drawn line: front view, lower right, 114 px long, up to 25.0 px off (at 172, 485)
+  VIEW 12-IV:RD0: top 0.66 px
+  VIEW 12-IV:RD0: front 5.82 px
+  VIEW 12-IV:RD0: side 6.15 px
+RESULT 12-IV:RD0: 4.47 px (refined starts: 4.47, 4.47, 4.86, 4.82, 4.83, 4.81)
