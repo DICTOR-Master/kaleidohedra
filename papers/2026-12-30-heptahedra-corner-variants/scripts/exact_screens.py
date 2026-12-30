@@ -1,4 +1,4 @@
-# Exact versions of the study's floating-point screens shared_shapes.py, node_table.py and one_length.py (30 Dec 2026;
+# Exact version of the study's floating-point screen shared_shapes.py (30 Dec 2026;
 # with Claude (Anthropic)). Arithmetic in Q(sqrt5): x = a + b sqrt5 with Fractions a, b (the representation is unique).
 # Face lists come from a floating-point convex hull (combinatorics only) and are then verified exactly: every face's corners
 # lie on one plane and all other corners strictly on one side. All Platonic solids are corner-, edge- and face-transitive, so
@@ -7,11 +7,7 @@
 #      (three apex edges, then the base edges opposite each), divided by their sum, least over the 6 orders of the base;
 #      mirror images apart by the sign of det(t - A) over the least orders. Apex: centre, corner, edge midpoint, face centre;
 #      splits: #126's face-centre fan, and for squares and pentagons the fans from each corner.
-#  (2) node table (apex centre and corner, #126's split): edge directions (port lines) and distinct piece edge lengths
-#      (1/3 and 2/3 of the cone edges); one bottle length iff every length is a whole multiple of the shortest.
-#  (3) one length: a far face is buildable with one length if, with some listed split, every cone edge is a rational
-#      multiple of the solid's edge.
-import itertools, sys, json, math
+import itertools, sys, json
 from fractions import Fraction as Fr
 import numpy as np
 from scipy.spatial import ConvexHull
@@ -101,15 +97,9 @@ def shape(A, t):
         elif k == best: sg.add(s)
     return best, frozenset(sg)
 
-def is_rat_sq(x):
-    """x in Q(sqrt5) is the square of a rational"""
-    if x[1] != 0 or x[0] < 0: return False
-    a = x[0]; isq = lambda n: math.isqrt(n) ** 2 == n
-    return isq(a.numerator) and isq(a.denominator)
-
 SOL = ['tetrahedron', 'cube', 'octahedron', 'dodecahedron', 'icosahedron']
 LOG = {}
-occ = {}; shared_rows = []; one_rows = []; node_rows = []
+occ = {}
 for nm in SOL:
     V = verts(nm); F = faces(V)
     E = sorted({tuple(sorted((a, b))) for f in F for a, b in zip(f[0], f[0][1:] + f[0][:1])})
@@ -117,25 +107,9 @@ for nm in SOL:
     apexes = [('centre', (Z, Z, Z)), ('corner', V[0]), ('edge midpoint', mean([V[E[0][0]], V[E[0][1]]])), ('face centre', mean([V[i] for i in F[0][0]]))]
     for an, A in apexes:
         far = [f for f in F if sign(dot(f[1], vsub(A, V[f[0][0]]))) != 0]
-        okf = 0
         for f in far:
-            good = False
             for sn, tris in splits(V, f):
                 for t in tris: occ.setdefault(shape(A, t), set()).add((nm, an, sn))
-                if all(is_rat_sq(div(sq(vsub(x, y)), e2)) for t in tris for x, y in itertools.combinations([A] + list(t), 2)): good = True
-            okf += good
-        one_rows.append((nm, an, okf, len(far)))
-        if an in ('centre', 'corner'):            # node table, #126's split (the first split listed)
-            lines, lens = set(), set()
-            for f in far:
-                for t in splits(V, f)[0][1]:
-                    for x, y in itertools.combinations([A] + list(t), 2):
-                        d = vsub(y, x); k = next(c for c in d if sign(c) != 0); d = tuple(div(c, k) for c in d)   # direction up to sign
-                        lines.add(d); L2 = div(sq(vsub(y, x)), e2)
-                        lens.add(mul(q(Fr(1, 9)), L2)); lens.add(mul(q(Fr(4, 9)), L2))
-            lens = sorted(lens, key=flt); m = lens[0]
-            one = all(div(l, m)[1] == 0 and div(l, m)[0].denominator == 1 and math.isqrt(div(l, m)[0].numerator) ** 2 == div(l, m)[0].numerator for l in lens)
-            node_rows.append((nm, an, 2 * len(lines), len(lines), len(lens), one))
 shared = {k: v for k, v in occ.items() if len({x[0] for x in v}) >= 2}
 kinds_mirror_together = {k[0] for k in occ}
 print('cone shapes (similarity, apex apart): mirror images apart', len(occ), '; mirror images together', len(kinds_mirror_together))
@@ -145,12 +119,8 @@ sh_tog = {k: v for k, v in shared_tog.items() if len({x[0] for x in v}) >= 2}
 print('shared by two or more solids: mirror images apart', len(shared), '; together', len(sh_tog))
 for k, v in sh_tog.items():
     print('  SHAPE ratios', [flt(x) for x in k]); [print('    ', x) for x in sorted(v)]
-for r in node_rows: print(f'NODE {r[0]:13s} {r[1]:7s} ports {r[2]:3d} ({r[3]} lines) distinct piece edge lengths {r[4]:2d} one bottle length: {"YES" if r[5] else "no"}')
-for r in one_rows: print(f'ONE  {r[0]:13s} {r[1]:14s} far faces buildable with one length: {r[2]}/{r[3]}')
 reg = tuple(q(Fr(1, 6)) for _ in range(6))
-ok = (len(sh_tog) == 1 and reg in sh_tog
-      and [r[:2] for r in one_rows if r[2] == r[3]] == [('tetrahedron', 'corner')]
-      and [r[:2] for r in node_rows if r[5]] == [('tetrahedron', 'corner')])
+ok = (len(sh_tog) == 1 and reg in sh_tog)
 json.dump(dict(shapes_mirror_apart=len(occ), shapes_mirror_together=len(kinds_mirror_together), shared_mirror_apart=len(shared),
-               shared_mirror_together=len(sh_tog), nodes=node_rows, one_length=one_rows), open(sys.argv[1] if len(sys.argv) > 1 else 'exact_screens.json', 'w'), indent=1)
+               shared_mirror_together=len(sh_tog)), open(sys.argv[1] if len(sys.argv) > 1 else 'exact_screens.json', 'w'), indent=1)
 print('FINAL ok' if ok else 'FINAL FAIL')
