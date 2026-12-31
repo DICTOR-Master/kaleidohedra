@@ -325,3 +325,7 @@ Solid angles (31 Dec, commit cf1fb1d; proved in Lean): wedge = 2θ (`solidAngle_
 − 2π (`solidAngle_octCorner*`). Wedge-volume part ported from the host's ~/lean/girard formalisation (credited in the docstrings).
 Left: general n-face cones (not needed), and tying these to germSolidAngle at a tile's vertex (isometry invariance of solidAngle).
 Stale certificates rebuilt after the soundness fixes (31 Dec, job octcert1): CertT0Check and CertShape25Check pass.
+Cosine table discharged (31 Dec, commit dccac75; proved in Lean): `tabOK` (kernel-checked Dickson values), `root_eq_cos`,
+`tableRep_of`; `Shape3.no_surround'` now assumes only Good and GeomFacts. Isometry invariance of solid angle and the germ solid angle at
+an octahedron vertex written (pending/CertLinkSolid.lean), checking in queued job octlink1 (needs > 4 GB). Left: the bridge tiling
+corner → Surround, the sector-angle lemma (computed (cos, sin) of a gap = the real angle), then gap and flush facts.
