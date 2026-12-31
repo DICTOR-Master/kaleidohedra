@@ -295,3 +295,10 @@ states) 64 s, 12.6 GB; shape 25 u+ (degree 16, 86 states) 18 s. Estimate for all
 70–100 modules (≤ 200 states each, memory-bound). Hypothesised so far: the base data are the octahedron's corner germs, the cos/sin
 table, the root bracket, and the soundness theorem ("check = true ⇒ no surround"), which is being proved next. Not yet: √D fields
 (18 of 29 shapes), subtree splitting, X's two-corner argument.
+
+## Dehn correspondence in Lean (31 Dec; commit 4a85c7c, DehnCorrespondence.lean; proved in Lean)
+Dehn invariant defined in ℝ ⊗[ℚ] (ℝ ⧸ ℚπ) (Mathlib has none). `octDehn_eq`: D(affineOct) = −2 · D_κ(T) exactly, κ = 1/(2|[a,b,c]|).
+`dehnInvariant_scale_zero_iff`: Dehn-zero is unchanged by ANY nonzero real scaling of lengths (ℚ-modules are flat). Main:
+`octDehn_zero_iff`: for every dual frame, Oct is Dehn-zero ⇔ the tetrahedron with area vectors m_i is Dehn-zero, at any positive scale.
+Axioms propext, Classical.choice, Quot.sound. Not in Lean: the tetrahedron edge-length formula (2/3)|m_i × m_j|/V for a tetrahedron built
+as a hull (standard), and citing affineOct_face_inter for the edge list (proved separately).
