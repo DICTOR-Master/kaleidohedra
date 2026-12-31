@@ -324,3 +324,4 @@ Solid angles (31 Dec, commit cf1fb1d; proved in Lean): wedge = 2θ (`solidAngle_
 (`solidAngle_trihedral`) and 4-face cones (`solidAngle_quad`); every affineOct corner: solid angle = sum of its four dihedral angles
 − 2π (`solidAngle_octCorner*`). Wedge-volume part ported from the host's ~/lean/girard formalisation (credited in the docstrings).
 Left: general n-face cones (not needed), and tying these to germSolidAngle at a tile's vertex (isometry invariance of solidAngle).
+Stale certificates rebuilt after the soundness fixes (31 Dec, job octcert1): CertT0Check and CertShape25Check pass.
