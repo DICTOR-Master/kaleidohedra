@@ -24,3 +24,6 @@
   affine octahedron with the rhombohedral Gram condition, -1/2 < k < 1, any sign choice), affineOct_eq_sim (it is a similar copy
   of goldberg8V lam), rhombohedronAngle_existsUnique, fillsSpace_smul (new). Axioms standard; honesty scan ok. Goes into
   Solution/Challenge lists with the version.
+- Credit wording (DICTO 31 Dec): the construction 8-V is Goldberg's (1981, Section 3); the characterisation (affine octahedra with
+  the rhombohedral frame condition = similar copies of 8-V) is ours, proved in Lean; the converse is DICTO's conjecture (survey =
+  numerical evidence only). Converse study decided, starts after the yangma paper.
