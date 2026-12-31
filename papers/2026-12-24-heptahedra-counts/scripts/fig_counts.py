@@ -205,9 +205,9 @@ SF = solids()
 assert all(len(SF[nm]) == NB[nm] for nm in ORD) and all(np.allclose(T[0], 0) for nm in ORD for T in SF[nm])
 def frames(nm): return [np.array(T[1:], float) for T in SF[nm]]
 def save(fig, name): mark(fig); fig.savefig(f'{OUT}/{name}', dpi=170, facecolor=BG); plt.close(fig); print('wrote', name)
-def ax3(fig, rect, lim, el, az):
+def ax3(fig, rect, lim, el, az, roll=0):
     ax = fig.add_axes(rect, projection='3d'); ax.set_xlim(-lim, lim); ax.set_ylim(-lim, lim); ax.set_zlim(-lim, lim)
-    ax.set_box_aspect((1, 1, 1)); ax.view_init(el, az); ax.set_axis_off(); ax.set_facecolor(BG); return ax
+    ax.set_box_aspect((1, 1, 1)); ax.view_init(el, az, roll); ax.set_axis_off(); ax.set_facecolor(BG); return ax
 def lit(F, base):
     nv = np.cross(F[1] - F[0], F[2] - F[0]); nv /= np.linalg.norm(nv)
     return tuple(np.clip(np.array(base[:3]) * (0.62 + 0.38 * abs(np.dot(nv, LIGHT))), 0, 1))
@@ -218,6 +218,38 @@ def outline(nm):
     e = min(np.linalg.norm(a - b) for i, a in enumerate(V) for b in V[i + 1:])
     E = [(a, b) for i, a in enumerate(V) for b in V[i + 1:] if abs(np.linalg.norm(a - b) - e) < 1e-7]
     return V, E, [np.array(Tf) for Tf in frames(nm)], R
+import functools
+@functools.lru_cache(maxsize=None)
+def tet_view():
+    """A view that shows the tetrahedron as a triangle AND as a solid: one FACE on top (its corner down), seen from 40 degrees
+    above, so the top face reads as a large triangle and two side faces (unequal, ratio 0.3 to 0.7) run down to the bottom
+    corner. The view used before, (30, -20), looked straight down a corner axis: three equal faces, outline a triangle, and
+    the build read as a flat triangle."""
+    from mpl_toolkits.mplot3d import proj3d
+    V, E, tri, R = outline('tetrahedron'); V = np.array(V); c = V.mean(0)
+    up = c - V[int(np.argmin(V[:, 2]))]; up /= np.linalg.norm(up)   # a FACE on top (corner down)
+    F = [np.array([V[j] for j in range(4) if j != i]) for i in range(4)]
+    a1 = np.cross(up, [1.0, 0, 0] if abs(up[0]) < 0.9 else [0, 1.0, 0]); a1 /= np.linalg.norm(a1); a2 = np.cross(up, a1)
+    best = None
+    for t in np.radians(np.arange(0, 360, 1.0)):
+        h = np.radians(40); d = np.sin(h) * up + np.cos(h) * (np.cos(t) * a1 + np.sin(t) * a2)
+        front = []
+        for Q in F:
+            n = np.cross(Q[1] - Q[0], Q[2] - Q[0]); n = n if n @ (Q.mean(0) - c) > 0 else -n
+            if n @ d > 1e-9: front.append(0.5 * abs(n @ d))
+        if len(front) != 3: continue
+        fs = sorted(front)
+        if not 0.3 <= fs[0] / fs[1] <= 0.7: continue
+        if best is None or sum(front) > best[0] + 1e-12: best = (sum(front), d)
+    d = best[1]; el = math.degrees(math.asin(d[2])); az = math.degrees(math.atan2(d[1], d[0]))
+    fig = plt.figure(); ax = fig.add_subplot(projection='3d'); ax.set_box_aspect((1, 1, 1)); res = None
+    for roll in np.arange(-180, 180, 0.5):
+        ax.view_init(el, az, roll); fig.canvas.draw(); M = ax.get_proj()
+        x0, y0, _ = proj3d.proj_transform(*c, M); x1, y1, _ = proj3d.proj_transform(*(c + up), M)
+        ang = abs(math.atan2(x1 - x0, y1 - y0))
+        if res is None or ang < res[0]: res = (ang, roll)
+    plt.close(fig)
+    return el, az, res[1]
 NE = dict(dodecahedron=30, icosahedron=30, cube=12, tetrahedron=6, octahedron=12)
 for nm in ORD: assert len(outline(nm)[1]) == NE[nm]
 def shell_polys(nm, n, out_col, in_col, cones=None, alpha=1.0):
@@ -275,7 +307,7 @@ def fig_bodies():
     pos = [[0.40, 0.47, 0.20, 0.45], [0.60, 0.47, 0.20, 0.45], [0.80, 0.47, 0.20, 0.45], [0.50, 0.02, 0.20, 0.45], [0.70, 0.02, 0.20, 0.45]]
     for nm, rect in zip(ORD, pos):
         V, E, tri, R = outline(nm)
-        ax = ax3(fig, rect, R * 0.80, 18, 28)
+        ax = ax3(fig, rect, R * 0.80, *(tet_view() if nm == 'tetrahedron' else (18, 28)))
         polys = [t for t in tri]; cols = [(*shade(COL[nm], 1.5), 0.10)] * len(tri)
         for Tf in frames(nm):
             for F in faces_world(Tf, 'H', (0, 0, 0)): polys.append(F); cols.append(lit(F, shade(COL[nm], 1.0)) + (1.0,))
@@ -293,7 +325,7 @@ def fig_shells():
         N = NB[nm]
         ext = max(np.linalg.norm(p) for Tf in frames(nm) for kind, c in shell_pieces(3) for F in faces_world(Tf, kind, c) for p in F)
         for n in (1, 2, 3):
-            ax = ax3(fig, [0.09 + (n - 1) * 0.305, 0.04 + (3 - r) * h, 0.30, h * 0.94], ext * 0.74, *((30, -20) if nm == 'tetrahedron' else (18, 28)))
+            ax = ax3(fig, [0.09 + (n - 1) * 0.305, 0.04 + (3 - r) * h, 0.30, h * 0.94], ext * 0.74, *(tet_view() if nm == 'tetrahedron' else (18, 28)))
             polys, cols = shell_polys(nm, n, shade(COL[nm], 1.0), shade(COL[nm], 0.52))
             ax.add_collection3d(Poly3DCollection(polys, facecolors=cols, edgecolors=(0.08, 0.08, 0.1, 0.9), linewidths=0.22))
             nh, nw = N * (n + 1) * (n + 2) // 2, N * n * (n + 1) // 2
