@@ -343,3 +343,10 @@ All 18 √D shapes certified (31 Dec, commit 6861c80; kernel computation): shape
 joining lemma (CertQSplit). Correction: shape 24's smallest refuted corner is u+ (56 states), not w+. Left for the rational case in Lean:
 the K-only shapes beyond 3 and 25 (4, 8, 12, 14, 15, 17, 18, 19, 21), X's two-corner argument, T0 done; soundness for the √D encoding;
 the bridge hypotheses (ArcGeom, FlushGeom, Shape definitions).
+All 29 rational shapes + X + T0 certified (31 Dec; commits 4a97ffc, eec8b2e, aa2e6cf; kernel computation): the nine remaining K-only
+shapes (4, 8, 12, 14, 15, 17, 18, 19, 21; 7,041 states, 118 modules, ~5,440 s; shape 19 alone 4,279 states in 73 modules) and X's
+two-corner argument (listing checker CertKMulti: u+ has exactly the surrounds S1, S2; links; v−, w− have no surround). Shape 3 end to end
+(commits 79e8e90, 99222dc, 9bfbb4d, CertBridge3Oct): `Shape3.no_tiling : ¬ FillsSpace shape3Oct` assumes only SecParts (each germ's
+sector is a wedge of kπ/15 or the plane) and FlushGeom (rigidity). A second false hypothesis found and replaced (ArcGeom lacked
+"ray in both cones" → ArcGeom2). Left for the full rational case in Lean: SecParts and FlushGeom (general), √D soundness, X's links
+(H1–H3), the per-shape solid definitions (as for Shape 3), and the KKPR list itself (a hypothesis of RationalConverse).
