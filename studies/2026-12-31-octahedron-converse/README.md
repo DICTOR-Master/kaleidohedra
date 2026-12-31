@@ -306,3 +306,8 @@ Edge lemma completed for the octahedron (31 Dec, commit 542b4e1; proved in Lean)
 octahedron's own edge-class angles + m·π at a generic point (each other tile contributes one edge along the line or one face);
 `IsTiling.ray_angle_sum` (the ray step from a corner); `IsTiling.germSolidAngle_sum` (solid angles at any point sum to 4π). Left: solid
 angle of a wedge and Girard's formula (only for the corner-count test), the branching/rigidity rule.
+Dehn correspondence completed (31 Dec, commit a1a6e37, DehnTet.lean; proved in Lean): the tetrahedron with area vectors m_i built
+explicitly (vertices λ m_j × m_k), its face planes, outward normals, face areas ‖m_i‖, edge vectors λ(m_i × m_j), edge lengths
+(2/3)‖m_i × m_j‖/V; `octDehn_zero_iff_true`: Oct Dehn-zero ⇔ the true tetrahedron (actual edge lengths and dihedral angles) Dehn-zero;
+`octDehn_edges` ties every term to the hull's actual edges. Not used and not proved: V as Mathlib's volume measure (V here is the
+determinant formula, which only scales lengths) and hull = intersection of the four half-spaces for the tetrahedron.
