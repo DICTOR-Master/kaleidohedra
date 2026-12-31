@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><title>The Octahedron Law</title>
+<html lang="en"><head><meta charset="utf-8"><title>Which Octahedra Fill Space? Goldberg's 8-V and Its Converse</title>
 <link rel="stylesheet" href="../paper.css">
 <style>table { font-size: 8.2pt; max-width: 100%; border-collapse: collapse; margin: 2mm 0 } td,th{padding:1px 4px; vertical-align: top; border-bottom: 0.3pt solid #ccc} th{text-align:left}
 p.hook{font-style:italic;color:#4a3f2a;border-left:2px solid #c9a24a;padding-left:3mm} .thm{border-left:3px solid #b8962e;padding-left:3mm;margin:3mm 0}
@@ -12,17 +12,17 @@ figure{margin:3mm 0} figure img{width:100%} figcaption{font-size:8.6pt;color:#33
 </head><body>
 <img class="watermark" src="../dicto-logo.png" alt="">
 <img class="logo" src="../dicto-logo.png" alt="DICTO">
-<h1>The Octahedron Law<br><span style="font-size:0.72em;font-weight:normal">Space-Filling Affine Octahedra: Goldberg's 8-V, a Correspondence with Tetrahedra, and the Converse for Rational Dihedral Angles</span></h1>
+<h1>Which Octahedra Fill Space?<br>Goldberg's 8-V and Its Converse<br><span style="font-size:0.72em;font-weight:normal">Space-Filling Affine Octahedra: Goldberg's 8-V, a Correspondence with Tetrahedra, and the Converse for Rational Dihedral Angles</span></h1>
 <div class="meta">
 <b>DICTO</b> (artist, Osaka, Japan) · contact@dictospheres.com · https://dictospheres.com · ORCID 0009-0001-2620-2036<br>
 Licence CC BY-SA 4.0 · Lean 4 / Mathlib: the "if" half is in the Lean entry of Goldberg Revisited Part IV, branch v3-affine-oct (<code>affineOct_fillsSpace</code>; not yet public) · Exact computations: study 2026-12-31-octahedron-converse (<code>octcore.py</code>, <code>setup.py</code>, <code>families.py</code>, <code>rational.py</code>, <code>kkprcmp.py</code>, <code>gridscan.py</code>, <code>gridexact.py</code>, <code>mq.py</code>, <code>gxcorner.py</code>, <code>corners.py</code>, <code>settle_x.py</code>, <code>cyccorner.py</code>, <code>tet2oct.py</code>, <code>tetcorners.py</code>, <code>fam3edge.py</code>, <code>fam3roots.py</code>, <code>fam3exc.py</code>, <code>nfbuild.py</code>, <code>nffield.py</code>, <code>nfcorner.py</code>) and the figure script of this paper's folder (<code>fig_oct.py</code>) · Part of DICTO: Collected Geometric Works (DICTO DOI: 10.5281/zenodo.23345699)<br>
 DICTO: the conjecture (an affine octahedron fills space alone only if it is an 8-V), the grid survey of affine octahedra on ten grids with its 34 classes, the shape X (his last shape) and the split of the survey into edge, corner and two-corner arguments, the corner method and the two-corner argument for X, and the remark on six angles and five degrees of freedom. Computation, proofs, verification and drafting with Claude (Anthropic).
 </div>
 <div class="status"><b>UNFINISHED DRAFT, 31 December 2026.</b> Version number and DOI pending. Open items:
-(1) the title is a placeholder: <b>title to be decided by DICTO</b>;
+(1) title decided by DICTO (31 December 2026, choice C2);
 (2) the result for Goldberg's second family (every <i>a</i>) is new today and has not yet had a second check;
 (3) the converse for octahedra with an irrational dihedral angle is open in general (Section 7);
-(4) the rational case (Theorem 3) is an exact computer proof in Python, not Lean; so are the grid survey (Section 6) and the octahedra of the known space-filling tetrahedra (Section 8);
+(4) the rational case (Theorem 3) is an exact computer proof in Python, not Lean (Lean in progress, 31 December: the correspondence, the Dehn correspondence, the edge lemma, solid angles and a sound kernel certificate checker are in Lean; the link from a tiling corner to the certificates is being finished); so are the grid survey (Section 6) and the octahedra of the known space-filling tetrahedra (Section 8);
 (5) the Lean "if" half lives in the Lean entry of Goldberg Revisited Part IV, on the branch v3-affine-oct, not yet public; its URL is to be added;
 (6) Huson and Delgado-Friedrichs 1999 was read from a review only; 
 (7) one corner search of Section 8 (corner v+ of the member 3(2π − 2θ)) did not finish within the per-call limit; the verdict rests on the two other corners of that member, which did finish;
