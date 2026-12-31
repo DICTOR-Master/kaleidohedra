@@ -350,3 +350,7 @@ two-corner argument (listing checker CertKMulti: u+ has exactly the surrounds S1
 sector is a wedge of kπ/15 or the plane) and FlushGeom (rigidity). A second false hypothesis found and replaced (ArcGeom lacked
 "ray in both cones" → ArcGeom2). Left for the full rational case in Lean: SecParts and FlushGeom (general), √D soundness, X's links
 (H1–H3), the per-shape solid definitions (as for Shape 3), and the KKPR list itself (a hypothesis of RationalConverse).
+√D soundness and X links (1 Jan 2027, commit 8e2e76b; proved in Lean): `checkQ_sound`, `runQ_sound`, `runQ_sound_join` (sign via the
+norm); X: H1 (`mrun_sound`: every surround is a listed leaf) and H3 discharged, `ShapeX.no_tiling_linked`. H2 as I worded it ("two
+copies with the same corner germ coincide") is FALSE in general (a box with three edge lengths); what X needs instead: a finite check
+that every Gram-preserving matching of corner normals is a symmetry of the solid, a corner lemma, the X frame, GermInv for the forced germ.
