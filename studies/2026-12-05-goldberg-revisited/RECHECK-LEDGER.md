@@ -907,3 +907,4 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
 - Resolved: Section 9 and Section 4.8 now say exactly that; the 4.8 sentence keeps its claim and adds the v2-branch Lean; abstract "Open" and Known (2) brought in line with the median result (459fe6e).
 - Guard: check a cited entry at the commit cited (clone the public repo at that commit), never a host working copy.
 - 31 Dec, Part V 9-XXX agent: three trivial local python3 commands (--version, print(1), empty stdin); no computation. Second local python3 slip by agents tonight; briefs already forbid it.
+- 31 Dec, five-24ths kit evaluation agent: one empty local `python3 -` started by mistake (no code ran). Third agent slip tonight; briefs forbid it.
