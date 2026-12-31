@@ -1,0 +1,71 @@
+goldberg1 corner v+ mode pieces
+  split (0, oo) at ['0.7071067812'] (ray against a face plane)
+  split (0, 0.7071067812) at ['0.3535533906'] (ray against a face plane)
+  split (0, 0.3535533906) at ['0.1909830056'] (separating plane undecided)
+  split (0, 0.1909830056) at ['0.08213960318', '0.1231464289', '0.1404405287', '0.1507556723', '0.1592654045', '0.1713626192'] (separating plane undecided)
+  piece (0, 0.08213960318) sample a=1/13: status done states 121 complete 1 flex 0 dead_gap 43 dead_overlap 153 | combos 61 groups 46 | 6.4s
+  piece (0.08213960318, 0.1231464289) sample a=1/9: status done states 121 complete 1 flex 0 dead_gap 43 dead_overlap 153 | combos 61 groups 46 | 9.6s
+  piece (0.1231464289, 0.1404405287) sample a=1/8: status done states 121 complete 1 flex 0 dead_gap 43 dead_overlap 153 | combos 61 groups 46 | 12.7s
+  piece (0.1404405287, 0.1507556723) sample a=1/7: status done states 121 complete 1 flex 0 dead_gap 43 dead_overlap 153 | combos 61 groups 46 | 15.9s
+  piece (0.1507556723, 0.1592654045) sample a=2/13: status done states 121 complete 1 flex 0 dead_gap 43 dead_overlap 153 | combos 61 groups 46 | 19.1s
+  piece (0.1592654045, 0.1713626192) sample a=1/6: status done states 122 complete 1 flex 0 dead_gap 44 dead_overlap 152 | combos 61 groups 46 | 22.2s
+  piece (0.1713626192, 0.1909830056) sample a=2/11: status done states 122 complete 1 flex 0 dead_gap 44 dead_overlap 152 | combos 61 groups 46 | 25.4s
+  split (0.1909830056, 0.3535533906) at ['0.2250224529'] (separating plane undecided)
+  piece (0.1909830056, 0.2250224529) sample a=1/5: status done states 113 complete 1 flex 0 dead_gap 35 dead_overlap 161 | combos 61 groups 46 | 29.0s
+  split (0.2250224529, 0.3535533906) at ['0.3100322997'] (separating plane undecided)
+  piece (0.2250224529, 0.3100322997) sample a=1/4: status done states 106 complete 1 flex 0 dead_gap 28 dead_overlap 168 | combos 61 groups 46 | 33.6s
+  piece (0.3100322997, 0.3535533906) sample a=1/3: status done states 104 complete 1 flex 0 dead_gap 26 dead_overlap 170 | combos 61 groups 46 | 36.9s
+  split (0.3535533906, 0.7071067812) at ['0.4472135955'] (separating plane undecided)
+  split (0.3535533906, 0.4472135955) at ['0.418494087'] (separating plane undecided)
+  piece (0.3535533906, 0.418494087) sample a=2/5: status done states 108 complete 1 flex 0 dead_gap 29 dead_overlap 169 | combos 61 groups 46 | 41.1s
+  split (0.418494087, 0.4472135955) at ['0.4245554276'] (separating plane undecided)
+  piece (0.418494087, 0.4245554276) sample a=8/19: status done states 111 complete 1 flex 0 dead_gap 32 dead_overlap 166 | combos 61 groups 46 | 47.1s
+  piece (0.4245554276, 0.4472135955) sample a=3/7: status done states 109 complete 1 flex 0 dead_gap 30 dead_overlap 168 | combos 61 groups 46 | 50.5s
+  split (0.4472135955, 0.7071067812) at ['0.6283281422'] (ray against a face plane)
+  split (0.4472135955, 0.6283281422) at ['0.4957915453', '0.57612535'] (separating plane undecided)
+  piece (0.4472135955, 0.4957915453) sample a=5/11: status done states 84 complete 1 flex 0 dead_gap 36 dead_overlap 90 | combos 61 groups 46 | 54.2s
+  split (0.4957915453, 0.57612535) at ['0.5706959869'] (separating plane undecided)
+  piece (0.4957915453, 0.5706959869) sample a=1/2: status done states 84 complete 1 flex 0 dead_gap 36 dead_overlap 90 | combos 61 groups 46 | 58.3s
+  piece (0.5706959869, 0.57612535) sample a=4/7: status done states 82 complete 1 flex 0 dead_gap 34 dead_overlap 92 | combos 61 groups 46 | 60.6s
+  split (0.57612535, 0.6283281422) at ['0.5953528248'] (separating plane undecided)
+  piece (0.57612535, 0.5953528248) sample a=7/12: status done states 82 complete 1 flex 0 dead_gap 34 dead_overlap 92 | combos 61 groups 46 | 64.6s
+  piece (0.5953528248, 0.6283281422) sample a=3/5: status done states 80 complete 1 flex 0 dead_gap 32 dead_overlap 94 | combos 61 groups 46 | 66.9s
+  split (0.6283281422, 0.7071067812) at ['0.6413972855'] (ray against a face plane)
+  piece (0.6283281422, 0.6413972855) sample a=7/11: status done states 80 complete 1 flex 0 dead_gap 32 dead_overlap 94 | combos 61 groups 46 | 70.5s
+  piece (0.6413972855, 0.7071067812) sample a=2/3: status done states 80 complete 1 flex 0 dead_gap 32 dead_overlap 94 | combos 61 groups 46 | 72.9s
+  split (0.7071067812, oo) at ['1.414213562'] (separating plane undecided)
+  piece (0.7071067812, 1.414213562) sample a=1: status done states 29 complete 1 flex 0 dead_gap 19 dead_overlap 13 | combos 61 groups 46 | 73.5s
+  piece (1.414213562, oo) sample a=2: status done states 29 complete 1 flex 0 dead_gap 19 dead_overlap 13 | combos 61 groups 46 | 74.0s
+radicals: [('p', 3), ('f', 'x^2 + 1'), ('f', '4*x^2 + 1')]
+angle lower bounds (units pi/6, const): [(3, False), (3, True), (2, False), (4, True)]
+norms computed 1887 (2.2s)
+pieces 22: refuted (done, 0 complete, 0 flex) 0
+E (27 points: 21 piece boundaries, 6 gap coincidences):
+   #0 root of 32*x^4 + 148*x^2 + (-1) in [0.0821396031761419, 0.0821396031761419] (~0.0821396031761) | deg 4 | piece boundary: separating plane undecided
+   #1 root of 128*x^4 + 64*x^2 + (-1) in [0.12314642887617701, 0.12314642887617701] (~0.123146428876) | deg 4 | piece boundary: separating plane undecided
+   #2 root of 208*x^4 + 148*x^2 + (-3) in [0.14044052873332843, 0.14044052873332843] (~0.140440528733) | deg 4 | piece boundary: separating plane undecided
+   #3 root of 44*x^2 + (-1) in [0.15075567228888181, 0.15075567228888181] (~0.150755672289) | deg 2, a^2 rational (a^2 = 1/44) | piece boundary: separating plane undecided
+   #4 root of 32*x^4 + 40*x^2 + (-1) in [0.15658560865650772, 0.15658560865650772] (~0.156585608657) | deg 4 | gap 3.656638 (at sample) = combination (1, 3) at this a
+   #5 root of 704*x^6 + 208*x^4 + (-124)*x^2 + 3 in [0.15926540454384291, 0.15926540454384291] (~0.159265404544) | deg 6 | piece boundary: separating plane undecided
+   #6 root of 104*x^4 + 31*x^2 + (-1) in [0.17136261920939064, 0.17136261920939064] (~0.171362619209) | deg 4 | piece boundary: separating plane undecided
+   #7 root of 4*x^2 + (-6)*x + 1 in [0.19098300562505258, 0.19098300562505258] (~0.190983005625) | deg 2 | piece boundary: separating plane undecided
+   #8 root of 88*x^6 + (-39)*x^4 + (-18)*x^2 + 1 in [0.2250224529411824, 0.2250224529411824] (~0.225022452941) | deg 6 | piece boundary: separating plane undecided
+   #9 root of 8*x^4 + 16*x^2 + (-1) in [0.24629285775235402, 0.24629285775235402] (~0.246292857752) | deg 4 | gap 3.936991 (at sample) = combination (1, 2) at this a
+   #10 root of 368*x^8 + (-400)*x^6 + (-96)*x^4 + 23*x^2 + (-1) in [0.3100322996640165, 0.3100322996640165] (~0.310032299664) | deg 8 | piece boundary: separating plane undecided
+   #11 root of 8*x^2 + (-1) in [0.3535533905932738, 0.3535533905932738] (~0.353553390593) | deg 2, a^2 rational (a^2 = 1/8) | piece boundary: ray against a face plane
+   #12 root of 184*x^6 + 77*x^4 + (-2)*x^2 + (-3) in [0.4184940869902044, 0.4184940869902044] (~0.41849408699) | deg 6 | piece boundary: separating plane undecided
+   #13 root of 44*x^8 + (-85)*x^6 + (-33)*x^4 + 14*x^2 + (-1) in [0.4245554275632401, 0.4245554275632401] (~0.424555427563) | deg 8 | piece boundary: separating plane undecided
+   #14 root of 5*x^2 + (-1) in [0.4472135954999579, 0.4472135954999579] (~0.4472135955) | deg 2, a^2 rational (a^2 = 1/5) | piece boundary: separating plane undecided
+   #15 root of 104*x^6 + (-57)*x^4 + 24*x^2 + (-4) in [0.4957915452648832, 0.4957915452648832] (~0.495791545265) | deg 6 | piece boundary: separating plane undecided
+   #16 root of 16*x^4 + 4*x^2 + (-3) in [0.5706959868730449, 0.5706959868730449] (~0.570695986873) | deg 4 | piece boundary: separating plane undecided
+   #17 root of 8*x^6 + (-93)*x^4 + 33*x^2 + (-1) in [0.5761253499667821, 0.5761253499667821] (~0.576125349967) | deg 6 | piece boundary: separating plane undecided
+   #18 root of 92*x^6 + (-177)*x^4 + 54*x^2 + (-1) in [0.5953528247982854, 0.5953528247982854] (~0.595352824798) | deg 6 | piece boundary: separating plane undecided
+   #19 root of 104*x^6 + 15*x^4 + (-12)*x^2 + (-4) in [0.6283281422202708, 0.6283281422202708] (~0.62832814222) | deg 6 | piece boundary: ray against a face plane
+   #20 root of 208*x^4 + (-88)*x^2 + 1 in [0.6413972854607423, 0.6413972854607423] (~0.641397285461) | deg 4 | piece boundary: ray against a face plane
+   #21 root of 2*x^2 + (-1) in [0.7071067811865476, 0.7071067811865476] (~0.707106781187) | deg 2, a^2 rational (a^2 = 1/2) | piece boundary: ray against a face plane
+   #22 root of 64*x^6 + 48*x^4 + (-96)*x^2 + 1 in [0.9481912595454922, 0.9481912595454922] (~0.948191259545) | deg 6 | gap 4.913747 (at sample) = combination (2, 2, 3) at this a
+   #23 root of 512*x^8 + (-256)*x^6 + (-672)*x^4 + 176*x^2 + (-1) in [1.1422999337863238, 1.1422999337863238] (~1.14229993379) | deg 8 | gap 4.913747 (at sample) = combination (1, 2, 3) at this a
+   #24 root of 4*x^2 + (-6)*x + 1 in [1.3090169943749475, 1.3090169943749475] (~1.30901699437) | deg 2 | gap 3.826312 (at sample) = combination (2, 2, 2) at this a
+   #25 root of x^2 + (-2) in [1.4142135623730951, 1.4142135623730951] (~1.41421356237) | deg 2, a^2 rational (a^2 = 2) | piece boundary: separating plane undecided
+   #26 root of 128*x^8 + (-256)*x^6 + (-384)*x^4 + 80*x^2 + (-1) in [1.716531232033589, 1.716531232033589] (~1.71653123203) | deg 8 | gap 5.136779 (at sample) = combination (1, 2, 2, 2) at this a
+total 74.0s

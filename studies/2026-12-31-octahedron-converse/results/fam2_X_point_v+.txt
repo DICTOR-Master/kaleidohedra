@@ -1,0 +1,3 @@
+goldberg2 a = sqrt(2)/2 | dihedral angles (deg): [60.0, 90.0, 120.0, 135.0]
+  edge test: distinct angles [(-1, '1/2'), (-1, '1/4'), (1, '0'), (1, '1/4')] | exact FAIL at []
+  corner v+ solid angle (deg) 150.0000 | status done states 205 complete 2 flex 0 | 3.0s

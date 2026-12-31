@@ -236,3 +236,29 @@ gxcorner.py):
   **So no member of Goldberg's third family gives a space-filling octahedron** (every a > 0: the 150° edge test fails, proved
   with interval arithmetic, except at 11 values, each refuted by an exact corner search).
 Results: results/tetcorners_fam3_exceptional.txt.
+
+## Goldberg's second family settled (31 Dec; `fam2param.py`, `fam2xcheck.py`; exact computer proof in Python, not Lean)
+**No member of Goldberg's second family gives a space-filling octahedron.** Method: gxcorner.py's search at corner v+, run with
+a as a symbol. Arithmetic in L = Q(a)(√3, √(a²+1), √(a²+4), √(4a²+1)) (degree 16 over Q(a); radicands independent modulo
+squares, so the normal form is canonical; zero tests exact, identically in a). The sign of each element on an a-interval: norm
+down to Q[a], exact isolation of its positive roots (flint, PARI polsturm); a root is a zero only if an exact recursive test
+confirms it; zeros split the interval and go into the exceptional set E. Gaps: each angle has a proven lower bound on (0, ∞), so
+only 218 combinations (157 classes) can sum to at most 2π; a combination is accepted on an interval only if the identity holds
+identically; every isolated a where a combination meets a gap goes into E.
+- 25 open intervals cover (0, ∞) minus E: on each, the search finishes with 0 surrounds, 0 FLEX (45–63 states).
+- E has 57 points (24 interval ends, 33 gap coincidences; degrees 2–16). Exact point searches (same code, exact zero tests at
+  one algebraic a): 56 have no surround and no FLEX (16–232 states); the 7 with rational a² (1/11, 1/8, 1/6, 4/11, 2, 3, 8)
+  also agree with tetcorners.py (state counts equal except a² = 1/8, 93 against 176, where two 120° angles are merged by
+  gxcorner and kept apart here; both are valid complete searches).
+- The 57th point, a = 1/√2: the octahedron is rational (60, 90, 120, 120, 135, 135) and has 2 surrounds at v+ (205 states,
+  tetcorners). Its tetrahedron's normal-cosine matrix equals that of X's tetrahedron exactly under a face permutation
+  (`fam2xcheck.py`), so **this octahedron is X**, refuted by the two-corner argument above. (Goldberg's second family at
+  a² = 1/2 is Sommerville's No. 3, so **X is the octahedron of Sommerville's space-filling tetrahedron No. 3.**)
+- Controls: point mode reproduces tetcorners.py exactly (family 2 at a = 1/2: 54 states, 0, 0; a = 2: 46, 0, 0; 8-V at
+  a = 1/2: 84 states, 1 surround; a = 2: 29, 1). The parametric run on family 1 (8-V) refutes nothing: 22 intervals, each
+  exactly 1 surround; its first 11 E points also 1 surround each (the other 12 not run).
+- Only corner v+ was needed. Results: results/fam2param_goldberg2_v+.txt, .E.json, _E_*.txt, fam2_X_point_v+.txt,
+  fam2xcheck.txt; control fam2param_goldberg1_v+*.txt.
+
+**Status after this:** the octahedra of every known space-filling tetrahedron (Goldberg's three families, Sommerville's four,
+Baumgartner's T2) are settled; the only one that fills space is 8-V (family 1, Hill). The general irrational case stays open.

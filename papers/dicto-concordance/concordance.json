@@ -6647,6 +6647,11 @@
   ],
   "waiting": [
    {
+    "result": "Octahedron converse: rational case closed (exact Python, not Lean): an affine octahedron with all dihedral angles rational multiples of pi fills space only if it is 8-V; Dehn correspondence (Oct Dehn-zero iff T(Oct)); the octahedra of all known space-filling tetrahedra settled: Goldberg families 2 and 3 and Sommerville No. 4 cannot fill space (family 2 at a = 1/sqrt2 is X = Oct(Sommerville No. 3)); family 1 gives 8-V. General irrational case open (DICTO's conjecture)",
+    "study": "2026-12-31-octahedron-converse",
+    "goes_to": "the octahedron paper (papers/2026-12-31-octahedron-law, draft); Part IV next version remark (Decision 1)"
+   },
+   {
     "result": "Reversed neighbour impossible for T and C6: whole tetrahedra, whole cubes in every tiling",
     "study": "2026-11-04-reversed-neighbour",
     "goes_to": "#92 v3 and #93 v2 (Centre Pyramids volume)"
