@@ -20,3 +20,7 @@
 - Converse (no other affine octahedron fills space alone): OPEN; DICTO's grid survey is numerical evidence only (floats; one
   cap-handling flaw in its corner search noted in the evaluation).
 - Lean: small: affine-family statement from goldberg8V_fillsSpace + FillsSpace kept by similarity.
+- Lean DONE 31 Dec: branch v3-affine-oct 25af8f5 (base 023280a, unpushed), module P4AffineOct.lean: affineOct_fillsSpace (every
+  affine octahedron with the rhombohedral Gram condition, -1/2 < k < 1, any sign choice), affineOct_eq_sim (it is a similar copy
+  of goldberg8V lam), rhombohedronAngle_existsUnique, fillsSpace_smul (new). Axioms standard; honesty scan ok. Goes into
+  Solution/Challenge lists with the version.
