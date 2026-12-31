@@ -338,3 +338,8 @@ Bridge, second part (31 Dec, commit 947f3e3; proved in Lean): invariant `GermInv
 child (`makeCone_inv`, `placeLune_inv`, `cands_inv`), root and base data kernel-checked; `Shape3.no_surround_geom` assumes only Good +
 ArcGeom + FlushGeom. Left: ArcGeom (sectors of a Surround tile the circle round a ray: carry germAngle_sum over), FlushGeom (order round
 the ray, before/clearArc soundness), and a Lean definition of the Shape 3 octahedron with tiling → Ext [root].
+All 18 √D shapes certified (31 Dec, commit 6861c80; kernel computation): shapes 0, 1, 2, 5, 6, 7, 9, 10, 11, 13, 16, 20, 22, 23, 24, 26,
+27, 28 at their smallest refuted corner (986 states; 944 new in 44 modules, ~918 s kernel, peak 3.2 GB); subtree splitting with a proved
+joining lemma (CertQSplit). Correction: shape 24's smallest refuted corner is u+ (56 states), not w+. Left for the rational case in Lean:
+the K-only shapes beyond 3 and 25 (4, 8, 12, 14, 15, 17, 18, 19, 21), X's two-corner argument, T0 done; soundness for the √D encoding;
+the bridge hypotheses (ArcGeom, FlushGeom, Shape definitions).
