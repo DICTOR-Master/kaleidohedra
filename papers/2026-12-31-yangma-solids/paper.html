@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>The Yangma Solids</title>
+<link rel="stylesheet" href="../paper.css">
+<style>table { font-size: 8.2pt; max-width: 100%; border-collapse: collapse; margin: 2mm 0 } td,th{padding:1px 4px; vertical-align: top; border-bottom: 0.3pt solid #ccc} th{text-align:left}
+p.hook{font-style:italic;color:#4a3f2a;border-left:2px solid #c9a24a;padding-left:3mm} .thm{border-left:3px solid #b8962e;padding-left:3mm;margin:3mm 0}
+.rem{border-left:3px solid #bbbbbb;padding-left:3mm;margin:3mm 0}
+code{font-size:8.4pt} pre.lean{font-size:7.6pt;white-space:pre-wrap;background:#f2efe8;padding:5px 7px;border-radius:3px;overflow-wrap:anywhere}
+.status{border:2px solid #a00;border-radius:2mm;padding:2mm 3mm;margin:3mm 0;font-size:9pt;color:#300;background:#fff6f6}
+.tabcap{font-size:8.6pt;color:#333;margin-top:1mm}
+figure{margin:3mm 0} figure img{width:100%} figcaption{font-size:8.6pt;color:#333}</style>
+</head><body>
+<img class="watermark" src="../dicto-logo.png" alt="">
+<img class="logo" src="../dicto-logo.png" alt="DICTO">
+<h1>The Yangma Solids<br><span style="font-size:0.72em;font-weight:normal">Liu Hui's Third of the Cube as a Building Block: Nineteen Convex Solids, Two That Cannot Fill Space, Three That Fill Space but Never Face to Face, and Their Relation to the Tetrapak and to Goldberg's Lists</span></h1>
+<div class="meta">
+<b>DICTO</b> (artist, Osaka, Japan) · contact@dictospheres.com · https://dictospheres.com · ORCID 0009-0001-2620-2036<br>
+Licence CC BY-SA 4.0 · Lean 4 / Mathlib entry: yangma-lean (commit 598e21d) · Exact computations: study 2026-12-31-yangma-solids and the scripts of this paper's folder (<code>yenum.py</code>, <code>ygoldall.py</code>, <code>ygold.py</code>, <code>ygold34.py</code>, <code>yoverlap.py</code>, <code>yunion.py</code>, <code>ytile.py</code>, <code>ycorner_run.py</code>, <code>yscenes.py</code>; integers, fractions and the field ℚ(√2, √3) only) · Companion to The Five-Tetrapak Solid (DICTO DOI: 10.5281/zenodo.25641966) · Part of DICTO: Collected Geometric Works (DICTO DOI: 10.5281/zenodo.23345699)<br>
+DICTO: the question (does every convex solid built face to face from yangmas fill space, the yangma form of the Akiyama–Seong question), the kit of 31 December 2026 (the nineteen solids and their names, their tilings, the corner method, the pair tilings, and the drawing of the pair D and E), and the requests for a short background history, for the relation to the tetrapak with its overlap and differences, and for the places where an unfound solid could still be. Computation, proofs, verification and drafting with Claude (Anthropic).
+</div>
+<div class="status"><b>DRAFT, 31 December 2026.</b> Version number and DOI pending. Open items:
+(1) the Lean entry yangma-lean (commit 598e21d) is not yet public; its URL is to be added;
+(2) two results quoted in Section 9 come from next versions not yet released: the affine-octahedron law (Goldberg Revisited Part IV, Lean on an unpushed branch, commit 25af8f5) and the order-polytope shadow (The Five-Tetrapak Solid, Lean on an unpushed branch, commit 54c13a8);
+(3) not in Lean: Theorem 3 (4-4 and 5-1 cannot fill space; scope note in the Lean entry: corner-cover lemma, placements over ℚ(√2, √3), 309 states), Proposition 5 (8-4), the completeness of the list (Proposition 1), the Goldberg identifications, and 2-1 = 8-V;
+(4) computations left unfinished within the per-call limit: the corner search of 7-2 and 7-3 (two corners of each finished), the tiling searches of 9-0 and 9-1 and the face-to-face search of 9-4 (timed out), the index-24 search of 8-1, 8-2, 8-3 and the index-14 search of 7-2, 7-3 (partial), and 31 of the 228 bienao solids (timed out);
+(5) numerical only, from the kit, not rechecked exactly here: no face-to-face tiling of 4-0, 4-1, 5-0, 7-0, 7-1; no tiling on the cubic grid of 4-1, 5-0, 7-1; the pair 4-4 with 5-1 has no periodic tiling with up to 14 cubes per period;
+(6) sources: Wagner 1979 read in the author's web version (Sections 3, 5 and 6.2 only); Stanley 1986, Kiang 1972 and Cundy–Rollett not read; Goldberg 1978 not re-read for the range of 7-XXXIV;
+(7) Goldberg's 13-III is defined by him in words only; Part IV's 8-XIV is one reading of it, and Answer 3(b) depends on that reading;
+(8) the place of publication (standalone, or a section of a later version of The Five-Tetrapak Solid) is DICTO's decision; no review yet.</div>
+
+<h2>Abstract</h2>
+<p>The <i>yangma</i> is the pyramid that Liu Hui (263 AD) cut three times from the cube: a square base and an apex above one corner, volume 1/3. We take every convex solid built from yangmas glued one at a time across whole faces, any two meeting in a common face, and ask whether it fills space, and whether it fills space face to face; for the tetrapak this is the Akiyama–Seong question, answered with five pieces in the companion paper. There are 19 such solids of up to seven yangmas (DICTO's kit; we re-enumerate them independently and exactly: 1, 5, 1, 5, 2, 3, 2 shapes for one to seven pieces). Fourteen fill space by a periodic tiling, seven of them face to face. We prove in Lean 4 that the three solids 2-0, 2-2 and 2-3 of two yangmas fill space but have no face-to-face tiling (case trees of 10, 38 and 140 leaves), so the yangma analogue of the Akiyama–Seong conjecture fails already at two pieces. By an exact case analysis around one corner, in the field ℚ(√2, √3), with no grid, no face-to-face condition and any isometries, the solid 4-4 (four yangmas, an octahedron) and the solid 5-1 cannot fill space at all; each of the four bad corners of 4-4 is refuted (233 to 334 states). Six pairs of solids fill space together; one of them, two copies of 4-1 with one of 4-4, is proved in Lean. We identify ten of the nineteen with members of Goldberg's families (among them 2-1 = 8-V at 60°, 2-4 = 6-XI at <i>m</i> = 0, and 6-2 = 6-XX-0 at stretch √2), and settle three questions of the kit exactly: the list is complete; 6-1 is not a member of 8-XIV, 8-XXI-1, 8-XXII-1 or 8-XXIII-1; the end <i>t</i> = 0 lies in the range of 7-XXXIV and 7-XXXIV-1. Yangmas and tetrapaks share the cube's grid of bienao (a yangma is two, a tetrapak four), one octahedron (eight yangmas or four tetrapaks), and no face; we compare the two in a table. Beyond seven pieces we find six solids of eight yangmas and three of nine, and two convex unions of seven yangmas that are not complexes; one of the eight, 8-4, also cannot fill space.</p>
+
+<h2>1. Introduction</h2>
+<p class="hook">Liu Hui split a cube into three equal pyramids to prove that a pyramid is a third of its box. Glue a few of those pyramids into a convex block: does the block still pack space?</p>
+<p><b>What is known, what is new, what is answered.</b> Liu Hui's yangma and bienao and the proportion 2 : 1 between them are classical [1, 2]; Brunton (1973) gave a net of the yangma and Sharp (1973) noted that 24 yangmas on a cube of side 2 make the rhombic dodecahedron [3, 4]. For the tetrapak, Akiyama and Seong asked whether every convex complex fills space face to face [5]; Seamons answered no with seven pieces [6] and the companion paper with five [7]. For the yangma the question was put by DICTO on 31 December 2026, with a kit of nineteen solids and computer results [8]; we found no earlier treatment in the sources checked (listed at the end). <b>New here:</b> (i) an independent exact enumeration confirming the kit's nineteen solids (Proposition 1); (ii) the three solids of two yangmas that fill space but never face to face, proved in Lean (Theorem 2); (iii) the solids 4-4 and 5-1 cannot fill space in any way, by an exact case analysis (Theorem 3); (iv) six pair tilings checked exactly, one in Lean (Theorem 4); (v) the Goldberg identifications (Section 8) with exact answers to the kit's questions 3(a), 3(b), 3(c); (vi) the comparison with the tetrapak (Section 9); (vii) the solids of eight and nine yangmas, among them 8-4, which cannot fill space (Section 10). <b>Answered:</b> for the yangma, the least number of pieces of a convex complex with no face-to-face tiling is two, and the least number of a convex complex that cannot fill space at all is four.</p>
+<p>The idea of the paper in one line: <b>the cube's symmetry planes cut out both Liu Hui's pieces and the tetrapak, so the two building games share a grid but not a single face.</b></p>
+<p><b>The fence.</b> Pieces are glued as in the kit: one at a time across a whole face, any two meeting in a common face (a <i>complex</i>). Convex unions in which pieces only have disjoint interiors are treated separately (Section 10). "Fills space" allows any isometries, mirror images included, unless "on the cubic grid" is said.</p>
+
+<h2>2. Background and history</h2>
+<p class="hook">The yangma is older than the tetrapak by seventeen centuries, and both turn out to be pieces of the same cut cube.</p>
+<p><b>Liu Hui.</b> The <i>Nine Chapters on the Mathematical Art</i> give volumes of prisms, pyramids and tetrahedra; Liu Hui wrote his commentary on them in 263 AD and there derived the volume of the pyramid [2]. Wagner's study [1] gives the definitions: a <i>qiandu</i> is a right prism on a right-triangular base (half a cube), a <i>yangma</i> is "a pyramid with rectangular base and with one lateral edge perpendicular to the base", and a <i>bienao</i> is "a pyramid with right-triangular base and with one lateral edge perpendicular to the base" [1, §3]. In Liu Hui's words as translated by Wagner: "Fitting together two <i>bienao</i> makes one <i>yangma</i>, and fitting together three <i>yangma</i> makes one cube", and "The <i>yangma</i> occupies 2 and the <i>bienao</i> occupies 1: this is an unchanging proportion" [1, §6.2]. Wagner explains that, since the qiandu is half the box, proving the yangma a third reduces to this 2 : 1 [1, §5]. Figure 1 shows the three dissections with exact coordinates.</p>
+<p><b>The two letters of 1973.</b> In the <i>Mathematical Gazette</i> J. Brunton gave a paper-folding net for the yangma, "a square-based skew pyramid", three of which hinge together into a cube [3]; J. A. Sharp replied that a cube of side 2 covered with 24 yangmas gives the rhombic dodecahedron, of volume 8 + 24/3 = 16, and that four yangmas form the square pyramid of Cundy and Rollett's Figure 148 [4]. That pyramid is the kit's 4-3; the rhombic dodecahedron is a convex union of 48 yangmas.</p>
+<p><b>Order polytopes.</b> Stanley's order polytope of a finite poset <i>P</i> is the set of points of the unit cube [0, 1]<sup><i>P</i></sup> whose coordinates respect the order; it is a union of <i>e</i>(<i>P</i>) of the <i>n</i>! simplices <i>x</i><sub>σ(1)</sub> ≤ … ≤ <i>x</i><sub>σ(<i>n</i>)</sub> [9]. For three elements these simplices are the bienao (volume 1/6), and the three posets with one or two relations give the yangma (<i>x</i> ≤ <i>y</i>, <i>x</i> ≤ <i>z</i>: volume 1/3) and the qiandu (<i>x</i> ≤ <i>y</i>: volume 1/2). Liu Hui's three pieces are thus the order polytopes of the three-element posets, and 2 : 1 is <i>e</i> = 2 against <i>e</i> = 1.</p>
+<p><b>The tetrapak and its complexes.</b> Akiyama and Seong (2015) called a polyhedron a seed if every convex complex of its copies fills space face to face, and conjectured that the tetrapak, Sommerville's space-filling tetrahedron No. 1, is a seed [5]. Seamons (21 December 2026) gave a convex complex of seven tetrapaks with no face-to-face tiling [6]; DICTO's companion paper (26 December 2026) gave one of five and showed that none of four or fewer pieces exists [7]. The tetrapak is four bienao of the cube's grid (Figure 1), and the next version of [7] shows it as the shadow of a four-dimensional order simplex: projecting [0, 1]<sup>4</sup> along (1, 1, 1, 1) sends the 24 order simplices onto the 24 tetrapaks of a rhombic dodecahedron.</p>
+<p><b>Goldberg's lists.</b> Between 1972 and 1982 Michael Goldberg listed convex space-filling polyhedra by number of faces [10–15]. DICTO's <i>Goldberg Revisited</i> rebuilds his families exactly, part by part [16–19]; we compare the yangma solids with every family rebuilt there. Goldberg did not claim that his lists were complete.</p>
+<p><b>The route.</b> This study began from Liu Hui's dissection of the cube and arrived at the tetrapak, at the five-tetrapak solid, and at Goldberg's lists. The meeting is not a coincidence: all these pieces are cut from the cube by its planes of symmetry, as order polytopes of the cube and as shadows of order polytopes of the four-dimensional cube, so a space-filler built from them is either in Goldberg's tables or a space-filler his tables do not contain. Since Goldberg never claimed completeness, this is a remark, not a theorem; Section 8 shows both cases occur.</p>
+<figure><img src="figures/FIG-ym-liuhui.jpg" alt="Three panels: a cube pulled apart into three yangmas; a yangma pulled apart into two bienao; a tetrapak pulled apart into four bienao"><figcaption>Figure 1. Liu Hui's pieces. The unit cube is three yangmas (apex (1, 1, 1), bases the three faces opposite it); the yangma is two bienao, split through the diagonal under the apex; the tetrapak (0, 0, 1), (0, 2, 1), (1, 1, 0), (1, 1, 2) is four bienao of the same grid. Pulled apart; each piece checked exactly before drawing (congruent to the piece, inside the whole, interiors disjoint, volumes adding up).</figcaption></figure>
+
+<h2>3. Definitions</h2>
+<p class="hook">A yangma complex is built one piece at a time; any two pieces meet in a common face of each, or not at all.</p>
+<p>The yangma is the convex hull of (0, 0, 0), (1, 0, 0), (0, 1, 0), (1, 1, 0), (0, 0, 1). Its five faces are a unit square, two right isosceles triangles of legs 1 and two right triangles of legs 1 and √2; its dihedral angles are 90° (five edges), 45° (two) and 120° (one). The statement file of the Lean entry, word for word:</p>
+<pre class="lean">def yangma : Set Space :=
+  convexHull ℝ {!₂[0, 0, 0], !₂[1, 0, 0], !₂[0, 1, 0], !₂[1, 1, 0], !₂[0, 0, 1]}
+
+def IsYangmaComplex (n : ℕ) (X : Set Space) : Prop :=
+  ∃ c : Fin n → Set Space, X = ⋃ i, c i ∧ (∀ i, IsYangma (c i)) ∧
+    ∀ i j, i ≠ j → Disjoint (interior (c i)) (interior (c j)) ∧ IsExtreme ℝ (c i) (c i ∩ c j)
+
+def solid4_4 : Set Space :=
+  convexHull ℝ {!₂[0, 0, 1], !₂[0, 1, 0], !₂[0, 1, 2], !₂[1, 1, 0], !₂[1, 1, 2], !₂[1, 2, 1]}</pre>
+<p>Here <code>IsYangma T</code> says that <i>T</i> is an isometric copy of <code>yangma</code>, mirror images included. <code>IsTiling</code> (copies cover space with disjoint interiors) and <code>TilesFaceToFace</code> (and any two copies meet in a common face of each) are copied from the tetrapak-five entry [7], and <code>IsTiling2</code> is the same for copies of two solids. The kit names a solid <i>n</i>-<i>k</i>: <i>n</i> yangmas, index <i>k</i>. Every whole-face gluing of a yangma to a yangma lands its corners on ℤ³ (480 gluings checked, none off the grid, giving ten distinct neighbours of one yangma), so every complex lies on the cubic grid.</p>
+
+<h2>4. The nineteen solids</h2>
+<p class="hook">Nineteen shapes, and each one answers the question differently.</p>
+<div class="thm"><p><b>Proposition 1</b> (DICTO's kit; independent exact recheck). Up to congruence there are exactly 1, 5, 1, 5, 2, 3, 2 convex yangma complexes of 1, 2, …, 7 pieces: the nineteen solids of Figure 2.</p></div>
+<p><i>Method.</i> Breadth-first growth across whole faces, exact rational isometries, exact convex hulls over the integers, canonical forms under the 48 signed permutations, pruning by hull volume; the final convexity test is exact (<code>yenum.py</code>). All nineteen match the kit's solids by congruence. This is a computer enumeration, not a Lean proof.</p>
+<figure><img src="figures/FIG-ym-solids.jpg" alt="A sheet of nineteen solids, each drawn with its yangmas in different colours and labelled with name, corners, faces and volume"><figcaption>Figure 2. The nineteen convex yangma complexes of up to seven pieces, with DICTO's names. Each yangma in its own colour; corner and face counts and volumes are exact (volumes in units of the unit cube).</figcaption></figure>
+<table>
+<tr><th>Solid</th><th>Corners</th><th>Faces</th><th>Fills space</th><th>Face to face</th><th>Goldberg (Section 8)</th></tr>
+<tr><td>1-0</td><td>5</td><td>5</td><td>yes</td><td>yes</td><td>5-IV</td></tr>
+<tr><td>2-0</td><td>6</td><td>5</td><td>yes (Lean)</td><td><b>no (Lean)</b></td><td>none found</td></tr>
+<tr><td>2-1</td><td>6</td><td>8</td><td>yes</td><td>yes</td><td>8-V at 60°</td></tr>
+<tr><td>2-2</td><td>6</td><td>7</td><td>yes (Lean)</td><td><b>no (Lean)</b></td><td>none found</td></tr>
+<tr><td>2-3</td><td>5</td><td>5</td><td>yes (Lean)</td><td><b>no (Lean)</b></td><td>5-IX at <i>a</i> = 1</td></tr>
+<tr><td>2-4</td><td>5</td><td>6</td><td>yes</td><td>yes</td><td>6-IX = 6-XI at <i>m</i> = 0</td></tr>
+<tr><td>3-0</td><td>8</td><td>6</td><td>yes</td><td>yes</td><td>box (6-I and others)</td></tr>
+<tr><td>4-0</td><td>6</td><td>7</td><td>yes</td><td>no (kit, numerical)</td><td>none found</td></tr>
+<tr><td>4-1</td><td>7</td><td>6</td><td>not on the grid (kit); open</td><td>no (kit, numerical)</td><td>none found</td></tr>
+<tr><td>4-2</td><td>8</td><td>7</td><td>yes</td><td>undecided</td><td>7-XXXIV at <i>t</i> = 0</td></tr>
+<tr><td>4-3</td><td>5</td><td>5</td><td>yes</td><td>yes</td><td>5-III</td></tr>
+<tr><td>4-4</td><td>6</td><td>8</td><td><b>no (Theorem 3)</b></td><td>no</td><td>none found</td></tr>
+<tr><td>5-0</td><td>8</td><td>7</td><td>not on the grid (kit); open</td><td>no (kit, numerical)</td><td>none found</td></tr>
+<tr><td>5-1</td><td>7</td><td>7</td><td><b>no (Theorem 3)</b></td><td>no</td><td>none found</td></tr>
+<tr><td>6-0</td><td>8</td><td>6</td><td>yes</td><td>yes</td><td>box</td></tr>
+<tr><td>6-1</td><td>10</td><td>8</td><td>yes</td><td>yes</td><td>none (Answer 3(b))</td></tr>
+<tr><td>6-2</td><td>5</td><td>6</td><td>yes</td><td>undecided</td><td>6-VI; 6-XX-0 at √2</td></tr>
+<tr><td>7-0</td><td>8</td><td>7</td><td>yes</td><td>no (kit, numerical)</td><td>7-XXXIV-1 at <i>t</i> = 0</td></tr>
+<tr><td>7-1</td><td>9</td><td>7</td><td>not on the grid (kit); open</td><td>no (kit, numerical)</td><td>none found</td></tr>
+</table>
+<p class="tabcap">Table 1. Status of the nineteen. "yes": a periodic tiling from the kit, rechecked exactly here (separating planes between all copies near one copy, and the volumes of the copies of one period equal to the covolume of the lattice; all 21 single-solid tilings of the kit pass); "yes" under face to face: also checked exactly face to face (1-0, 2-1, 2-4, 3-0, 4-3, 6-0, 6-1); "no (Lean)": Theorem 2; "not on the grid": copies with cubic rotations and integer shifts cannot cover a 3 × 3 × 3 block (5 × 5 × 5 for 7-1), a kit result; "numerical": the kit's two-layer neighbour test, floating point with a SAT solver.</p>
+
+<h2>5. Two yangmas: space, but never face to face</h2>
+<p class="hook">The analogue of the Akiyama–Seong conjecture for the yangma fails at the first step past one piece.</p>
+<div class="thm"><p><b>Theorem 2</b> (Lean). The solids 2-0, 2-2 and 2-3 are yangma complexes of two pieces; each tiles space; none tiles space face to face, for any family of isometries of space, mirror images included.</p></div>
+<p>In the Lean entry: <code>solid2_0_eq_union</code>, <code>solid2_0_yangmas</code> and the same for 2-2, 2-3 (and for 4-1, 4-4); <code>solid2_0_tiles</code>, <code>solid2_2_tiles</code>, <code>solid2_3_tiles</code>; <code>solid2_0_not_tilesFaceToFace</code>, <code>solid2_2_not_tilesFaceToFace</code>, <code>solid2_3_not_tilesFaceToFace</code>. Axioms: <code>propext</code>, <code>Classical.choice</code>, <code>Quot.sound</code>; no <code>sorry</code>. The impossibility proofs use the method of the tetrapak-five entry [7] (rigid placements, a case tree, kernel-checked certificates; the machinery is reused from that entry): any face-to-face tiling must surround one chosen corner by copies in finitely many rational placements, and every branch fails.</p>
+<table>
+<tr><th>Solid</th><th>Corner</th><th>Grow nodes</th><th>Leaves</th></tr>
+<tr><td>2-3</td><td>(0, 0, 1)</td><td>3</td><td>10</td></tr>
+<tr><td>2-0</td><td>(0, 0, 0)</td><td>7</td><td>38</td></tr>
+<tr><td>2-2</td><td>(1, 0, 1)</td><td>9</td><td>140</td></tr>
+</table>
+<p class="tabcap">Table 2. The Lean case trees, built independently of the Python searches.</p>
+<p>An independent exact search (<code>xcorner_f2f.py</code> of the study, in ℚ(√2, √3), any isometries) agrees: it refutes 2-0 at (0, 0, 1), (0, 0, 0), (1, 1, 1), (1, 1, 2), 2-3 at (0, 2, 1), (1, 1, 0), (0, 0, 1), and 2-2 at (1, 0, 1), (1, 1, 1), (0, 0, 1), (0, 1, 1), and finds completions at the remaining corners it finished (15 of 17), as a single corner should allow when the obstruction lies elsewhere. As negative controls, the kit's tilings of 2-0, 2-2, 2-3 and 4-2 fail the exact face-to-face check, and those of the seven face-to-face fillers pass it.</p>
+
+<h2>6. Four yangmas that cannot fill space</h2>
+<p class="hook">The octahedron 4-4 has a corner that no arrangement of its copies can surround.</p>
+<p>The solid 4-4 has corners (0, 0, 1), (0, 1, 0), (0, 1, 2), (1, 1, 0), (1, 1, 2), (1, 2, 1), eight triangular faces, twelve edges and volume 4/3. It is two copies of 2-3, pyramids on a 1 × 2 rectangle, glued along their rectangles with their apexes on opposite sides (checked exactly, Figure 3). Its dihedral angles are 90° (six edges), 120° (four) and 135° (two).</p>
+<div class="thm"><p><b>Theorem 3</b> (exact computer case analysis). Neither 4-4 nor 5-1 tiles space, by any family of isometries, mirror images included, face to face or not.</p></div>
+<p><i>Method</i> (DICTO's corner method from the kit, redone in exact arithmetic, <code>xcorner.py</code>). In a tiling, the copies containing a point <i>p</i> cover a neighbourhood of <i>p</i>, so their cones at <i>p</i> tile the sphere of directions. The search places copies with a corner, an edge or a face at <i>p</i>, and branches only at a ray where the remaining gap admits no flat angle of 180°: there the next copy must start flush with the ray, which leaves finitely many placements. All coordinates lie in ℚ(√2, √3). No grid, no face-to-face condition and no restriction on the isometries is assumed. For 4-4 each corner of the rectangle is refuted: (0, 1, 2) with 233 states, (1, 1, 2) with 288, (0, 1, 0) with 309, (1, 1, 0) with 334; none completes. For 5-1 the corner (0, 1, 1) is refuted with 53 states. Controls: the other corners of 4-4 ((0, 0, 1) and (1, 2, 1), 26 completions each) and of 5-1 complete, as do corners of the known fillers. The result is not yet in Lean; the Lean entry's scope note records what it needs.</p>
+<figure><img src="figures/FIG-ym-corner.jpg" alt="Three panels: the octahedron 4-4 with a red dot at a corner; 4-4 pulled apart into two pyramids; solid 5-1 with a red dot at a corner"><figcaption>Figure 3. The two solids of at most seven yangmas that cannot fill space. Red: a corner that copies cannot surround. Middle: 4-4 is two copies of 2-3 glued along the 1 × 2 rectangle. Checked exactly before drawing.</figcaption></figure>
+<p>So four is the least number of yangmas in a convex complex that cannot fill space: every complex of at most three pieces fills space (Table 1).</p>
+
+<h2>7. Pairs that fill space together</h2>
+<p class="hook">Two solids that cannot share space alone can share it together.</p>
+<p>The kit tested the five solids with no tiling of their own on the grid (4-1, 4-4, 5-0, 5-1, 7-1) in pairs. Six pairs fill space periodically; we rechecked all six exactly (separating planes and covolume):</p>
+<table>
+<tr><th>Copies per period</th><th>Volume of a period</th></tr>
+<tr><td>2 × 4-1 + 1 × 4-4</td><td>4</td></tr>
+<tr><td>2 × 4-1 + 2 × 5-1</td><td>6</td></tr>
+<tr><td>2 × 4-1 + 2 × 5-0</td><td>6</td></tr>
+<tr><td>1 × 4-4 + 4 × 5-0</td><td>8</td></tr>
+<tr><td>2 × 4-4 + 4 × 7-1</td><td>12</td></tr>
+<tr><td>2 × 4-1 + 4 × 7-1</td><td>12</td></tr>
+</table>
+<p class="tabcap">Table 3. The six pair tilings (copies and lattices in the kit's <code>pairs.json</code>).</p>
+<div class="thm"><p><b>Theorem 4</b> (Lean, <code>pair_4_1_4_4_tiles</code>). Copies of 4-1 and 4-4, two of 4-1 and one of 4-4 per period, tile space with lattice (1, 0, 0), (0, 1, 2), (0, 0, 4).</p></div>
+<p>This is the pair of DICTO's drawing "Two D and one E fill space together", in which D is 4-1 and E is 4-4. The pair 4-4 with 5-1, neither of which fills space alone, is undecided: the kit found no periodic tiling with up to 14 cubes per period (numerical; this is no evidence of aperiodicity).</p>
+<figure><img src="figures/FIG-ym-pair.jpg" alt="Four panels: solid 4-1 in teal, solid 4-4 in gold, one period of three copies pulled apart, and a patch of 39 copies filling a block"><figcaption>Figure 4. Two solids that fill space together (DICTO's D and E). One period, pulled apart, and a patch of 39 copies; the patch is checked exactly to have pairwise disjoint interiors, and the period's volume 2 · 4/3 + 4/3 equals the covolume 4.</figcaption></figure>
+
+<h2>8. The solids in Goldberg's lists</h2>
+<p class="hook">Ten of the nineteen are already in Goldberg's tables, some in disguise at the end of a range.</p>
+<p>We compared every solid with every family of Goldberg Revisited Parts I–IV [16–19] (<code>ygoldall.py</code>): first the face formula from the true corners, then all graph isomorphisms, then the squared edge-length ratios solved exactly for the family's parameters (Gröbner bases). The identifications:</p>
+<table>
+<tr><th>Solid</th><th>Goldberg family and member</th></tr>
+<tr><td>1-0</td><td>5-IV</td></tr>
+<tr><td>2-1</td><td>8-V at <i>t</i> = 1/3 (3<i>t</i>² + 2<i>t</i> − 1 = 0): the rhombohedral member at 60°</td></tr>
+<tr><td>2-3</td><td>5-IX at <i>a</i> = 1</td></tr>
+<tr><td>2-4</td><td>6-IX, and 6-XI at <i>m</i> = 0 (range 0 ≤ <i>m</i> &lt; 1; Goldberg's caption to 6-XI reads "Same as 6-IX, in special case")</td></tr>
+<tr><td>3-0, 6-0</td><td>boxes: members of 6-I, 6-II-1, 6-III-1, 6-IV-1, 6-V-1</td></tr>
+<tr><td>4-2</td><td>7-XXXIV at <i>t</i> = 0</td></tr>
+<tr><td>4-3</td><td>5-III</td></tr>
+<tr><td>6-2</td><td>6-VI, and 6-XX-0 at stretch λ = √2 (6-XX-0 is Part II's reading of Goldberg's drawing, any λ &gt; 0)</td></tr>
+<tr><td>7-0</td><td>7-XXXIV-1 at <i>t</i> = 0</td></tr>
+</table>
+<p class="tabcap">Table 4. Goldberg identifications (exact). No match in Parts I–IV: 2-0, 2-2, 4-0, 4-1, 4-4 (48 graph isomorphisms with 8-V, no solution), 5-0, 5-1, 6-1, 7-1 (no family with its face formula). Of these, 2-0, 2-2, 4-0 and 6-1 fill space: they are space-fillers not found in Goldberg's tables as rebuilt in Parts I–IV.</p>
+<p><b>Answer 3(a): the list is complete.</b> See Proposition 1. Under the looser definition (convex unions with disjoint interiors, not necessarily complexes) there are two more solids of seven yangmas, 7-2 (8 faces, 10 corners) and 7-3 (8 faces, 9 corners), both chiral (Section 10).</p>
+<p><b>Answer 3(b): 6-1 is not a member of 8-XIV, 8-XXI-1, 8-XXII-1 or 8-XXIII-1.</b> 6-1 has 10 corners, 16 edges and face formula 1052-28. The three joins 8-XXI-1, 8-XXII-1, 8-XXIII-1 have the same formula but admit no graph isomorphism with 6-1; their combinatorial type is constant on Part III's range 0 &lt; <i>f</i> &lt; 1/2 (every orientation determinant factors into terms of fixed sign there, for example <i>e</i>(2<i>f</i> − 1) + 2<i>h</i><sub>1</sub>(<i>f</i> − 1) &lt; 0, 2<i>f</i>² − 2<i>f</i> + 1 &gt; 0, 3<i>f</i> − 2 &lt; 0), and the ends <i>f</i> = 0 and <i>f</i> = 1/2 have 6 and 8 corners. Part IV's 8-XIV (all <i>h</i> &gt; <i>k</i> &gt; 0, type constant: factors <i>h</i>, <i>k</i>, <i>h</i> ± <i>k</i>, 2<i>h</i> ± <i>k</i>) has the same type as 6-1, with 4 graph isomorphisms, but for each the equations of similarity have Gröbner basis {1}: no member is similar to 6-1. 8-VIII is not similar either (no isomorphism). So 6-1, which fills space face to face, is an octahedral space-filler of 8-XIV's combinatorial type (Federico's type 136) that is not similar to any member of 8-XIV as rebuilt; since Goldberg defines 13-III in words only, this depends on Part IV's reading.</p>
+<p><b>Answer 3(c): yes, <i>t</i> = 0 lies in the range of 7-XXXIV and 7-XXXIV-1.</b> For the capped prism cut by the wedge of parameter <i>t</i> the combinatorial type (8 corners, 13 edges, 7 faces) is the same at <i>t</i> = 0, 1/4, 1/3, 1/2 and 9/10, matching Goldberg's 13 edges; the Lean statements of Part III prove that <code>goldberg7XXXIV t</code> and <code>goldberg7XXXIV1 t</code> fill space for every real <i>t</i>; and Goldberg's construction, quartering by two perpendicular planes through the axis, places no restriction that excludes <i>t</i> = 0. At <i>t</i> = 0 the two are congruent to 4-2 and 7-0 in the same coordinates. Goldberg's 1978 page was not re-read for an explicit range.</p>
+
+<h2>9. Yangma and tetrapak: overlap and differences</h2>
+<p class="hook">The two pieces live on one grid, share one octahedron, and never share a face.</p>
+<p>With the isometry <i>T</i>(<i>x</i>, <i>y</i>, <i>z</i>) = (<i>x</i>, <i>z</i>, <i>y</i> + 1), the tetrapak coordinates of [7] go to the yangma grid. Every convex tetrapak complex of up to seven pieces then becomes a union of 4<i>n</i> grid bienao (exact cover, <code>yunion.py</code>). Every point of the table is checked exactly.</p>
+<table>
+<tr><th></th><th>Yangma</th><th>Tetrapak</th></tr>
+<tr><td>Piece in bienao of the cube</td><td>2 (volume 1/3)</td><td>4 (volume 2/3)</td></tr>
+<tr><td>As an order polytope</td><td>of a three-element poset (<i>e</i> = 2) [9]</td><td>shadow of an order simplex of [0, 1]<sup>4</sup> (next version of [7])</td></tr>
+<tr><td>Dihedral angles</td><td>45°, 90°, 120°</td><td>60°, 90°</td></tr>
+<tr><td>Faces</td><td>unit square; right triangles</td><td>isosceles triangles, apex cosine 1/3</td></tr>
+<tr><td>Corners of complexes</td><td>ℤ³ (all 480 gluings)</td><td>body-centred cubic lattice</td></tr>
+<tr><td>Convex complexes</td><td>1, 5, 1, 5, 2, 3, 2 (up to 7)</td><td>1, 1, 1, 2 (up to 4) [7]</td></tr>
+<tr><td>First complex with no face-to-face tiling</td><td><b>2 pieces</b> (Theorem 2)</td><td>5 pieces [7]; Seamons' 7 [6]</td></tr>
+<tr><td>Complex that cannot fill space at all</td><td><b>4 pieces</b> (4-4, Theorem 3)</td><td>none known: [7] decides face-to-face tiling only, and its five tiles without the condition</td></tr>
+<tr><td>Goldberg</td><td>Table 4; 2-1 = 8-V at 60°</td><td>Sommerville No. 1 in Goldberg's first family of 1974; four tetrapaks = 8-V at 90°</td></tr>
+</table>
+<p class="tabcap">Table 5. Overlap and differences.</p>
+<p><b>Overlap.</b> (i) <i>One octahedron.</i> The octahedron (0, 0, 1), (0, 2, 1), (1, 1, 0), (1, 1, 2), (2, 0, 1), (2, 2, 1) is a complex of eight yangmas (the solid 8-5 of Section 10) and the tetrapak complex fourB of [7], four tetrapaks; it is Goldberg's 8-V at 90° (Figure 5). (ii) <i>One stretch family.</i> An affine image of the regular octahedron whose edges <i>v</i> + <i>w</i>, <i>v</i> − <i>w</i>, 2<i>u</i> have equal lengths and equal angles is exactly similar to a member 8-V(λ), with cos θ = (λ² − 1)/(λ² + 2) for the rhombohedron angle θ; λ = 2 gives θ = 60°, the yangma pair 2-1, and λ = 1 gives θ = 90°, four tetrapaks (next version of Part IV [19], in Lean on an unpushed branch; the construction 8-V is Goldberg's, the characterisation ours; the converse, that no other affine octahedron fills space alone, is DICTO's conjecture). (iii) <i>The rhombic dodecahedron</i> of edge √3 is 48 yangmas, 24 tetrapaks and 96 bienao (Sharp's observation [4] for the yangmas). (iv) <i>Unions of both.</i> Among the tetrapak complexes, only fourB is a union of grid yangmas; among the nineteen yangma solids none is a union of tetrapaks (each has an edge of 45° or 135°, or fails the similarity test); 4-4 is not a union of tetrapaks.</p>
+<p><b>Differences.</b> (i) <i>No common face.</i> Every face of a yangma, bienao or qiandu is a right triangle or a square; the tetrapak's face is an isosceles triangle whose apex angle has cosine 1/3. So no complex glues yangmas and tetrapaks face to face. (ii) <i>Angles.</i> Dihedral angles of yangma unions are sums of 45°, 90° and 120°; of tetrapak unions, sums of 60° and 90°. Below 180° the only common values are 90° and 120°. Among the convex tetrapak complexes up to seven pieces, only fourB (90° four times, 120° eight times) and one complex of seven (90° six times, 120° eight times) avoid 60°; the second has no exact cover by grid yangmas. (iii) <i>The threshold.</i> The yangma fails face to face at two pieces and fails to fill space at all at four; the tetrapak fails face to face at five, and no convex tetrapak complex is known that fails to fill space.</p>
+<figure><img src="figures/FIG-ym-overlap.jpg" alt="Three panels: solid 2-1 as two yangmas; the octahedron pulled apart into eight yangmas; the same octahedron pulled apart into four tetrapaks"><figcaption>Figure 5. One stretch family, two pieces: Goldberg's 8-V at 60° is two yangmas (2-1); at 90° it is eight yangmas or four tetrapaks. Pulled apart; checked exactly before drawing.</figcaption></figure>
+
+<h2>10. Where an unfound solid could still be</h2>
+<p class="hook">Past seven pieces the list grows slowly, and one new solid already refuses to fill space.</p>
+<p><b>More than seven yangmas.</b> The same exact enumeration continued gives 6 complexes of eight yangmas (8-0 to 8-5) and 3 of nine (9-0, 9-1, 9-2). Their status:</p>
+<table>
+<tr><th>Solid</th><th>Corners</th><th>Fills space</th><th>Face to face</th></tr>
+<tr><td>8-0</td><td>9</td><td>yes (index 16)</td><td>not decided</td></tr>
+<tr><td>8-1, 8-2, 8-3</td><td>8</td><td>open: every corner passes the corner test; no grid tiling at index 8 or 16 (index 24 partial)</td><td></td></tr>
+<tr><td>8-4</td><td>8</td><td><b>no (Proposition 5)</b></td><td>no</td></tr>
+<tr><td>8-5</td><td>6</td><td>yes (index 8)</td><td>yes</td></tr>
+<tr><td>9-0, 9-1</td><td>9, 8</td><td>search timed out</td><td>search timed out</td></tr>
+<tr><td>9-2</td><td>8</td><td>yes (a 3 × 1 × 1 box)</td><td>yes</td></tr>
+</table>
+<p class="tabcap">Table 6. The complexes of eight and nine yangmas (exact enumeration; tilings found by the kit's exact-cover method on the cubic grid, extended here, and rechecked exactly; "index": the index of the period lattice in ℤ³).</p>
+<div class="thm"><p><b>Proposition 5</b> (exact computer case analysis, method of Theorem 3). The complex 8-4, corners (0, 0, 1), (0, 1, 1), (1, 1, 0), (1, 1, 2), (1, 2, 0), (1, 2, 2), (2, 0, 1), (2, 1, 1), does not tile space: its corners (0, 1, 1), (1, 1, 0), (1, 1, 2), (2, 1, 1) are refuted with 22, 27, 33 and 33 states.</p></div>
+<p><b>Unions that are not complexes.</b> Allowing pieces that only have disjoint interiors adds 7-2 and 7-3 (seven yangmas, chiral), and at nine pieces 9-3, 9-4 and 9-5. 9-3 and 9-5 fill space face to face (index 3 and 6); 9-4 fills space (index 6; face to face timed out). For 7-2 and 7-3 no grid tiling exists at index 7 (index 14 partial), and the corner search finished only two corners of each, both with completions; they are the nearest open candidates for a further solid that cannot fill space.</p>
+<p><b>Bienao and mixed pieces.</b> Every yangma and qiandu of the grid is two or three grid bienao, so convex solids mixing Liu Hui's three pieces on the grid are convex unions of bienao. Gluing bienao across whole faces gives 1, 3, 4, 8, 7, 16, 9, 18, 17, 28, 26, 45, 23, 42 convex unions of 1 to 14 bienao (247 in all; every bienao gluing lands on ℤ³, 288 checked). Nineteen of them are yangma solids (seventeen of the kit and 7-2, 7-3); 2-2 and 4-4 are not reached, because in them two squares meet with crossing diagonals, so their bienao are not glued face to face. Of the other 228, a tiling was found for 112, the search timed out for 31, and no tiling exists within the bounds for 85; for 59 of those 85 (13 and 14 bienao) the bound tests no lattice at all, so "no tiling within the bounds" says nothing there. Mixed solids of yangmas and tetrapaks glued face to face do not exist (Section 9).</p>
+<p><b>Off the grid.</b> For 4-1, 5-0 and 7-1 the kit excludes tilings on the cubic grid only. The kit reports that the corner test leaves one corner of 4-1 undecided and passes 5-0 and 7-1 (floating point; not rechecked here). A tiling of one of them by tilted copies or fractional shifts, or a proof that none exists, would complete Table 1.</p>
+<p><b>The pair 4-4 with 5-1.</b> Each surrounds the bad corner of the other, and together they cover a 7 × 7 × 7 block, but no periodic tiling with up to 14 cubes per period was found (kit, numerical). A tiling by this pair with no period would be an aperiodic pair; nothing found so far points either way.</p>
+<figure><img src="figures/FIG-ym-new.jpg" alt="Eight solids: 7-2, 7-3 and 8-0 to 8-5, each drawn with its yangmas in colours"><figcaption>Figure 6. The convex unions of seven yangmas beyond the kit (7-2, 7-3: not complexes) and the six complexes of eight yangmas. Each checked exactly before drawing.</figcaption></figure>
+
+<h2>11. Open questions</h2>
+<p>(1) Do 4-1, 5-0 and 7-1 fill space off the grid? (2) Do 4-2 and 6-2 fill space face to face? (3) Is there an aperiodic tiling by 4-4 and 5-1, or a periodic one with a longer period? (4) Do 8-1, 8-2, 8-3, 9-0, 9-1, 7-2 and 7-3 fill space? (5) Does any convex tetrapak complex fail to fill space at all? (6) Are 2-0, 2-2, 4-0 and 6-1 in Goldberg's original papers under a construction that the rebuilt families do not cover? (7) Theorem 3 and Proposition 5 in Lean.</p>
+
+<h2>12. Method and checks</h2>
+<p>Every number in this paper is exact: integer coordinates, fractions, and the field ℚ(√2, √3) for the corner searches. Enumerations use exact convex hulls and exact isometries; tilings found by the kit's exact-cover method (DICTO's <code>tile.py</code>, with the SAT solver CaDiCaL through python-sat) are rechecked by separating planes and covolume (<code>tilecheck.py</code>) and, where claimed, face to face (<code>ftf_exact</code>). Positive and negative controls pass and fail as expected (Sections 5 and 6). Similarity with Goldberg's families uses graph isomorphisms and Gröbner bases (sympy); constancy of combinatorial type on a range uses the signs of factored orientation determinants. The figures were drawn from exact data, each with its checks printed before drawing (<code>yscenes.py</code>: all checks pass). The study's earlier filter in <code>match.py</code> used points that are not corners and missed candidates; <code>ygoldall.py</code> computes the formula from the true corners, and Table 4 rests on it.</p>
+
+<h2>13. What is proved where</h2>
+<table>
+<tr><th>Result</th><th>Where</th></tr>
+<tr><td>2-0, 2-2, 2-3, 4-1, 4-4 are yangma complexes</td><td>Lean</td></tr>
+<tr><td>2-0, 2-2, 2-3 tile; no face-to-face tiling (Theorem 2)</td><td>Lean</td></tr>
+<tr><td>2 × 4-1 + 1 × 4-4 tiles (Theorem 4)</td><td>Lean</td></tr>
+<tr><td>The list of nineteen (Proposition 1); 8 and 9 pieces</td><td>exact computation</td></tr>
+<tr><td>4-4 and 5-1 cannot fill space (Theorem 3); 8-4 (Proposition 5)</td><td>exact computation</td></tr>
+<tr><td>Tilings of Table 1, the six pairs, Table 6</td><td>exact recheck</td></tr>
+<tr><td>Goldberg identifications; Answers 3(b), 3(c)</td><td>exact computation (3(c) also uses Part III's Lean)</td></tr>
+<tr><td>Overlap and differences (Table 5)</td><td>exact computation; affine-octahedron law in Lean (unpushed)</td></tr>
+<tr><td>No face-to-face tiling of 4-0, 4-1, 5-0, 7-0, 7-1; no grid tiling of 4-1, 5-0, 7-1; 4-4 with 5-1 up to 14 cubes</td><td>numerical only (kit)</td></tr>
+</table>
+
+<h2>Sources checked</h2>
+<p>Read in full: Brunton [3] and Sharp [4] (page images); the MacTutor page on the Nine Chapters [2]. Read in part: Wagner [1], in the author's web version (Sections 3, 5 and 6.2). Read for the companion and for Goldberg Revisited: [5], [6], [7], [10]–[19]. Checked and found to treat a different question: Garber and Pak [20] (concrete lattice polytopes as Minkowski sums, not unions of cube pieces). Not read: Stanley [9] (cited for the definition only), Kiang's 1972 article to which Brunton replied, and Cundy and Rollett's book cited by Sharp. Web searches (no personal details): "yangma" with "rhombic dodecahedron" 1973; "Cube Dissected into Three Yangma"; Wagner 1979 Liu Hui yangma bienao; Brunton 1973 Mathematical Gazette yangma; yangma copies convex space-filling seed; square pyramid one third of cube copies glued face to face. The question of this paper, convex complexes of yangmas and whether they fill space, was not found in the sources checked.</p>
+
+<h2>Contributions</h2>
+<p>DICTO put the question, built the kit (the nineteen solids, their names, tilings, corner method, pairs and the drawing of D and E) and asked for this paper's history, comparison with the tetrapak and search for unfound solids. The exact rechecks, the enumerations past seven pieces, Theorem 3 in exact arithmetic, Proposition 5, the Goldberg identifications, the comparison, the Lean entry, the figures and the text are joint work with Claude (Anthropic).</p>
+
+<h2>References</h2>
+<p>[1] D. B. Wagner, An early Chinese derivation of the volume of a pyramid: Liu Hui, third century A.D., Historia Math. 6 (1979) 164–188, doi:10.1016/0315-0860(79)90076-4.<br>
+[2] J. J. O'Connor, E. F. Robertson, Nine chapters on the mathematical art, MacTutor History of Mathematics (December 2003), mathshistory.st-andrews.ac.uk/HistTopics/Nine_chapters/.<br>
+[3] J. Brunton, The cube dissected into three yángmǎ, Math. Gazette 57 (1973) 66–67, doi:10.1017/S0025557200131717.<br>
+[4] J. A. Sharp, The yángmǎ and the rhombic dodecahedron, Math. Gazette 57 no. 401 (1973) 211, doi:10.2307/3615580.<br>
+[5] J. Akiyama, H. Seong, Pentadral Complices, J. Inf. Process. 23 (3) (2015) 246–251, doi:10.2197/ipsjjip.23.246.<br>
+[6] J. W. G. Seamons, A Seven-Piece Counterexample to the Akiyama–Seong Tetrapak Conjecture, Zenodo, 21 December 2026, doi:10.5281/zenodo.25468198.<br>
+[7] DICTO, The Five-Tetrapak Solid, Version 1, Zenodo, 26 December 2026, DICTO DOI: 10.5281/zenodo.25641966.<br>
+[8] DICTO, Yangma solids kit (the nineteen solids, tilings, corner method and pairs), 31 December 2026, unpublished.<br>
+[9] R. P. Stanley, Two poset polytopes, Discrete Comput. Geom. 1 (1986) 9–23, doi:10.1007/BF02187680.<br>
+[10] M. Goldberg, The space-filling pentahedra, J. Combin. Theory A 13 (1972) 437–443.<br>
+[11] M. Goldberg, The space-filling pentahedra II, J. Combin. Theory A 17 (1974) 375–378, doi:10.1016/0097-3165(74)90101-0.<br>
+[12] M. Goldberg, Three infinite families of tetrahedral space-fillers, J. Combin. Theory A 16 (1974) 348–354, doi:10.1016/0097-3165(74)90058-2.<br>
+[13] M. Goldberg, On the space-filling hexahedra, Geom. Dedicata 6 (1977) 99–108, doi:10.1007/BF00181585.<br>
+[14] M. Goldberg, On the space-filling heptahedra, Geom. Dedicata 7 (1978) 175–184, doi:10.1007/BF00181630.<br>
+[15] M. Goldberg, On the space-filling octahedra, Geom. Dedicata 10 (1981) 323–335, doi:10.1007/BF01447431.<br>
+[16] DICTO, Goldberg's Space-Fillers Revisited: Knowns and Unknowns. Part I: The Pentahedra, Zenodo, 2026, DICTO DOI: 10.5281/zenodo.24885695.<br>
+[17] DICTO, Goldberg's Space-Fillers Revisited: Knowns and Unknowns. Part II: The Hexahedra, Zenodo, 2026, DICTO DOI: 10.5281/zenodo.24992920.<br>
+[18] DICTO, Goldberg's Space-Fillers Revisited: Knowns and Unknowns. Part III: The Heptahedra, Zenodo, 2026, DICTO DOI: 10.5281/zenodo.25150971.<br>
+[19] DICTO, Goldberg's Space-Fillers Revisited: Knowns and Unknowns. Part IV: The Octahedra, Zenodo, 2026, DICTO DOI: 10.5281/zenodo.25677901.<br>
+[20] A. Garber, I. Pak, Concrete polytopes may not tile the space, Mathematika 66 (2020) 920–926, doi:10.1112/mtk.12052.</p>
+<p>With Claude (Anthropic).</p>
+</body></html>
