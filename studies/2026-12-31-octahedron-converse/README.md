@@ -334,3 +334,7 @@ are the real angle); `GeomFacts.gap` found FALSE as stated (it demanded m' ≥ 1
 (m' = 0 allowed), soundness re-proved (`check_sound'`); `gapFacts_of_arc` reduces it to `ArcFacts` about real vectors;
 `Shape3.no_surround_arc` assumes Good + ArcFacts + FlushFacts. Left: Surround from a tiling vertex with the invariant "recorded sectors =
 real sectors" (main obstacle), FlushFacts (rigidity), a Lean definition of the Shape 3 octahedron and root-normal match.
+Bridge, second part (31 Dec, commit 947f3e3; proved in Lean): invariant `GermInv` (recorded sectors = real sectors), kept by every
+child (`makeCone_inv`, `placeLune_inv`, `cands_inv`), root and base data kernel-checked; `Shape3.no_surround_geom` assumes only Good +
+ArcGeom + FlushGeom. Left: ArcGeom (sectors of a Surround tile the circle round a ray: carry germAngle_sum over), FlushGeom (order round
+the ray, before/clearArc soundness), and a Lean definition of the Shape 3 octahedron with tiling → Ext [root].
