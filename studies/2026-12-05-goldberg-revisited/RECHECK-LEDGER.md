@@ -911,3 +911,5 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
 - 31 Dec, yangma kit evaluation agent: two no-op local python3 runs (`-c "pass"`, empty stdin). Fourth agent slip tonight. Guard added to briefs from now: "not even a no-op".
 - 31 Dec, yangma Lean agent: two Python loops over 110 s moved to background by the harness (stopped, own PIDs killed); one call built three modules together. No result affected.
 - 31 Dec, deltahedra figure agent: deleted four Dec-29 draft figure copies in the session scratchpad (newer versions in git; nothing lost).
+
+- 2026-12-31 p5v3cmp1 first queue failed at once: "lake is required to run lake comparator" (elan not on PATH in the job shell). Resolved: requeued with `export PATH=$HOME/.elan/bin:$PATH`; comparator reached con-ron. Guard: comparator job commands start with the elan PATH line.
