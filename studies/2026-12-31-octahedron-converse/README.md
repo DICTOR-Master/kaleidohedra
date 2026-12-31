@@ -214,7 +214,18 @@ gxcorner.py):
   11 then pass the full edge test (only the 5π/6 edge was the obstruction). Exact corner search:
   * a² = 1/8 (the octahedron of Baumgartner's T2): u+ no surround, no FLEX (176 states): **refuted, EXACT**.
   * a² = 1/24 (θ + χ = 7π/6): u+, v+, w+ all without surround (226, 2473, 489 states): **refuted, EXACT**.
-  * The other 9 (θ = 105°, 2π − 2θ = 105°, 2π−2θ + χ, 2π−2θ + (π−χ), χ = 105°, 3(2π−2θ), 2(2π−2θ) + (π−χ),
-    (2π−2θ) + 2(π−χ), 3(π−χ) = 7π/6): cos² not rational, so the multiquadratic search does not apply; they need a number-field
-    version of cyccorner.py. OPEN.
+  * The other 9: **all refuted, EXACT** (exact computer proof in Python, not Lean; `nfbuild.py`, `nffield.py`, `nfcorner.py`,
+    results/nfcorner/). Each exceptional a is found exactly by eliminating the square roots from e^{i·sum} = e^{7πi/6}
+    (resultants, PARI), keeping the factor with one Sturm-isolated root in the enclosure; the relation is then confirmed exactly
+    in the field. The search runs in one absolute number field L (degree 16 to 48), canonical polynomials mod its minimal
+    polynomial, signs by Sturm-isolated rational intervals, cyccorner.py's frame; a gap is accepted only after the exact
+    rotation-product test. States / surrounds / FLEX at u+, v+, w+:
+    θ+θ (a² = (3√3−5)/8, θ = 105°): 1212/0/0, 7194/0/0, 1489/0/0 · 2(2π−2θ): 41, 1098, 250 · (2π−2θ)+χ: 90, 1274, 342 ·
+    (2π−2θ)+(π−χ): 118, 1422, 176 · χ+χ (a² = (√3−1)/8, χ = 105°): 433, 2266, 479 · 3(2π−2θ) (degree 48): 91, v+ not
+    finished within the 110 s limit, 820 · 2(2π−2θ)+(π−χ): 77, 912, 236 · (2π−2θ)+2(π−χ): 79, 906, 167 · 3(π−χ): 31, 1134,
+    68; every one with 0 surrounds and 0 FLEX. (The two closed forms were also checked by hand.) Controls with the same code:
+    a² = 1/24 (0 surrounds; on the mirrored frame exactly 226/2473/489 as tetcorners), 8-V at a = 1/2 (one surround per corner,
+    193/84/116 as tetcorners), 8-V at 60° and 90° (identical to cyccorner.py, state counts included).
+  **So no member of Goldberg's third family gives a space-filling octahedron** (every a > 0: the 150° edge test fails, proved
+  with interval arithmetic, except at 11 values, each refuted by an exact corner search).
 Results: results/tetcorners_fam3_exceptional.txt.

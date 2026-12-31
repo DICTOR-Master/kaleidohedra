@@ -1,0 +1,4 @@
+[ctl_g3_24] field degree 8 | octahedron dihedral angles (deg) [79.106605, 90.0, 100.893395, 109.106605, 141.786789, 150.0] | setup 0.0s
+   u+ solid angle 141.7868 deg | status done states 164 complete 0 flex 0 dead(gap,overlap) 127 22 | gaps {'gaps': 18, 'cand': 23, 'confirmed': 23, 'rejected': 0} | 0.2s  => EXACT: this corner cannot be surrounded
+   v+ solid angle 19.1066 deg | status done states 3613 complete 0 flex 0 dead(gap,overlap) 2180 3568 | gaps {'gaps': 23, 'cand': 25, 'confirmed': 25, 'rejected': 0} | 6.0s  => EXACT: this corner cannot be surrounded
+   w+ solid angle 100.8934 deg | status done states 496 complete 0 flex 0 dead(gap,overlap) 371 130 | gaps {'gaps': 23, 'cand': 25, 'confirmed': 25, 'rejected': 0} | 0.5s  => EXACT: this corner cannot be surrounded

@@ -1,0 +1,4 @@
+[ctl_g1_half] field degree 8 | octahedron dihedral angles (deg) [90.0, 104.477512, 120.0, 127.761244] | setup 0.0s
+   u+ solid angle 75.5225 deg | status done states 193 complete 1 flex 0 dead(gap,overlap) 141 38 | gaps {'gaps': 14, 'cand': 11, 'confirmed': 11, 'rejected': 0} | 0.2s
+   v+ solid angle 120.0000 deg | status done states 84 complete 1 flex 0 dead(gap,overlap) 36 90 | gaps {'gaps': 14, 'cand': 11, 'confirmed': 11, 'rejected': 0} | 0.1s
+   w+ solid angle 44.4775 deg | status done states 116 complete 1 flex 0 dead(gap,overlap) 81 41 | gaps {'gaps': 14, 'cand': 11, 'confirmed': 11, 'rejected': 0} | 0.2s
