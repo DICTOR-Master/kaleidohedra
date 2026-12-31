@@ -1,0 +1,10 @@
+goldberg3 a = sqrt(2)/4 | dihedral angles (deg): [73.2213, 90.0, 106.7787, 120.0, 150.0]
+  edge test: distinct angles [(-1, '1/4'), (-1, '1/12'), (-1, '3/4'), (1, '0'), (1, '1/12')] | exact FAIL at []
+  corner u+ solid angle (deg) 136.7787 | status done states 176 complete 0 flex 0 | 1.3s
+goldberg3 a = sqrt(6)/12 | dihedral angles (deg): [79.1066, 90.0, 100.8934, 109.1066, 141.7868, 150.0]
+  edge test: distinct angles [(-1, '3/28'), (-1, '1/28'), (-1, '3/4'), (-1, '121/196'), (1, '0'), (1, '1/28')] | exact FAIL at []
+  corner u+ solid angle (deg) 141.7868 | status done states 226 complete 0 flex 0 | 2.8s
+  corner v+ solid angle (deg) 19.1066 | status done states 2473 complete 0 flex 0 | 50.3s
+  corner w+ solid angle (deg) 100.8934 | status done states 489 complete 0 flex 0 | 7.2s
+
+[exited with code 0]

@@ -180,3 +180,39 @@ Certificates (index as in numcorners.py; corner = the refuting corner with its s
 | 28 | sporadic | N=30 alpha=(9, 12, 9, 18, 10, 15) | 16, F = K(√D) | u+ (72°) | 65 | 0 | 0 |
 
 The largest is T3 (4,279 states, 60 s). Every search finished well below the cap of 200,000. No heavy job is needed.
+
+## Irrational case: first steps (31 Dec, evening)
+**DICTO's remark.** A skewed octahedron has six edge angles but only five degrees of freedom in its shape (9 for a linear
+map, less 3 rotations and 1 scale). So the six angles obey exactly one equation, the Gram determinant of T(Oct) = 0, and they
+fix the shape. Consequence (heuristic count, not a proof): if the angles span d irrational directions over Q mod Qπ, the edge
+relations put them on a d-dimensional rational flat, his equation leaves d − 1 dimensions, and Dehn invariant zero adds d more
+equations (below), so the expected dimension is −1. Solutions need the equations to coincide, as along 8-V (d = 1, the whole
+line lies on the Gram hypersurface).
+
+**Dehn correspondence (new, exact).** The octahedron edge between faces with normals n_i, n_j has vector (n_i × n_j)/(2[abc]),
+and the T edge between faces m_i, m_j has length (2/3)|m_i × m_j|/V; since m_i = ±n_i, the six edge lengths of Oct are a fixed
+multiple κ of those of T, and each Oct angle is π minus the T angle. So D(Oct) = −2 D(κT), and **Oct has Dehn invariant zero
+iff T(Oct) does.** Checked exactly on all seven test tetrahedra below (`tet2oct.py`: one squared-length ratio per shape,
+angle cosines opposite). Debrunner: every space-filler has Dehn invariant zero, so the irrational converse sits on the open
+question of which tetrahedra have Dehn invariant zero (KKPR §1.2 states only that rational tetrahedra do).
+
+**Test bed: the octahedra of the known space-filling tetrahedra** (all Dehn-zero; tetrahedra from our tetrahedra paper,
+Goldberg 1974 / Hill 1895 / Sommerville / Baumgartner). `tetcorners.py` (exact edge test of gridexact.py, exact corner search of
+gxcorner.py):
+- Goldberg family 1 (Hill) → 8-V: control, not refuted (one surround at each corner, a = 1/2).
+- Sommerville No. 2 → a rational octahedron (90, 120, 135): covered by the rational theorem.
+- Sommerville No. 4 → refuted, EXACT edge test (fails at two edges).
+- Family 2, a = 1/2 → refuted, EXACT (no surround at any of the three corners). The whole family passes the edge test for every
+  a (θ + ψ = 3π/2, φ + φ' = π identically), so a uniform corner argument is still needed. OPEN for a ≠ 1/2.
+- Family 3: angles θ, 2π − 2θ, χ, π − χ, π/2, 5π/6 with cos θ = −√3a/√(4a²+1), cos χ = −a/√(4a²+1); every angle exceeds 60°.
+  The 5π/6 edge needs angles summing to exactly 7π/6 (or π/6), so at most three terms: `fam3edge.py` scans every multiset over
+  a ∈ [1e−8, 1e8] (40 digits) and finds no identity and 11 isolated roots. So **family 3 fails the edge test for every a > 0
+  except 11 values** (scan numerical; the root list is complete only up to the scan's resolution — to be made rigorous by
+  monotonicity of each sum). `fam3exc.py` (rigorous interval arithmetic, each root enclosed by interval bisection) finds that all
+  11 then pass the full edge test (only the 5π/6 edge was the obstruction). Exact corner search:
+  * a² = 1/8 (the octahedron of Baumgartner's T2): u+ no surround, no FLEX (176 states): **refuted, EXACT**.
+  * a² = 1/24 (θ + χ = 7π/6): u+, v+, w+ all without surround (226, 2473, 489 states): **refuted, EXACT**.
+  * The other 9 (θ = 105°, 2π − 2θ = 105°, 2π−2θ + χ, 2π−2θ + (π−χ), χ = 105°, 3(2π−2θ), 2(2π−2θ) + (π−χ),
+    (2π−2θ) + 2(π−χ), 3(π−χ) = 7π/6): cos² not rational, so the multiquadratic search does not apply; they need a number-field
+    version of cyccorner.py. OPEN.
+Results: results/tetcorners_fam3_exceptional.txt.
