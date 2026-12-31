@@ -311,3 +311,8 @@ explicitly (vertices λ m_j × m_k), its face planes, outward normals, face area
 (2/3)‖m_i × m_j‖/V; `octDehn_zero_iff_true`: Oct Dehn-zero ⇔ the true tetrahedron (actual edge lengths and dihedral angles) Dehn-zero;
 `octDehn_edges` ties every term to the hull's actual edges. Not used and not proved: V as Mathlib's volume measure (V here is the
 determinant formula, which only scales lengths) and hull = intersection of the four half-spaces for the tetrahedron.
+Certificate soundness (31 Dec, commit a9da05d; proved in Lean): the encoded arithmetic and sign tests are sound (`rep_*`), and
+`check_sound`: check = true ⇒ no surround extends the root (dead leaves, overlap leaves, branch completeness proved);
+`Shape3.no_surround`. Hypotheses still to discharge: the cos/sin table (TableRep), the gap fact (edge lemma, now proved separately as
+affineOct_edge_lemma' — to be connected) and the flush/rigidity fact. Two checker flaws found while proving and fixed (list length;
+overlap witness now an integer triple). CertT0Check and CertShape25Check are stale (CertCore changed) and need a queued rebuild.
