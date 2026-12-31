@@ -908,3 +908,4 @@ the all-pairs objective (col8c.py) for a clean record. Also: the two-hour timeou
 - Guard: check a cited entry at the commit cited (clone the public repo at that commit), never a host working copy.
 - 31 Dec, Part V 9-XXX agent: three trivial local python3 commands (--version, print(1), empty stdin); no computation. Second local python3 slip by agents tonight; briefs already forbid it.
 - 31 Dec, five-24ths kit evaluation agent: one empty local `python3 -` started by mistake (no code ran). Third agent slip tonight; briefs forbid it.
+- 31 Dec, yangma kit evaluation agent: two no-op local python3 runs (`-c "pass"`, empty stdin). Fourth agent slip tonight. Guard added to briefs from now: "not even a no-op".
