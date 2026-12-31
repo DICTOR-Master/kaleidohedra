@@ -1,0 +1,4 @@
+G6 ('cubic', [[0, 1, -1], [2, -3, 1], [4, -3, 3]]) | dihedral angles (deg): [35.2644, 90.0, 120.0, 121.4822, 144.7356, 148.5178]
+  corner u+ solid angle (deg) 174.7356 dihedrals [120.0, 121.482, 144.736, 148.518] | status done states 30 complete 0 flex 0 dead(gap,overlap) 23 6 | 0.2s
+  corner v+ solid angle (deg) 58.5178 dihedrals [35.264, 90.0, 144.736, 148.518] | status done states 386 complete 0 flex 0 dead(gap,overlap) 241 345 | 8.0s
+  corner w+ solid angle (deg) 6.7465 dihedrals [35.264, 90.0, 120.0, 121.482] | status done states 177 complete 0 flex 0 dead(gap,overlap) 124 89 | 1.9s

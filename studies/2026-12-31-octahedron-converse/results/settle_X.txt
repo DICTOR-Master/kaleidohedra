@@ -1,0 +1,10 @@
+X corner w+ solid angle (deg) 150.0000 | status done | surrounds 2 | FLEX 0
+ surround 1: 8 pieces = original + 5 fixed copies (corner at P) + 2 lunes (ignored)
+     u+: 2 germs given, search done, surrounds 1, FLEX 0
+     u-: 1 germs given, search done, surrounds 7, FLEX 0
+     v+: 2 germs given, search done, surrounds 0, FLEX 0
+     -> surround 1 is impossible: corner v+ cannot be surrounded
+ surround 2: 8 pieces = original + 5 fixed copies (corner at P) + 2 lunes (ignored)
+     u+: 2 germs given, search done, surrounds 0, FLEX 0
+     -> surround 2 is impossible: corner u+ cannot be surrounded
+RESULT: X cannot fill space (every surround of corner w+ leads to a contradiction) | 16.3s

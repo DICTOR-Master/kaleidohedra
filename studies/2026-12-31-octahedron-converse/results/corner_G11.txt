@@ -1,0 +1,3 @@
+G11 ('tet 1/2', [[2, -3, -3], [2, -1, 3], [2, 1, 1]]) | dihedral angles (deg): [73.2213, 90.0, 106.7787, 120.0, 150.0]
+  corner v+ solid angle (deg) 73.2213 dihedrals [73.221, 90.0, 120.0, 150.0] | status done states 1303 complete 0 flex 0 dead(gap,overlap) 699 1923 | 32.1s
+  corner w+ solid angle (deg) 136.7787 dihedrals [106.779, 120.0, 120.0, 150.0] | status done states 172 complete 0 flex 0 dead(gap,overlap) 130 52 | 2.2s

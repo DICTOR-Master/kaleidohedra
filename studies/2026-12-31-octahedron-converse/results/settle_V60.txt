@@ -1,0 +1,24 @@
+V60 corner v+ solid angle (deg) 120.0000 | status done | surrounds 5 | FLEX 0
+ surround 1: 10 pieces = original + 8 fixed copies (corner at P) + 1 lunes (ignored)
+     u+: 2 germs given, search done, surrounds 3, FLEX 0
+     u-: 3 germs given, search done, surrounds 0, FLEX 1
+     w+: 2 germs given, search done, surrounds 9, FLEX 0
+     w-: 3 germs given, search done, surrounds 0, FLEX 0
+     -> surround 1 is impossible: corner w- cannot be surrounded
+ surround 2: 10 pieces = original + 8 fixed copies (corner at P) + 1 lunes (ignored)
+     u+: 2 germs given, search done, surrounds 3, FLEX 0
+     u-: 3 germs given, search done, surrounds 0, FLEX 1
+     w+: 3 germs given, search done, surrounds 0, FLEX 0
+     -> surround 2 is impossible: corner w+ cannot be surrounded
+ surround 3: 10 pieces = original + 8 fixed copies (corner at P) + 1 lunes (ignored)
+     u+: 3 germs given, search done, surrounds 0, FLEX 0
+     -> surround 3 is impossible: corner u+ cannot be surrounded
+ surround 4: 15 pieces = original + 14 fixed copies (corner at P) + 0 lunes (ignored)
+     u+: 4 germs given, search done, surrounds 0, FLEX 0
+     -> surround 4 is impossible: corner u+ cannot be surrounded
+ surround 5: 6 pieces = original + 5 fixed copies (corner at P) + 0 lunes (ignored)
+     u+: 3 germs given, search done, surrounds 4, FLEX 0
+     u-: 3 germs given, search done, surrounds 0, FLEX 1
+     w+: 3 germs given, search done, surrounds 4, FLEX 0
+     w-: 3 germs given, search done, surrounds 4, FLEX 0
+RESULT: V60 not refuted by this argument | 21.5s

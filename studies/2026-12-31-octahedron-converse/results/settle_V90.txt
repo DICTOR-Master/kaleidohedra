@@ -1,0 +1,7 @@
+V90 corner u+ solid angle (deg) 120.0000 | status done | surrounds 1 | FLEX 0
+ surround 1: 6 pieces = original + 5 fixed copies (corner at P) + 0 lunes (ignored)
+     v+: 3 germs given, search done, surrounds 1, FLEX 0
+     v-: 3 germs given, search done, surrounds 1, FLEX 0
+     w+: 3 germs given, search done, surrounds 1, FLEX 0
+     w-: 3 germs given, search done, surrounds 1, FLEX 0
+RESULT: V90 not refuted by this argument | 2.8s

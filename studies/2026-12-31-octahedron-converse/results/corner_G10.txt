@@ -1,0 +1,4 @@
+G10 ('hex 3', [[0, 3, -1], [2, -3, -1], [2, 3, -1]]) | dihedral angles (deg): [63.4349, 82.8192, 90.0, 116.5651, 138.5904, 153.4349]
+  corner u+ solid angle (deg) 138.5904 dihedrals [90.0, 116.565, 138.59, 153.435] | status done states 52 complete 0 flex 0 dead(gap,overlap) 42 4 | 0.6s
+  corner v+ solid angle (deg) 41.4096 dihedrals [63.435, 82.819, 116.565, 138.59] | status done states 66 complete 0 flex 0 dead(gap,overlap) 50 15 | 0.7s
+  corner w+ solid angle (deg) 29.6891 dihedrals [63.435, 82.819, 90.0, 153.435] | status done states 16 complete 0 flex 0 dead(gap,overlap) 13 0 | 0.1s

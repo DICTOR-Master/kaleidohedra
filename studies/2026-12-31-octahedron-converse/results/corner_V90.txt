@@ -1,0 +1,4 @@
+V90 ('cubic', [[0, 0, 2], [2, 2, 0], [2, -2, 0]]) | dihedral angles (deg): [90.0, 120.0]
+  corner u+ solid angle (deg) 120.0000 dihedrals [120.0, 120.0, 120.0, 120.0] | status done states 36 complete 1 flex 0 dead(gap,overlap) 3 61 | 1.4s
+  corner v+ solid angle (deg) 60.0000 dihedrals [90.0, 90.0, 120.0, 120.0] | status done states 42 complete 1 flex 0 dead(gap,overlap) 20 17 | 0.8s
+  corner w+ solid angle (deg) 60.0000 dihedrals [90.0, 90.0, 120.0, 120.0] | status done states 42 complete 1 flex 0 dead(gap,overlap) 20 17 | 0.8s
