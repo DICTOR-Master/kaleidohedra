@@ -2,6 +2,7 @@ import Mathlib
 import DeltahedraHeptahedra.Assembly
 import DeltahedraHeptahedra.PieceDehn
 import DeltahedraHeptahedra.Plain
+import DeltahedraHeptahedra.J13
 
 /-!
 # The DICTO Heptahedra of the Deltahedra: the statements, with their proofs
@@ -458,6 +459,29 @@ noncomputable def j51B : Fin 14 → ℝ := ![2, 0, 2 + √6, 2 + √6, 4 + √6,
 /-- **The triaugmented triangular prism J51** (edge √2), the solid bounded by its 14 face planes. -/
 noncomputable def J51Set : Set R3 := sol j51N j51B
 
+
+/-- **The outward normals of the 10 faces of the pentagonal bipyramid J13 (edge 4)**: the five faces of the regular
+icosahedron `icoSet` round its corner (0, 2, 1 + √5), and their mirror images in the plane of the five neighbours of
+that corner. -/
+noncomputable def j13N : Fin 10 → R3 :=
+  ![!₂[2, 2, 2],
+    !₂[(-2), 2, 2],
+    !₂[0, (1 + √5), (-1 + √5)],
+    !₂[(-1 + √5), 0, (1 + √5)],
+    !₂[(1 - √5), 0, (1 + √5)],
+    !₂[2, (-((2 / 5) * √5)), (-((6 / 5) * √5))],
+    !₂[(-2), (-((2 / 5) * √5)), (-((6 / 5) * √5))],
+    !₂[0, (-1 + (3 / 5) * √5), (-3 - (1 / 5) * √5)],
+    !₂[(-1 + √5), (-2 - (2 / 5) * √5), (-1 - (1 / 5) * √5)],
+    !₂[(1 - √5), (-2 - (2 / 5) * √5), (-1 - (1 / 5) * √5)]]
+
+/-- The offsets of the 10 faces. -/
+noncomputable def j13B : Fin 10 → ℝ := ![(6 + 2 * √5), (6 + 2 * √5), (6 + 2 * √5), (6 + 2 * √5), (6 + 2 * √5), (2 - (2 / 5) * √5), (2 - (2 / 5) * √5), (2 - (2 / 5) * √5), (2 - (2 / 5) * √5), (2 - (2 / 5) * √5)]
+
+/-- **The pentagonal bipyramid J13** (edge 4), the solid bounded by its 10 face planes; corners (0, ±2, 1 + √5),
+(±(1 + √5), 0, 2), (±2, 1 + √5, 0) and (0, −2 + 4√5/5, 1 − 3√5/5). -/
+def J13Set : Set R3 := sol j13N j13B
+
 /-- **Proposition 5, J12: the triangular bipyramid is the regular tetrahedron with its mirror image in the face
 `⟪u, x⟫ = 1`**, the reflection written out. -/
 theorem bip_eq_union : bipSet = tetraSet ∪
@@ -495,6 +519,21 @@ theorem dehnSet_J51_ne_zero : dehnSet J51Set ≠ 0 := by apply DeltaHepta.Plain.
 
 /-- … for any similar copy (any size, any position). -/
 theorem J51_copy_ne_zero {Q : Set R3} (h : IsSimilarCopy J51Set Q) : dehnSet Q ≠ 0 := by apply DeltaHepta.Plain.J51Set_copy_ne_zero <;> assumption
+
+
+/-- **J13 is a convex polytope.** -/
+theorem isPoly_J13 : IsPoly J13Set := by apply DeltaHepta.J13.isPoly_j13 <;> assumption
+
+open TensorProduct in
+/-- **Proposition 5, J13: its Dehn invariant is `4 ⊗ S`**, `S = 5 arccos((4√5 − 5)/15) + 10 arccos(−√5/3)` (Table 2) … -/
+theorem dehnSet_J13 : dehnSet J13Set = (4 : ℝ) ⊗ₜ[ℚ]
+    (Submodule.Quotient.mk (5 * Real.arccos ((4 * √5 - 5) / 15) + 10 * Real.arccos (-(√5 / 3))) : Angle) := by apply DeltaHepta.J13.dehnSet_J13_table <;> assumption
+
+/-- … not zero … -/
+theorem dehnSet_J13_ne_zero : dehnSet J13Set ≠ 0 := by apply DeltaHepta.J13.dehnSet_J13_ne_zero <;> assumption
+
+/-- … for any similar copy (any size, any position). -/
+theorem J13_copy_ne_zero {Q : Set R3} (h : IsSimilarCopy J13Set Q) : dehnSet Q ≠ 0 := by apply DeltaHepta.J13.J13_copy_ne_zero <;> assumption
 
 end Solids
 

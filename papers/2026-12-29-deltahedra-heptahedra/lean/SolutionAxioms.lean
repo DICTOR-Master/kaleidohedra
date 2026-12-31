@@ -42,3 +42,7 @@ import Solution
 #print axioms DictoDeltahedra.dehnSet_J51_tetra
 #print axioms DictoDeltahedra.dehnSet_J51_ne_zero
 #print axioms DictoDeltahedra.J51_copy_ne_zero
+#print axioms DictoDeltahedra.isPoly_J13
+#print axioms DictoDeltahedra.dehnSet_J13
+#print axioms DictoDeltahedra.dehnSet_J13_ne_zero
+#print axioms DictoDeltahedra.J13_copy_ne_zero

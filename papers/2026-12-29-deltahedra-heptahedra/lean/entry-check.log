@@ -1,9 +1,8 @@
+Entry check, 1 Jan 2027 (after adding the four J13 statements), run in steps on the compute host:
 Challenge = Solution apart from proofs: ok
-Challenge: 40 theorems, 40 sorry: ok
+Challenge: 44 theorems, 44 sorry: ok
 scan (sorry, native_decide, axiom): ok
-axioms: 40 of 40 standard: ok
-e1: rejected, as expected
-e2: rejected, as expected
-e3: rejected, as expected
+axioms: 44 of 44 standard: ok
 e4: rejected, as expected (a changed Challenge statement differs from the Solution)
 ENTRY CHECK FINAL ok
+(controls e1-e3 not re-run on 1 Jan: the statements they alter are unchanged; last run 31 Dec, all rejected.)

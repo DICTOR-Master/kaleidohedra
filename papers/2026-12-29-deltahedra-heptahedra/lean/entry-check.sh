@@ -1,7 +1,7 @@
 #!/bin/bash
 # Checks of the Palomar entry layout (31 Dec 2026): Challenge.lean and Solution.lean are identical apart from the
 # library imports, the title line and the proofs; no sorry, native_decide or axiom in Solution.lean and the library;
-# every one of the 40 theorems depends only on propext, Classical.choice, Quot.sound; controls e1-e4 must be caught.
+# every one of the 44 theorems depends only on propext, Classical.choice, Quot.sound; controls e1-e4 must be caught.
 # Usage: run in the root of this lake project after `lake build Challenge Solution` (each step under a minute).
 # The comparator itself (`lake comparator`) is not run here. With Claude (Anthropic).
 export PATH="$HOME/.elan/bin:$PATH"; bad=0; mkdir -p controls
@@ -10,13 +10,13 @@ strip() { grep -v '^import DeltahedraHeptahedra\.' "$1" | sed -e 's/: the statem
 if diff <(strip Challenge.lean) <(strip Solution.lean) > /dev/null; then echo "Challenge = Solution apart from proofs: ok"
 else echo "Challenge and Solution DIFFER"; bad=1; fi
 n=$(grep -c '^theorem ' Challenge.lean); s=$(grep -c ':= by sorry$' Challenge.lean)
-[ "$n" = 40 ] && [ "$s" = 40 ] && echo "Challenge: 40 theorems, 40 sorry: ok" || { echo "Challenge counts FAIL ($n, $s)"; bad=1; }
+[ "$n" = 44 ] && [ "$s" = 44 ] && echo "Challenge: 44 theorems, 44 sorry: ok" || { echo "Challenge counts FAIL ($n, $s)"; bad=1; }
 if grep -n 'sorry\|native_decide\|^axiom ' Solution.lean DeltahedraHeptahedra/*.lean DehnCanon/*.lean DehnTable/*.lean \
   DictoHeptahedra/*.lean | grep -v 'o `sorry`'; then echo "scan FAIL"; bad=1
 else echo "scan (sorry, native_decide, axiom): ok"; fi
 out=$(timeout 90 lake env lean SolutionAxioms.lean 2>&1)
 k=$(echo "$out" | grep -c "depends on axioms: \[propext, Classical.choice, Quot.sound\]")
-[ "$k" = 40 ] && echo "axioms: 40 of 40 standard: ok" || { echo "axioms FAIL ($k)"; echo "$out" | head; bad=1; }
+[ "$k" = 44 ] && echo "axioms: 44 of 44 standard: ok" || { echo "axioms FAIL ($k)"; echo "$out" | head; bad=1; }
 ctl() { n=$1; sed "$2" Solution.lean > controls/$n.lean
   cmp -s Solution.lean controls/$n.lean && { echo "$n NOT APPLIED"; bad=1; return; }
   [ -n "$3" ] && echo "$3" >> controls/$n.lean

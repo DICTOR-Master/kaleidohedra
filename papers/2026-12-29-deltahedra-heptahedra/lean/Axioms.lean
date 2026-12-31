@@ -4,6 +4,8 @@ import DeltahedraHeptahedra.Bipyramid
 import DeltahedraHeptahedra.J51
 import DeltahedraHeptahedra.J51Hull
 import DeltahedraHeptahedra.Plain
+import DeltahedraHeptahedra.J13
+import DeltahedraHeptahedra.Marks
 import DehnTable.Heptahedra
 -- (a) counts
 #print axioms DeltaHepta.shell_pieces_count
@@ -77,3 +79,19 @@ import DehnTable.Heptahedra
 #print axioms DeltaHepta.Plain.dehnSet_J51Set_ne_zero
 #print axioms DeltaHepta.Plain.J51Set_copy_ne_zero
 #print axioms DeltaHepta.Plain.bip_eq_union_plain
+-- (g) the pentagonal bipyramid J13 (1 Jan 2027)
+#print axioms DeltaHepta.J13.j13_isEdgeData
+#print axioms DeltaHepta.J13.isPoly_j13
+#print axioms DeltaHepta.J13.arccos_girdle
+#print axioms DeltaHepta.J13.dehnSet_J13
+#print axioms DeltaHepta.J13.dehnSet_J13_table
+#print axioms DeltaHepta.J13.wordEps_sub_wordGamma_not_ratPi
+#print axioms DeltaHepta.J13.dehnSet_J13_ne_zero
+#print axioms DeltaHepta.J13.J13_copy_ne_zero
+-- (h) Proposition 4, the markings (ii) and (iii) on the face lists of J84, J51, J17 (1 Jan 2027)
+#print axioms DeltaHepta.Marks.j84_no_odd_marking
+#print axioms DeltaHepta.Marks.j51_no_odd_marking
+#print axioms DeltaHepta.Marks.j17_no_odd_marking
+#print axioms DeltaHepta.Marks.j84_no_three_marking
+#print axioms DeltaHepta.Marks.j51_no_three_marking
+#print axioms DeltaHepta.Marks.j17_no_three_marking

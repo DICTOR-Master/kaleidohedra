@@ -38,3 +38,7 @@
 'DictoDeltahedra.dehnSet_J51_tetra' depends on axioms: [propext, Classical.choice, Quot.sound]
 'DictoDeltahedra.dehnSet_J51_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
 'DictoDeltahedra.J51_copy_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DictoDeltahedra.isPoly_J13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DictoDeltahedra.dehnSet_J13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DictoDeltahedra.dehnSet_J13_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DictoDeltahedra.J13_copy_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

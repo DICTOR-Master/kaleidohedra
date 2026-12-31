@@ -67,9 +67,9 @@ sources:
       DICTO's paper presenting this development: the counts of its Theorem 2
       (with the hypotheses of the corner counts stated, not proved), its
       Proposition 6 (a) for one piece and (d), and its Proposition 5 for the
-      tetrahedron, the triangular bipyramid, the octahedron, the triaugmented
-      triangular prism and the icosahedron are the forty statements of this
-      entry.
+      tetrahedron, the triangular bipyramid, the octahedron, the pentagonal
+      bipyramid, the triaugmented triangular prism and the icosahedron are the
+      forty-four statements of this entry.
     author_endorsement: "participated"
   - title: "The DICTO Heptahedra: Every Tetrahedron Cut at Three Corners by a Third Fills Space"
     authors:
@@ -150,16 +150,16 @@ related_formalizations:
 
 status:
   scope: >-
-    Formalized (Challenge, forty theorems): the piece counts of whole shell n
+    Formalized (Challenge, forty-four theorems): the piece counts of whole shell n
     and of the filled build; the corner counts in one closed cone, on one
     closed wall and on one ray; inclusion-exclusion over cones, walls and
     rays on finite sets and the corner counts of the builds from stated
     hypotheses; the piece of every tetrahedron has Dehn invariant zero; equal
-    cuts; J12, J51 (by its 14 face planes) and the regular tetrahedron,
+    cuts; J12, J13 (by its 10 face planes), J51 (by its 14 face planes) and the regular tetrahedron,
     octahedron and icosahedron, non-zero for every similar copy. By hand: the
     hypotheses of the corner counts (the geometry of the cones of a convex
-    solid). By exact computation, not formalized: the Dehn invariants of J13,
-    J84 and J17, the shapes of the pieces, the first terms of the sequences.
+    solid). By exact computation, not formalized: the Dehn invariants of J84 and
+    J17, the shapes of the pieces, the first terms of the sequences.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: []

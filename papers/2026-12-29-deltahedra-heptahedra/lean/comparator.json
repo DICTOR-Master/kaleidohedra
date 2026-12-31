@@ -41,7 +41,11 @@
     "DictoDeltahedra.dehnSet_J51",
     "DictoDeltahedra.dehnSet_J51_tetra",
     "DictoDeltahedra.dehnSet_J51_ne_zero",
-    "DictoDeltahedra.J51_copy_ne_zero"
+    "DictoDeltahedra.J51_copy_ne_zero",
+    "DictoDeltahedra.isPoly_J13",
+    "DictoDeltahedra.dehnSet_J13",
+    "DictoDeltahedra.dehnSet_J13_ne_zero",
+    "DictoDeltahedra.J13_copy_ne_zero"
   ],
   "definition_names": [],
   "permitted_axioms": [

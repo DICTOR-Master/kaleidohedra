@@ -3,10 +3,10 @@
 Lake project (Lean 4 / Mathlib, toolchain v4.35.0-rc2). Build module by module: `lake build DeltahedraHeptahedra.Assembly`
 `DeltahedraHeptahedra.PieceDehn` `DeltahedraHeptahedra.Bipyramid` `DeltahedraHeptahedra.J51` `DeltahedraHeptahedra.J51Hull`
 `DeltahedraHeptahedra.Plain` `Challenge` `Solution` (`step.sh` builds the vendored modules one at a time);
-axioms: `lake env lean Axioms.lean` (axioms.log: 65 library theorems, `propext`, `Classical.choice`, `Quot.sound` only; no
+axioms: `lake env lean Axioms.lean` (axioms.log: 79 library theorems, `propext`, `Classical.choice`, `Quot.sound` only; no
 `sorry`, no axiom declared); controls: `controls.sh` (controls.log, c1-c13) and `check.sh` (check-part1..3.log, 29 Dec).
-Palomar entry layout (31 Dec, draft, not submitted): `Challenge.lean` (40 statements, Mathlib only, the Dehn Canon's
-definitions of `dehnSet` copied), `Solution.lean`, `comparator.json`, `SolutionAxioms.lean` (solution-axioms.log: 40 of 40
+Palomar entry layout (31 Dec, draft, not submitted): `Challenge.lean` (44 statements since 1 Jan 2027, Mathlib only, the Dehn Canon's
+definitions of `dehnSet` copied), `Solution.lean`, `comparator.json`, `SolutionAxioms.lean` (solution-axioms.log: 44 of 44
 standard), `entry-check.sh` (entry-check.log: Challenge = Solution apart from proofs; controls e1-e4), `README.md`,
 `formalization.yaml`. Not yet run: `lake comparator` (the project shares a Mathlib build through a link, which the
 comparator's sandbox refuses), the final review.
@@ -26,8 +26,10 @@ comparator's sandbox refuses), the final review.
 | Prop 5, tetrahedron, octahedron, icosahedron | `Bipyramid.tetra_ne_zero`, `oct_ne_zero`, `ico_ne_zero` | formalised (Dehn Canon) |
 | Prop 5, J51: the prism with equal edges has D = 0 (half a parallelepiped cut through its centre); J51 = prism + three half-octahedra with disjoint interiors; D(J51) = (3/2) D(octahedron) = −3 D(regular tetrahedron of the same edge) ≠ 0, every size and position | `TriPrism.dehnSet_prism`, `dehnSet_H`, `pyrA_corners`..`pyrC_corners`, `piece_disj`, `dehnLocal_J51`, `dehnLocal_J51_tetra`, `dehnLocal_J51_ne_zero`, `J51_copy_ne_zero` | formalised (invariant of the union, `dehnLocal`, Dehn Canon paper #113's union theorem) |
 | Prop 5, J51 is the convex solid bounded by its 14 face planes; D(J51) as `dehnSet` of that convex polytope | `TriPrism.Qc_other`, `mem_J51H`, `J51H_sub`, `J51_eq_faces`, `isPoly_J51`, `convex_J51`, `dehnSet_J51`, `dehnSet_J51_tetra`, `dehnSet_J51_ne_zero`, `dehnSet_J51_copy_ne_zero`; plain forms `Plain.J51Set_eq` and the rest | formalised (bridge `dehnLocal_eq_dehnSet` of the Dehn Canon, module `Dehn11Union`) |
-| Prop 5, J13, J84, J17 | none | by hand / exact computer algebra (paper, Section 7: obstacles) |
-| Lemma 3, Prop 4, Table 1, Thm 1 (c) | none | by hand / exact computer algebra |
+| Prop 5, J13 (1 Jan 2027): the solid of its 10 face planes (icosahedron cap + mirror image, edge 4), IsEdgeData, D = 40 ⊗ (ε − γ) = 4 ⊗ (5 arccos((4√5−5)/15) + 10 arccos(−√5/3)), ε − γ = 2π − 2α − 3β ∉ πℚ; Challenge `isPoly_J13`, `dehnSet_J13`, `dehnSet_J13_ne_zero`, `J13_copy_ne_zero` | `J13.j13_isEdgeData`, `arccos_girdle`, `dehnSet_J13`, `dehnSet_J13_table`, `wordEps_sub_wordGamma_not_ratPi`, `dehnSet_J13_ne_zero`, `J13_copy_ne_zero` | formalised |
+| Prop 5, J84, J17 | none | by hand / exact computer algebra; obstacle: coordinate fields ℚ(√q) (degree 6), ℚ(2^(1/4)) (degree 4) outside the ℚ(√5) certificate generator; angle sums not in the Dehn Canon's families, a new non-root-of-unity proof needed |
+| Prop 4 (ii), (iii) for J84, J51, J17, on the study's face lists | `Marks.j84_no_odd_marking` .. `j17_no_odd_marking`, `j84_no_three_marking` .. `j17_no_three_marking` | formalised (library only); face lists = solids, Lemma 3 (a), case (i) by hand |
+| Lemma 3, Prop 4 (i) and assembly, Table 1, Thm 1 (c) | none | by hand / exact computer algebra |
 
 By hand: the corners of a build are the union of the F closed cones' corner sets, each in bijection with the Lean triples,
 walls and rays likewise; local condition (inside a cone: 1 cone; inside a wall: 2 cones, 1 wall; on a ray other than O: as
@@ -40,3 +42,4 @@ Periodic, Heptahedra). `DehnCanon/Dehn10Edges.lean`, `Dehn11Union.lean` from the
 #print lines moved to Axioms.lean). With Claude (Anthropic).
 
 - 31 Dec 2026: local comparator run (real package folders) on the entry at k-research 3646e3354: "Your solution is okay"; Lean kernel, NanoDa and con-ron accept. Official Palomar gate waits for a public repository.
+- 1 Jan 2027: J13 (module J13, 4 Challenge statements added: 44) and Marks; lake build J13, Marks, Challenge, Solution; axioms.log 79 of 79 standard, solution-axioms.log 44 of 44; entry check: Challenge = Solution, counts, scan, axioms, e4 ok (e1–e3 not re-run, statements unchanged); the comparator not re-run.

@@ -15,9 +15,10 @@ machine-checked: how many pieces and corners a shell and a filled build of `n` l
 corners from an inclusion and exclusion whose geometric hypotheses are stated), that every piece of every tetrahedron
 has Dehn invariant zero while equal cuts at `c ≠ 1/3` do not, and that the triangular bipyramid J12 and the
 triaugmented triangular prism J51 have Dehn invariants 2 and −3 times that of the regular tetrahedron of the same
-edge, so that no similar copy of them fills space.
+edge, so that no similar copy of them fills space, and that the pentagonal bipyramid J13 (by its 10 face planes) has the
+Dehn invariant of Table 2 of the paper, not zero (1 Jan 2027).
 
-## The forty statements (`Challenge.lean`, namespace `DictoDeltahedra`)
+## The forty-four statements (`Challenge.lean`, namespace `DictoDeltahedra`)
 
 | Paper | Lean | |
 |---|---|---|
@@ -30,6 +31,7 @@ edge, so that no similar copy of them fills space.
 | Proposition 5, J12: two regular tetrahedra on a face, `D = 2 D(T) ≠ 0`, every similar copy | `bip_eq_union`, `dehnSet_bip`, `dehnSet_bip_ne_zero`, `bip_copy_ne_zero` | formalised |
 | Proposition 5, tetrahedron, octahedron, icosahedron | `tetra_ne_zero`, `oct_ne_zero`, `ico_ne_zero` | formalised (Dehn Canon) |
 | Proposition 5, J51: the solid bounded by its 14 face planes is a convex polytope; `D = (3/2) D(octahedron) = −3 D(T) ≠ 0`, every similar copy | `isPoly_J51`, `dehnSet_J51`, `dehnSet_J51_tetra`, `dehnSet_J51_ne_zero`, `J51_copy_ne_zero` | formalised |
+| Proposition 5, J13: the solid bounded by its 10 face planes (the icosahedron's five faces round a corner and their mirror images) is a convex polytope; `D = 4 ⊗ (5 arccos((4√5 − 5)/15) + 10 arccos(−√5/3))` (edge 4) `≠ 0`, every similar copy | `isPoly_J13`, `dehnSet_J13`, `dehnSet_J13_ne_zero`, `J13_copy_ne_zero` | formalised (1 Jan 2027) |
 
 The Dehn invariant is the Dehn Canon's `dehnSet`, defined from the set alone; its definitions (`ratPi`, `Angle`,
 `DehnSpace`, `sol`, `IsPoly`, `tcone`, `linSpace`, `wedgeSet`, `wedgeAngle`, `theta`, `edgeAngle`, `dehnSet`,
@@ -47,9 +49,10 @@ the right triangular prism with edges √2 together with three half regular octa
 isometries, corners on corners (`TriPrism.J51_eq_faces`, `Plain.J51Set_eq`, `pyrA_corners`–`pyrC_corners`); the
 Challenge states only the face planes.
 
-**By exact computation (not formalised).** The Dehn invariants of the pentagonal bipyramid J13, the snub disphenoid
-J84 and the gyroelongated square bipyramid J17 (the obstacle: a formal proof that an algebraic number of degree up to
-12 is not a root of unity); the shapes of the pieces (Lemma 3, Proposition 4, Table 1); Theorem 1 (c) for the eight
+**By exact computation (not formalised).** The Dehn invariants of the snub disphenoid J84 and the gyroelongated square bipyramid J17 (the
+obstacle: their coordinate fields, of degree 6 and 4, are outside the Dehn Canon's exact arithmetic in ℚ(√5), and their
+angle sums do not reduce to the Dehn Canon's families of angles, so a new proof that `exp(2iS)` is not a root of unity
+is needed); the shapes of the pieces (Lemma 3, Proposition 4, Table 1); Theorem 1 (c) for the eight
 solids; the first terms of the sequences.
 
 **Library-only bridges.** Kept in the library, not in the Challenge: the Dehn Canon's reading `dehnLocal` of a finite
@@ -60,20 +63,22 @@ reflection of J12 written out).
 
 ## Files
 
-- `Challenge.lean`: the definitions and the forty statements, every proof `sorry`; Mathlib only.
+- `Challenge.lean`: the definitions and the forty-four statements, every proof `sorry`; Mathlib only.
 - `Solution.lean`: the Challenge word for word, with each proof transferred from the library.
 - `DeltahedraHeptahedra/`: the library of this paper: `Counts` (the triples), `Assembly` (inclusion and exclusion),
   `PieceDehn` (the piece), `Bipyramid` (J12 and the regular solids), `J51` (J51 as the union of a prism and three half
   octahedra), `J51Hull` (the union is the convex solid bounded by the 14 face planes), `Plain` (the forms of the
-  Challenge).
+  Challenge), `J13` (the pentagonal bipyramid by its 10 face planes; edge data from `../scripts/gen_j13_edges.py`,
+  bound certificates from `../scripts/gen_j13_bound.py`), `Marks` (library only: Proposition 4 (ii), (iii) on the face lists
+  of J84, J51, J17).
 - `DehnCanon/`: DICTO's Dehn Canon (DICTOR-Master/dehn-canon-lean, PALOMAR-2026-11-20-000003; `Dehn10Edges`,
   `Dehn11Union` from its public commit 5839a82); `DehnTable/`: DICTO's Dehn table modules; `DictoHeptahedra/`: the
   Lean of paper #126 (DICTOR-Master/heptahedra-carbon-cages-lean, commit 91f9b8f), its Dehn Canon imports renamed.
-- `comparator.json`, `SolutionAxioms.lean` (with `solution-axioms.log`), `Axioms.lean` (65 library theorems,
+- `comparator.json`, `SolutionAxioms.lean` (with `solution-axioms.log`), `Axioms.lean` (79 library theorems,
   `axioms.log`), `entry-check.sh` (`entry-check.log`), `controls.sh` (`controls.log`), `check.sh`
   (`check-part1.log` to `check-part3.log`).
 
-Toolchain `leanprover/lean4:v4.35.0-rc2`, Mathlib `v4.35.0-rc2`. All forty theorems depend only on `propext`,
+Toolchain `leanprover/lean4:v4.35.0-rc2`, Mathlib `v4.35.0-rc2`. All forty-four theorems depend only on `propext`,
 `Classical.choice` and `Quot.sound`. Neither `sorry` nor `native_decide` is used, and no axiom is declared.
 `entry-check.sh` checks that Challenge and Solution agree apart from proofs, and four altered copies (a changed count, a
 changed face of J51, a proof replaced by `sorry`, a changed statement) are each caught. Not yet done: a run of

@@ -10,8 +10,8 @@ The heptahedra of the deltahedra: the Dehn invariants of the solids that the Deh
 * `tetra_ne_zero`, `oct_ne_zero`, `ico_ne_zero`: the three Platonic deltahedra, from the Dehn Canon
   (`dehnSet_tetra_ne_zero`, `dehnSet_oct_ne_zero`, `dehnSet_ico_ne_zero`), restated for every similar copy.
 
-Not here: the pentagonal bipyramid J13, the snub disphenoid J84, the triaugmented triangular prism J51 and the
-gyroelongated square bipyramid J17 (see the Lean note of the paper for the obstacle of each).
+Not here: J13 (module `J13`), J51 (modules `J51`, `J51Hull`); the snub disphenoid J84 and the gyroelongated square
+bipyramid J17 are not formalised (see the Lean note of the paper for the obstacle).
 Uses DICTO's Dehn Canon (DICTOR-Master/dehn-canon-lean, PALOMAR-2026-11-20-000003), vendored in `DehnCanon/`.
 With Claude (Anthropic).
 -/
