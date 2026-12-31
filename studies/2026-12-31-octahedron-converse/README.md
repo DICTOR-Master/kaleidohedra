@@ -329,3 +329,8 @@ Cosine table discharged (31 Dec, commit dccac75; proved in Lean): `tabOK` (kerne
 `tableRep_of`; `Shape3.no_surround'` now assumes only Good and GeomFacts. Isometry invariance of solid angle and the germ solid angle at
 an octahedron vertex written (pending/CertLinkSolid.lean), checking in queued job octlink1 (needs > 4 GB). Left: the bridge tiling
 corner → Surround, the sector-angle lemma (computed (cos, sin) of a gap = the real angle), then gap and flush facts.
+Bridge, first part (31 Dec, commit 1f5928a; proved in Lean): sector-angle lemma (`sector_ang`, `gapCS_rot`: the checker's gap numbers
+are the real angle); `GeomFacts.gap` found FALSE as stated (it demanded m' ≥ 1, but an empty gap has angle 0) — replaced by `GapFacts`
+(m' = 0 allowed), soundness re-proved (`check_sound'`); `gapFacts_of_arc` reduces it to `ArcFacts` about real vectors;
+`Shape3.no_surround_arc` assumes Good + ArcFacts + FlushFacts. Left: Surround from a tiling vertex with the invariant "recorded sectors =
+real sectors" (main obstacle), FlushFacts (rigidity), a Lean definition of the Shape 3 octahedron and root-normal match.
