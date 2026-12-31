@@ -298,7 +298,7 @@ def fig_shells():
             ax.add_collection3d(Poly3DCollection(polys, facecolors=cols, edgecolors=(0.08, 0.08, 0.1, 0.9), linewidths=0.22))
             nh, nw = N * (n + 1) * (n + 2) // 2, N * n * (n + 1) // 2
             assert nh + nw == N * (n + 1) ** 2 == N * len(shell_pieces(n)) and len(polys) == 7 * N * (n + 1) ** 2
-            ax.set_title(f'whole shell {n}: {nh} outward + {nw} turned = {nh + nw}', color=FG, fontsize=9.5, y=0.96)
+            ax.set_title(f'whole shell {n}: {nh} outward + {nw} turned = {nh + nw}', color=FG, fontsize=9.5, y=1.03)
         fig.text(0.01, 0.04 + (3 - r) * h + h / 2, f'{nm}\n{N} cones', color=COL[nm], fontsize=11, va='center')
     fig.legend(handles=[Patch(color=shade(NEU[3], 1.25), label='light shade of the solid: pieces moved outward (shell n)'),
                         Patch(color=shade(NEU[3], 0.55), label='dark shade: pieces turned, filling the windows')],
