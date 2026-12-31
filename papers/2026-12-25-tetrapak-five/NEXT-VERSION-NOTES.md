@@ -17,3 +17,10 @@ All exact (scripts in kit-evaluation-3112/):
   "shadow of an order polytope" and its link to tetrapak complexes not found in the sources checked (seven web searches,
   arXiv 2304.10186, 1811.12176 abstracts, Wikipedia, MathWorld). Not yet read: Stanley 1986 itself; Goldberg, Geom. Dedicata 9 (1980).
 - Lean, in order: five_parallelepiped (small); shadow_orderPolytope_N (medium); second tiling as a Cert (only if the paper states it).
+
+## Lean done 31 Dec (branch v2-shadow of tetrapak-five-lean, 54c13a8 on base 99e18a7; unpushed; two new files only)
+- `five_parallelepiped`: five = ppd ∩ {x0 − x2 ≤ 2}, cornerC is a tetrapak (half turn (x,y,z) ↦ (2−x, y, −z)), ppd = five ∪ cornerC,
+  disjoint interiors (plane x − z = 2). Parallelepiped.lean.
+- `shadow_orderPolytope_N`: shadowMap '' O(N) = five, rows (−1,−1,1,1), (−1,1,−1,1), (−1,1,1,−1); with the evaluation's rows
+  (1,1,−1,−1), (1,−1,1,−1), (1,−1,−1,1) the image is −five (`shadow_orderPolytope_N_eval`). Shadow.lean.
+- Axioms propext, Classical.choice, Quot.sound; honesty scan ok. Challenge/comparator untouched (go in with the version).
