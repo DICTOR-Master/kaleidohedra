@@ -112,3 +112,9 @@ search from tetrahedron angles). `results/`: the outputs of each script (`numcor
 All runs: python3 with sympy and mpmath; the KKPR text comes from `pdftotext -layout` of arXiv:2011.14232.
 
 Credit: 8-V is Goldberg's; the conjecture is DICTO's; the rational-tetrahedron list is KKPR's (family 1 Hill's).
+
+## T3 numerical run (31 Dec, job octT3num1)
+KKPR sporadic (6, 12, 10, 10, 15, 18), N = 30, octahedron angles 72, 90, 108, 120, 144: corner u+ (132 deg) "done c0 f0" with the cap
+raised to 2,000,000 (76 s): NUMERICALLY REFUTED (a corner with no surround, 50-digit search). w+ still running. So all 28 rational
+shapes without an exact certificate now have a numerically refuted corner; the exact versions need the corner search over
+cyclotomic fields.
