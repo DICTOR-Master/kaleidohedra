@@ -1,0 +1,13 @@
+ROOT th+th = 210 deg  theta ~ 120.0 deg (the sum is strictly monotone on the whole closed interval: exactly one root, interior)
+ROOT th+ch = 210 deg  theta ~ 120.0 deg (the sum is strictly monotone on the whole closed interval: exactly one root, interior)
+ROOT th+pi/2 = 210 deg  theta ~ 120.0 deg (the sum is strictly monotone on the whole closed interval: exactly one root, interior)
+ROOT 2pi-2th+2pi-2th = 210 deg  theta ~ 120.0 deg (the sum is strictly monotone on the whole closed interval: exactly one root, interior)
+ROOT 2pi-2th+ch = 210 deg  theta ~ 120.0 deg (the sum is strictly monotone on the whole closed interval: exactly one root, interior)
+ROOT 2pi-2th+pi-ch = 210 deg  theta ~ 120.0 deg (the sum is strictly monotone on the whole closed interval: exactly one root, interior)
+ROOT 2pi-2th+pi/2 = 210 deg  theta ~ 120.0 deg (the sum is strictly monotone on the whole closed interval: exactly one root, interior)
+ROOT ch+ch = 210 deg  theta ~ 120.0 deg (the sum is strictly monotone on the whole closed interval: exactly one root, interior)
+ROOT 2pi-2th+2pi-2th+2pi-2th = 210 deg  theta ~ 120.0 deg (the sum is strictly monotone on the whole closed interval: exactly one root, interior)
+ROOT 2pi-2th+2pi-2th+pi-ch = 210 deg  theta ~ 120.0 deg (the sum is strictly monotone on the whole closed interval: exactly one root, interior)
+ROOT 2pi-2th+pi-ch+pi-ch = 210 deg  theta ~ 120.0 deg (the sum is strictly monotone on the whole closed interval: exactly one root, interior)
+ROOT pi-ch+pi-ch+pi-ch = 210 deg  theta ~ 120.0 deg (the sum is strictly monotone on the whole closed interval: exactly one root, interior)
+isolated roots in the closed theta interval: 12 | undecided/constant boxes: 0

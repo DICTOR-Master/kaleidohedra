@@ -207,8 +207,10 @@ gxcorner.py):
 - Family 3: angles θ, 2π − 2θ, χ, π − χ, π/2, 5π/6 with cos θ = −√3a/√(4a²+1), cos χ = −a/√(4a²+1); every angle exceeds 60°.
   The 5π/6 edge needs angles summing to exactly 7π/6 (or π/6), so at most three terms: `fam3edge.py` scans every multiset over
   a ∈ [1e−8, 1e8] (40 digits) and finds no identity and 11 isolated roots. So **family 3 fails the edge test for every a > 0
-  except 11 values** (scan numerical; the root list is complete only up to the scan's resolution — to be made rigorous by
-  monotonicity of each sum). `fam3exc.py` (rigorous interval arithmetic, each root enclosed by interval bisection) finds that all
+  except 11 values** (made RIGOROUS by `fam3roots.py`: parametrised by θ on the closed interval [π/2, 5π/6], interval arithmetic
+  with derivative enclosures shows each of the 12 root-giving sums strictly monotone with a sign change, so exactly one interior
+  root each, two of them at the same a² = 1/8; every other multiset is cleared, and the sums that reach 7π/6 only at the excluded
+  endpoint θ = 5π/6 (exact limit values) are strictly monotone, so they have no root; results/fam3roots.txt). `fam3exc.py` (rigorous interval arithmetic, each root enclosed by interval bisection) finds that all
   11 then pass the full edge test (only the 5π/6 edge was the obstruction). Exact corner search:
   * a² = 1/8 (the octahedron of Baumgartner's T2): u+ no surround, no FLEX (176 states): **refuted, EXACT**.
   * a² = 1/24 (θ + χ = 7π/6): u+, v+, w+ all without surround (226, 2473, 489 states): **refuted, EXACT**.
