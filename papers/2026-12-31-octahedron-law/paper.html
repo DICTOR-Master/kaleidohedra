@@ -161,8 +161,8 @@ DICTO: the conjecture (an affine octahedron fills space alone only if it is an 8
 <table>
 <tr><th>Result</th><th>How proved</th><th>Where</th></tr>
 <tr><td>8-V fills space ("if" half of the conjecture)</td><td>Lean</td><td>Part IV entry, branch v3-affine-oct (not yet public)</td></tr>
-<tr><td>Lemma 1, correspondence Oct ↔ <i>T</i>(Oct), angles π − α</td><td>by hand; exact check on examples (Python)</td><td><code>setup.py</code>; Figure 1</td></tr>
-<tr><td>Proposition 2, 8-V = Hill's first family</td><td>exact symbolic computation (Python) and by hand</td><td><code>setup.py</code></td></tr>
+<tr><td>Lemma 1, correspondence Oct ↔ <i>T</i>(Oct), angles π − α</td><td>Lean (octahedron-converse-lean: <code>Correspondence</code>, <code>CorrespondenceFaces</code>)</td><td><code>setup.py</code>; Figure 1</td></tr>
+<tr><td>Proposition 2, 8-V = Hill's first family</td><td>Lean (<code>v8_dihedrals</code>, <code>octStretch_image_bipyramid</code>; identity with Part IV's map checked by reading)</td><td><code>setup.py</code></td></tr>
 <tr><td>KKPR family 2: only <i>x</i> = π/4 (Y) and π/3 (8-V) pass</td><td>exact computer proof in Python, not Lean</td><td><code>families.py</code></td></tr>
 <tr><td>59 sporadic: Gram zero; cut to 30 by edge and corner counts</td><td>exact computer proof in Python, not Lean</td><td><code>rational.py</code>, <code>kkprcmp.py</code></td></tr>
 <tr><td>X cannot fill space (two-corner argument)</td><td>exact computer proof in Python, not Lean</td><td><code>gxcorner.py</code>, <code>settle_x.py</code>, <code>cyccorner.py</code></td></tr>
@@ -170,7 +170,7 @@ DICTO: the conjecture (an affine octahedron fills space alone only if it is an 8
 <tr><td>Y and 28 sporadic shapes cannot fill space (Table 1)</td><td>exact computer proof in Python, not Lean</td><td><code>cyccorner.py</code></td></tr>
 <tr><td>Theorem 3, rational case</td><td>"if": Lean; "only if": exact computer proof in Python, not Lean</td><td>Section 5</td></tr>
 <tr><td>DICTO's grid survey: all 34 classes settled, none fills space</td><td>exact computer proof in Python, not Lean (the scan itself is a float search)</td><td><code>gridscan.py</code>, <code>gridexact.py</code></td></tr>
-<tr><td>Proposition 5, Dehn correspondence</td><td>by hand; exact check on seven tetrahedra (Python)</td><td><code>tet2oct.py</code></td></tr>
+<tr><td>Proposition 5, Dehn correspondence</td><td>Lean (<code>DehnCorrespondence</code>, <code>DehnTet</code>: <code>octDehn_zero_iff_true</code>)</td><td><code>tet2oct.py</code></td></tr>
 <tr><td>DICTO's remark (one equation in six angles)</td><td>by hand</td><td>Section 7</td></tr>
 <tr><td>Dimension count, expected dimension −1</td><td>heuristic only, not a proof</td><td>Section 7</td></tr>
 <tr><td>Sommerville's No. 4: octahedron cannot fill space</td><td>exact computer proof in Python, not Lean (edge test)</td><td><code>tetcorners.py</code></td></tr>
