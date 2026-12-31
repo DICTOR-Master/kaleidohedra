@@ -262,3 +262,12 @@ identically; every isolated a where a combination meets a gap goes into E.
 
 **Status after this:** the octahedra of every known space-filling tetrahedron (Goldberg's three families, Sommerville's four,
 Baumgartner's T2) are settled; the only one that fills space is 8-V (family 1, Hill). The general irrational case stays open.
+
+## Correspondence in Lean (31 Dec; Lean project octahedron-converse-lean, commit 86b37e3, OctConverse/Correspondence.lean; proved in Lean)
+For any dual frame (u, v, w; a, b, c), proved in Lean (axioms: propext, Classical.choice, Quot.sound; no sorry):
+m1 + m2 + m3 + m4 = 0 (`tetNormals_sum`); every octahedron edge vector is n × n′ / (2[a,b,c]) (`edge_vector`, `edge_vector_sign`,
+the six classes `tet_cross`); the 12 octahedron edge lengths are κ‖m_i × m_j‖ with the one constant κ = 1/(2|[a,b,c]|)
+(`edge_lengths`, the length half of the Dehn correspondence); each octahedron angle = π − the matching tetrahedron angle
+(`oct_angle_eq_pi_sub_tet`, `oct_cos_eq_neg_tet_cos`); 8-V's angles are π − x, π/2, 2x, 2π/3 with cos x = √3λ/(2√(λ²+2)), Hill's first
+family (`v8_dihedrals`, `hill_cos_identities`, `hillX_range`). Still open in Lean (being done): the 12 face pairs distinct; that faces
+s and s-flipped-at-k meet along that edge (face lattice of affineOct, taken from sign patterns so far); 8-V(λ) = affineOct as sets.
