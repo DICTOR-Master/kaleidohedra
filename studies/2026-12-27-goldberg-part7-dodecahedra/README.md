@@ -897,3 +897,12 @@ Branch v2-twelve-x of the Part VII Lean entry at 459fe6e (12-X and 12-X-0 on the
 (9090 jobs) and the local comparator with all three kernels: job p7v2cmp2, FINAL ok (con-ron accepted 49725
 declarations; nanoda and the Lean default kernel accept). The earlier run p7v2cmp1 on 774ddf7 was stopped as superseded.
 Main stays e7b10ab (passed the Palomar gate). The Palomar gate for v2 waits on DICTO (it is a version submission).
+
+## Photocopy distortion check (31 Dec, DICTO's question)
+Source: one bilevel scan per page at 300 dpi. Measured from typeset text only (Goldberg's drafted rules scatter 4-11 mrad):
+turn <= 0.6 mrad on pp. 85-87 (p. 84 header -2.5 mrad; its caption is a separately pasted block at -5.5 mrad), shear <= 3.7 mrad,
+no curvature or keystone, x/y scale 1 within +-1.5 % (three-view depth test 1.001 +- 0.015 over 12 panels). Pilot: one fixed map per
+page from the text, applied to solid and control alike, scoring unchanged: own fits get worse on pp. 84, 86, 87 and are unchanged on
+p. 85 (12-II 0.684 -> 0.753, 12-IV 1.074 -> 1.307, 12-VII 0.801 -> 0.801, 12-VIII 1.493 -> 1.517, 12-X 3.876 -> 4.032); two panels of
+one page want opposite corrections, so the remaining misfit is Goldberg's drafting, not copying. No refit. Scripts: scripts/distortion/.
+Fragile verdict to tell DICTO: 12-VIII MATCHED at 1.493 px against the 1.5 px bar (margin 0.007 px).
