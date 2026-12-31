@@ -302,3 +302,7 @@ Dehn invariant defined in ℝ ⊗[ℚ] (ℝ ⧸ ℚπ) (Mathlib has none). `octD
 `octDehn_zero_iff`: for every dual frame, Oct is Dehn-zero ⇔ the tetrahedron with area vectors m_i is Dehn-zero, at any positive scale.
 Axioms propext, Classical.choice, Quot.sound. Not in Lean: the tetrahedron edge-length formula (2/3)|m_i × m_j|/V for a tetrahedron built
 as a hull (standard), and citing affineOct_face_inter for the edge list (proved separately).
+Edge lemma completed for the octahedron (31 Dec, commit 542b4e1; proved in Lean): `affineOct_edge_lemma'` gives 2π − θ₀ = Σ of the
+octahedron's own edge-class angles + m·π at a generic point (each other tile contributes one edge along the line or one face);
+`IsTiling.ray_angle_sum` (the ray step from a corner); `IsTiling.germSolidAngle_sum` (solid angles at any point sum to 4π). Left: solid
+angle of a wedge and Girard's formula (only for the corner-count test), the branching/rigidity rule.
