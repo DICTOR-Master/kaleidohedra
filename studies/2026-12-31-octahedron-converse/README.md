@@ -3,8 +3,8 @@
 **Status box.** DICTO's conjecture: an affine image of the regular octahedron, Oct = conv{c ± u, c ± v, c ± w}, fills space
 alone only if it satisfies the rhombohedral frame condition, that is, only if it is a similar copy of Goldberg's 8-V.
 The "if" half is proved in Lean (Part IV, branch v3-affine-oct, `affineOct_fillsSpace`). This study proves the converse
-exactly for every octahedron whose dihedral angles are all rational multiples of π, except 28 shapes (27 sporadic shapes
-and Y). Of those 28, 27 are refuted numerically only and 1 is undecided. It also settles exactly every one of DICTO's
+exactly for **every** octahedron whose dihedral angles are all rational multiples of π (all of KKPR's list; the last 29
+shapes, Y and 28 sporadic ones, by the exact cyclotomic corner search `cyccorner.py`). It also settles exactly every one of DICTO's
 34 grid survivors, the "last shape" X included. The general converse (octahedra with an irrational dihedral angle)
 stays OPEN; the gap is stated below.
 
@@ -30,7 +30,7 @@ squared cosine is rational has cos² in {0, 1/4, 1/2, 3/4, 1}.
 2. *8-V is Hill's family (exact).* The dihedral angles of 8-V(λ) are 90° (4 edges), 120° (2), π − x (4) and 2x (2),
    with cos x = √3 λ / (2√(λ² + 2)). These are exactly π minus Hill's family (π/2, π/2, π − 2x, π/3, x, x), and
    λ ∈ (0, ∞) covers x ∈ (π/6, π/2), KKPR's full range. So **T maps the 8-V octahedra onto Hill's first family.**
-3. *Rational case (exact, apart from the corner certificates in 3d).* Call Oct rational when all six dihedral angles are
+3. *Rational case (exact).* Call Oct rational when all six dihedral angles are
    rational multiples of π. Equivalently, T is rational, so T is in KKPR's list.
    - Family 1 (Hill) = 8-V: all members fill space (Lean).
    - Family 2, (5π/6 − x, π/6 + x, 2π/3 − x, 2π/3 − x, x, x), π/6 < x ≤ π/3, checked for **every real x**:
@@ -49,10 +49,10 @@ squared cosine is rational has cos² in {0, 1/4, 1/2, 3/4, 1}.
        60° and 90° members of 8-V.
      * **T0** (KKPR (3, 6, 4, 6, 4, 6), N = 12; octahedron angles 135°, 90°, 120°, 90°, 120°, 90°): **cannot fill space,
        EXACT.** Its 75° corner has no surround and no FLEX state.
-     * The other 28 (27 sporadic shapes and Y): **NUMERICAL ONLY** (50-digit search, `numcorners.py`). 27 of them,
-       Y included, each have a corner with no surround. The sporadic shape (6, 12, 10, 10, 15, 18), N = 30 (Bol'shakov's
-       T3), is undecided: one corner has 6 surrounds and 2 FLEX states, and the other two corners hit the cap of 4,000
-       states. These shapes have no corners in a multiquadratic field, so the exact search does not apply as written.
+     * **The other 29 (Y and 28 sporadic shapes): cannot fill space, EXACT** (`cyccorner.py`, results/cyccorner.txt).
+       Each has a corner whose complete exact search finds no surround and no FLEX state; see "Exact cyclotomic corner
+       search" below. (Earlier versions of this README counted these as "28 (27 sporadic and Y)"; rational.py leaves 30
+       sporadic survivors, X and T0 among them, so the count is 28 sporadic plus Y = 29.)
 4. *DICTO's grid survey, regenerated and decided exactly* (`gridscan.py`, `gridexact.py`; no pickle loaded). The scan
    reproduces the kit's counts: 562,700 candidates on ten grids, 260 rhombohedral (all confirmed exactly) and 460 others
    in **34 classes**. For each class:
@@ -77,8 +77,8 @@ squared cosine is rational has cos² in {0, 1/4, 1/2, 3/4, 1}.
   here.
 
 ## The remaining gap toward the full converse
-What is left: **affine octahedra with at least one irrational dihedral angle, outside Hill's family**, plus the 28
-rational shapes above (27 without an exact certificate, and T3, which is undecided even numerically).
+What is left: **affine octahedra with at least one irrational dihedral angle, outside Hill's family**, The rational case is closed
+(every rational shape is refuted exactly or is a member of 8-V).
 
 Structure of the irrational part. Let W be the Q-span of the angles modulo Qπ, with dimension d ≥ 1. The edge tests
 require each irrational angle to appear with positive coefficient in a nonnegative relation in W. The Gram condition is
@@ -108,13 +108,75 @@ tetrahedra tile space) is itself not fully solved in the sources checked.
 KKPR paper text and their data file), families.py (both families, all x), gridscan.py (float search, regenerating
 huge.py), gridexact.py (exact decision of the grid survivors), mq.py (multiquadratic arithmetic), gxcorner.py (exact
 corner search), corners.py (grid shapes and controls), settle_x.py (two-corner argument), numcorners.py (NUMERICAL corner
-search from tetrahedron angles). `results/`: the outputs of each script (`numcorners.txt` is numerical).
-All runs: python3 with sympy and mpmath; the KKPR text comes from `pdftotext -layout` of arXiv:2011.14232.
+search from tetrahedron angles), cyccorner.py (EXACT corner search over cyclotomic fields; also reruns the controls, X
+with its two-corner argument, and T0). `results/`: the outputs of each script (`numcorners.txt` is numerical;
+`cyccorner.txt` is exact). All runs: python3 with sympy and mpmath (cyccorner.py also python-flint and cypari2); the KKPR text comes from `pdftotext -layout` of arXiv:2011.14232.
 
 Credit: 8-V is Goldberg's; the conjecture is DICTO's; the rational-tetrahedron list is KKPR's (family 1 Hill's).
 
 ## T3 numerical run (31 Dec, job octT3num1)
 KKPR sporadic (6, 12, 10, 10, 15, 18), N = 30, octahedron angles 72, 90, 108, 120, 144: corner u+ (132 deg) "done c0 f0" with the cap
 raised to 2,000,000 (76 s): NUMERICALLY REFUTED (a corner with no surround, 50-digit search). w+ still running. So all 28 rational
-shapes without an exact certificate now have a numerically refuted corner; the exact versions need the corner search over
-cyclotomic fields.
+shapes then had a numerically refuted corner. Superseded by the exact search below (T3 u+: 4,279 states, no surround, no FLEX).
+
+## Exact cyclotomic corner search (31 Dec; `cyccorner.py`, results/cyccorner.txt)
+**All 29 remaining rational shapes (Y and 28 sporadic ones, T3 included) are now refuted EXACTLY**, each by one corner
+whose complete search has no surround and no FLEX state. With X and T0 (exact, above) and 8-V = Hill's family, this
+settles every rational affine octahedron: **an affine octahedron with all dihedral angles rational multiples of π fills
+space alone only if it is an 8-V.** No rational shape remains open.
+
+Method. The search is gxcorner.py's; only the number system and the gap test change. With angles in units π/N, every
+coordinate lies in F = K(√D), where K = Q(cos π/(2N)) is the real cyclotomic field Q(ζ_4N)+ (it holds cos and sin of
+every k π/N) and D ∈ K is the Gram determinant of three face normals of T. In the orthonormal frame nu_1 = (1, 0, 0),
+nu_2 = (g12, sin α12, 0), nu_3 = (g13, (g23 − g12 g13)/sin α12, √D / sin α12), the unit face normals (±nu_k), unit edge
+directions ((nu_i × nu_j)/sin α_ij) and in-face edge normals all lie in F^3, so every placement (an orthogonal map between
+such frames) and every lune rotation stays in F^3: no further square roots. Elements are pairs of polynomials over Q
+reduced modulo the minimal polynomial of 2cos(π/(2N)) (canonical, so equality is exact; whether D is a square in K is
+decided by PARI's nfroots). Signs come from arb ball arithmetic, with the precision doubled until the ball excludes 0
+(this terminates, since a nonzero field element has a nonzero real image). Gaps: each dihedral angle is identified
+exactly as k π/N from its (cos, sin) pair; a gap is accepted as m π/N only if its exact (cos, sin) pair equals
+(cos m π/N, sin m π/N), and otherwise it is dead, because every sum of dihedral angles and π is a multiple of π/N.
+Decompositions are integer partitions of m. No float decides a verdict. Overlap is the exact separating-plane test.
+
+Controls (same code). 8-V at 60°: corners 30°, 90°, 120° give 0 surrounds + 1 FLEX, 35 and 5 surrounds; 8-V at 90°: 1
+surround at each corner. Neither is refuted, as with gxcorner.py and numcorners.py. X: the 150° corner has 2 surrounds
+and no FLEX, the 45° corners 7 each, and the two-corner argument of settle_x.py (run in the cyclotomic field) refutes
+both surrounds, as before. T0: the 75° corner has no surround and no FLEX (the 60° corner: 26 surrounds and 3 FLEX).
+These reproduce gxcorner.py's surround and FLEX counts; state counts differ slightly because the copies are built in a
+different frame. For every corner that also finished in numcorners.py, the exact surround and FLEX counts agree with it.
+
+Certificates (index as in numcorners.py; corner = the refuting corner with its solid angle; field degree = [K : Q]):
+
+| # | shape | KKPR angles | field | corner | states | surrounds | FLEX |
+|---|---|---|---|---|---|---|---|
+| 0 | Y | N=12 alpha=(7, 5, 5, 5, 3, 3) | 8, F = K(√D) | v+ (90°) | 94 | 0 | 0 |
+| 1 | sporadic | N=24 alpha=(5, 9, 6, 8, 13, 15) | 16, F = K(√D) | u+ (150°) | 6 | 0 | 0 |
+| 2 | sporadic | N=15 alpha=(3, 3, 4, 4, 9, 11) | 8, F = K(√D) | u+ (192°) | 117 | 0 | 0 |
+| 3 | sporadic | N=15 alpha=(3, 3, 5, 5, 9, 9) | 8, F = K | u+ (168°) | 7 | 0 | 0 |
+| 4 | sporadic | N=15 alpha=(5, 5, 5, 9, 6, 6) | 8, F = K | v+ (96°) | 649 | 0 | 0 |
+| 5 | sporadic | N=15 alpha=(4, 8, 5, 5, 7, 7) | 8, F = K(√D) | u+ (96°) | 32 | 0 | 0 |
+| 6 | sporadic | N=21 alpha=(3, 9, 7, 7, 12, 12) | 12, F = K(√D) | u+ (960/7°) | 4 | 0 | 0 |
+| 7 | sporadic | N=21 alpha=(6, 6, 7, 7, 9, 15) | 12, F = K(√D) | u+ (960/7°) | 52 | 0 | 0 |
+| 8 | sporadic | N=30 alpha=(6, 12, 10, 15, 10, 20) | 16, F = K | u+ (102°) | 383 | 0 | 0 |
+| 9 | sporadic | N=30 alpha=(4, 14, 10, 15, 12, 18) | 16, F = K(√D) | u+ (102°) | 108 | 0 | 0 |
+| 10 | sporadic | N=60 alpha=(12, 24, 15, 35, 25, 35) | 32, F = K(√D) | u+ (102°) | 39 | 0 | 0 |
+| 11 | sporadic | N=60 alpha=(13, 23, 15, 35, 24, 36) | 32, F = K(√D) | u+ (102°) | 6 | 0 | 0 |
+| 12 | sporadic | N=30 alpha=(6, 18, 10, 10, 15, 15) | 16, F = K | u+ (96°) | 24 | 0 | 0 |
+| 13 | sporadic | N=30 alpha=(9, 21, 10, 10, 12, 12) | 16, F = K(√D) | u+ (60°) | 34 | 0 | 0 |
+| 14 | sporadic | N=30 alpha=(6, 6, 10, 12, 15, 20) | 16, F = K | u+ (156°) | 902 | 0 | 0 |
+| 15 | sporadic | N=30 alpha=(6, 10, 10, 15, 12, 18) | 16, F = K | u+ (114°) | 330 | 0 | 0 |
+| 16 | sporadic | N=30 alpha=(5, 11, 10, 15, 13, 17) | 16, F = K(√D) | u+ (114°) | 136 | 0 | 0 |
+| 17 | sporadic | N=30 alpha=(6, 10, 6, 10, 15, 24) | 16, F = K | u+ (168°) | 255 | 0 | 0 |
+| 18 | sporadic | N=30 alpha=(6, 12, 6, 12, 15, 20) | 16, F = K | u+ (144°) | 34 | 0 | 0 |
+| 19 | sporadic (T3) | N=30 alpha=(6, 12, 10, 10, 15, 18) | 16, F = K | u+ (132°) | 4279 | 0 | 0 |
+| 20 | sporadic | N=60 alpha=(15, 21, 20, 20, 27, 39) | 32, F = K(√D) | u+ (132°) | 10 | 0 | 0 |
+| 21 | sporadic | N=30 alpha=(6, 15, 6, 18, 10, 20) | 16, F = K | u+ (90°) | 310 | 0 | 0 |
+| 22 | sporadic | N=30 alpha=(6, 15, 7, 17, 9, 21) | 16, F = K(√D) | u+ (90°) | 544 | 0 | 0 |
+| 23 | sporadic | N=60 alpha=(9, 33, 14, 34, 21, 39) | 32, F = K(√D) | u+ (90°) | 26 | 0 | 0 |
+| 24 | sporadic | N=60 alpha=(11, 31, 12, 36, 21, 39) | 32, F = K(√D) | u+ (90°) | 56 | 0 | 0 |
+| 25 | sporadic | N=30 alpha=(6, 15, 10, 15, 12, 15) | 16, F = K | u+ (84°) | 86 | 0 | 0 |
+| 26 | sporadic | N=30 alpha=(8, 13, 9, 18, 11, 14) | 16, F = K(√D) | u+ (72°) | 16 | 0 | 0 |
+| 27 | sporadic | N=30 alpha=(8, 17, 9, 12, 11, 16) | 16, F = K(√D) | u+ (84°) | 6 | 0 | 0 |
+| 28 | sporadic | N=30 alpha=(9, 12, 9, 18, 10, 15) | 16, F = K(√D) | u+ (72°) | 65 | 0 | 0 |
+
+The largest is T3 (4,279 states, 60 s). Every search finished well below the cap of 200,000. No heavy job is needed.

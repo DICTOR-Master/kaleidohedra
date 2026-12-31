@@ -1,0 +1,174 @@
+EXACT corner-surround search (cyccorner.py), 31 Dec 2026. Command per shape: python3 cyccorner.py kkpr.txt WHICH CORNERS 200000
+(corners not listed for shapes 14, 15, 19, 21 were not needed: one complete corner search with no surround and no FLEX refutes the shape)
+
+[control] 8-V at 60 deg (Hill x = pi/4) N=12 alpha=(6, 6, 6, 4, 3, 3) | oct angles [90.0, 120.0, 135.0] | K = Q(cos pi/24), degree 8; F = K (D is a square)
+   u+ solid angle 30 deg | status done states 107 complete 0 flex 1 dead(gap,overlap) 76 68 | 0.7s
+   v+ solid angle 90 deg | status done states 1689 complete 35 flex 0 dead(gap,overlap) 1166 1310 | 11.3s
+   w+ solid angle 120 deg | status done states 162 complete 5 flex 0 dead(gap,overlap) 104 178 | 1.0s
+   VERDICT [control]: not refuted by a single corner | 13.1s
+[control] 8-V at 90 deg (Hill x = pi/3) N=12 alpha=(6, 6, 4, 4, 4, 4) | oct angles [90.0, 120.0] | K = Q(cos pi/24), degree 8; F = K (D is a square)
+   u+ solid angle 60 deg | status done states 32 complete 1 flex 0 dead(gap,overlap) 16 5 | 0.2s
+   v+ solid angle 60 deg | status done states 32 complete 1 flex 0 dead(gap,overlap) 16 5 | 0.2s
+   w+ solid angle 120 deg | status done states 36 complete 1 flex 0 dead(gap,overlap) 3 61 | 0.5s
+   VERDICT [control]: not refuted by a single corner | 0.9s
+[X] X = H2(pi/4) N=12 alpha=(3, 4, 3, 4, 6, 8) | oct angles [60.0, 90.0, 120.0, 135.0] | K = Q(cos pi/24), degree 8; F = K (D is a square)
+   u+ solid angle 150 deg | status done states 151 complete 2 flex 0 dead(gap,overlap) 88 62 | 0.6s
+   v+ solid angle 45 deg | status done states 752 complete 7 flex 0 dead(gap,overlap) 411 351 | 3.6s
+   w+ solid angle 45 deg | status done states 765 complete 7 flex 0 dead(gap,overlap) 423 353 | 4.7s
+  settle at u+: status done, surrounds 2, FLEX 0
+   surround 1: original + 5 fixed copies (corner at P) + 2 lunes (ignored)
+     v+: 2 germs given, search done, states 414, surrounds 6, FLEX 0
+     v-: 2 germs given, search done, states 4, surrounds 0, FLEX 0
+     -> surround 1 impossible: corner v- cannot be surrounded
+   surround 2: original + 5 fixed copies (corner at P) + 2 lunes (ignored)
+     v+: 1 germs given, search done, states 752, surrounds 7, FLEX 0
+     v-: 2 germs given, search done, states 107, surrounds 1, FLEX 0
+     w+: 2 germs given, search done, states 425, surrounds 6, FLEX 0
+     w-: 2 germs given, search done, states 4, surrounds 0, FLEX 0
+     -> surround 2 impossible: corner w- cannot be surrounded
+   VERDICT [X]: EXACTLY REFUTED by the two-corner argument at u+ | 20.2s
+[T0] T0 N=12 alpha=(3, 6, 4, 6, 4, 6) | oct angles [90.0, 120.0, 135.0] | K = Q(cos pi/24), degree 8; F = K (D is a square)
+   u+ solid angle 75 deg | status done states 437 complete 0 flex 0 dead(gap,overlap) 345 124 | 2.1s  => EXACT: this corner cannot be surrounded
+   v+ solid angle 75 deg | status done states 436 complete 0 flex 0 dead(gap,overlap) 341 140 | 1.6s  => EXACT: this corner cannot be surrounded
+   w+ solid angle 60 deg | status done states 799 complete 26 flex 3 dead(gap,overlap) 588 324 | 3.4s
+   VERDICT [T0]: EXACTLY REFUTED at corner u+ (no surround, no FLEX, search complete) | 7.2s
+[0] Y = family 2 at pi/4 N=12 alpha=(7, 5, 5, 5, 3, 3) | oct angles [75.0, 105.0, 135.0] | K = Q(cos pi/24), degree 8; F = K(sqrt D)
+   u+ solid angle 30 deg | status done states 1 complete 0 flex 1 dead(gap,overlap) 0 0 | 0.0s
+   v+ solid angle 90 deg | status done states 94 complete 0 flex 0 dead(gap,overlap) 28 133 | 1.0s  => EXACT: this corner cannot be surrounded
+   w+ solid angle 120 deg | status done states 82 complete 0 flex 0 dead(gap,overlap) 25 90 | 0.8s  => EXACT: this corner cannot be surrounded
+   VERDICT [0]: EXACTLY REFUTED at corner v+ (no surround, no FLEX, search complete) | 1.8s
+[1] sporadic N=24 alpha=(5, 9, 6, 8, 13, 15) | oct angles [67.5, 82.5, 112.5, 120.0, 135.0, 142.5] | K = Q(cos pi/48), degree 16; F = K(sqrt D)
+   u+ solid angle 150 deg | status done states 6 complete 0 flex 0 dead(gap,overlap) 5 0 | 0.0s  => EXACT: this corner cannot be surrounded
+   v+ solid angle 45 deg | status done states 100 complete 0 flex 0 dead(gap,overlap) 80 16 | 0.5s  => EXACT: this corner cannot be surrounded
+   w+ solid angle 45 deg | status done states 16 complete 0 flex 0 dead(gap,overlap) 13 0 | 0.1s  => EXACT: this corner cannot be surrounded
+   VERDICT [1]: EXACTLY REFUTED at corner u+ (no surround, no FLEX, search complete) | 0.7s
+[2] sporadic N=15 alpha=(3, 3, 4, 4, 9, 11) | oct angles [48.0, 72.0, 132.0, 144.0] | K = Q(cos pi/30), degree 8; F = K(sqrt D)
+   u+ solid angle 192 deg | status done states 117 complete 0 flex 0 dead(gap,overlap) 72 31 | 0.6s  => EXACT: this corner cannot be surrounded
+   v+ solid angle 48 deg | status done states 296 complete 0 flex 0 dead(gap,overlap) 203 52 | 1.8s  => EXACT: this corner cannot be surrounded
+   w+ solid angle 24 deg | status done states 168 complete 0 flex 0 dead(gap,overlap) 123 6 | 0.6s  => EXACT: this corner cannot be surrounded
+   VERDICT [2]: EXACTLY REFUTED at corner u+ (no surround, no FLEX, search complete) | 3.0s
+[3] sporadic N=15 alpha=(3, 3, 5, 5, 9, 9) | oct angles [72.0, 120.0, 144.0] | K = Q(cos pi/30), degree 8; F = K (D is a square)
+   u+ solid angle 168 deg | status done states 7 complete 0 flex 0 dead(gap,overlap) 5 0 | 0.0s  => EXACT: this corner cannot be surrounded
+   v+ solid angle 72 deg | status done states 170 complete 12 flex 0 dead(gap,overlap) 97 47 | 0.9s
+   w+ solid angle 24 deg | status done states 57 complete 1 flex 0 dead(gap,overlap) 27 31 | 0.6s
+   VERDICT [3]: EXACTLY REFUTED at corner u+ (no surround, no FLEX, search complete) | 1.6s
+[4] sporadic N=15 alpha=(5, 5, 5, 9, 6, 6) | oct angles [72.0, 108.0, 120.0] | K = Q(cos pi/30), degree 8; F = K (D is a square)
+   u+ solid angle 72 deg | status done states 546 complete 1 flex 0 dead(gap,overlap) 239 1265 | 6.9s
+   v+ solid angle 96 deg | status done states 649 complete 0 flex 0 dead(gap,overlap) 240 1019 | 8.0s  => EXACT: this corner cannot be surrounded
+   w+ solid angle 48 deg | status done states 549 complete 0 flex 0 dead(gap,overlap) 352 187 | 2.7s  => EXACT: this corner cannot be surrounded
+   VERDICT [4]: EXACTLY REFUTED at corner v+ (no surround, no FLEX, search complete) | 17.6s
+[5] sporadic N=15 alpha=(4, 8, 5, 5, 7, 7) | oct angles [84.0, 96.0, 120.0, 132.0] | K = Q(cos pi/30), degree 8; F = K(sqrt D)
+   u+ solid angle 96 deg | status done states 32 complete 0 flex 0 dead(gap,overlap) 20 29 | 0.2s  => EXACT: this corner cannot be surrounded
+   v+ solid angle 48 deg | status done states 231 complete 0 flex 0 dead(gap,overlap) 134 120 | 1.3s  => EXACT: this corner cannot be surrounded
+   w+ solid angle 72 deg | status done states 131 complete 0 flex 0 dead(gap,overlap) 57 182 | 1.1s  => EXACT: this corner cannot be surrounded
+   VERDICT [5]: EXACTLY REFUTED at corner u+ (no surround, no FLEX, search complete) | 2.6s
+[6] sporadic N=21 alpha=(3, 9, 7, 7, 12, 12) | oct angles [77.1429, 102.8571, 120.0, 154.2857] | K = Q(cos pi/42), degree 12; F = K(sqrt D)
+   u+ solid angle 960/7 deg | status done states 4 complete 0 flex 0 dead(gap,overlap) 3 0 | 0.0s  => EXACT: this corner cannot be surrounded
+   v+ solid angle 360/7 deg | status done states 65 complete 0 flex 0 dead(gap,overlap) 39 26 | 0.6s  => EXACT: this corner cannot be surrounded
+   w+ solid angle 240/7 deg | status done states 132 complete 0 flex 0 dead(gap,overlap) 83 88 | 1.1s  => EXACT: this corner cannot be surrounded
+   VERDICT [6]: EXACTLY REFUTED at corner u+ (no surround, no FLEX, search complete) | 1.8s
+[7] sporadic N=21 alpha=(6, 6, 7, 7, 9, 15) | oct angles [51.4286, 102.8571, 120.0, 128.5714] | K = Q(cos pi/42), degree 12; F = K(sqrt D)
+   u+ solid angle 960/7 deg | status done states 52 complete 0 flex 0 dead(gap,overlap) 27 50 | 1.0s  => EXACT: this corner cannot be surrounded
+   v+ solid angle 360/7 deg | status done states 285 complete 1 flex 0 dead(gap,overlap) 192 72 | 3.6s
+   w+ solid angle 240/7 deg | status done states 33 complete 0 flex 0 dead(gap,overlap) 21 22 | 0.5s  => EXACT: this corner cannot be surrounded
+   VERDICT [7]: EXACTLY REFUTED at corner u+ (no surround, no FLEX, search complete) | 5.1s
+[8] sporadic N=30 alpha=(6, 12, 10, 15, 10, 20) | oct angles [60.0, 90.0, 108.0, 120.0, 144.0] | K = Q(cos pi/60), degree 16; F = K (D is a square)
+   u+ solid angle 102 deg | status done states 383 complete 0 flex 0 dead(gap,overlap) 239 338 | 2.1s  => EXACT: this corner cannot be surrounded
+   v+ solid angle 72 deg | status done states 358 complete 0 flex 0 dead(gap,overlap) 143 718 | 2.9s  => EXACT: this corner cannot be surrounded
+   w+ solid angle 30 deg | status done states 1 complete 0 flex 1 dead(gap,overlap) 0 0 | 0.0s
+   VERDICT [8]: EXACTLY REFUTED at corner u+ (no surround, no FLEX, search complete) | 5.1s
+[9] sporadic N=30 alpha=(4, 14, 10, 15, 12, 18) | oct angles [72.0, 90.0, 96.0, 108.0, 120.0, 156.0] | K = Q(cos pi/60), degree 16; F = K(sqrt D)
+   u+ solid angle 102 deg | status done states 108 complete 0 flex 0 dead(gap,overlap) 81 33 | 0.6s  => EXACT: this corner cannot be surrounded
+   v+ solid angle 72 deg | status done states 235 complete 0 flex 0 dead(gap,overlap) 178 56 | 1.3s  => EXACT: this corner cannot be surrounded
+   w+ solid angle 30 deg | status done states 961 complete 0 flex 0 dead(gap,overlap) 642 650 | 9.9s  => EXACT: this corner cannot be surrounded
+   VERDICT [9]: EXACTLY REFUTED at corner u+ (no surround, no FLEX, search complete) | 11.9s
+[10] sporadic N=60 alpha=(12, 24, 15, 35, 25, 35) | oct angles [75.0, 105.0, 108.0, 135.0, 144.0] | K = Q(cos pi/120), degree 32; F = K(sqrt D)
+   u+ solid angle 102 deg | status done states 39 complete 0 flex 0 dead(gap,overlap) 31 18 | 0.4s  => EXACT: this corner cannot be surrounded
+   v+ solid angle 72 deg | status done states 132 complete 0 flex 0 dead(gap,overlap) 111 14 | 0.9s  => EXACT: this corner cannot be surrounded
+   w+ solid angle 30 deg | status done states 3149 complete 0 flex 0 dead(gap,overlap) 2301 2392 | 51.3s  => EXACT: this corner cannot be surrounded
+   VERDICT [10]: EXACTLY REFUTED at corner u+ (no surround, no FLEX, search complete) | 52.5s
+[11] sporadic N=60 alpha=(13, 23, 15, 35, 24, 36) | oct angles [72.0, 75.0, 108.0, 111.0, 135.0, 141.0] | K = Q(cos pi/120), degree 32; F = K(sqrt D)
+   u+ solid angle 102 deg | status done states 6 complete 0 flex 0 dead(gap,overlap) 5 0 | 0.0s  => EXACT: this corner cannot be surrounded
+   v+ solid angle 72 deg | status done states 96 complete 0 flex 0 dead(gap,overlap) 73 25 | 0.9s  => EXACT: this corner cannot be surrounded
+   w+ solid angle 30 deg | status done states 438 complete 0 flex 0 dead(gap,overlap) 348 13 | 3.3s  => EXACT: this corner cannot be surrounded
+   VERDICT [11]: EXACTLY REFUTED at corner u+ (no surround, no FLEX, search complete) | 4.3s
+[12] sporadic N=30 alpha=(6, 18, 10, 10, 15, 15) | oct angles [72.0, 90.0, 120.0, 144.0] | K = Q(cos pi/60), degree 16; F = K (D is a square)
+   u+ solid angle 96 deg | status done states 24 complete 0 flex 0 dead(gap,overlap) 17 10 | 0.2s  => EXACT: this corner cannot be surrounded
+   v+ solid angle 36 deg | status done states 173 complete 0 flex 0 dead(gap,overlap) 136 3 | 1.4s  => EXACT: this corner cannot be surrounded
+   w+ solid angle 60 deg | status done states 167 complete 0 flex 0 dead(gap,overlap) 114 99 | 1.8s  => EXACT: this corner cannot be surrounded
+   VERDICT [12]: EXACTLY REFUTED at corner u+ (no surround, no FLEX, search complete) | 3.4s
+[13] sporadic N=30 alpha=(9, 21, 10, 10, 12, 12) | oct angles [54.0, 108.0, 120.0, 126.0] | K = Q(cos pi/60), degree 16; F = K(sqrt D)
+   u+ solid angle 60 deg | status done states 34 complete 0 flex 0 dead(gap,overlap) 22 11 | 0.2s  => EXACT: this corner cannot be surrounded
+   v+ solid angle 36 deg | status done states 7 complete 0 flex 0 dead(gap,overlap) 5 0 | 0.0s  => EXACT: this corner cannot be surrounded
+   w+ solid angle 96 deg | status done states 6 complete 0 flex 0 dead(gap,overlap) 5 0 | 0.0s  => EXACT: this corner cannot be surrounded
+   VERDICT [13]: EXACTLY REFUTED at corner u+ (no surround, no FLEX, search complete) | 0.3s
+[14] sporadic N=30 alpha=(6, 6, 10, 12, 15, 20) | oct angles [60.0, 90.0, 108.0, 120.0, 144.0] | K = Q(cos pi/60), degree 16; F = K (D is a square)
+   u+ solid angle 156 deg | status done states 902 complete 0 flex 0 dead(gap,overlap) 547 928 | 7.1s  => EXACT: this corner cannot be surrounded
+   v+ solid angle 78 deg | status done states 1418 complete 0 flex 0 dead(gap,overlap) 822 1704 | 13.6s  => EXACT: this corner cannot be surrounded
+   VERDICT [14]: EXACTLY REFUTED at corner u+ (no surround, no FLEX, search complete) | 20.7s
+[15] sporadic N=30 alpha=(6, 10, 10, 15, 12, 18) | oct angles [72.0, 90.0, 108.0, 120.0, 144.0] | K = Q(cos pi/60), degree 16; F = K (D is a square)
+   u+ solid angle 114 deg | status done states 330 complete 0 flex 0 dead(gap,overlap) 218 391 | 2.0s  => EXACT: this corner cannot be surrounded
+   v+ solid angle 84 deg | status done states 2055 complete 0 flex 0 dead(gap,overlap) 1332 2203 | 17.7s  => EXACT: this corner cannot be surrounded
+   VERDICT [15]: EXACTLY REFUTED at corner u+ (no surround, no FLEX, search complete) | 19.7s
+[16] sporadic N=30 alpha=(5, 11, 10, 15, 13, 17) | oct angles [78.0, 90.0, 102.0, 114.0, 120.0, 150.0] | K = Q(cos pi/60), degree 16; F = K(sqrt D)
+   u+ solid angle 114 deg | status done states 136 complete 0 flex 0 dead(gap,overlap) 110 0 | 0.8s  => EXACT: this corner cannot be surrounded
+   v+ solid angle 84 deg | status done states 188 complete 0 flex 0 dead(gap,overlap) 151 8 | 0.9s  => EXACT: this corner cannot be surrounded
+   w+ solid angle 30 deg | status done states 667 complete 0 flex 0 dead(gap,overlap) 438 489 | 5.3s  => EXACT: this corner cannot be surrounded
+   VERDICT [16]: EXACTLY REFUTED at corner u+ (no surround, no FLEX, search complete) | 7.0s
+[17] sporadic N=30 alpha=(6, 10, 6, 10, 15, 24) | oct angles [36.0, 90.0, 120.0, 144.0] | K = Q(cos pi/60), degree 16; F = K (D is a square)
+   u+ solid angle 168 deg | status done states 255 complete 0 flex 0 dead(gap,overlap) 117 248 | 2.0s  => EXACT: this corner cannot be surrounded
+   v+ solid angle 30 deg | status done states 854 complete 0 flex 0 dead(gap,overlap) 395 581 | 7.5s  => EXACT: this corner cannot be surrounded
+   w+ solid angle 30 deg | status done states 811 complete 0 flex 0 dead(gap,overlap) 386 592 | 7.3s  => EXACT: this corner cannot be surrounded
+   VERDICT [17]: EXACTLY REFUTED at corner u+ (no surround, no FLEX, search complete) | 16.8s
+[18] sporadic N=30 alpha=(6, 12, 6, 12, 15, 20) | oct angles [60.0, 90.0, 108.0, 144.0] | K = Q(cos pi/60), degree 16; F = K (D is a square)
+   u+ solid angle 144 deg | status done states 34 complete 0 flex 0 dead(gap,overlap) 25 12 | 0.3s  => EXACT: this corner cannot be surrounded
+   v+ solid angle 42 deg | status done states 140 complete 0 flex 0 dead(gap,overlap) 85 62 | 1.2s  => EXACT: this corner cannot be surrounded
+   w+ solid angle 42 deg | status done states 123 complete 0 flex 0 dead(gap,overlap) 54 127 | 0.8s  => EXACT: this corner cannot be surrounded
+   VERDICT [18]: EXACTLY REFUTED at corner u+ (no surround, no FLEX, search complete) | 2.3s
+[19] sporadic N=30 alpha=(6, 12, 10, 10, 15, 18) | oct angles [72.0, 90.0, 108.0, 120.0, 144.0] | K = Q(cos pi/60), degree 16; F = K (D is a square)
+   u+ solid angle 132 deg | status done states 4279 complete 0 flex 0 dead(gap,overlap) 1439 14750 | 60.1s  => EXACT: this corner cannot be surrounded
+   v+ solid angle 54 deg | status done states 3248 complete 6 flex 2 dead(gap,overlap) 2120 2513 | 25.0s
+   VERDICT [19]: EXACTLY REFUTED at corner u+ (no surround, no FLEX, search complete) | 85.2s
+[20] sporadic N=60 alpha=(15, 21, 20, 20, 27, 39) | oct angles [63.0, 99.0, 117.0, 120.0, 135.0] | K = Q(cos pi/120), degree 32; F = K(sqrt D)
+   u+ solid angle 132 deg | status done states 10 complete 0 flex 0 dead(gap,overlap) 9 0 | 0.1s  => EXACT: this corner cannot be surrounded
+   v+ solid angle 54 deg | status done states 187 complete 0 flex 0 dead(gap,overlap) 127 119 | 4.6s  => EXACT: this corner cannot be surrounded
+   w+ solid angle 42 deg | status done states 88 complete 0 flex 0 dead(gap,overlap) 71 42 | 1.8s  => EXACT: this corner cannot be surrounded
+   VERDICT [20]: EXACTLY REFUTED at corner u+ (no surround, no FLEX, search complete) | 6.5s
+[21] sporadic N=30 alpha=(6, 15, 6, 18, 10, 20) | oct angles [60.0, 72.0, 90.0, 120.0, 144.0] | K = Q(cos pi/60), degree 16; F = K (D is a square)
+   u+ solid angle 90 deg | status done states 310 complete 0 flex 0 dead(gap,overlap) 229 105 | 1.6s  => EXACT: this corner cannot be surrounded
+   VERDICT [21]: EXACTLY REFUTED at corner u+ (no surround, no FLEX, search complete) | 1.7s
+[22] sporadic N=30 alpha=(6, 15, 7, 17, 9, 21) | oct angles [54.0, 78.0, 90.0, 126.0, 138.0, 144.0] | K = Q(cos pi/60), degree 16; F = K(sqrt D)
+   u+ solid angle 90 deg | status done states 544 complete 0 flex 0 dead(gap,overlap) 422 87 | 3.8s  => EXACT: this corner cannot be surrounded
+   v+ solid angle 54 deg | status done states 1138 complete 0 flex 0 dead(gap,overlap) 820 473 | 8.6s  => EXACT: this corner cannot be surrounded
+   w+ solid angle 36 deg | status done states 273 complete 0 flex 0 dead(gap,overlap) 219 18 | 1.0s  => EXACT: this corner cannot be surrounded
+   VERDICT [22]: EXACTLY REFUTED at corner u+ (no surround, no FLEX, search complete) | 13.5s
+[23] sporadic N=60 alpha=(9, 33, 14, 34, 21, 39) | oct angles [63.0, 78.0, 81.0, 117.0, 138.0, 153.0] | K = Q(cos pi/120), degree 32; F = K(sqrt D)
+   u+ solid angle 90 deg | status done states 26 complete 0 flex 0 dead(gap,overlap) 22 0 | 0.1s  => EXACT: this corner cannot be surrounded
+   v+ solid angle 54 deg | status done states 89 complete 0 flex 0 dead(gap,overlap) 72 2 | 0.5s  => EXACT: this corner cannot be surrounded
+   w+ solid angle 36 deg | status done states 161 complete 0 flex 0 dead(gap,overlap) 132 0 | 1.0s  => EXACT: this corner cannot be surrounded
+   VERDICT [23]: EXACTLY REFUTED at corner u+ (no surround, no FLEX, search complete) | 1.7s
+[24] sporadic N=60 alpha=(11, 31, 12, 36, 21, 39) | oct angles [63.0, 72.0, 87.0, 117.0, 144.0, 147.0] | K = Q(cos pi/120), degree 32; F = K(sqrt D)
+   u+ solid angle 90 deg | status done states 56 complete 0 flex 0 dead(gap,overlap) 46 0 | 0.4s  => EXACT: this corner cannot be surrounded
+   v+ solid angle 54 deg | status done states 140 complete 0 flex 0 dead(gap,overlap) 114 1 | 1.0s  => EXACT: this corner cannot be surrounded
+   w+ solid angle 36 deg | status done states 61 complete 0 flex 0 dead(gap,overlap) 50 0 | 0.3s  => EXACT: this corner cannot be surrounded
+   VERDICT [24]: EXACTLY REFUTED at corner u+ (no surround, no FLEX, search complete) | 1.8s
+[25] sporadic N=30 alpha=(6, 15, 10, 15, 12, 15) | oct angles [90.0, 108.0, 120.0, 144.0] | K = Q(cos pi/60), degree 16; F = K (D is a square)
+   u+ solid angle 84 deg | status done states 86 complete 0 flex 0 dead(gap,overlap) 72 25 | 0.4s  => EXACT: this corner cannot be surrounded
+   v+ solid angle 72 deg | status done states 1376 complete 26 flex 3 dead(gap,overlap) 1160 416 | 9.1s
+   w+ solid angle 48 deg | status done states 2113 complete 26 flex 3 dead(gap,overlap) 1809 639 | 11.5s
+   VERDICT [25]: EXACTLY REFUTED at corner u+ (no surround, no FLEX, search complete) | 21.0s
+[26] sporadic N=30 alpha=(8, 13, 9, 18, 11, 14) | oct angles [72.0, 96.0, 102.0, 114.0, 126.0, 132.0] | K = Q(cos pi/60), degree 16; F = K(sqrt D)
+   u+ solid angle 72 deg | status done states 16 complete 0 flex 0 dead(gap,overlap) 14 0 | 0.1s  => EXACT: this corner cannot be surrounded
+   v+ solid angle 84 deg | status done states 26 complete 0 flex 0 dead(gap,overlap) 23 0 | 0.1s  => EXACT: this corner cannot be surrounded
+   w+ solid angle 48 deg | status done states 11 complete 0 flex 0 dead(gap,overlap) 10 0 | 0.0s  => EXACT: this corner cannot be surrounded
+   VERDICT [26]: EXACTLY REFUTED at corner u+ (no surround, no FLEX, search complete) | 0.3s
+[27] sporadic N=30 alpha=(8, 17, 9, 12, 11, 16) | oct angles [78.0, 84.0, 108.0, 114.0, 126.0, 132.0] | K = Q(cos pi/60), degree 16; F = K(sqrt D)
+   u+ solid angle 84 deg | status done states 6 complete 0 flex 0 dead(gap,overlap) 5 0 | 0.0s  => EXACT: this corner cannot be surrounded
+   v+ solid angle 48 deg | status done states 11 complete 0 flex 0 dead(gap,overlap) 9 0 | 0.0s  => EXACT: this corner cannot be surrounded
+   w+ solid angle 72 deg | status done states 11 complete 0 flex 0 dead(gap,overlap) 10 0 | 0.0s  => EXACT: this corner cannot be surrounded
+   VERDICT [27]: EXACTLY REFUTED at corner u+ (no surround, no FLEX, search complete) | 0.1s
+[28] sporadic N=30 alpha=(9, 12, 9, 18, 10, 15) | oct angles [72.0, 90.0, 108.0, 120.0, 126.0] | K = Q(cos pi/60), degree 16; F = K(sqrt D)
+   u+ solid angle 72 deg | status done states 65 complete 0 flex 0 dead(gap,overlap) 53 15 | 0.3s  => EXACT: this corner cannot be surrounded
+   v+ solid angle 84 deg | status done states 139 complete 0 flex 0 dead(gap,overlap) 101 52 | 1.0s  => EXACT: this corner cannot be surrounded
+   w+ solid angle 48 deg | status done states 35 complete 0 flex 0 dead(gap,overlap) 27 6 | 0.2s  => EXACT: this corner cannot be surrounded
+   VERDICT [28]: EXACTLY REFUTED at corner u+ (no surround, no FLEX, search complete) | 1.4s
