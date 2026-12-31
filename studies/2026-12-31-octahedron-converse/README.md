@@ -38,7 +38,10 @@ squared cosine is rational has cos² in {0, 1/4, 1/2, 3/4, 1}.
      tetrahedron is (π/2, π/2, π/3, π/3, π/3, π/3), the same as Hill's member at x = π/3, so the octahedron is the 90°
      8-V (four tetrapaks). At π/4 it is a new candidate, **Y**, with octahedron angles 75°, 105°, 105°, 105°, 135°, 135°.
      So no member with irrational x passes.
-   - The 59 sporadic tetrahedra, parsed from the paper's Table 3: the angle multisets agree with KKPR's data file, and
+   - The 59 sporadic tetrahedra, parsed from the paper's Table 3: the table agrees with KKPR's data file tetrahedron for tetrahedron (`kkprcmp.py`: in KKPR's edge order (α12, α34, α13,
+     α24, α14, α23), up to relabelling the four vertices, 59 distinct tetrahedra in both; the data file's 76 rows list some
+     tetrahedra under several labellings, and the table has two non-similar tetrahedra with the same angle multiset, which is
+     why rational.py's count-sensitive comparison prints "False"), and
      the Gram determinant is exactly 0 for all 59 (cyclotomic arithmetic). The edge test and the corner count test cut
      them to 30.
    - Corner surround (method of the yangma study's xcorner.py, generalised; see `gxcorner.py`):
