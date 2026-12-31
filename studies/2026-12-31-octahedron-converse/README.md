@@ -320,3 +320,7 @@ Certificates over K(√D) (31 Dec, commit c23528c; kernel computation): pairs x 
 Shapes 6 (degree 12, 4 states, 1.4 s), 11 (degree 32, 6 states, 4.0 s), 5 (degree 8, 32 states, 19 s, 4.1 GB) checked; four tampered
 certificates rejected. Remaining: 15 √D shapes (~990 states total, ~10–17 min kernel, memory-bound: queue), subtree splitting, the
 soundness of the pair encoding (CERT-Q-NOTES.md). Yangma 4-4: same arithmetic (K = Q(√2), D = 3), needs its own search checker.
+Solid angles (31 Dec, commit cf1fb1d; proved in Lean): wedge = 2θ (`solidAngle_wedge`); Girard for trihedral cones
+(`solidAngle_trihedral`) and 4-face cones (`solidAngle_quad`); every affineOct corner: solid angle = sum of its four dihedral angles
+− 2π (`solidAngle_octCorner*`). Wedge-volume part ported from the host's ~/lean/girard formalisation (credited in the docstrings).
+Left: general n-face cones (not needed), and tying these to germSolidAngle at a tile's vertex (isometry invariance of solidAngle).
