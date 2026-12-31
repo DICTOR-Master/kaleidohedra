@@ -906,3 +906,12 @@ page from the text, applied to solid and control alike, scoring unchanged: own f
 p. 85 (12-II 0.684 -> 0.753, 12-IV 1.074 -> 1.307, 12-VII 0.801 -> 0.801, 12-VIII 1.493 -> 1.517, 12-X 3.876 -> 4.032); two panels of
 one page want opposite corrections, so the remaining misfit is Goldberg's drafting, not copying. No refit. Scripts: scripts/distortion/.
 Fragile verdict to tell DICTO: 12-VIII MATCHED at 1.493 px against the 1.5 px bar (margin 0.007 px).
+
+## 12-VI third view as a LEVEL view (31 Dec, DICTO: "the top and bottom point of goldbergs two projections match, our red ones do not")
+Goldberg's third view spans the front view's rows exactly, so it looks horizontally. p7_pictorial_level.py fits it that way (shape and
+top/front pose locked; tilt 0; front view's vertical scale and height). Own model (double bee-cell) vs control (12-IV form, RDhex):
+level (turn, offset) 2.456 vs 3.296 px; skew (+ width scale; DICTO's "perhaps his view is also skewed") 2.092 vs 3.061 (turn −15.7°,
+k 0.872); shear (+ vertical shear of receding lines) 2.064 vs 2.983 (shear 0.011, unused). Verdict unchanged: close (rule of 30 Dec).
+Turn scan (p7_level_scan.py): broad minimum −10° to −25°; larger turns worse (−30° 2.56, −40° 3.11, −50° 3.83 px with skew).
+The left part stays off: Goldberg's vertical left edge with a pointed top is given by no level view of the double bee-cell.
+Figure 14 now shows the skew fit (p7_overlay_fine_level.py; replay 0 px differ). Results: results/level/.
