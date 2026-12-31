@@ -205,7 +205,11 @@ gxcorner.py):
 - Goldberg family 1 (Hill) → 8-V: control, not refuted (one surround at each corner, a = 1/2).
 - Sommerville No. 2 → a rational octahedron (90, 120, 135): covered by the rational theorem.
 - Sommerville No. 4 → refuted, EXACT edge test (fails at two edges).
-- Family 2, a = 1/2 → refuted, EXACT (no surround at any of the three corners). The whole family passes the edge test for every
+- Family 2, a = 1/2 → refuted, EXACT (no surround at any of the three corners). Also refuted EXACTLY at corner v+ for a = 1/10, 1/5, 1/3,
+  1/2, 2/3, 1, 3/2, 2, 3, 5, 10 (45–63 states each, no surround, no FLEX; results/fam2_sweep_vplus.txt). At a² = 1/8 the tetrahedron is
+  Baumgartner's T2 (tetrahedra paper, goldbergTetra2_member_baumgartnerT2), the same as family 3 at a² = 1/8, refuted below
+  (mirror images allowed throughout, so chirality does not matter); at a² = 1/2 it is Sommerville No. 3, rational, covered by
+  the rational theorem. The whole family passes the edge test for every
   a (θ + ψ = 3π/2, φ + φ' = π identically), so a uniform corner argument is still needed. OPEN for a ≠ 1/2.
 - Family 3: angles θ, 2π − 2θ, χ, π − χ, π/2, 5π/6 with cos θ = −√3a/√(4a²+1), cos χ = −a/√(4a²+1); every angle exceeds 60°.
   The 5π/6 edge needs angles summing to exactly 7π/6 (or π/6), so at most three terms: `fam3edge.py` scans every multiset over
