@@ -271,3 +271,13 @@ the six classes `tet_cross`); the 12 octahedron edge lengths are κ‖m_i × m_j
 (`oct_angle_eq_pi_sub_tet`, `oct_cos_eq_neg_tet_cos`); 8-V's angles are π − x, π/2, 2x, 2π/3 with cos x = √3λ/(2√(λ²+2)), Hill's first
 family (`v8_dihedrals`, `hill_cos_identities`, `hillX_range`). Still open in Lean (being done): the 12 face pairs distinct; that faces
 s and s-flipped-at-k meet along that edge (face lattice of affineOct, taken from sign patterns so far); 8-V(λ) = affineOct as sets.
+
+## Edge lemma in Lean (31 Dec; octahedron-converse-lean commit 0911674; proved in Lean)
+SectorArea, PlaneAngleSum, EdgeLemma, OctHRep (1,015 lines; axioms propext, Classical.choice, Quot.sound; no sorry). Angles measured by
+area (coneAngle = 2·area within the unit disc): sector α, half-plane π, wedge = the `dihedral` formula. Finitely many convex sets with
+disjoint interiors covering a disc have angles summing to 2π. For any tiling by a polytope given by half-spaces: generic points exist
+on every line (countably many bad points), the angles of the tiles through a generic point sum to 2π (`IsTiling.germAngle_sum`), and
+`IsTiling.edge_lemma`: 2π − θ₀ = Σ of the other tiles' angles there. The affine octahedron is cut out by its 8 face planes
+(`affineOct_eq_hPoly`), giving `affineOct_edge_lemma`. Still open (being done): naming each term as π (a face) or a dihedral angle
+of the octahedron (classification at a generic point), and the ray-from-corner step; then solid angles for the corner cover.
+Serves yangma SCOPE-4-4 too (angle sum around a ray).
