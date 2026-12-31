@@ -10,3 +10,13 @@
 - 30 Dec 2026 (tie T1, studies/2026-12-14-goldberg-part4-octahedra README "T1 TIE: 8-XXX COLUMNS", commits f032d47d7, 5dab5e519): 8-XXX. (1) Not every tiling is made of hexagonal columns: half-hexagon cross-sections laid in parallelogram strips give a tiling with no hexagonal column along any axis, for every member (Lean goldberg8XXX_tiling_strips; other axes by exact enumeration of face-normal triples and a measure argument). (2) A column has infinitely many fillings: each half-column slides independently along the axis (Lean goldberg8XXX_tiling_slid). Replace the 29 Dec wording that only whole columns slide. Open: whether every tiling is made of half-columns; whether a half-column has one filling up to slides.
 
 - 30 Dec 2026 (tie T2, drawing sweep; studies/2026-12-28-goldberg-division-atlas README "T2 TIE: DRAWING SWEEP PARTS IV AND V", commits 2d2b2eaca, 950eefdb2; drawing-sweep.json): add one honest sentence and a column to the table on how each rebuilt piece compares with Goldberg's drawing (matched / close / not matched, rigid fit of our example member against a wrong-model control). The faces, edges and formula claims are unaffected. For family rows (adjustable members) say that "not matched" concerns the example member only. Part IV: 2 matched (8-V, 8-XXXV), 9 close, 39 not matched, 8-I-1-0 has no drawing; 8-XXX (built from his drawing) is not matched at 3.86 px against a 6.54 px control, so keep "read from the drawing" but do not imply a line-for-line match. Part V: 1 matched (9-XXIII), 9 close, 27 not matched; 9-I-3 and 9-II are one solid in our builds (congruent by a half-turn; his p. 300 remark on different derivations).
+
+## Proposed 31 Dec: affine octahedra remark in Section 4.4 (from DICTO's octahedron kit; placement awaits DICTO, recommended here)
+- Exact identity (sympy, studies/2026-12-05-goldberg-revisited/octa_exact.py): an affine image of the regular octahedron,
+  corners c +- u, c +- v, c +- w, whose edges v+w, v-w, 2u have equal length and equal angles after sign changes, is exactly a
+  similar copy of goldberg8V lam (L = [v+w, v-w, 2u]/2, L^T L = s^2 S(lam)^2, polar decomposition). cos(rhombohedron angle) =
+  (lam^2-1)/(lam^2+2), so lam in (0, inf) covers every angle in (0 deg, 120 deg) once; lam = 2 is the yangma pair (60 deg), lam = 1
+  four tetrapaks (90 deg).
+- Converse (no other affine octahedron fills space alone): OPEN; DICTO's grid survey is numerical evidence only (floats; one
+  cap-handling flaw in its corner search noted in the evaluation).
+- Lean: small: affine-family statement from goldberg8V_fillsSpace + FillsSpace kept by similarity.
