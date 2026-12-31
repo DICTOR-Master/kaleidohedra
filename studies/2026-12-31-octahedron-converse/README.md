@@ -354,3 +354,10 @@ sector is a wedge of kπ/15 or the plane) and FlushGeom (rigidity). A second fal
 norm); X: H1 (`mrun_sound`: every surround is a listed leaf) and H3 discharged, `ShapeX.no_tiling_linked`. H2 as I worded it ("two
 copies with the same corner germ coincide") is FALSE in general (a box with three edge lengths); what X needs instead: a finite check
 that every Gram-preserving matching of corner normals is a symmetry of the solid, a corner lemma, the X frame, GermInv for the forced germ.
+
+## Shape 3 cannot fill space — proved in Lean with no hypotheses (1 Jan 2027)
+`OctConverse.Cert.Shape3.no_tiling_final : ¬ FillsSpace shape3Oct` (octahedron-converse-lean commit 666b540; axioms propext,
+Classical.choice, Quot.sound only; built in jobs octbr5 and octfinal). Chain: kernel certificate (CertShape3) + checker soundness
+(CertSound*, CertLink*) + bridge (CertBridge–CertBridge6: sector angles, invariant, SecParts, FlushGeom2 rigidity) + edge lemma, ray
+step, local star, the solid's half-space form and dual frame. Four hypotheses stated on the way were false and replaced (ledger). This is
+the template for the other 28 shapes and X: per shape, its frame, SecParts data check and the base-germ data; the general lemmas carry over.
