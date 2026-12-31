@@ -316,3 +316,7 @@ Certificate soundness (31 Dec, commit a9da05d; proved in Lean): the encoded arit
 `Shape3.no_surround`. Hypotheses still to discharge: the cos/sin table (TableRep), the gap fact (edge lemma, now proved separately as
 affineOct_edge_lemma' — to be connected) and the flush/rigidity fact. Two checker flaws found while proving and fixed (list length;
 overlap witness now an integer triple). CertT0Check and CertShape25Check are stale (CertCore changed) and need a queued rebuild.
+Certificates over K(√D) (31 Dec, commit c23528c; kernel computation): pairs x + y√D over CertCore's K; signs from K-signs and the norm.
+Shapes 6 (degree 12, 4 states, 1.4 s), 11 (degree 32, 6 states, 4.0 s), 5 (degree 8, 32 states, 19 s, 4.1 GB) checked; four tampered
+certificates rejected. Remaining: 15 √D shapes (~990 states total, ~10–17 min kernel, memory-bound: queue), subtree splitting, the
+soundness of the pair encoding (CERT-Q-NOTES.md). Yangma 4-4: same arithmetic (K = Q(√2), D = 3), needs its own search checker.
