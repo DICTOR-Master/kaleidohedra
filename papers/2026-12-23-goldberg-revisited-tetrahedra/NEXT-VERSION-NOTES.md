@@ -8,3 +8,5 @@ DICTO foundations project `lean-foundations/girard` (k-research fc21b62f0), on t
 Standard axioms only.
 
 Sentences to change: Section 6 "Also not formalised: that the spherical excess is the solid angle (Girard's theorem ...)" and the matching remark in Section 4.2. Home of the Lean (this entry's next version, or a foundations entry) is DICTO's decision.
+
+- 31 Dec 2026 (DICTO): redraw the tetrahedra of FIG-tet-gallery (and any other tetrahedron view) with a face on top seen from 40 degrees, as tet_view() in the counts paper scripts (b479adfea); the current views (chosen for three visible faces) read as flat triangles. At this version only.
