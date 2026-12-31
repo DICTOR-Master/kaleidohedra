@@ -286,3 +286,12 @@ Correspondence completed in Lean (31 Dec, commit 5d5fc49, CorrespondenceFaces.le
 `exposed_hull` and `affineOct_support`), and faces s and s-flipped-at-k meet exactly in the edge segment (`affineOct_face_inter`);
 8-V(λ) as a set = affineOct 0 u v w (`octStretch_image_bipyramid`). Left: the formal identity of `octStretch`/`octBipyramid` with
 Part IV's `pcMap`/`bipyramid` (separate Lake package; checked by reading the two definitions side by side, not by Lean).
+
+## Corner-search certificates in Lean: pilot (31 Dec; octahedron-converse-lean commit f6166aa; kernel computation, no native_decide)
+CertCore.lean: a checker run by `decide +kernel` (axioms propext, Classical.choice, Quot.sound). Field elements stored as a(2^W) mod
+P(2^W); signs by interval arithmetic; dead gap / branch (children recomputed by Lean) / overlap (integer witness inside both cones);
+a surround or FLEX state cannot be written into a certificate. Pilot: shape 3 u+ (degree 8, 7 states) 2.2 s; T0 u+ (degree 8, 437
+states) 64 s, 12.6 GB; shape 25 u+ (degree 16, 86 states) 18 s. Estimate for all ~10,400 states: about 45–75 min kernel time in
+70–100 modules (≤ 200 states each, memory-bound). Hypothesised so far: the base data are the octahedron's corner germs, the cos/sin
+table, the root bracket, and the soundness theorem ("check = true ⇒ no surround"), which is being proved next. Not yet: √D fields
+(18 of 29 shapes), subtree splitting, X's two-corner argument.
