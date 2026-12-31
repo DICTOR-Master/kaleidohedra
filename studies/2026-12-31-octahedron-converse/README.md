@@ -281,3 +281,8 @@ on every line (countably many bad points), the angles of the tiles through a gen
 (`affineOct_eq_hPoly`), giving `affineOct_edge_lemma`. Still open (being done): naming each term as π (a face) or a dihedral angle
 of the octahedron (classification at a generic point), and the ray-from-corner step; then solid angles for the corner cover.
 Serves yangma SCOPE-4-4 too (angle sum around a ray).
+Correspondence completed in Lean (31 Dec, commit 5d5fc49, CorrespondenceFaces.lean): the 12 face pairs are distinct
+(`face_pairs_distinct`); the faces of affineOct are exactly the triangles conv{o + s0 u, o + s1 v, o + s2 w} (`affineOct_face`, via
+`exposed_hull` and `affineOct_support`), and faces s and s-flipped-at-k meet exactly in the edge segment (`affineOct_face_inter`);
+8-V(λ) as a set = affineOct 0 u v w (`octStretch_image_bipyramid`). Left: the formal identity of `octStretch`/`octBipyramid` with
+Part IV's `pcMap`/`bipyramid` (separate Lake package; checked by reading the two definitions side by side, not by Lean).
