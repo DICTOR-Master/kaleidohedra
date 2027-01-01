@@ -1,0 +1,43 @@
+ok   4 A(n) = 9n^2+26n+12+[n odd] exactly, A = orbits of u2<->u3 on cone corners with u1 >= 1, n = 0..150
+ok   4 M(n) = 9n^2+38n+24+[n odd] exactly, M = orbits of u2<->u3 on all cone corners, n = 0..150
+ok   control: 4 A(n) = 9n^2+26n+12 (without [n odd])  [control: fails as it must]
+ok   N(n) equals the icosahedron distance terms of the 24 Dec study (n = 0..20)
+ok   J17: dist = N(n) + A(n), n = 0..150
+ok   J17 control: dist = N(n) + M(n)  [control: fails as it must]
+ok   J51: dist = R(n) + P(n) (rational values + values with non-zero sqrt6 part), n = 0..150
+ok   J51: E(n) = A(n) - P(n) >= 0 and N(n) - R(n) >= 0 for all n
+J51: n with E or N-R nonzero (first 30): [5, 8, 11, 14, 17, 20, 23, 26, 29, 32, 35, 38, 41, 44, 47, 50, 53, 56, 59, 62, 65, 68, 71, 74, 77, 80, 83, 86, 89, 92]
+   n mod 3 of those: [2]
+   E: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0] 
+   N-R: [0, 0, 0, 0, 0, 5, 0, 0, 12, 0, 0, 25, 0, 0, 39, 0, 0, 48, 0, 0, 63, 0, 0, 90, 0, 0, 101, 0, 0, 148, 0, 0, 160, 0, 0, 184, 0, 0, 190, 0]
+ok   J51 = J17 - E(n) - (N(n) - R(n)) (so Observation 7 of the paper: they agree exactly where E = N - R = 0)
+ok   J13: delta(n) = M(n) - dist >= 0 for all n
+J13 delta: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 1, 0, 2, 0, 0, 0, 1, 0, 0, 0, 0, 0, 2, 0, 0, 0, 1, 0, 1, 0, 0, 0, 2, 0, 1, 0, 0, 0, 0, 0, 2, 0, 2, 0, 0, 0, 1, 0, 0, 0, 0, 0, 3, 0, 2, 0, 0, 0, 1, 0, 0, 0, 2, 0, 1, 0, 0, 0, 2, 0, 1, 0, 2, 0, 0, 0, 2, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 1, 0, 0, 0, 2, 0, 2, 0, 2, 0, 1, 0, 1, 0, 2, 0, 0, 0, 1, 0, 0, 0, 2, 0, 3, 0, 0, 0, 0, 0, 1, 0, 2, 0, 2, 0, 3, 0, 0, 0, 0]
+ok   J12: dist = distinct values of 2u1^2 + u2^2 - u2u3 + u3^2 on the cone corners, n = 0..150
+J12 dist/n^2 (display only): [2.29, 2.007, 1.522, 1.614, 1.399]  * sqrt(log n): [3.475, 3.475, 2.924, 3.378, 3.132]
+pentagonal bipyramid (J13) orbits: [6, 18, 34, 55, 80, 110, 144, 183, 226, 274, 326, 383, 444, 510, 580, 655, 734, 818, 906, 999, 1096, 1198, 1304, 1415, 1530, 1650, 1774, 1903, 2036, 2174, 2316] 
+   orbits - dist: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0]
+ok   pentagonal bipyramid (J13): dist <= orbits of corners under the symmetry group, n <= 30
+ok   J13: orbits = M(n) (the cone mirror orbits), n <= 30
+ok   J84: dist = 2 M(n) - I(n), I(n) = |K n K'|, n = 0..150
+ok   J84 control: dist = 2 M(n)  [control: fails as it must]
+J84 I(n): [5, 11, 18, 26, 33, 36, 48, 55, 59, 69, 78, 82, 99, 98, 102, 115, 137, 127, 142, 146, 145, 168, 182, 175, 203, 191, 208, 226, 223, 198, 256, 277, 253, 255, 278, 254, 303, 324, 310, 315, 337] 
+   trivial part: [5, 11, 17, 23, 29, 35, 41, 47, 53, 59, 65, 71, 77, 83, 89, 95, 101, 107, 113, 119, 125, 131, 137, 143, 149, 155, 161, 167, 173, 179, 185, 191, 197, 203, 209, 215, 221, 227, 233, 239, 245] 
+   I(n)/n at n = 50, 100, 150 (display): [7.44, 9.13, 9.41]
+ok   J51: E(n) = N(n) - R(n) = 0 for every n not 2 mod 3, n <= 150 (so J51 = J17 there)
+ok   J51: witness u = 2(0, k-1, 2k+3), v = 2(2, k, 2k+2): corners of levels 2n, 2n+4 with 6Q + s^2 equal, n = 3k+2 = 5..150
+ok   J51: J51(n) < J17(n) for every n = 2 mod 3, 5 <= n <= 150
+ok   J13: delta(n) = 0 for every odd n <= 150 (observed; not proved)
+QP triangular bipyramid (J12): best period 12: in-sample misses 24 of 24, held-out misses 90 of 90
+QP pentagonal bipyramid (J13): best period 6: in-sample misses 11 of 42, held-out misses 27 of 90
+QP snub disphenoid (J84): best period 12: in-sample misses 24 of 24, held-out misses 90 of 90
+QP triaugmented triangular prism (J51): best period 12: in-sample misses 23 of 24, held-out misses 90 of 90
+QP gyroelongated square bipyramid (J17): best period 12: in-sample misses 23 of 24, held-out misses 90 of 90
+QP J13 delta: best period 6: in-sample misses 11 of 42, held-out misses 27 of 90
+QP J51 E: best period 12: in-sample misses 4 of 24, held-out misses 15 of 90
+QP J51 N-R: best period 12: in-sample misses 8 of 24, held-out misses 30 of 90
+QP N (icosahedron): best period 12: in-sample misses 23 of 24, held-out misses 90 of 90
+QP J51 R: best period 12: in-sample misses 22 of 24, held-out misses 90 of 90
+QP J84 I: best period 12: in-sample misses 24 of 24, held-out misses 90 of 90
+ok   control: the search finds A(n) (period 2) with no misses
+20 checks; 12.8 s; FINAL ok

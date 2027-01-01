@@ -1,0 +1,2742 @@
+{
+ "N_icosahedron": [
+  3,
+  8,
+  14,
+  20,
+  29,
+  40,
+  47,
+  60,
+  77,
+  85,
+  102,
+  126,
+  131,
+  151,
+  184,
+  189,
+  212,
+  254,
+  254,
+  283,
+  333,
+  328,
+  360,
+  423,
+  415,
+  449,
+  522,
+  507,
+  544,
+  634,
+  610,
+  651,
+  752,
+  720,
+  765,
+  882,
+  839,
+  888,
+  1019,
+  968,
+  1023,
+  1171,
+  1103,
+  1163,
+  1332,
+  1252,
+  1309,
+  1495,
+  1403,
+  1468,
+  1677,
+  1569,
+  1630,
+  1860,
+  1740,
+  1808,
+  2059,
+  1922,
+  1991,
+  2269,
+  2110,
+  2185,
+  2481,
+  2302,
+  2386,
+  2710,
+  2512,
+  2594,
+  2943,
+  2726,
+  2808,
+  3188,
+  2942,
+  3029,
+  3438,
+  3174,
+  3269,
+  3704,
+  3409,
+  3510,
+  3977,
+  3657,
+  3757,
+  4255,
+  3916,
+  4020,
+  4543,
+  4178,
+  4281,
+  4840,
+  4448,
+  4559,
+  5156,
+  4732,
+  4847,
+  5480,
+  5018,
+  5131,
+  5799,
+  5314,
+  5431,
+  6142,
+  5616,
+  5734,
+  6481,
+  5928,
+  6047,
+  6834,
+  6245,
+  6369,
+  7196,
+  6581,
+  6705,
+  7573,
+  6917,
+  7049,
+  7956,
+  7258,
+  7395,
+  8348,
+  7613,
+  7759,
+  8747,
+  7964,
+  8112,
+  9156,
+  8336,
+  8481,
+  9571,
+  8719,
+  8854,
+  10002,
+  9108,
+  9246,
+  10442,
+  9505,
+  9652,
+  10881,
+  9894,
+  10058,
+  11334,
+  10300,
+  10467,
+  11797,
+  10708,
+  10880,
+  12268,
+  11138,
+  11313,
+  12753,
+  11575
+ ],
+ "J13_delta": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  1,
+  0,
+  0,
+  0,
+  0,
+  0,
+  1,
+  0,
+  0,
+  0,
+  1,
+  0,
+  1,
+  0,
+  0,
+  0,
+  0,
+  0,
+  1,
+  0,
+  2,
+  0,
+  0,
+  0,
+  1,
+  0,
+  0,
+  0,
+  0,
+  0,
+  2,
+  0,
+  0,
+  0,
+  1,
+  0,
+  1,
+  0,
+  0,
+  0,
+  2,
+  0,
+  1,
+  0,
+  0,
+  0,
+  0,
+  0,
+  2,
+  0,
+  2,
+  0,
+  0,
+  0,
+  1,
+  0,
+  0,
+  0,
+  0,
+  0,
+  3,
+  0,
+  2,
+  0,
+  0,
+  0,
+  1,
+  0,
+  0,
+  0,
+  2,
+  0,
+  1,
+  0,
+  0,
+  0,
+  2,
+  0,
+  1,
+  0,
+  2,
+  0,
+  0,
+  0,
+  2,
+  0,
+  0,
+  0,
+  0,
+  0,
+  4,
+  0,
+  0,
+  0,
+  0,
+  0,
+  1,
+  0,
+  0,
+  0,
+  2,
+  0,
+  2,
+  0,
+  2,
+  0,
+  1,
+  0,
+  1,
+  0,
+  2,
+  0,
+  0,
+  0,
+  1,
+  0,
+  0,
+  0,
+  2,
+  0,
+  3,
+  0,
+  0,
+  0,
+  0,
+  0,
+  1,
+  0,
+  2,
+  0,
+  2,
+  0,
+  3,
+  0,
+  0,
+  0,
+  0
+ ],
+ "series": {
+  "J51_rational_R": [
+   3,
+   8,
+   14,
+   20,
+   29,
+   35,
+   47,
+   60,
+   65,
+   85,
+   102,
+   101,
+   131,
+   151,
+   145,
+   189,
+   212,
+   206,
+   254,
+   283,
+   270,
+   328,
+   360,
+   333,
+   415,
+   449,
+   421,
+   507,
+   544,
+   486,
+   610,
+   651,
+   592,
+   720,
+   765,
+   698,
+   839,
+   888,
+   829,
+   968,
+   1023,
+   940,
+   1103,
+   1163,
+   1031,
+   1252,
+   1309,
+   1181,
+   1403,
+   1468,
+   1355,
+   1569,
+   1630,
+   1500,
+   1740,
+   1808,
+   1685,
+   1922,
+   1991,
+   1713,
+   2110,
+   2185,
+   2024,
+   2302,
+   2386,
+   2146,
+   2512,
+   2594,
+   2392,
+   2726,
+   2808,
+   2532,
+   2942,
+   3029,
+   2651,
+   3174,
+   3269,
+   3008,
+   3409,
+   3510,
+   3260,
+   3657,
+   3757,
+   3399,
+   3916,
+   4020,
+   3687,
+   4178,
+   4281,
+   3750,
+   4448,
+   4559,
+   4241,
+   4732,
+   4847,
+   4380,
+   5018,
+   5131,
+   4673,
+   5314,
+   5431,
+   4929,
+   5616,
+   5734,
+   5117,
+   5928,
+   6047,
+   5481,
+   6245,
+   6369,
+   5934,
+   6581,
+   6705,
+   6170,
+   6917,
+   7049,
+   6544,
+   7258,
+   7395,
+   6407,
+   7613,
+   7759,
+   7161,
+   7964,
+   8112,
+   7445,
+   8336,
+   8481,
+   7900,
+   8719,
+   8854,
+   7895,
+   9108,
+   9246,
+   8271,
+   9505,
+   9652,
+   8823,
+   9894,
+   10058,
+   9340,
+   10300,
+   10467,
+   9446,
+   10708,
+   10880,
+   10133,
+   11138,
+   11313,
+   9852,
+   11575
+  ],
+  "J51_P": [
+   3,
+   12,
+   25,
+   43,
+   65,
+   92,
+   123,
+   159,
+   199,
+   244,
+   293,
+   347,
+   405,
+   468,
+   534,
+   607,
+   683,
+   764,
+   849,
+   939,
+   1032,
+   1132,
+   1235,
+   1343,
+   1455,
+   1572,
+   1691,
+   1819,
+   1949,
+   2084,
+   2223,
+   2367,
+   2514,
+   2668,
+   2825,
+   2987,
+   3153,
+   3324,
+   3498,
+   3679,
+   3863,
+   4052,
+   4245,
+   4443,
+   4642,
+   4852,
+   5063,
+   5279,
+   5499,
+   5724,
+   5952,
+   6187,
+   6425,
+   6668,
+   6915,
+   7167,
+   7422,
+   7684,
+   7949,
+   8219,
+   8493,
+   8772,
+   9053,
+   9343,
+   9635,
+   9932,
+   10233,
+   10539,
+   10848,
+   11164,
+   11483,
+   11807,
+   12135,
+   12468,
+   12803,
+   13147,
+   13493,
+   13844,
+   14199,
+   14559,
+   14920,
+   15292,
+   15665,
+   16043,
+   16425,
+   16812,
+   17202,
+   17599,
+   17999,
+   18404,
+   18813,
+   19227,
+   19644,
+   20068,
+   20495,
+   20927,
+   21363,
+   21804,
+   22246,
+   22699,
+   23153,
+   23612,
+   24075,
+   24543,
+   25013,
+   25492,
+   25973,
+   26459,
+   26949,
+   27444,
+   27942,
+   28447,
+   28955,
+   29468,
+   29985,
+   30507,
+   31030,
+   31564,
+   32099,
+   32639,
+   33183,
+   33732,
+   34284,
+   34843,
+   35405,
+   35972,
+   36543,
+   37119,
+   37698,
+   38284,
+   38873,
+   39467,
+   40065,
+   40668,
+   41270,
+   41887,
+   42503,
+   43124,
+   43749,
+   44379,
+   45012,
+   45652,
+   46295,
+   46943,
+   47595,
+   48252,
+   48912,
+   49579,
+   50249,
+   50924,
+   51603
+  ],
+  "J51_E": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   5,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
+  "N_minus_R": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   5,
+   0,
+   0,
+   12,
+   0,
+   0,
+   25,
+   0,
+   0,
+   39,
+   0,
+   0,
+   48,
+   0,
+   0,
+   63,
+   0,
+   0,
+   90,
+   0,
+   0,
+   101,
+   0,
+   0,
+   148,
+   0,
+   0,
+   160,
+   0,
+   0,
+   184,
+   0,
+   0,
+   190,
+   0,
+   0,
+   231,
+   0,
+   0,
+   301,
+   0,
+   0,
+   314,
+   0,
+   0,
+   322,
+   0,
+   0,
+   360,
+   0,
+   0,
+   374,
+   0,
+   0,
+   556,
+   0,
+   0,
+   457,
+   0,
+   0,
+   564,
+   0,
+   0,
+   551,
+   0,
+   0,
+   656,
+   0,
+   0,
+   787,
+   0,
+   0,
+   696,
+   0,
+   0,
+   717,
+   0,
+   0,
+   856,
+   0,
+   0,
+   856,
+   0,
+   0,
+   1090,
+   0,
+   0,
+   915,
+   0,
+   0,
+   1100,
+   0,
+   0,
+   1126,
+   0,
+   0,
+   1213,
+   0,
+   0,
+   1364,
+   0,
+   0,
+   1353,
+   0,
+   0,
+   1262,
+   0,
+   0,
+   1403,
+   0,
+   0,
+   1412,
+   0,
+   0,
+   1941,
+   0,
+   0,
+   1586,
+   0,
+   0,
+   1711,
+   0,
+   0,
+   1671,
+   0,
+   0,
+   2107,
+   0,
+   0,
+   2171,
+   0,
+   0,
+   2058,
+   0,
+   0,
+   1994,
+   0,
+   0,
+   2351,
+   0,
+   0,
+   2135,
+   0,
+   0,
+   2901,
+   0
+  ],
+  "J12_ratio_sqrtlog_over_n2": [
+   3.475,
+   3.475,
+   2.924,
+   3.378,
+   3.132
+  ],
+  "J12_ratio_over_n2": [
+   2.29,
+   2.007,
+   1.522,
+   1.614,
+   1.399
+  ],
+  "pentagonal bipyramid (J13)_orbits": [
+   6,
+   18,
+   34,
+   55,
+   80,
+   110,
+   144,
+   183,
+   226,
+   274,
+   326,
+   383,
+   444,
+   510,
+   580,
+   655,
+   734,
+   818,
+   906,
+   999,
+   1096,
+   1198,
+   1304,
+   1415,
+   1530,
+   1650,
+   1774,
+   1903,
+   2036,
+   2174,
+   2316
+  ],
+  "J84_I": [
+   5,
+   11,
+   18,
+   26,
+   33,
+   36,
+   48,
+   55,
+   59,
+   69,
+   78,
+   82,
+   99,
+   98,
+   102,
+   115,
+   137,
+   127,
+   142,
+   146,
+   145,
+   168,
+   182,
+   175,
+   203,
+   191,
+   208,
+   226,
+   223,
+   198,
+   256,
+   277,
+   253,
+   255,
+   278,
+   254,
+   303,
+   324,
+   310,
+   315,
+   337,
+   311,
+   366,
+   338,
+   363,
+   378,
+   396,
+   373,
+   431,
+   415,
+   372,
+   446,
+   471,
+   378,
+   458,
+   447,
+   455,
+   497,
+   550,
+   498,
+   511,
+   510,
+   512,
+   523,
+   537,
+   519,
+   650,
+   578,
+   521,
+   540,
+   656,
+   619,
+   679,
+   603,
+   550,
+   666,
+   741,
+   612,
+   650,
+   705,
+   679,
+   703,
+   760,
+   666,
+   803,
+   706,
+   758,
+   801,
+   751,
+   673,
+   784,
+   794,
+   807,
+   902,
+   892,
+   705,
+   913,
+   887,
+   794,
+   812,
+   913,
+   848,
+   978,
+   1015,
+   913,
+   825,
+   932,
+   932,
+   1013,
+   950,
+   986,
+   1045,
+   1097,
+   809,
+   1098,
+   1096,
+   953,
+   1028,
+   1034,
+   963,
+   1097,
+   1157,
+   1156,
+   1080,
+   1081,
+   1054,
+   1342,
+   1137,
+   1111,
+   1203,
+   1204,
+   1094,
+   1221,
+   1094,
+   1056,
+   1299,
+   1495,
+   1133,
+   1280,
+   1232,
+   1091,
+   1266,
+   1532,
+   1357,
+   1315,
+   1159,
+   1202,
+   1450,
+   1547,
+   1328,
+   1412
+  ],
+  "J84_I_trivial": [
+   5,
+   11,
+   17,
+   23,
+   29,
+   35,
+   41,
+   47,
+   53,
+   59,
+   65,
+   71,
+   77,
+   83,
+   89,
+   95,
+   101,
+   107,
+   113,
+   119,
+   125,
+   131,
+   137,
+   143,
+   149,
+   155,
+   161,
+   167,
+   173,
+   179,
+   185,
+   191,
+   197,
+   203,
+   209,
+   215,
+   221,
+   227,
+   233,
+   239,
+   245,
+   251,
+   257,
+   263,
+   269,
+   275,
+   281,
+   287,
+   293,
+   299,
+   305,
+   311,
+   317,
+   323,
+   329,
+   335,
+   341,
+   347,
+   353,
+   359,
+   365,
+   371,
+   377,
+   383,
+   389,
+   395,
+   401,
+   407,
+   413,
+   419,
+   425,
+   431,
+   437,
+   443,
+   449,
+   455,
+   461,
+   467,
+   473,
+   479,
+   485,
+   491,
+   497,
+   503,
+   509,
+   515,
+   521,
+   527,
+   533,
+   539,
+   545,
+   551,
+   557,
+   563,
+   569,
+   575,
+   581,
+   587,
+   593,
+   599,
+   605,
+   611,
+   617,
+   623,
+   629,
+   635,
+   641,
+   647,
+   653,
+   659,
+   665,
+   671,
+   677,
+   683,
+   689,
+   695,
+   701,
+   707,
+   713,
+   719,
+   725,
+   731,
+   737,
+   743,
+   749,
+   755,
+   761,
+   767,
+   773,
+   779,
+   785,
+   791,
+   797,
+   803,
+   809,
+   815,
+   821,
+   827,
+   833,
+   839,
+   845,
+   851,
+   857,
+   863,
+   869,
+   875,
+   881,
+   887,
+   893,
+   899,
+   905
+  ]
+ },
+ "qp_search": {
+  "triangular bipyramid (J12)": [
+   {
+    "period": 1,
+    "in_sample_checks": 57,
+    "in_sample_misses": 57,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 2,
+    "in_sample_checks": 54,
+    "in_sample_misses": 54,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 3,
+    "in_sample_checks": 51,
+    "in_sample_misses": 51,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 4,
+    "in_sample_checks": 48,
+    "in_sample_misses": 48,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 5,
+    "in_sample_checks": 45,
+    "in_sample_misses": 45,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 6,
+    "in_sample_checks": 42,
+    "in_sample_misses": 42,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 7,
+    "in_sample_checks": 39,
+    "in_sample_misses": 39,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 8,
+    "in_sample_checks": 36,
+    "in_sample_misses": 36,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 9,
+    "in_sample_checks": 33,
+    "in_sample_misses": 33,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 10,
+    "in_sample_checks": 30,
+    "in_sample_misses": 30,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 11,
+    "in_sample_checks": 27,
+    "in_sample_misses": 27,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 12,
+    "in_sample_checks": 24,
+    "in_sample_misses": 24,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   }
+  ],
+  "pentagonal bipyramid (J13)": [
+   {
+    "period": 1,
+    "in_sample_checks": 57,
+    "in_sample_misses": 57,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 2,
+    "in_sample_checks": 54,
+    "in_sample_misses": 12,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 27
+   },
+   {
+    "period": 3,
+    "in_sample_checks": 51,
+    "in_sample_misses": 51,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 4,
+    "in_sample_checks": 48,
+    "in_sample_misses": 12,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 27
+   },
+   {
+    "period": 5,
+    "in_sample_checks": 45,
+    "in_sample_misses": 45,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 6,
+    "in_sample_checks": 42,
+    "in_sample_misses": 11,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 27
+   },
+   {
+    "period": 7,
+    "in_sample_checks": 39,
+    "in_sample_misses": 39,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 8,
+    "in_sample_checks": 36,
+    "in_sample_misses": 16,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 40
+   },
+   {
+    "period": 9,
+    "in_sample_checks": 33,
+    "in_sample_misses": 33,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 10,
+    "in_sample_checks": 30,
+    "in_sample_misses": 12,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 36
+   },
+   {
+    "period": 11,
+    "in_sample_checks": 27,
+    "in_sample_misses": 27,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 12,
+    "in_sample_checks": 24,
+    "in_sample_misses": 9,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 34
+   }
+  ],
+  "snub disphenoid (J84)": [
+   {
+    "period": 1,
+    "in_sample_checks": 57,
+    "in_sample_misses": 51,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 2,
+    "in_sample_checks": 54,
+    "in_sample_misses": 53,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 3,
+    "in_sample_checks": 51,
+    "in_sample_misses": 51,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 4,
+    "in_sample_checks": 48,
+    "in_sample_misses": 48,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 5,
+    "in_sample_checks": 45,
+    "in_sample_misses": 44,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 6,
+    "in_sample_checks": 42,
+    "in_sample_misses": 42,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 7,
+    "in_sample_checks": 39,
+    "in_sample_misses": 39,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 8,
+    "in_sample_checks": 36,
+    "in_sample_misses": 36,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 9,
+    "in_sample_checks": 33,
+    "in_sample_misses": 32,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 10,
+    "in_sample_checks": 30,
+    "in_sample_misses": 30,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 11,
+    "in_sample_checks": 27,
+    "in_sample_misses": 26,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 12,
+    "in_sample_checks": 24,
+    "in_sample_misses": 24,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   }
+  ],
+  "triaugmented triangular prism (J51)": [
+   {
+    "period": 1,
+    "in_sample_checks": 57,
+    "in_sample_misses": 57,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 2,
+    "in_sample_checks": 54,
+    "in_sample_misses": 54,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 3,
+    "in_sample_checks": 51,
+    "in_sample_misses": 49,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 4,
+    "in_sample_checks": 48,
+    "in_sample_misses": 48,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 5,
+    "in_sample_checks": 45,
+    "in_sample_misses": 45,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 6,
+    "in_sample_checks": 42,
+    "in_sample_misses": 42,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 7,
+    "in_sample_checks": 39,
+    "in_sample_misses": 39,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 8,
+    "in_sample_checks": 36,
+    "in_sample_misses": 36,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 9,
+    "in_sample_checks": 33,
+    "in_sample_misses": 33,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 10,
+    "in_sample_checks": 30,
+    "in_sample_misses": 30,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 11,
+    "in_sample_checks": 27,
+    "in_sample_misses": 27,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 12,
+    "in_sample_checks": 24,
+    "in_sample_misses": 23,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   }
+  ],
+  "gyroelongated square bipyramid (J17)": [
+   {
+    "period": 1,
+    "in_sample_checks": 57,
+    "in_sample_misses": 57,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 2,
+    "in_sample_checks": 54,
+    "in_sample_misses": 54,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 3,
+    "in_sample_checks": 51,
+    "in_sample_misses": 50,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 4,
+    "in_sample_checks": 48,
+    "in_sample_misses": 48,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 5,
+    "in_sample_checks": 45,
+    "in_sample_misses": 45,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 6,
+    "in_sample_checks": 42,
+    "in_sample_misses": 42,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 7,
+    "in_sample_checks": 39,
+    "in_sample_misses": 39,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 8,
+    "in_sample_checks": 36,
+    "in_sample_misses": 36,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 9,
+    "in_sample_checks": 33,
+    "in_sample_misses": 32,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 10,
+    "in_sample_checks": 30,
+    "in_sample_misses": 30,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 11,
+    "in_sample_checks": 27,
+    "in_sample_misses": 26,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 12,
+    "in_sample_checks": 24,
+    "in_sample_misses": 23,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   }
+  ],
+  "J13 delta": [
+   {
+    "period": 1,
+    "in_sample_checks": 57,
+    "in_sample_misses": 12,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 27
+   },
+   {
+    "period": 2,
+    "in_sample_checks": 54,
+    "in_sample_misses": 12,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 27
+   },
+   {
+    "period": 3,
+    "in_sample_checks": 51,
+    "in_sample_misses": 12,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 27
+   },
+   {
+    "period": 4,
+    "in_sample_checks": 48,
+    "in_sample_misses": 12,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 27
+   },
+   {
+    "period": 5,
+    "in_sample_checks": 45,
+    "in_sample_misses": 16,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 36
+   },
+   {
+    "period": 6,
+    "in_sample_checks": 42,
+    "in_sample_misses": 11,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 27
+   },
+   {
+    "period": 7,
+    "in_sample_checks": 39,
+    "in_sample_misses": 17,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 43
+   },
+   {
+    "period": 8,
+    "in_sample_checks": 36,
+    "in_sample_misses": 16,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 40
+   },
+   {
+    "period": 9,
+    "in_sample_checks": 33,
+    "in_sample_misses": 18,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 50
+   },
+   {
+    "period": 10,
+    "in_sample_checks": 30,
+    "in_sample_misses": 12,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 36
+   },
+   {
+    "period": 11,
+    "in_sample_checks": 27,
+    "in_sample_misses": 18,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 53
+   },
+   {
+    "period": 12,
+    "in_sample_checks": 24,
+    "in_sample_misses": 9,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 34
+   }
+  ],
+  "J51 E": [
+   {
+    "period": 1,
+    "in_sample_checks": 57,
+    "in_sample_misses": 8,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 15
+   },
+   {
+    "period": 2,
+    "in_sample_checks": 54,
+    "in_sample_misses": 8,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 15
+   },
+   {
+    "period": 3,
+    "in_sample_checks": 51,
+    "in_sample_misses": 8,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 15
+   },
+   {
+    "period": 4,
+    "in_sample_checks": 48,
+    "in_sample_misses": 8,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 15
+   },
+   {
+    "period": 5,
+    "in_sample_checks": 45,
+    "in_sample_misses": 15,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 30
+   },
+   {
+    "period": 6,
+    "in_sample_checks": 42,
+    "in_sample_misses": 7,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 15
+   },
+   {
+    "period": 7,
+    "in_sample_checks": 39,
+    "in_sample_misses": 15,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 36
+   },
+   {
+    "period": 8,
+    "in_sample_checks": 36,
+    "in_sample_misses": 13,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 30
+   },
+   {
+    "period": 9,
+    "in_sample_checks": 33,
+    "in_sample_misses": 11,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 30
+   },
+   {
+    "period": 10,
+    "in_sample_checks": 30,
+    "in_sample_misses": 11,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 33
+   },
+   {
+    "period": 11,
+    "in_sample_checks": 27,
+    "in_sample_misses": 14,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 42
+   },
+   {
+    "period": 12,
+    "in_sample_checks": 24,
+    "in_sample_misses": 4,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 15
+   }
+  ],
+  "J51 N-R": [
+   {
+    "period": 1,
+    "in_sample_checks": 57,
+    "in_sample_misses": 19,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 30
+   },
+   {
+    "period": 2,
+    "in_sample_checks": 54,
+    "in_sample_misses": 36,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 60
+   },
+   {
+    "period": 3,
+    "in_sample_checks": 51,
+    "in_sample_misses": 17,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 30
+   },
+   {
+    "period": 4,
+    "in_sample_checks": 48,
+    "in_sample_misses": 40,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 75
+   },
+   {
+    "period": 5,
+    "in_sample_checks": 45,
+    "in_sample_misses": 39,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 78
+   },
+   {
+    "period": 6,
+    "in_sample_checks": 42,
+    "in_sample_misses": 14,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 30
+   },
+   {
+    "period": 7,
+    "in_sample_checks": 39,
+    "in_sample_misses": 35,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 82
+   },
+   {
+    "period": 8,
+    "in_sample_checks": 36,
+    "in_sample_misses": 33,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 83
+   },
+   {
+    "period": 9,
+    "in_sample_checks": 33,
+    "in_sample_misses": 11,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 30
+   },
+   {
+    "period": 10,
+    "in_sample_checks": 30,
+    "in_sample_misses": 28,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 84
+   },
+   {
+    "period": 11,
+    "in_sample_checks": 27,
+    "in_sample_misses": 25,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 85
+   },
+   {
+    "period": 12,
+    "in_sample_checks": 24,
+    "in_sample_misses": 8,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 30
+   }
+  ],
+  "N (icosahedron)": [
+   {
+    "period": 1,
+    "in_sample_checks": 57,
+    "in_sample_misses": 57,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 2,
+    "in_sample_checks": 54,
+    "in_sample_misses": 54,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 3,
+    "in_sample_checks": 51,
+    "in_sample_misses": 49,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 4,
+    "in_sample_checks": 48,
+    "in_sample_misses": 48,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 5,
+    "in_sample_checks": 45,
+    "in_sample_misses": 45,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 6,
+    "in_sample_checks": 42,
+    "in_sample_misses": 42,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 7,
+    "in_sample_checks": 39,
+    "in_sample_misses": 39,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 8,
+    "in_sample_checks": 36,
+    "in_sample_misses": 36,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 9,
+    "in_sample_checks": 33,
+    "in_sample_misses": 33,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 10,
+    "in_sample_checks": 30,
+    "in_sample_misses": 30,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 11,
+    "in_sample_checks": 27,
+    "in_sample_misses": 27,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 12,
+    "in_sample_checks": 24,
+    "in_sample_misses": 23,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   }
+  ],
+  "J51 R": [
+   {
+    "period": 1,
+    "in_sample_checks": 57,
+    "in_sample_misses": 57,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 2,
+    "in_sample_checks": 54,
+    "in_sample_misses": 54,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 3,
+    "in_sample_checks": 51,
+    "in_sample_misses": 51,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 4,
+    "in_sample_checks": 48,
+    "in_sample_misses": 48,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 5,
+    "in_sample_checks": 45,
+    "in_sample_misses": 45,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 6,
+    "in_sample_checks": 42,
+    "in_sample_misses": 42,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 7,
+    "in_sample_checks": 39,
+    "in_sample_misses": 39,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 8,
+    "in_sample_checks": 36,
+    "in_sample_misses": 36,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 9,
+    "in_sample_checks": 33,
+    "in_sample_misses": 33,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 10,
+    "in_sample_checks": 30,
+    "in_sample_misses": 30,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 11,
+    "in_sample_checks": 27,
+    "in_sample_misses": 27,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 12,
+    "in_sample_checks": 24,
+    "in_sample_misses": 22,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   }
+  ],
+  "J84 I": [
+   {
+    "period": 1,
+    "in_sample_checks": 57,
+    "in_sample_misses": 57,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 2,
+    "in_sample_checks": 54,
+    "in_sample_misses": 53,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 3,
+    "in_sample_checks": 51,
+    "in_sample_misses": 51,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 4,
+    "in_sample_checks": 48,
+    "in_sample_misses": 48,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 5,
+    "in_sample_checks": 45,
+    "in_sample_misses": 45,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 6,
+    "in_sample_checks": 42,
+    "in_sample_misses": 42,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 7,
+    "in_sample_checks": 39,
+    "in_sample_misses": 39,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 8,
+    "in_sample_checks": 36,
+    "in_sample_misses": 36,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 9,
+    "in_sample_checks": 33,
+    "in_sample_misses": 33,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 10,
+    "in_sample_checks": 30,
+    "in_sample_misses": 30,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 11,
+    "in_sample_checks": 27,
+    "in_sample_misses": 27,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   },
+   {
+    "period": 12,
+    "in_sample_checks": 24,
+    "in_sample_misses": 24,
+    "held_out": [
+     61,
+     150
+    ],
+    "held_out_misses": 90
+   }
+  ]
+ },
+ "_checks": [
+  {
+   "name": "4 A(n) = 9n^2+26n+12+[n odd] exactly, A = orbits of u2<->u3 on cone corners with u1 >= 1, n = 0..150",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "4 M(n) = 9n^2+38n+24+[n odd] exactly, M = orbits of u2<->u3 on all cone corners, n = 0..150",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "control: 4 A(n) = 9n^2+26n+12 (without [n odd])",
+   "outcome": false,
+   "must_pass": false,
+   "as_expected": true
+  },
+  {
+   "name": "N(n) equals the icosahedron distance terms of the 24 Dec study (n = 0..20)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "J17: dist = N(n) + A(n), n = 0..150",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "J17 control: dist = N(n) + M(n)",
+   "outcome": false,
+   "must_pass": false,
+   "as_expected": true
+  },
+  {
+   "name": "J51: dist = R(n) + P(n) (rational values + values with non-zero sqrt6 part), n = 0..150",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "J51: E(n) = A(n) - P(n) >= 0 and N(n) - R(n) >= 0 for all n",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "J51 = J17 - E(n) - (N(n) - R(n)) (so Observation 7 of the paper: they agree exactly where E = N - R = 0)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "J13: delta(n) = M(n) - dist >= 0 for all n",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "J12: dist = distinct values of 2u1^2 + u2^2 - u2u3 + u3^2 on the cone corners, n = 0..150",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "pentagonal bipyramid (J13): dist <= orbits of corners under the symmetry group, n <= 30",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "J13: orbits = M(n) (the cone mirror orbits), n <= 30",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "J84: dist = 2 M(n) - I(n), I(n) = |K n K'|, n = 0..150",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "J84 control: dist = 2 M(n)",
+   "outcome": false,
+   "must_pass": false,
+   "as_expected": true
+  },
+  {
+   "name": "J51: E(n) = N(n) - R(n) = 0 for every n not 2 mod 3, n <= 150 (so J51 = J17 there)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "J51: witness u = 2(0, k-1, 2k+3), v = 2(2, k, 2k+2): corners of levels 2n, 2n+4 with 6Q + s^2 equal, n = 3k+2 = 5..150",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "J51: J51(n) < J17(n) for every n = 2 mod 3, 5 <= n <= 150",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "J13: delta(n) = 0 for every odd n <= 150 (observed; not proved)",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  },
+  {
+   "name": "control: the search finds A(n) (period 2) with no misses",
+   "outcome": true,
+   "must_pass": true,
+   "as_expected": true
+  }
+ ],
+ "_final": "ok"
+}
