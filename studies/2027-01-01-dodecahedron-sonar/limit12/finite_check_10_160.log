@@ -1,0 +1,10 @@
+mu (midpoint rule, floats): c_k = {6: np.float64(-0.0516933), 12: np.float64(0.0064786), 18: np.float64(-0.0025615), 24: np.float64(-0.0008877)}  total mass 1.0
+n=10 a=25284 (table True)  Re S_k/a k=6,12,18,24: [np.float64(-0.087539), np.float64(-0.023501), np.float64(-0.035604), np.float64(-0.033777)]  |Im| max 8.4e-18  max CDF diff (60 bins of 1 deg): 0.0177
+n=20 a=96096 (table True)  Re S_k/a k=6,12,18,24: [np.float64(-0.070013), np.float64(-0.007757), np.float64(-0.018126), np.float64(-0.018117)]  |Im| max 7.1e-18  max CDF diff (60 bins of 1 deg): 0.0105
+n=30 a=211728 (table True)  Re S_k/a k=6,12,18,24: [np.float64(-0.063911), np.float64(-0.002863), np.float64(-0.013422), np.float64(-0.01258)]  |Im| max 3.2e-18  max CDF diff (60 bins of 1 deg): 0.0059
+n=40 a=373680 (table True)  Re S_k/a k=6,12,18,24: [np.float64(-0.060323), np.float64(-0.000818), np.float64(-0.011202), np.float64(-0.009456)]  |Im| max 3.0e-18  max CDF diff (60 bins of 1 deg): 0.0055
+n=60 a=832776 (table True)  Re S_k/a k=6,12,18,24: [np.float64(-0.057689), np.float64(0.001515), np.float64(-0.008212), np.float64(-0.006303)]  |Im| max 1.1e-18  max CDF diff (60 bins of 1 deg): 0.0028
+n=80 a=1474116 (table True)  Re S_k/a k=6,12,18,24: [np.float64(-0.056165), np.float64(0.002679), np.float64(-0.006854), np.float64(-0.00486)]  |Im| max 4.3e-18  max CDF diff (60 bins of 1 deg): 0.0025
+n=120 a=3300684 (table True)  Re S_k/a k=6,12,18,24: [np.float64(-0.054713), np.float64(0.00391), np.float64(-0.005339), np.float64(-0.003489)]  |Im| max 2.8e-18  max CDF diff (60 bins of 1 deg): 0.0015
+n=160 a=5853060 (table True)  Re S_k/a k=6,12,18,24: [np.float64(-0.054023), np.float64(0.004541), np.float64(-0.004616), np.float64(-0.002802)]  |Im| max 6.2e-19  max CDF diff (60 bins of 1 deg): 0.0010
+FINAL done

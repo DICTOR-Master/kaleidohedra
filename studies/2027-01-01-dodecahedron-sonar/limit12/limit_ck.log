@@ -1,0 +1,15 @@
+k=6  c_k in [-0.051693271627220820811 +/- 1.65e-22] + [+/- 7.00e-119]j ;  |c_k| in [0.051693271627220820811 +/- 1.65e-22] ; ball excludes 0: True
+      middle sum M_k in [-2.78734648255232 +/- 3.48e-15] + [+/- 3.48e-117]j ; axis sum X_k in [0.890072908443597 +/- 2.14e-16] + [+/- 2.64e-118]j
+      log terms: middle 26 distinct arguments (12 non-zero coefficients), axis 2 (2 non-zero)
+k=12  c_k in [0.0064785832544129784737 +/- 3.61e-23] + [+/- 1.30e-118]j ;  |c_k| in [0.0064785832544129784737 +/- 3.61e-23] ; ball excludes 0: True
+      middle sum M_k in [0.270981056473717 +/- 2.45e-16] + [+/- 6.44e-117]j ; axis sum X_k in [0.275090376474412 +/- 6.36e-17] + [+/- 5.68e-118]j
+      log terms: middle 26 distinct arguments (12 non-zero coefficients), axis 2 (2 non-zero)
+k=18  c_k in [-0.0025615211949387633938 +/- 3.60e-23] + [+/- 2.24e-118]j ;  |c_k| in [0.0025615211949387633938 +/- 3.60e-23] ; ball excludes 0: True
+      middle sum M_k in [-0.155380633832722 +/- 2.03e-16] + [+/- 1.11e-116]j ; axis sum X_k in [0.129285618803248 +/- 4.01e-16] + [+/- 9.99e-118]j
+      log terms: middle 26 distinct arguments (12 non-zero coefficients), axis 2 (2 non-zero)
+k=24  c_k in [-0.00088770567052177845686 +/- 3.58e-25] + [+/- 2.57e-118]j ;  |c_k| in [0.00088770567052177845686 +/- 3.58e-25] ; ball excludes 0: True
+      middle sum M_k in [-0.0598344611773821 +/- 1.34e-17] + [+/- 1.28e-116]j ; axis sum X_k in [0.0743474716165996 +/- 3.17e-17] + [+/- 9.92e-118]j
+      log terms: middle 26 distinct arguments (12 non-zero coefficients), axis 2 (2 non-zero)
+control m=3: closed (0.07417274237029974+0.09702578401431773j) quad (0.07417274237029974+0.09702578401431773j) diff 0.0e+00
+control m=6: closed (0.022924198039534327+0.05807782946194282j) quad (0.022924198039534324+0.05807782946194282j) diff 3.5e-18
+FINAL done

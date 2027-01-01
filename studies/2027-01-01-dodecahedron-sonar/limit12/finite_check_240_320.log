@@ -1,0 +1,4 @@
+mu (midpoint rule, floats): c_k = {6: np.float64(-0.0516933), 12: np.float64(0.0064786), 18: np.float64(-0.0025615), 24: np.float64(-0.0008877)}  total mass 1.0
+n=240 a=13134648 (table True)  Re S_k/a k=6,12,18,24: [np.float64(-0.053346), np.float64(0.005166), np.float64(-0.003925), np.float64(-0.002172)]  |Im| max 1.7e-18  max CDF diff (60 bins of 1 deg): 0.0006
+n=320 a=23330652 (table True)  Re S_k/a k=6,12,18,24: [np.float64(-0.052829), np.float64(0.005492), np.float64(-0.003585), np.float64(-0.001851)]  |Im| max 1.9e-18  max CDF diff (60 bins of 1 deg): 0.0005
+FINAL done
