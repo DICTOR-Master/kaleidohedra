@@ -239,7 +239,7 @@ words_file = Path(os.environ.get("XDG_CONFIG_HOME", Path.home() / ".config")) / 
 if words_file.is_file():
     private |= {w.strip() for w in words_file.read_text(encoding="utf-8").splitlines() if w.strip()}
 private |= {w for w in os.environ.get("PALOMAR_KIT_PRIVATE_WORDS", "").split(",") if w}
-private = {w for w in private if len(w) >= 6 and not re.fullmatch(r"[\d.]+", w)}
+private = {w for w in private if len(w) >= 6 and w.lower() != "github.com" and not re.fullmatch(r"[\d.]+", w)}
 PATTERNS = [
     (re.compile(r"/home/[A-Za-z0-9_.-]+|/Users/[A-Za-z0-9_.-]+|[A-Za-z]:\\Users\\|/tmp/claude-\d+"), "home path"),
     (re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}"), "e-mail address"),
