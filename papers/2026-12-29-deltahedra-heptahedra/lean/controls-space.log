@@ -1,0 +1,5 @@
+c20: accepted
+c21: rejected at 507:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+c22: rejected at 510:55: error: unsolved goals
+c23: rejected at 461:12: error: unsolved goals
+c24: rejected at 228:65: error: Type mismatch: After simplification, term
