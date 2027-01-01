@@ -1259,6 +1259,77 @@
       "status": "submitted",
       "aixiv": "2612.04766",
       "date": "2026-12-15 09:30"
+    },
+    {
+      "n": "119",
+      "title": "Cancelling Packets That Cannot Fill Space, in Lean",
+      "zenodo": "10.5281/zenodo.24518897",
+      "tier": 1,
+      "categories": [
+        "math.MG"
+      ],
+      "label": "ai-derived",
+      "flag": "added 1 Jan 2027 (registered Palomar entry)",
+      "status": "queued",
+      "palomar": "PALOMAR-2026-11-26-000007",
+      "lean_repo": "https://github.com/DICTOR-Master/dehn-packets-lean"
+    },
+    {
+      "n": "120",
+      "title": "The Vacuus and the Resonus: Form and Emptiness in the Planes of Polyhedra",
+      "zenodo": "10.5281/zenodo.24521888",
+      "tier": 1,
+      "categories": [
+        "math.MG"
+      ],
+      "label": "ai-derived",
+      "flag": "added 1 Jan 2027 (registered Palomar entry)",
+      "status": "queued",
+      "palomar": "PALOMAR-2026-11-27-000010",
+      "lean_repo": "https://github.com/DICTOR-Master/permutohedron-planes-lean"
+    },
+    {
+      "n": "121",
+      "title": "Fair Dice from Curvature: Alexandrov's Theorem, Machine-Checked",
+      "zenodo": "10.5281/zenodo.24522000",
+      "tier": 1,
+      "categories": [
+        "math.MG"
+      ],
+      "label": "ai-derived",
+      "flag": "added 1 Jan 2027 (registered Palomar entry; cited on MathWorld Fair Die)",
+      "status": "queued",
+      "palomar": "PALOMAR-2026-11-26-000024",
+      "lean_repo": "https://github.com/DICTOR-Master/fair-dice-lean"
+    },
+    {
+      "n": "138",
+      "title": "The Hägg Sum",
+      "zenodo": "10.5281/zenodo.25442870",
+      "tier": 1,
+      "categories": [
+        "math.CO",
+        "math.MG"
+      ],
+      "label": "ai-derived",
+      "flag": "added 1 Jan 2027 (registered Palomar entry)",
+      "status": "queued",
+      "palomar": "PALOMAR-2026-12-20-000140",
+      "lean_repo": "https://github.com/DICTOR-Master/diamond-stacking-rules-lean"
+    },
+    {
+      "n": "142",
+      "title": "Goldberg's Space-Fillers Revisited: The Tetrahedra",
+      "zenodo": "10.5281/zenodo.25602215",
+      "tier": 1,
+      "categories": [
+        "math.MG"
+      ],
+      "label": "ai-derived",
+      "flag": "added 1 Jan 2027 (registered Palomar entry)",
+      "status": "queued",
+      "palomar": "PALOMAR-2026-12-25-000058",
+      "lean_repo": "https://github.com/DICTOR-Master/goldberg-revisited-tetrahedra-lean"
     }
   ],
   "PAUSED": "lifted 2026-11-25 (DICTO: 'start', Lean papers first); restart confirmed 26 Nov ('lean verified first was plan')",
