@@ -17,5 +17,5 @@ R=${PRINT_DIR:-kaleidohedra-papers}
 OUT=DRAFT-heptahedra-dodecahedron-angles.pdf
 rsync -a --delete --exclude '*.pdf' --exclude 'CHECKLIST.md' ./ $H:$R/$D/
 rsync -a ../paper.css ../dicto-logo.png ../print.mjs ../figcheck.mjs $H:$R/
-ssh $H "cd ~/$R && node figcheck.mjs $D && LIGHT_DPI=${LIGHT_DPI:-150} node print.mjs $D $OUT \"The Dodecahedron Build of the DICTO Heptahedra\" draft"
+ssh $H "cd ~/$R && node figcheck.mjs $D && LIGHT_DPI=${LIGHT_DPI:-150} node print.mjs $D $OUT \"The Dodecahedron Has No Totient Formula\" draft"
 rsync -a $H:$R/$D/$OUT ./
