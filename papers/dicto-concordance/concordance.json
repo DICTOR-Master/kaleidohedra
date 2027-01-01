@@ -15492,6 +15492,14 @@
     "why": "the 2-parameter readings (14-II: asymmetry s and axial stretch; 14-III: hcp c and axial scale) draw the outline and front faces but not the back lines line for line; a general parallel projection does not help, so the residual is in the shape (or in his drawing)",
     "unpark_when": "a source for Wood's constructions (Bulletins 203, 205, Ohio State 1968) or a reading of the wider tiling family (14-II: four shape numbers with the cell's 4-fold axis) that improves the fit without stacking freedoms",
     "last_looked": "2026-12-29"
+   },
+   {
+    "what": "PAIR-COMPLETE SHELLS (DICTO 2 Jan 2027): a new shell definition for the heptahedra builds in which a shell is complete when both members of every direction pair (golden coincidence pairs of the dodecahedron; inversion pairs) have arrived; test whether the count on such shells escapes Theorem 1 (has a totient formula) or not. Definition is DICTO's to fix.",
+    "where": "followups.list 2027-01-06",
+    "since": "2027-01-02 (DICTO, during dodec Theorem 1 Lean)",
+    "why": "frugal budget to Tue 5 Jan; Theorem 1 Lean in progress",
+    "unpark_when": "after 5 Jan, once DICTO picks the definition",
+    "gap": "dodecahedron Theorem 1 / heptahedra counts"
    }
   ]
  },
