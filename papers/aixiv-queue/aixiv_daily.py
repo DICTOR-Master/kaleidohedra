@@ -10,6 +10,8 @@ q = json.load(open(f'{here}/queue.json'))
 c = [e for e in q['queue'] if e['status'] == 'queued' and e['n'] not in q['held'] and not e.get('note')]
 # PALOMAR ONLY (DICTO 21 Dec 2026, decision a): post only papers with a registered Palomar entry, in the released version that
 # names the ID. An entry is eligible only when it carries 'palomar' (the ID, set after checking the released version names it).
+# DICTO 1 Jan 2027 (option 2): the released version need not name the ID; the aiXiv post names it in comments and verification notes
+# (auto_packet.py). 'palomar' is set from the registry list once the entry is registered.
 # No eligible paper = skip the day (not a failure).
 c = [e for e in c if str(e.get('palomar', '')).startswith('PALOMAR-')]
 if not c: open(f'{here}/daily.log', 'a').write(time.strftime('== %Y-%m-%d %H:%M\n') + 'no Palomar-ready paper today (rule 21 Dec): skipped\n'); print('no Palomar-ready paper today: skipped'); sys.exit(0)

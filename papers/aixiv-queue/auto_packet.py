@@ -41,5 +41,13 @@ f = {'title': m['title'], 'authors': 'DICTO', 'abstract': ab, 'primary_category'
 if repos:   # aiXiv takes only https://github.com/owner/repo; the exact tree or study link goes in the comments
     f['repo_url'] = 'https://github.com/' + '/'.join(repos[0].split('github.com/')[1].split('/')[:2])
     if repos[0].rstrip('/') != f['repo_url']: f['comments'] += ' Code: ' + repos[0]
+if e.get('lean_repo') and not lean:   # registered Lean repository, when the Zenodo version predates its link
+    f['repo_url'] = e['lean_repo']
+    for k, s in (('ai_statement', (" and drafting", ", the Lean formalisation and drafting")), ('process_summary', (" as described in the paper", " as described in the paper and in part machine-checked in Lean 4")), ('verification_notes', ("as described in the paper", "as described in the paper; Lean 4 files with Mathlib in the linked repository"))):
+        if s[1] not in f[k]: f[k] = f[k].replace(s[0], s[1], 1)
+if str(e.get('palomar', '')).startswith('PALOMAR-'):   # DICTO 1 Jan 2027 (option 2): the aiXiv post names the registered Palomar entry
+    f['comments'] = f['comments'].rstrip('.') + '.'
+    f['comments'] += f" Lean proofs registered in the Palomar registry as entry {e['palomar']}."
+    f['verification_notes'] = f['verification_notes'].rstrip('.') + f"; registered Palomar entry {e['palomar']}."
 json.dump({'pdf': pdfs[0]['key'], 'fields': f}, open(f'{P}/fields.json', 'w'), indent=1, ensure_ascii=False)
 print(d)
