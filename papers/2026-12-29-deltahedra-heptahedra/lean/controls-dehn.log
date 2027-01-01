@@ -1,0 +1,7 @@
+c0: accepted
+c14: rejected at 209:5: error: unsolved goals
+c15: rejected at 151:28: error: Tactic `rfl` failed: The left-hand side
+c16: rejected at 167:34: error: `ring_nf` made no progress on the goal
+c17: rejected at 217:30: error: ring failed, ring expressions not equal
+c18: rejected at 343:2: error: 'show' tactic failed, pattern
+c19: rejected at 454:4: error: Type mismatch
