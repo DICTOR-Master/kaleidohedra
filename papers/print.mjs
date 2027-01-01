@@ -106,7 +106,12 @@ await b.close();
   // Scholar and readers also read the PDF's Author. Set it to DICTO with pypdf on the print host; the PDF is unchanged otherwise.
   const out = path.join(here, dir, pdf);
   try { const { execFileSync } = await import('node:child_process');
-    execFileSync('python3', ['-c', `import sys, os
+    // 1 Jan 2027: the system python3 may lack pypdf; use the first interpreter that has it (PDF_PYTHON, python3, or a virtual environment in the home folder)
+    const home = (await import('node:os')).homedir();
+    const cands = [process.env.PDF_PYTHON, 'python3', ...fs.readdirSync(home).map(d => path.join(home, d, 'bin', 'python3')).filter(p => fs.existsSync(p))].filter(Boolean);
+    const py = cands.find(c => { try { execFileSync(c, ['-c', 'import pypdf'], { stdio: 'ignore' }); return true; } catch { return false; } });
+    if (!py) throw new Error('no python3 with pypdf found');
+    execFileSync(py, ['-c', `import sys, os
 from pypdf import PdfReader, PdfWriter
 p = sys.argv[1]; w = PdfWriter(clone_from=PdfReader(p))
 w.add_metadata({'/Author': 'DICTO', '/Creator': 'DICTOspheres (dictospheres.com)'})

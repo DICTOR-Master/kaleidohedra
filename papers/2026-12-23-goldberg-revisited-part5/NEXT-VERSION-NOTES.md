@@ -25,3 +25,6 @@ Sentences to change:
 
 ### Before this version is gated (my note, 31 Dec 2026)
 Branch v3-ninexxx (04d3f55) puts union9XXXf and goldberg9XXXf in Statement5f.lean, which uses a `run_cmd` to seed Lean's auxiliary-theorem cache from Statement.lean so the constants match Challenge. That works, but a reviewer may read metaprogramming in the library as a trick. Before the gate: move the two definitions into Statement.lean (where the other definitions live), drop Statement5f.lean and the run_cmd, and rebuild the library in full through the job queue; then the all-constants check and the comparator.
+
+### Done (31 Dec 2026)
+The clean-up is commit 6a9d1ee: both definitions are in Statement.lean, Statement5f.lean and its run_cmd are gone. Full build, statement comparison and axioms (53 theorems, standard axioms only) passed. The comparator with all three kernels (con-ron, NanoDa, Lean) accepted the solution on 31 Dec 2026, 18:28. Left before submission: the final review.
