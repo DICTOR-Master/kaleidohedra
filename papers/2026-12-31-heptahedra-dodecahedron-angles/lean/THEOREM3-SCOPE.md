@@ -63,3 +63,5 @@ Theorem 4(e) of the paper gives `X(n) = O(n^{1+ε})` without Pila but needs the 
 Theorem 4(a), (b) and Theorem 5(a) (see THEOREM1-SCOPE.md: cylindrical decomposition certificates,
 divisor bound in `ℤ[φ]`); this route is also large, but it is finite plus elementary number theory, and the
 same work serves Theorem 1. With either route, Half 1 above then completes the limit.
+
+**Update 1 January 2027.** Theorem 4(a) (156 of 2256 windows: exact witnesses and kernel-checked Positivstellensatz certificates, mirror classes left out), Theorem 4(b) (216 of 6768 wall positions) and Proposition 5(a)-(c) are now in Lean (commit 2eb470ced; modules WinCert ... PropSIco in DodAngles/). The lines above that call them not in Lean are superseded; Theorem 4(c)-(e), Theorem 5 and Lemmas 7, 8 remain.

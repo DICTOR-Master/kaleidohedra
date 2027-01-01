@@ -61,3 +61,5 @@ gives `O(N^{5/2+ε})`.
    easy half of Theorem 4(a): polygons, no conics).
 5. Lemma 8.
 6. Theorem 4(a)–(e) and Theorem 5(a), the bulk.
+
+**Update 1 January 2027.** Theorem 4(a) (156 of 2256 windows: exact witnesses and kernel-checked Positivstellensatz certificates, mirror classes left out), Theorem 4(b) (216 of 6768 wall positions) and Proposition 5(a)-(c) are now in Lean (commit 2eb470ced; modules WinCert ... PropSIco in DodAngles/). The lines above that call them not in Lean are superseded; Theorem 4(c)-(e), Theorem 5 and Lemmas 7, 8 remain.
