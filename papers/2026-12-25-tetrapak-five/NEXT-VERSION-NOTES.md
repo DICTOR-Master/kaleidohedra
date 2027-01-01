@@ -24,3 +24,6 @@ All exact (scripts in kit-evaluation-3112/):
 - `shadow_orderPolytope_N`: shadowMap '' O(N) = five, rows (−1,−1,1,1), (−1,1,−1,1), (−1,1,1,−1); with the evaluation's rows
   (1,1,−1,−1), (1,−1,1,−1), (1,−1,−1,1) the image is −five (`shadow_orderPolytope_N_eval`). Shadow.lean.
 - Axioms propext, Classical.choice, Quot.sound; honesty scan ok. Challenge/comparator untouched (go in with the version).
+
+## Palomar automated review of v1 (99e18a7), received 1 Jan 2027
+No blocking problems. One comment, checked and correct: the submission notes list 15 compared theorems, but comparator.json at 99e18a7 compares 17; `five_tiles` (the five-piece solid tiles space without the face-to-face condition) and `enum_le4` (finite enumeration of convex unions of generated cells, up to four) were left out of the notes. Next version: the notes list all 17, and keep the stated limitation that the reduction from arbitrary complexes, needed for minimality, is not formalised.
