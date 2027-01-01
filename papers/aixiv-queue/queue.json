@@ -1330,6 +1330,20 @@
       "status": "queued",
       "palomar": "PALOMAR-2026-12-25-000058",
       "lean_repo": "https://github.com/DICTOR-Master/goldberg-revisited-tetrahedra-lean"
+    },
+    {
+      "n": "143",
+      "title": "The Five-Tetrapak Solid",
+      "zenodo": "10.5281/zenodo.25641965",
+      "tier": 1,
+      "categories": [
+        "math.MG"
+      ],
+      "label": "ai-derived",
+      "flag": "added 1 Jan 2027 (registered Palomar entry)",
+      "status": "queued",
+      "palomar": "PALOMAR-2027-01-01-000125",
+      "lean_repo": "https://github.com/DICTOR-Master/tetrapak-five-lean"
     }
   ],
   "PAUSED": "lifted 2026-11-25 (DICTO: 'start', Lean papers first); restart confirmed 26 Nov ('lean verified first was plan')",
