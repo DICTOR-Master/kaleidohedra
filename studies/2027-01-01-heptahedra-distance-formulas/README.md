@@ -21,6 +21,9 @@ Proved orbit counts (mirror u2 <-> u3 on C_n):
 - A(n) = (9n^2 + 26n + 12 + [n odd])/4, corners with u1 >= 1 (proof 3.1).
 - N(n) = number of distinct pairs (Q, s) over C_n = dist of the icosahedron build (24 Dec study; = dist of the tetrahedron build at
   even n). N is not a quasi-polynomial on any residue class: o(n^2) by Landau/Bernays, >> n^(2-eps) by the divisor bound (24 Dec study).
+Quasi-polynomial (the sense of every "quasi-polynomial" in this README; Lean `DeltaDist.IsQuasiPoly`, J84Growth.lean): f is a
+quasi-polynomial if there are a period p >= 1, polynomials P_0, ..., P_(p-1) with rational coefficients and an N such that
+f(n) = P_(n mod p)(n) for every n >= N.
 
 ## 1. Results
 
