@@ -1,0 +1,18 @@
+S1: R(s) = phi(sqrt s)/2 on squares s > 4, 0 elsewhere, s <= 20000 : True
+S4b: full-domain count = nu(m, 8) (primitive reps mod automorphs), m <= 3000 : True
+S4b: window count R(m) = nu(m)/2 fails at 1719 of 2727 represented m; first: [(1, 0, 1), (2, 0, 1), (7, 0, 2), (17, 0, 2), (31, 0, 2), (46, 0, 2), (49, 0, 2), (71, 0, 2)]
+S4b: sum R / sum nu up to 20000 = 1870 / 7574 = 0.2469 ; share of the window in the hyperbolic angle of the domain (float) = 0.2471
+S4a: contents g seen: [1, 2, 3, 6] ; R(s) <= tau(12 s) for s <= 3000 : True ; max R: 3
+pair types  1-> 4 cones  0->12: links(s<=36)=1977, level pairs 1970, max N(s,s')=2, square-type links 9, binary disc 138400000 (sqfree 865), s'/s in [0.091, 825.889]
+pair types  1-> 7 cones  0->30: links(s<=36)=1377, level pairs 1212, max N(s,s')=15, square-type links 203, binary disc 4000000 (sqfree 1), s'/s in [0.143, 57.667]
+pair types  1-> 8 cones  0->31: links(s<=36)=1761, level pairs 1690, max N(s,s')=2, square-type links 7, binary disc 16000000 (sqfree 1), s'/s in [0.259, 179.943]
+pair types  1->10 cones  0->20: links(s<=36)=2630, level pairs 2605, max N(s,s')=2, square-type links 19, binary disc 256000000 (sqfree 1), s'/s in [0.429, 971.778]
+pair types  3-> 4 cones 10->12: links(s<=36)=2393, level pairs 2235, max N(s,s')=2, square-type links 11, binary disc 0 (sqfree 0), s'/s in [0.222, 166.889]
+pair types  3->10 cones 10->20: links(s<=36)=3602, level pairs 3517, max N(s,s')=3, square-type links 6, binary disc 16000000 (sqfree 1), s'/s in [0.179, 192.583]
+pair types  4->10 cones 12->20: links(s<=36)=3309, level pairs 3288, max N(s,s')=2, square-type links 17, binary disc 4000000 (sqfree 1), s'/s in [0.200, 205.833]
+pair types  7-> 8 cones 30->31: links(s<=36)=1529, level pairs 1507, max N(s,s')=3, square-type links 6, binary disc 0 (sqfree 0), s'/s in [0.231, 185.444]
+pair types  7->10 cones 30->20: links(s<=36)=1937, level pairs 1924, max N(s,s')=2, square-type links 5, binary disc 138400000 (sqfree 865), s'/s in [0.306, 1005.583]
+pair types  4-> 1 cones 12-> 0: links(s<=36)=1937, level pairs 1924, max N(s,s')=2, square-type links 5, binary disc 138400000 (sqfree 865), s'/s in [0.306, 1005.583]
+pair types 10-> 7 cones 20->30: links(s<=36)=1977, level pairs 1970, max N(s,s')=2, square-type links 9, binary disc 138400000 (sqfree 865), s'/s in [0.091, 825.889]
+pair types  4-> 3 cones 12->10: links(s<=36)=1529, level pairs 1507, max N(s,s')=3, square-type links 6, binary disc 0 (sqfree 0), s'/s in [0.231, 185.444]
+FINAL ok
