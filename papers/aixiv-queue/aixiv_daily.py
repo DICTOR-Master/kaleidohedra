@@ -21,7 +21,7 @@ e = c[0]
 p = subprocess.run([sys.executable, f'{here}/auto_packet.py', e['n']], capture_output=True, text=True, timeout=600)
 if p.returncode: alert(f"#{e['n']} packet: {(p.stdout + p.stderr).strip()[-300:]}")
 d = p.stdout.strip().splitlines()[-1]
-p = subprocess.run([sys.executable, f'{here}/aixiv_drip.py', e['n'], d], capture_output=True, text=True, timeout=1200)
+p = subprocess.run([sys.executable, f'{here}/aixiv_drip.py', e['n'], d, '--no-dry'], capture_output=True, text=True, timeout=1200)
 out = (p.stdout + p.stderr).strip(); open(f'{here}/daily.log', 'a').write(time.strftime('== %Y-%m-%d %H:%M\n') + out + '\n')
 if 'FINAL ok' not in out.splitlines()[-1:][0] if out else True: alert(f"#{e['n']} drip: {out[-300:]}")
 r = subprocess.run(f"cd {os.path.expanduser('~/k-research')} && git add papers/aixiv-queue && git commit -qm 'aiXiv daily: #{e['n']} posted' && git pull -q --rebase --autostash && git push -q", shell=True)
