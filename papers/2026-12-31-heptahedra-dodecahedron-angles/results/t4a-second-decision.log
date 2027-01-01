@@ -1,0 +1,21 @@
+Theorem 4(a): independent second decision of all 2256 windows W(j, i) (1 January 2027; exact, no floats in any decision)
+Programs: scripts/t4a_export_forms.py (forms of the study record, round 15; and the first program's Bernstein certificate per pair, to name the 768),
+          scripts/t4a_second_decision.py (the second decision), scripts/t4a_compare.py (pair-by-pair comparison). First program: r15b.py of the study record,
+          its JSON files r15b_0_1128.json (md5 614f64c847f88ecce475e719aaa02855) and r15b_1128_2256.json (md5 365802a2d46a570e4db15ad8681ba3d3).
+Runs (python-flint 0.9.0, sympy not used by the second decision):
+$ t4a_export_forms.py forms forms.json                 -> pairs exported: 2256 (15 s)
+$ t4a_export_forms.py bern 0 1128 bern_0.json          -> {'empty': 384, 'undecided': 666, 'nonempty': 78} (27 s)
+$ t4a_export_forms.py bern 1128 2256 bern_1.json       -> {'nonempty': 78, 'empty': 384, 'undecided': 666} (27 s)
+$ t4a_second_decision.py forms.json 0 2256 second.json (saved as results/t4a_second_decision.json)
+pairs 0..2256: non-empty 156, empty 2100; bands 51246; control misses 0; largest per pair (factors, critical roots, slices, bands) (8, 14, 15, 58); time 10.7 s (rerun byte-identical)
+$ t4a_compare.py second.json r15b_0_1128.json r15b_1128_2256.json bern_0.json bern_1.json forms.json
+pairs: second 2256, first 2256, Bernstein 2256
+non-empty: first 156, second 156, both 156
+empty: first 2100 (Bernstein-certified 768, first program only 1332); second program empty on these: 768 of 768 and 1332 of 1332
+disagreements: 0 []
+Bernstein non-empty pairs found non-empty by the second program: 156 of 156
+witnesses re-checked for all 156 non-empty pairs (each an exact rational point t of the open triangle)
+non-empty by unordered types (ordered pairs): {(1, 4): 12, (1, 7): 12, (1, 8): 12, (1, 10): 12, (2, 8): 12, (3, 4): 12, (3, 5): 12, (3, 9): 12, (3, 10): 12, (4, 10): 12, (6, 8): 12, (7, 8): 12, (7, 10): 12}
+control misses (random sign vectors not met on a band, or a random point in an empty window): 0
+bands tested 51246, largest per pair 58; slices per pair at most 15
+witness examples: [((0, 12), ['782727/12328960', '1060051/1761280', '1031469/3082240']), ((0, 20), ['2141103/50692096', '1096731/7241728', '10218469/12673024']), ((0, 30), ['3668409/27299840', '11915259/27299840', '2929043/6824960'])]
