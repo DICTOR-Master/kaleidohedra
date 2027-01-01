@@ -16,7 +16,7 @@ Findings (pilot, evidence only, not proofs):
 2. Lags are not one fixed step: lag 1 is the most common (19,488 classes), but lags 0..24 all occur, about 2,000 classes each
    for lags 4..18. Reason: the two rays of a golden pair have levels S and S′ several times S, and a ray of level s first arrives
    near shell s/2, so the lag grows with S.
-3. The new coincidences per shell, dXc(n), after removing a quadratic trend, follow the newest odd level 2n+3
+3. WITHDRAWN (see correction below). The new coincidences per shell, dXc(n), after removing a quadratic trend, follow the newest odd level 2n+3
    (correlation 0.62 with Π_{p | 2n+3}(1 − 1/p), n = 5..40) and not the two-form signal τ(n)τ(n+1) (−0.14). The whole-shell
    X(n) shows no such one-form signal (largest correlation 0.34). This fits the reasoning that in the cumulative count arrival
    depends on the size of a level, not on its divisibility, so the n / n+1 offset of Theorem 1 is absent.
@@ -25,3 +25,25 @@ Findings (pilot, evidence only, not proofs):
    terms as well as φ_ρ terms.
 
 Not done: an exact formula search for C(n) or Xc(n); the half-shell index; the other four solids.
+
+## Correction and whole parallelepiped shells (2 January 2027, later)
+
+DICTO: "its counting parallelepipeds", "which are stretched cubes", "whole parallelepiped shells". A build half H at layer n and
+its window half H' (the point reflection in the cell centre) make one parallelepiped cell; in the frame of its cone (a, b, c) the
+cells are unit cubes. A whole shell n holds the second halves of the cells of layer n - 1 and the first halves of layer n.
+
+Correction: Xc and h above counted two trivial families that Theorem 2 leaves out of X: different rays of an axis cone with the
+same ratio (beta : gamma) (one class by Lemma 3) and the rays of the six mirror classes. Finding 3 was an effect of them and is
+withdrawn. `scripts/shells_x.py` counts X as in Theorem 2 (axis-cone rays, also when reached from a middle cone, count as one
+marker per class; the six mirror classes, 16 to 114 rays against at most 3 in any other class, left out). Control: on whole
+shells XW(n) = F(n) - a(n) at every shell 1..40 (exact). Result `results/shells_x_40.json`.
+
+Per-shell coincidences, shells 5..40, scatter after a linear fit (relative): whole shells XW 0.136; whole parallelepiped shells,
+all corners of both halves XP 0.118, the 8 cell corners only XQ 0.115 (correlation 0.38 with tau(n)tau(n+1)). So the whole
+parallelepiped shells are as irregular as the whole shells, and the cell corners show the n, n+1 signature: per-shell
+divisibility (cell-corner levels n..n+3) is still there, and the obstruction of Theorem 1 is expected to persist.
+
+Cumulative (pair-complete) count: a ray of level s first arrives at a shell fixed by s and its kind, so the rays arriving at
+shell n have level n, n+1, n+2, 2n+1 or 2n+3, and dXC(n) = sum over these forms of h(form), h(s) = rays of level s whose class
+already holds an earlier ray: one form per term. Whether h has a totient-type formula is open; h must be recomputed with the
+corrected X before any test.

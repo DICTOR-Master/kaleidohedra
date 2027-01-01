@@ -80,10 +80,16 @@ for c, L in byc.items():
     if len(L) < 2: continue
     L.sort(); lag[L[1][0] - L[0][0]] += 1; first_shell_of_pairs[L[0][0]] += 1
     if len(examples) < 12 and L[1][0] - L[0][0] > 0: examples.append(L[:3])
+# h(s): rays of level s that are not the first ray of their class (completing rays), by level; and by (arrival, level)
+h = Counter(); h_arr = Counter()
+for c, L in byc.items():
+    for f, lv in L[1:]:
+        h[lv] += 1; h_arr[(f, lv)] += 1
 ref = json.load(open(HERE + '../results/whole_shells_R1.json'))['dodecahedron']['whole_R1']
 reg = [r['a'] for r in out] == ref[:NMAX + 1]
 res = dict(definitions=open(__file__).read().split('# Usage')[0], terms=out, lag=sorted(lag.items()),
-           first_shell_of_classes_with_2plus=sorted(first_shell_of_pairs.items()), examples=examples, regression=reg)
+           first_shell_of_classes_with_2plus=sorted(first_shell_of_pairs.items()), examples=examples, regression=reg,
+           h=sorted(h.items()), h_arrival=sorted([list(k) + [v] for k, v in h_arr.items()]))
 json.dump(res, open(os.path.join(STUDY, 'results', 'pair_complete_%d.json' % NMAX), 'w'))
 print('lag counts (second arrival - first arrival, classes with >= 2 rays):', sorted(lag.items())[:25])
 print('examples (first arrival, level):', examples[:6])
