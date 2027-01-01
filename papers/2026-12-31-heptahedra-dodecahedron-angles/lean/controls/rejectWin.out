@@ -1,0 +1,83 @@
+controls/RejectWin.lean:7:144: error: Tactic `decide` proved that the proposition
+  certOK (cone 0) (cone 12)
+      (decC [[0, 0, 0, 0, 0, 0, 0, 1, 0], [1, 0, 0, 0, 0, 0, 0, 1, 0], [2, 0, 0, 0, 0, 0, 0, 2, 0]]) =
+    true
+is false
+controls/RejectWin.lean:9:89: error: Tactic `decide` proved that the proposition
+  witOK (cone 0) (cone 7) (508, 509, 42) (724405, 1348442, 1610564) = true
+is false
+controls/RejectWin.lean:11:860: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide
+        (certOK (cone 4) (cone 34)
+            (decC
+              [[0, 0, 0, 1, 0, 0, 1, 1559, 479], [0, 0, 0, 1, 0, 1, 0, 159, 919], [0, 0, 0, 1, 1, 0, 0, 595, 735],
+                [1, 0, 0, 1, 1, 0, 0, 232, 147], [2, 0, 0, 1, 1, 0, 0, 468, 144], [0, 0, 0, 2, 0, 0, 0, 1559, 240],
+                [0, 0, 1, 0, 0, 0, 1, 559, 2139], [0, 0, 1, 0, 0, 1, 0, 1719, 1399], [0, 0, 1, 0, 1, 0, 0, 959, 1619],
+                [0, 0, 1, 1, 0, 0, 0, 1199, 1739], [0, 0, 2, 0, 0, 0, 0, 1199, 1739], [0, 1, 0, 0, 0, 0, 1, 223, 855],
+                [1, 1, 0, 0, 0, 0, 1, 111, 427], [0, 1, 0, 0, 0, 1, 0, 687, 559], [1, 1, 0, 0, 0, 1, 0, 343, 279],
+                [0, 1, 0, 0, 1, 0, 0, 383, 647], [1, 1, 0, 0, 1, 0, 0, 191, 323], [0, 1, 0, 1, 0, 0, 0, 425, 575],
+                [1, 1, 0, 1, 0, 0, 0, 119, 173], [2, 1, 0, 1, 0, 0, 0, 234, 35], [0, 1, 1, 0, 0, 0, 0, 3819, 115],
+                [1, 1, 1, 0, 0, 0, 0, 239, 347], [0, 2, 0, 0, 0, 0, 0, 1335, 232], [1, 2, 0, 0, 0, 0, 0, 667, 116]]) =
+          true) =
+      true →
+    decide
+        (certOK (cone 4) (cone 34)
+            (decC
+              [[0, 0, 0, 1, 0, 0, 1, 1559, 479], [0, 0, 0, 1, 0, 1, 0, 159, 919], [0, 0, 0, 1, 1, 0, 0, 595, 735],
+                [1, 0, 0, 1, 1, 0, 0, 232, 147], [2, 0, 0, 1, 1, 0, 0, 468, 144], [0, 0, 0, 2, 0, 0, 0, 1559, 240],
+                [0, 0, 1, 0, 0, 0, 1, 559, 2139], [0, 0, 1, 0, 0, 1, 0, 1719, 1399], [0, 0, 1, 0, 1, 0, 0, 959, 1619],
+                [0, 0, 1, 1, 0, 0, 0, 1199, 1739], [0, 0, 2, 0, 0, 0, 0, 1199, 1739], [0, 1, 0, 0, 0, 0, 1, 223, 855],
+                [1, 1, 0, 0, 0, 0, 1, 111, 427], [0, 1, 0, 0, 0, 1, 0, 687, 559], [1, 1, 0, 0, 0, 1, 0, 343, 279],
+                [0, 1, 0, 0, 1, 0, 0, 383, 647], [1, 1, 0, 0, 1, 0, 0, 191, 323], [0, 1, 0, 1, 0, 0, 0, 425, 575],
+                [1, 1, 0, 1, 0, 0, 0, 119, 173], [2, 1, 0, 1, 0, 0, 0, 234, 35], [0, 1, 1, 0, 0, 0, 0, 3819, 115],
+                [1, 1, 1, 0, 0, 0, 0, 239, 347], [0, 2, 0, 0, 0, 0, 0, 1335, 232], [1, 2, 0, 0, 0, 0, 0, 667, 116]]) =
+          true) =
+      true
+controls/RejectWin.lean:13:55: error: Tactic `decide` proved that the proposition
+  sOK (cone 0) (cone 12) 0 (-450) = true
+is false
+controls/RejectWin.lean:15:76: error: Tactic `decide` proved that the proposition
+  stOK (cone 0) (cone 7) [5, 5, 5, 5, 13, 11, 5, 5, 5] = true
+is false
+controls/RejectWin.lean:17:39: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide (nonEmptyW.length = 157) = true → decide (nonEmptyW.length = 157) = true
+controls/RejectWin.lean:19:42: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide (nonEmptyWall.length = 215) = true → decide (nonEmptyWall.length = 215) = true
+controls/RejectWin.lean:21:48: error: Tactic `decide` failed to reduce
+  @decide (isLin (cone 0) (cone 12) = true) (instDecidableEqBool (isLin (cone 0) (cone 12)) true)
+to `true` or `false`.
+
+Reduction got stuck at
+  match
+    (((fun q => ↑(mA (cone 0) (cone 12) q)) 0 *
+              ((fun q => ↑(mA (cone 0) (cone 12) q)) 4 * (fun q => ↑(mA (cone 0) (cone 12) q)) 8 -
+                (fun q => ↑(mA (cone 0) (cone 12) q)) 5 * (fun q => ↑(mA (cone 0) (cone 12) q)) 7) -
+            (fun q => ↑(mA (cone 0) (cone 12) q)) 1 *
+              ((fun q => ↑(mA (cone 0) (cone 12) q)) 3 * (fun q => ↑(mA (cone 0) (cone 12) q)) 8 -
+                (fun q => ↑(mA (cone 0) (cone 12) q)) 5 * (fun q => ↑(mA (cone 0) (cone 12) q)) 6)).add
+        ((fun q => ↑(mA (cone 0) (cone 12) q)) 2 *
+          ((fun q => ↑(mA (cone 0) (cone 12) q)) 3 * (fun q => ↑(mA (cone 0) (cone 12) q)) 7 -
+            (fun q => ↑(mA (cone 0) (cone 12) q)) 4 * (fun q => ↑(mA (cone 0) (cone 12) q)) 6))).num,
+    ↑0 with
+  | Int.ofNat a, Int.ofNat b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
+  | Int.ofNat a, Int.negSucc a_1 => isFalse ⋯
+  | Int.negSucc a, Int.ofNat a_1 => isFalse ⋯
+  | Int.negSucc a, Int.negSucc b =>
+    match decEq a b with
+    | { decide := true, reflects_decide := h } => isTrue ⋯
+    | { decide := false, reflects_decide := h } => isFalse ⋯
