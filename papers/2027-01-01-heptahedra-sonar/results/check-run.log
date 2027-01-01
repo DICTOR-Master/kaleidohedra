@@ -1,0 +1,27 @@
+OK   even Fejer identity cos^2(2m + 4 sum (m-i)(-1)^i cos 2i psi) = 1 - (-1)^m cos 2m psi, m = 1..24
+OK   odd identity (2m+1) cos + 4 cos^2 sum (m-i+1)(-1)^i cos(2i-1)psi = (-1)^m cos(2m+1)psi, m = 0..24
+OK   O c_4 = pi - 3  (difference 0)
+OK   O c_8 = 19/3 - 2 pi  (difference 0)
+OK   C c_6 = 11/2 - sqrt3 pi  (difference 0)
+OK   T c_6 = 2 pi/sqrt3 - 7/2  (difference 0)
+OK   T c_3 = sqrt3 ln(2 + sqrt3) - 2  (difference 0)
+OK   leading constants 2 sec^2(pi/N) = 8, 4, 8/3 (N = 3, 4, 6)
+OK   Res_{s=3} Z_O = 36/pi**2
+OK   Res_{s=3} Z_T = 33/pi**2
+OK   Res_{s=3} Z_C = 144/pi**2
+OK   Res_{s=3} Z_I = 90/pi**2 + 45
+OK   Res_{s=3} Z_F = 108/pi**2 + 216
+OK   T: the mean (2*261/8 + 135/4)/3 of the two limits (times 1/pi^2) = 33
+OK   Res_{s=2} Z_D: 258 + 420/pi^2 - c = 507/2 + 1707/(4 pi^2) - 24K
+OK   Res_{s=2} of the 12L part: 9/2 - 27/(4 pi^2) is the K-free part of c
+OK   quarter identity: direct count for odd m <= 4003, 0 failures
+OK   quarter identity: Moebius form of q for odd m <= 20001, 0 failures
+OK   S1: #{x < y, (x, y) = 1, x + y = r} = phi(r)/2 for 3 <= r <= 4000 (0 failures)
+OK   T: balls for k = 3..120 (multiples of 3): all exclude 0
+OK   O: balls for k = 4..120 (multiples of 4): all exclude 0
+OK   C: balls for k = 6..120 (multiples of 6): all exclude 0
+OK   I: balls for k = 10..120 (multiples of 10): all exclude 0
+OK   D: balls for k = 6..462 (multiples of 6): all exclude 0
+OK   signs: T, O, C all positive; I all negative
+OK   D: c_k > 0 exactly at k = 12, 30 (k <= 462)
+FINAL ALL OK
