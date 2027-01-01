@@ -13,5 +13,5 @@ R=${PRINT_DIR:-kaleidohedra-papers}
 OUT=DRAFT-octahedron-law.pdf
 rsync -a --delete --exclude '*.pdf' --exclude 'CHECKLIST.md' ./ $H:$R/$D/
 rsync -a ../paper.css ../dicto-logo.png ../print.mjs ../figcheck.mjs $H:$R/
-ssh $H "cd ~/$R && node figcheck.mjs $D && FULL_RES=${FULL_RES:-} LIGHT_DPI=${LIGHT_DPI:-150} node print.mjs $D $OUT \"Which Octahedra Fill Space\" draft"
+ssh $H "cd ~/$R && node figcheck.mjs $D && FULL_RES=${FULL_RES:-} LIGHT_DPI=${LIGHT_DPI:-150} node print.mjs $D $OUT \"The Octahedron Rule\" draft"
 rsync -a $H:$R/$D/$OUT ./
