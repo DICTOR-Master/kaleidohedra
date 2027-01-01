@@ -15,7 +15,7 @@
 #    One rational u per gap; the point is tested against the definition (exact Q_k; sign of M by the rule for a + b sqrt 5).
 #  * A window is non-empty iff some band point passes; that point is printed as an exact witness and re-checked.
 #  * Control per pair: 20 random rational points of the triangle; each sign vector (Q1, Q2, Q3, M) must be one met on a band.
-# Usage: t4a_second_decision.py forms.json FIRST LAST OUT.json
+# Usage: t4a_second_decision_exact.py forms.json FIRST LAST OUT.json
 import sys, json, time, random, math
 from fractions import Fraction as Fr
 import flint

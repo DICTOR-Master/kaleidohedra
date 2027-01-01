@@ -1,6 +1,6 @@
 # Theorem 3 without Pila's theorem: the short proof (1 January 2027)
 
-Replaces the route of XBOUND.md, whose gap at the primes of bad reduction does not arise here. Statement:
+In Lean: `DodAngles/LevelCount`, `XCert`, `XForms`, `XBound`, `XSmall`. Statement:
 for every ε > 0, `X(n) = O_ε(n^{3/2+ε})`; hence `a(n)/n² → 216 + 108/π²`. With Claude (Anthropic).
 Notation and steps (1), (2), (5) as in the paper's proof of Theorem 3. `τ(m)` is the number of divisors of `m`.
 

@@ -1,12 +1,12 @@
 Theorem 4(a): independent second decision of all 2256 windows W(j, i) (1 January 2027; exact, no floats in any decision)
 Programs: scripts/t4a_export_forms.py (forms of the study record, round 15; and the first program's Bernstein certificate per pair, to name the 768),
-          scripts/t4a_second_decision.py (the second decision), scripts/t4a_compare.py (pair-by-pair comparison). First program: r15b.py of the study record,
+          scripts/t4a_second_decision_exact.py (the second decision), scripts/t4a_compare.py (pair-by-pair comparison). First program: r15b.py of the study record,
           its JSON files r15b_0_1128.json (md5 614f64c847f88ecce475e719aaa02855) and r15b_1128_2256.json (md5 365802a2d46a570e4db15ad8681ba3d3).
 Runs (python-flint 0.9.0, sympy not used by the second decision):
 $ t4a_export_forms.py forms forms.json                 -> pairs exported: 2256 (15 s)
 $ t4a_export_forms.py bern 0 1128 bern_0.json          -> {'empty': 384, 'undecided': 666, 'nonempty': 78} (27 s)
 $ t4a_export_forms.py bern 1128 2256 bern_1.json       -> {'nonempty': 78, 'empty': 384, 'undecided': 666} (27 s)
-$ t4a_second_decision.py forms.json 0 2256 second.json (saved as results/t4a_second_decision.json)
+$ t4a_second_decision_exact.py forms.json 0 2256 second.json (saved as results/t4a_second_decision.json)
 pairs 0..2256: non-empty 156, empty 2100; bands 51246; control misses 0; largest per pair (factors, critical roots, slices, bands) (8, 14, 15, 58); time 10.7 s (rerun byte-identical)
 $ t4a_compare.py second.json r15b_0_1128.json r15b_1128_2256.json bern_0.json bern_1.json forms.json
 pairs: second 2256, first 2256, Bernstein 2256

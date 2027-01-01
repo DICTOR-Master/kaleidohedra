@@ -1,4 +1,4 @@
-# Theorem 4(a): pair-by-pair comparison of the second program (t4a_second_decision.py) with the first (r15b.py of the study
+# Theorem 4(a): pair-by-pair comparison of the second program (t4a_second_decision_exact.py) with the first (r15b.py of the study
 # record, its two JSON files; a null witness = empty window) and with the first program's Bernstein certificate (r15a.py, depth 4).
 # Usage: t4a_compare.py second.json r15b_A.json r15b_B.json bern_A.json bern_B.json forms.json
 import sys, json, collections
