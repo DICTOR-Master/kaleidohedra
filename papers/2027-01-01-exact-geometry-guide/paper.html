@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>DICTO Solids: Exact Geometry — Guide</title>
+<link rel="stylesheet" href="../paper.css">
+<style>table { font-size: 8.4pt; max-width: 100%; border-collapse: collapse; margin: 2mm 0 } td,th{padding:1px 4px; vertical-align: top; border-bottom: 0.3pt solid #ccc} th{text-align:left}
+code{font-size:8.4pt} pre{font-size:8pt;background:#f2efe8;padding:5px 7px;border-radius:3px}</style>
+</head><body>
+<img class="watermark" src="../dicto-logo.png" alt="">
+<img class="logo" src="../dicto-logo.png" alt="DICTO">
+<h1>DICTO Solids: Exact Geometry<br><span style="font-size:0.72em;font-weight:normal">A Guide to the Dataset</span></h1>
+<p class="author">DICTO (artist, Osaka, Japan) · dictospheres.com · with Claude Code (Anthropic) · 1 January 2027 · guide to version 9 (20 December 2026)</p>
+
+<p><b>What it is.</b> Exact coordinates of the named polyhedra found or named by DICTO, taken from his published papers and the Kaleidohedra findings archive: 132 solids, 6 packings that fill space and 4 published packings that do not. Every number is exact in a stated real number field (ℚ, ℚ(√2), ℚ(√3), ℚ(√5), ℚ(∛2), ℚ(√2, √5) and fields ℚ(t) of degree 3 to 8 given by a minimal polynomial and an isolating interval), and every file is re-proved from the data alone by the included checker. Licence CC BY-SA 4.0.</p>
+
+<h2>What is in the zip</h2>
+<table>
+<tr><th>path</th><th>what</th></tr>
+<tr><td><code>solids/&lt;name&gt;.json</code></td><td>one solid: exact corners and faces, f-vector, symmetry, exact volume, squared edge lengths, frame, source, published values, checks</td></tr>
+<tr><td><code>solids/&lt;name&gt;.off</code></td><td>the same solid in standard OFF (15 decimals); <code>-unit-volume.off</code>: scaled to volume 1</td></tr>
+<tr><td><code>packings/</code></td><td>published space-fillings: lattice vectors and the cell's pieces, each an exact rotation and translation of a solid</td></tr>
+<tr><td><code>packings-nonfilling/</code></td><td>published packings that leave gaps, with their exact density</td></tr>
+<tr><td><code>index.csv</code></td><td>every named shape, with its D-number, status, paper and DICTO DOI, and whether it is in the dataset</td></tr>
+<tr><td><code>d-numbers.md</code></td><td>the D-number scheme (D1 to D193, as in <i>The DICTOnary of Atoms</i>)</td></tr>
+<tr><td><code>check.py</code></td><td>the standalone checker (Python 3 with SymPy)</td></tr>
+<tr><td><code>build/</code></td><td>the scripts that made the files, their logs and the copied source data</td></tr>
+<tr><td><code>README.md</code>, <code>REPORT.md</code></td><td>full description, every version's additions, and the check report</td></tr>
+</table>
+
+<h2>How to check it</h2>
+<pre>pip install sympy
+python3 check.py        # PASS/FAIL table; exit code 0 only if every check passes</pre>
+<p>For every solid the checker proves, in exact arithmetic: the faces form a closed, consistently wound surface with V − E + F = 2 (or the stated value at a stated pinch corner); every face is exactly planar; the volume is positive and equals the stated value; convex solids are strictly convex; f-vector, edge lengths and symmetry group are as stated; and every value printed in the source paper holds at the paper's scale. For every packing: the pieces' volumes add up to the cell volume and no two pieces overlap (an exact separating plane for every pair that could meet), which together prove that the pieces fill space. Version 9 passes all 2949 checks.</p>
+
+<h2>Frames and units</h2>
+<p>Each solid is given in the frame of the paper it comes from (stated in its <code>scale_note</code>), so that the paper's own numbers can be compared directly. The unit-volume copy, centred on its corners, is for comparing sizes across papers; its scale is a cube root, stored exactly as an expression.</p>
+
+<h2>Version 9</h2>
+<p>Forty-one solids and pieces of D135 to D193: the pieces of finding F21 and of papers #19, #24, #26 and #27, the Julias and Pimentel G11 of #54, the keyed pieces of #56, Maedate and Kuwagata of #85, the Golden OGs, Narcissus and Covenant, Sheriff and Lone-star, the 1:2 and 2:1 truncated octahedra, three fair dice of #111 (Aequus CO-14, ORD-20, OD-20) and GET A and B of #115. Shapes with a number but no closed surface or no exact form in a small field are listed in <code>index.csv</code> without a model file.</p>
+
+<h2>How to cite</h2>
+<p>DICTO, <i>DICTO Solids: Exact Geometry</i>, dataset, DICTO DOI: 10.5281/zenodo.23606967 (concept; always the newest version). Cite the source paper of each solid by its DICTO DOI as well; the list is in <code>README.md</code> and the <code>dicto_doi</code> field of each file.</p>
+</body></html>
