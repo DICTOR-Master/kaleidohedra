@@ -84,3 +84,8 @@ of one of the 24 `LinP`, or (cone `D`, axis `g`) of one of the 12 `PlaneP`; ever
 - 3 Jan 2027: G2 DONE in Lean (GDCls2, standard axioms): `count_eq` (count = axis + wall + listed triples),
   axis keys distinct (`axC_le_one`), bad keys `badK` (three kinds), `good_zero`, **`Rc_le : Rc n ≤ 330 · #badK n`**.
   Left: G3 (#badK n summed over n < N is o(N²)), G4 assembly.
+- 3 Jan 2027: G3 part 1 DONE in Lean (GDBad1, standard axioms): `par_key`; all listed vectors lie in the view plane, so
+  two rays of different walls in one class are either separated (`sepP`) or zeros of the nonzero quadratic form `dq`,
+  hence have reduced pairs in a box of side 405000 (`cert_ww` kernel, `root_le`, `wall_pair`); exceptional keys `K0`
+  (fixed, mirror lines, wall rays in the box; independent of n); **`badK_sub : badK n ⊆ K0 ∪ QK n ∪ WIK n ∪ AIK n`**
+  (same-cone pairs impossible by `crossN_zero`). Left: #QK ≤ Iq (windows), #WIK, #AIK small, G4.
