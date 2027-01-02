@@ -21,5 +21,5 @@ Region I for the swapped data.
 **Theorem 14.2.** `e, e′ > E`: Theorem 14.1 (`card_rays_eps`), `O(N^{2+ε}/E)`; `e, e′ ≤ E`: `25E²` relations with
 `|d| ≤ 6`, each `O(N^{5/3+ε})`; `E = N^{1/9}`: `Σ_{n≤N} I_q(n) = O(N^{17/9+ε}) = o(N²)`.
 
-Lean: `NormBox` DONE (`card_norm_box`, 8b21cbce6). Next `LemmaB1` (data, swap, Region I), `LemmaB2` (Region II),
-`LemmaB3` (assembly, `ε` form), then the links of `X(n)` to tuples (both instances of a pair, `CuspEnt` scaling).
+Lean: `NormBox` DONE (`card_norm_box`, 8b21cbce6); `LemmaB1` (data, swap, Region I), `LemmaB2` (Region II),
+`LemmaB3` (`lemmaB_explicit`), `LemmaBEps` (`lemmaB_eps`: `C(|D|+1)X^{5/3+ε}`) DONE. Next: Theorem 14.2 abstract, then the links of `X(n)` to tuples (both instances of a pair, `CuspEnt` scaling).
