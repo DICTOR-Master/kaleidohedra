@@ -78,3 +78,4 @@ gives `O(N^{5/2+ε})`.
 - `GoldenL.lean` (Lean, standard axioms): `L(n)` of Theorem 5(b) defined; `c′(M) = φ_{1/2}(M) − [3 ∤ M] φ_{1/6}(M)`; `12 L(n)` = quasi-linear + six terms of `𝒯` for `n ≥ 6`; its mixed differences are `o(N²)` on `𝒬₀` and on `𝒬₁` (`L_small_base`, `L_small_shift`).
 - Exact computer check (n ≤ 12) of the arithmetic definitions of `A`, `B`, `L` done before formalising.
 - Left for `GoldenSeparation`: the A and B lattice counts (Lemma 7, Lemma 8(b)–(d)) and the decomposition `X = 12(A+B) + 12L + R_X` with `Σ|R_X| = o(N²)` (Theorem 4(c)–(e), Theorem 5(a)).
+- `Lemma7.lean` (Lean, standard axioms): Lemma 7(i) for the maps `A`, `B`: content of `Mt` divides `det M` (9, 18) by the adjugate identities; `N(S,S′) = 0` unless `S < 3S′, S′ < 6S` (A) or `5S < 18S′, S′ < 6S` (B); `N ≤ 30 min(S,S′)` (A), `≤ 70 min(S,S′)` (B). (The paper's sharper content `g ∈ {1,3}` for A is not needed.)
