@@ -43,3 +43,7 @@ U1 quadratic-pair links `≤ Icount` ⇒ part 1; U2 conics; U3 walls; U4 fixed r
 - L3 DONE (GDChild): `count_ge` (the count of a key ≥ its listed middle-cone triples + its axis vectors), **`X_children`**:
   `X(n) = #C + Σ_k (c_k − 1 − #C_k)` for any children set `C ⊆ IT n` whose members each share their key with a listed
   triple outside `C` or an axis vector; `card_le_X`.
+- L2 (linear) DONE (GDLow1-3, GDLinP): `rep` (listed multiple of a present ray), `key_kmul`, `key_golden`; `LinP`
+  (a position: half cone `H`, cone `C`, full cone `D`, map, exchanges, golden identity); **`LinP.facts`**: each triple
+  counted by `A(n)` (`B(n)`) gives a child in the half-cone block and a listed triple of `D` with the same key;
+  **`LinP.inj`**; `Acnt_eq`, `Bcnt_eq` (`A(n) = #Afin`); the 24 positions `lp_j_i`, `linPs` (generated).
