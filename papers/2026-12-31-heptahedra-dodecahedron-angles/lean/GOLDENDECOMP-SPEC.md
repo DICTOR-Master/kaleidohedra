@@ -74,3 +74,5 @@ of one of the 24 `LinP`, or (cone `D`, axis `g`) of one of the 12 `PlaneP`; ever
   reg/mid 48 conic + 36 linear (partner `∥ R′(p, q)`, content `| Δ`, level form not `∝ (p+q)²`, resp. `(p+q)`: `O(τ²)`),
   axis 36 conic (level `≥ (p+q)²`: `O(τ·√n)`), axis 12 plane (good).
 * G4 sum: every part but `Iq` is `O(n^{1/2+ε})` pointwise, so `Σ R′ = o(N²)` with `small_Iq`.
+- G1 DONE (GDCls1): `IT_edot` (listed triples off the special plane), `fiber` (integer version of `one_cone`),
+  `same_tet`, `prop_eq`, `card_tet_le` (≤ 5 per cone), `wall_inj`, **`count_le`: every class has ≤ 330 members**.
