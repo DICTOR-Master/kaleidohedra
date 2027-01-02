@@ -95,3 +95,22 @@ gives `O(N^{5/2+ε})`.
 - **Lemma 8 on `𝒬₀`, tools DONE in Lean** (`Lemma8Base`, `Lemma8Base2`): a term cancels when its period is prime to `p` or `p′`; otherwise its weights are `≥ 0` (two forms) or it vanishes (one form). `lemma8c0`: `Δ_{Z_{ii}}(𝒬₀) = o(N²)`; `lemma8b0_lower`: `Δ_{Z_{ij}}(𝒬₀) ≥ Σ(chosen survivor terms) − A(N+1)²/(⌊√N⌋+1)`. Next: the construction in the survivors (`BaseCons`) and the choice of `e₀, e₀′`.
 - **`A` on `𝒬₀`, the lower bound, DONE in Lean** (`BaseCons`, `BaseChoice`, `BaseA`; standard axioms, no sorry): the construction of Section 7 inside the survivor terms (`good_phi`, `good_count`), the cofactors `e₀ = pa`, `e₀′ = p′q` with `gcd(e₀, 3e₀′) = 1`, `3.4 < e₀/e₀′ < 5.6` (`exists_e0`), the progression `n ≡ 0 (e₀)`, `n ≡ e₀′ − 1 (3e₀′)` (`good_levels`, `prog_facts`), `Δ_{Z_{01}}(𝒬₀) ≥ c N²` (`Z01_base`) and `A_base`: `Δ_A(N; 𝒬₀) ≥ c₀ N²` for large `N`, under `QSide` (primes `p ≠ p′ > 3`, residues `u`, `u′` where no form vanishes).
 - **`GoldenSeparation` PROVED in Lean from the decomposition of `X(n)`** (`BBase`, `GoldenSep`; standard axioms, no sorry; 2 January 2027). `B_base_lower`: `Δ_B(𝒬₀) ≥ −o(N²)`. `GoldenDecomp`: `∃ R, X(n) = 12(A(n) + B(n)) + 12 L(n) + R(n)` for all `n` with `Σ_{n<N} |R(n)| = o(N²)` (paper, Theorem 4(c)–(e) with Theorem 5). `goldenSeparation_of_decomp : GoldenDecomp → GoldenSeparation` and `not_inT_of_decomp : GoldenDecomp → ¬ InT aq`. Lemmas 7 and 8 of the paper are now all in Lean, for both golden maps and both quadruples; Theorem 1 rests on `GoldenDecomp` alone.
+
+## Plan for `GoldenDecomp` (2 January 2027)
+
+`GoldenDecomp` asks `Σ_{n<N} |X − 12(A+B) − 12L| = o(N²)`. By Theorem 4(c) the remainder is
+`12(1 + C + D + E + S1 + S4a + S4b + Q1..Q4) + w + I_q − κ`, with `0 ≤ κ ≤ C(I_q + n^{1/2+ε})` (Theorem 4(d)).
+Already in Lean and reusable: `X = Σ_classes (c − 1)` (`Identity.X_eq_sum`), the windows and wall positions
+(Theorem 4(a), (b)), the divisor bound `τ(m)^k ≤ C m` (`XSmall.tau_cube`), Lemma 7(i) for `A`, `B`.
+
+1. **Link reduction** (combinatorial): `|X − Σ_families| ≤ κ`-type bound from `X_eq_sum`, with the families
+   as designated links.
+2. **Walls, corners, conics** `C, D, E, S, Q, w`: `O(n^{1/2+ε})` per shell (divisor bound; Table 2 parametrisations).
+3. **`I_q`**: `Σ_{n≤N} I_q(n) = o(N²)`. **The one step whose proof is only sketched in the paper** (Theorem 5(a),
+   "details: study record"); a complete written proof must come before the Lean. Numbers (study record, round 6):
+   `Σ_{n≤N} I_q(n) / N² = 4.5, 4.6, 4.8, 4.6` at `N = 10, 20, 30, 40` and `2.2` at `N = 320`: falling, as `o(N²)` needs,
+   but not yet a proof. Route: a link counted at shell `n` has `s·e, s′·e′` among the five numbers; cofactors `e > N^{1/2+δ}`
+   contribute `O(N^{2−δ′})` by the divisor bound; for small `e`, `n` is eliminated and the partner condition
+   `s′(t) | α s(t) e + β` with `s′ = Q(t)/g(t)` needs the distribution of the content `g(t)`, governed by the norm
+   `X(t)² − 5Y(t)²` in `ℤ[√5]` (round 7).
+4. Assembly.
