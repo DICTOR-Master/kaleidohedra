@@ -24,28 +24,28 @@ lemma inPlane_cone {T : Tet} (h : InPlane (corners T).1 ∧ InPlane (corners T).
   rw [zv3_lin]; exact inPlane_lin h _ _ _
 
 /-- The per-pair facts: `CuspEnt` identities for both sides, the special forms and the plane. -/
-structure PairGeo (d : PairData) (Tj Ti : Tet) (Dj Di : ℤ) : Prop where
+structure PairGeo (d : PairData) (Wj Wi : C3) (Dj Di : ℤ) : Prop where
   hDj : Dj ≠ 0
   hDi : Di ≠ 0
-  hx0 : ∀ x y, d.xs (thC (corners Tj) (planeV x y)) (thC (corners Ti) (planeV x y)) 0 =
-    Dj * (TC (corners Tj) (planeV x y)).1
-  hx1 : ∀ x y, d.xs (thC (corners Tj) (planeV x y)) (thC (corners Ti) (planeV x y)) 1 =
-    Dj * (TC (corners Tj) (planeV x y)).2.1
-  hx2 : ∀ x y, d.xs (thC (corners Tj) (planeV x y)) (thC (corners Ti) (planeV x y)) 2 =
-    Dj * (TC (corners Tj) (planeV x y)).2.2
-  hy0 : ∀ x y, d.ys (thC (corners Tj) (planeV x y)) (thC (corners Ti) (planeV x y)) 0 =
-    Di * (TC (corners Ti) (planeV x y)).1
-  hy1 : ∀ x y, d.ys (thC (corners Tj) (planeV x y)) (thC (corners Ti) (planeV x y)) 1 =
-    Di * (TC (corners Ti) (planeV x y)).2.1
-  hy2 : ∀ x y, d.ys (thC (corners Tj) (planeV x y)) (thC (corners Ti) (planeV x y)) 2 =
-    Di * (TC (corners Ti) (planeV x y)).2.2
-  hmj : ∀ t : ℕ × ℕ × ℕ, pos3 t → dot ((t.1 : ℤ), (t.2.1 : ℤ), (t.2.2 : ℤ)) (mP (corners Tj)) ≠ 0
-  hmi : ∀ t : ℕ × ℕ × ℕ, pos3 t → dot ((t.1 : ℤ), (t.2.1 : ℤ), (t.2.2 : ℤ)) (mP (corners Ti)) ≠ 0
-  hpj : InPlane (corners Tj).1 ∧ InPlane (corners Tj).2.1 ∧ InPlane (corners Tj).2.2
+  hx0 : ∀ x y, d.xs (thC Wj (planeV x y)) (thC Wi (planeV x y)) 0 =
+    Dj * (TC Wj (planeV x y)).1
+  hx1 : ∀ x y, d.xs (thC Wj (planeV x y)) (thC Wi (planeV x y)) 1 =
+    Dj * (TC Wj (planeV x y)).2.1
+  hx2 : ∀ x y, d.xs (thC Wj (planeV x y)) (thC Wi (planeV x y)) 2 =
+    Dj * (TC Wj (planeV x y)).2.2
+  hy0 : ∀ x y, d.ys (thC Wj (planeV x y)) (thC Wi (planeV x y)) 0 =
+    Di * (TC Wi (planeV x y)).1
+  hy1 : ∀ x y, d.ys (thC Wj (planeV x y)) (thC Wi (planeV x y)) 1 =
+    Di * (TC Wi (planeV x y)).2.1
+  hy2 : ∀ x y, d.ys (thC Wj (planeV x y)) (thC Wi (planeV x y)) 2 =
+    Di * (TC Wi (planeV x y)).2.2
+  hmj : ∀ t : ℕ × ℕ × ℕ, pos3 t → dot ((t.1 : ℤ), (t.2.1 : ℤ), (t.2.2 : ℤ)) (mP Wj) ≠ 0
+  hmi : ∀ t : ℕ × ℕ × ℕ, pos3 t → dot ((t.1 : ℤ), (t.2.1 : ℤ), (t.2.2 : ℤ)) (mP Wi) ≠ 0
+  hpj : InPlane Wj.1 ∧ InPlane Wj.2.1 ∧ InPlane Wj.2.2
 
 /-- **The geometric link.** -/
-theorem link_ray {d : PairData} {Tj Ti : Tet} {Dj Di : ℤ} (G : PairGeo d Tj Ti Dj Di)
-    {t u : ℕ × ℕ × ℕ} (ht : pos3 t) (hu : pos3 u) (htp : Prim t) (hup : Prim u)
+theorem link_ray {d : PairData} {Wj Wi : C3} {Dj Di : ℤ} (G : PairGeo d Wj Wi Dj Di) {Tj Ti : Tet}
+    (hj : corners Tj = Wj) (hi : corners Ti = Wi) {t u : ℕ × ℕ × ℕ} (ht : pos3 t) (hu : pos3 u) (htp : Prim t) (hup : Prim u)
     (hsd : sameDir (lin3n Tj t) (lin3n Ti u)) :
     ∃ A A' : ZPhi, IsCoprime A A' ∧ A ≠ 0 ∧ A' ≠ 0 ∧
       Open3 (d.xs A A' 0) (d.xs A A' 1) (d.xs A A' 2) ∧ Open3 (d.ys A A' 0) (d.ys A A' 1) (d.ys A A' 2) ∧
@@ -54,6 +54,7 @@ theorem link_ray {d : PairData} {Tj Ti : Tet} {Dj Di : ℤ} (G : PairGeo d Tj Ti
       ((u.1 + u.2.1 + u.2.2 : ℕ) : ℤ) * ((Int.gcd (d.ys A A' 0) (Int.gcd (d.ys A A' 1) (d.ys A A' 2)) : ℕ) : ℤ) =
         |d.ys A A' 0 + d.ys A A' 1 + d.ys A A' 2| ∧
       PairData.ray (d.xs A A' 0) (d.xs A A' 1) (d.xs A A' 2) = t := by
+  subst hj hi
   obtain ⟨P, hP⟩ : ∃ P, P = zv3 (lin3n Tj t) := ⟨_, rfl⟩
   obtain ⟨R, hR⟩ : ∃ R, R = zv3 (lin3n Ti u) := ⟨_, rfl⟩
   obtain ⟨cj, hcj⟩ : ∃ c, c = dot ((t.1 : ℤ), (t.2.1 : ℤ), (t.2.2 : ℤ)) (mP (corners Tj)) := ⟨_, rfl⟩
@@ -149,5 +150,23 @@ theorem link_ray {d : PairData} {Tj Ti : Tet} {Dj Di : ℤ} (G : PairGeo d Tj Ti
   · rw [hl0, hl1, hl2, g1, s1]; ring
   · rw [hl0', hl1', hl2', g2, s2]; ring
   · rw [hl0, hl1, hl2]; exact r1
+
+lemma dot_ne_pos {a b c : ℤ} (ha : 0 ≤ a) (hb : 0 ≤ b) (hc : 0 ≤ c) (h : 0 < a + b + c)
+    (t : ℕ × ℕ × ℕ) (ht : pos3 t) : dot ((t.1 : ℤ), (t.2.1 : ℤ), (t.2.2 : ℤ)) (a, b, c) ≠ 0 := by
+  obtain ⟨h1, h2, h3⟩ := ht
+  simp only [dot]
+  have e1 : (1 : ℤ) ≤ t.1 := by exact_mod_cast h1
+  have e2 : (1 : ℤ) ≤ t.2.1 := by exact_mod_cast h2
+  have e3 : (1 : ℤ) ≤ t.2.2 := by exact_mod_cast h3
+  nlinarith
+
+lemma dot_ne_neg {a b c : ℤ} (ha : a ≤ 0) (hb : b ≤ 0) (hc : c ≤ 0) (h : a + b + c < 0)
+    (t : ℕ × ℕ × ℕ) (ht : pos3 t) : dot ((t.1 : ℤ), (t.2.1 : ℤ), (t.2.2 : ℤ)) (a, b, c) ≠ 0 := by
+  obtain ⟨h1, h2, h3⟩ := ht
+  simp only [dot]
+  have e1 : (1 : ℤ) ≤ t.1 := by exact_mod_cast h1
+  have e2 : (1 : ℤ) ≤ t.2.1 := by exact_mod_cast h2
+  have e3 : (1 : ℤ) ≤ t.2.2 := by exact_mod_cast h3
+  nlinarith
 
 end DodAngles.Cusp
