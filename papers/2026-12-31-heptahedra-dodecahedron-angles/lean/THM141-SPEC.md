@@ -42,3 +42,10 @@ inverse with denominator `K₀`, and the certificate facts), the count as `card 
 the box of size `X` satisfying (1) and (2)·M with (3) number at most `3·τ·|H(X)|` (`τ` bounds the divisor counts up to
 `|n| + X`; `card_H`: `|H(X)| ≤ Σ_{a≤X} 2⌊X/a⌋`); helpers `card_roots_le_two`, `card_fac`, `card_fac'`, `fiber_p2`.
 Standard axioms, no sorry.
+
+**Progress (2).** Steps 1 to 4 DONE in Lean for abstract pair data: `Thm141Core` (content `content_pair`,
+`rcont_dvd_entry`; sizes `open3_abs_le`, `lin_bound`), `Thm141Link` (`Side`, `PairData`, `PairData.Cert`;
+`link_mem`: a link gives a tuple of `Sall` whose image under `G` is its ray; `card_rays_le`: **Theorem 14.1 for one
+side with explicit constants**, the rays number at most `|params|·3τ·|H(Cs)|`). Left: the 108 instances (certificates
+of `PairData.Cert` from the pair literals), the `ε` form (`τ ≤ C_ε X^ε`, `|H(X)| ≤ 2X(1 + log X)`), and the link from
+the geometric rays of `X(n)` to classes `(A, A′)`.
