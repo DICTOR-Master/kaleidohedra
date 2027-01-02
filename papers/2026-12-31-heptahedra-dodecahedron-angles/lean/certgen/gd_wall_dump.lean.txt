@@ -1,0 +1,16 @@
+import DodAngles.GDBad2
+open DodAngles DodAngles.GDec HeptaAngles HeptaFormula HeptaFormula.Dod
+
+def sepWT (g : ZV × ZV) (T : Tet) : Bool := (cands [g.1, g.2, T.1, T.2.1, T.2.2]).any (fun w =>
+  zNN (zvDot g.1 w) && zNN (zvDot g.2 w) && (zpPos (zvDot g.1 w) || zpPos (zvDot g.2 w)) &&
+    zNP (zvDot T.1 w) && zNP (zvDot T.2.1 w) && zNP (zvDot T.2.2 w))
+
+def rowS (g : ZV × ZV) (T : Tet) : List ℤ :=
+  [T.1, T.2.1, T.2.2].flatMap (fun c => [(sA c g.1).1, (sA c g.1).2, (sA c g.2).1, (sA c g.2).2])
+
+#eval IO.println (toString ((wallsAll.length, CT.length, axisG.length, regG.length, midG.length)))
+#eval IO.println (String.intercalate "\n" ((List.range wallsAll.length).flatMap (fun gi =>
+  (List.range CT.length).map (fun ti =>
+    let g := wallsAll.getD gi (zvZero, zvZero)
+    let T := CT.getD ti (zvZero, zvZero, zvZero)
+    toString gi ++ " " ++ toString ti ++ " " ++ toString (sepWT g T) ++ " " ++ toString (rowS g T)))))

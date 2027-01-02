@@ -92,3 +92,7 @@ of one of the 24 `LinP`, or (cone `D`, axis `g`) of one of the 12 `PlaneP`; ever
 - 3 Jan 2027: G3 part 2 DONE in Lean (GDBad2, standard axioms): covering cones = window cones (half cones with two
   corners exchanged; `cert_idx`, kernel); linear window pairs are linked (`cert_lin_window`, kernel); **`QK_sub`:
   QK n \ K0 ⊆ QKset n** and **`card_QKset`: #QKset n ≤ Iq n** (Theorem 4(a) windows + presence). Left: #WIK, #AIK, G4.
+- 3 Jan 2027: G3 part 3 DONE in Lean (GDWall1-3 + GDWallData, standard axioms): one certificate per wall/axis position
+  (3456, kernel `cert_pc`; generator certgen/gd_wall_certs.py from the Lean export certgen/gd_wall_dump.lean.txt):
+  separation, sign-empty, axis plane, Bezout count, axis conic. **`card_WIK`**: #WIK n ≤ Σ 4·τ(l·Δ) over walls, cones,
+  present m, level forms, l | lf; **`card_AIK`**: #AIK n ≤ Σ 4(√d+1) over d | l·Δ. Left: G4 (sum over shells).
