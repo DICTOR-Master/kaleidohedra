@@ -1,1351 +1,1353 @@
 {
-  "rule": "DICTO 2026-11-12: drip-feed papers to aiXiv, oldest first, label (a) ai-assisted unless flagged; one a day; title search on aiXiv before each; dry run first; a paper whose check asks for changes is held and the changes brought to DICTO | DICTO 12 Nov: \"lets aim for derived as much as possible\": default label ai-derived wherever accurate (the result was posed by DICTO - his construction, question or conjecture - and the proof or exact computation was supplied by Claude); a paper whose main result Claude found unprompted keeps ai-assisted (or ai-discovered); decided per paper from its own credit lines when its packet is built, and said in the slot line. | Comments format (12 Nov): \"Zenodo 10.5281/zenodo.<version id> · https://doi.org/10.5281/zenodo.<version id> · Paper #N of DICTO's series; Version V of Zenodo concept record https://doi.org/10.5281/zenodo.<concept> (this PDF is identical to that version). Licence CC BY-SA 4.0.\" (aiXiv shows native papers without a preprint tag; the tag is only for papers it imports)",
-  "already_on_aixiv": {
-    "49": "2610.02230",
-    "84": "2611.00010",
-    "102": "2611.01038",
-    "105": "2611.01160",
-    "107": "2611.01162",
-    "108": "2611.01163"
+ "rule": "DICTO 2026-11-12: drip-feed papers to aiXiv, oldest first, label (a) ai-assisted unless flagged; one a day; title search on aiXiv before each; dry run first; a paper whose check asks for changes is held and the changes brought to DICTO | DICTO 12 Nov: \"lets aim for derived as much as possible\": default label ai-derived wherever accurate (the result was posed by DICTO - his construction, question or conjecture - and the proof or exact computation was supplied by Claude); a paper whose main result Claude found unprompted keeps ai-assisted (or ai-discovered); decided per paper from its own credit lines when its packet is built, and said in the slot line. | Comments format (12 Nov): \"Zenodo 10.5281/zenodo.<version id> · https://doi.org/10.5281/zenodo.<version id> · Paper #N of DICTO's series; Version V of Zenodo concept record https://doi.org/10.5281/zenodo.<concept> (this PDF is identical to that version). Licence CC BY-SA 4.0.\" (aiXiv shows native papers without a preprint tag; the tag is only for papers it imports)",
+ "already_on_aixiv": {
+  "49": "2610.02230",
+  "84": "2611.00010",
+  "102": "2611.01038",
+  "105": "2611.01160",
+  "107": "2611.01162",
+  "108": "2611.01163"
+ },
+ "held": {
+  "58": "series overview of #40-#57 (a review; aiXiv check wants a new contribution)",
+  "83": "knitted fabric design, not mathematics",
+  "19": "book record",
+  "20": "book record",
+  "27": "book record"
+ },
+ "queue": [
+  {
+   "n": "131",
+   "title": "Four Cells Build Every Ice Stacking",
+   "zenodo": "10.5281/zenodo.24962889",
+   "tier": "lean",
+   "categories": "['math.MG', 'cond-mat.mtrl-sci']",
+   "label": "ai-derived",
+   "flag": "released 8 Dec",
+   "status": "submitted",
+   "aixiv": "2612.02955",
+   "date": "2026-12-09 09:30"
   },
-  "held": {
-    "58": "series overview of #40-#57 (a review; aiXiv check wants a new contribution)",
-    "83": "knitted fabric design, not mathematics",
-    "19": "book record",
-    "20": "book record",
-    "27": "book record"
+  {
+   "n": "130",
+   "title": "DICTO Heptahedra in Every Lattice Cell",
+   "zenodo": "10.5281/zenodo.24962887",
+   "tier": "lean",
+   "categories": "['math.MG']",
+   "label": "ai-derived",
+   "flag": "released 8 Dec",
+   "status": "submitted",
+   "aixiv": "2612.03225",
+   "date": "2026-12-10 09:30"
   },
-  "queue": [
-    {
-      "n": "131",
-      "title": "Four Cells Build Every Ice Stacking",
-      "zenodo": "10.5281/zenodo.24962889",
-      "tier": "lean",
-      "categories": "['math.MG', 'cond-mat.mtrl-sci']",
-      "label": "ai-derived",
-      "flag": "released 8 Dec",
-      "status": "submitted",
-      "aixiv": "2612.02955",
-      "date": "2026-12-09 09:30"
-    },
-    {
-      "n": "130",
-      "title": "DICTO Heptahedra in Every Lattice Cell",
-      "zenodo": "10.5281/zenodo.24962887",
-      "tier": "lean",
-      "categories": "['math.MG']",
-      "label": "ai-derived",
-      "flag": "released 8 Dec",
-      "status": "submitted",
-      "aixiv": "2612.03225",
-      "date": "2026-12-10 09:30"
-    },
-    {
-      "n": "132",
-      "title": "Frustruus",
-      "zenodo": "10.5281/zenodo.24972605",
-      "tier": "1",
-      "categories": "['math.MG', 'cond-mat.mtrl-sci']",
-      "label": "ai-derived",
-      "flag": "released 8 Dec",
-      "status": "submitted",
-      "aixiv": "2612.04112",
-      "date": "2026-12-13 09:30"
-    },
-    {
-      "n": "133",
-      "title": "A Key for the Close-Packed Stackings",
-      "zenodo": "10.5281/zenodo.24973586",
-      "tier": "lean",
-      "categories": "['math.MG', 'cond-mat.mtrl-sci']",
-      "label": "ai-derived",
-      "flag": "released 8 Dec",
-      "status": "submitted",
-      "aixiv": "2612.03512",
-      "date": "2026-12-11 09:30"
-    },
-    {
-      "n": "134",
-      "title": "Goldberg's Space-Fillers Revisited: Part II",
-      "zenodo": "10.5281/zenodo.24992921",
-      "tier": "lean",
-      "categories": "['math.MG']",
-      "label": "ai-derived",
-      "flag": "released 9 Dec",
-      "status": "submitted",
-      "aixiv": "2612.03874",
-      "date": "2026-12-12 09:30"
-    },
-    {
-      "n": "127",
-      "title": "One Piece in Every Diamond Stacking",
-      "zenodo": "10.5281/zenodo.24816786",
-      "tier": "lean",
-      "categories": "['math.MG']",
-      "label": "ai-derived",
-      "flag": "DICTO 6 Dec: next #127, #129",
-      "status": "submitted",
-      "aixiv": "2612.02569",
-      "date": "2026-12-08 08:54"
-    },
-    {
-      "n": "129",
-      "title": "Goldberg's Space-Fillers Revisited: Part I",
-      "zenodo": "10.5281/zenodo.24885696",
-      "tier": "lean",
-      "categories": "['math.MG']",
-      "label": "ai-derived",
-      "flag": "DICTO 6 Dec: next #127, #129",
-      "status": "submitted",
-      "aixiv": "2612.02572",
-      "date": "2026-12-08 09:30"
-    },
-    {
-      "n": "126",
-      "title": "The DICTO Heptahedra: Every Tetrahedron Cut at Three Corners by a Third Fills Space. One Piece for Each Solid, from the Platonic to the Archimedean Solids",
-      "zenodo": "10.5281/zenodo.24698637",
-      "tier": "lean",
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "submitted",
-      "aixiv": "2612.02302",
-      "date": "2026-12-06 21:15"
-    },
-    {
-      "n": "113",
-      "title": "The Dehn Canon: Hilbert's Third Problem, Machine-Checked — From the solids up, deciding every pair of the canon",
-      "zenodo": "24383552",
-      "tier": 1,
-      "categories": [
-        "math.MG",
-        "cs.LO"
-      ],
-      "label": "ai-derived",
-      "flag": "DICTO 25 Nov: 'start', Lean papers first",
-      "status": "submitted",
-      "aixiv": "2611.02777",
-      "date": "2026-11-25 10:09"
-    },
-    {
-      "n": "115",
-      "title": "Ten Faces in Every Zone: Grünbaum's Question at k = 10",
-      "zenodo": "24389006",
-      "tier": 1,
-      "categories": [
-        "math.MG",
-        "cs.LO"
-      ],
-      "label": "ai-derived",
-      "flag": "DICTO 26 Nov: Lean verified first",
-      "status": "submitted",
-      "aixiv": "2611.02950",
-      "date": "2026-11-26 04:01"
-    },
-    {
-      "n": "37",
-      "title": "The DICTO Ogdoecontahedron on the Octet Truss",
-      "zenodo": "23457016",
-      "tier": 1,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "submitted",
-      "aixiv": "2611.01166",
-      "date": "2026-11-12 06:47",
-      "relabelled": "2026-11-12 PATCH ai-assisted -> ai-derived (DICTO)"
-    },
-    {
-      "n": "39",
-      "title": "The DICTO OG Family",
-      "zenodo": "23488944",
-      "tier": 1,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "submitted",
-      "aixiv": "2611.01167",
-      "date": "2026-11-12 08:11",
-      "relabelled": "2026-11-12 PATCH ai-assisted -> ai-derived (DICTO)"
-    },
-    {
-      "n": "41",
-      "title": "The DICTO Jewel",
-      "zenodo": "23496353",
-      "tier": 1,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "submitted",
-      "aixiv": "2612.06102",
-      "date": "2026-12-17 09:30"
-    },
-    {
-      "n": "42",
-      "title": "The DICTO Sunstar",
-      "zenodo": "23497702",
-      "tier": 1,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "submitted",
-      "aixiv": "2612.06625",
-      "date": "2026-12-18 09:30"
-    },
-    {
-      "n": "43",
-      "title": "DICTO Kyushindo Cores",
-      "zenodo": "24153218",
-      "tier": 1,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "DICTO 2026-11-12: \"yes set it to ai-derived\" (construction and questions his; Theorem 4 proof and Theorem 5 certificate by Claude)",
-      "status": "queued",
-      "note": "submit only after #43 v3 is on Zenodo (clean rerun og-certified-40-clean, then release)",
-      "note_v3": "v3 published 12 Nov 2026 (Zenodo 24153218); hold lifted"
-    },
-    {
-      "n": "44",
-      "title": "Aristotle's Pyramid",
-      "zenodo": "23529497",
-      "tier": 1,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "submitted",
-      "aixiv": "2612.07102",
-      "date": "2026-12-19 09:30"
-    },
-    {
-      "n": "45",
-      "title": "The Reuleaux Platonic Solids",
-      "zenodo": "23529499",
-      "tier": 1,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "submitted",
-      "aixiv": "2612.07479",
-      "date": "2026-12-20 09:30"
-    },
-    {
-      "n": "47",
-      "title": "Every Mix of the Platonic Solids Fills Space",
-      "zenodo": "23551326",
-      "tier": 1,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "submitted",
-      "aixiv": "2612.07845",
-      "date": "2026-12-21 09:30"
-    },
-    {
-      "n": "48",
-      "title": "The Golden Split",
-      "zenodo": "23596362",
-      "tier": 1,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "50",
-      "title": "One Move Each",
-      "zenodo": "23606894",
-      "tier": 1,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "51",
-      "title": "The Delian Bond",
-      "zenodo": "23606828",
-      "tier": 1,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "52",
-      "title": "The Web of Bonds",
-      "zenodo": "23629252",
-      "tier": 1,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "53",
-      "title": "The Global Web of Bonds",
-      "zenodo": "23631140",
-      "tier": 1,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "54",
-      "title": "One Turn Is a Gnomon",
-      "zenodo": "23633365",
-      "tier": 1,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "55",
-      "title": "David and Goliath",
-      "zenodo": "23632358",
-      "tier": 1,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "56",
-      "title": "Sonsam and Lahdeli",
-      "zenodo": "23635823",
-      "tier": 1,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "57",
-      "title": "The Rule of Halves",
-      "zenodo": "23647898",
-      "tier": 1,
-      "categories": [
-        "math.CO"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "61",
-      "title": "The Swap Rule",
-      "zenodo": "23682596",
-      "tier": 1,
-      "categories": [
-        "math.CO"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "62",
-      "title": "Shadows of the Fourth Dimension",
-      "zenodo": "23687223",
-      "tier": 1,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "63",
-      "title": "The White Queen 600-cell",
-      "zenodo": "23690856",
-      "tier": 1,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "64",
-      "title": "The Swap Rule in Crystals",
-      "zenodo": "23709753",
-      "tier": 1,
-      "categories": [
-        "math.CO"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "65",
-      "title": "The Red Queen 120-cell",
-      "zenodo": "23716140",
-      "tier": 1,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued",
-      "palomar": "PALOMAR-2026-12-20-000044",
-      "lean_repo": "https://github.com/DICTOR-Master/white-red-queens-lean"
-    },
-    {
-      "n": "66",
-      "title": "The Focus",
-      "zenodo": "23717687",
-      "tier": 1,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "67",
-      "title": "Random Stackings and Stacking Faults",
-      "zenodo": "23718636",
-      "tier": 1,
-      "categories": [
-        "math.CO"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "68",
-      "title": "Real Polytypes and the Hexagonality Law",
-      "zenodo": "23719275",
-      "tier": 1,
-      "categories": [
-        "math.CO",
-        "cond-mat.stat-mech"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "69",
-      "title": "The Hexagonality Law and the Fibonacci Stacking",
-      "zenodo": "23721038",
-      "tier": 1,
-      "categories": [
-        "math.CO"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "75",
-      "title": "HexOct: Two Tiles for Every Stacking",
-      "zenodo": "23737639",
-      "tier": 1,
-      "categories": [
-        "math.CO"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "76",
-      "title": "Between the Queens",
-      "zenodo": "23780068",
-      "tier": 1,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "77",
-      "title": "Face to Face: A New Law of Aristotle's Pyramids",
-      "zenodo": "23779962",
-      "tier": 1,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "78",
-      "title": "The Truncated Icosahedron Star (TI Star)",
-      "zenodo": "23782577",
-      "tier": 1,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "79",
-      "title": "Star Cores of DICTO's Solids",
-      "zenodo": "23822905",
-      "tier": 1,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "80",
-      "title": "The Gains of DICTO's Growth Rule",
-      "zenodo": "23822907",
-      "tier": 1,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "81",
-      "title": "Core Cycles: when the cores of DICTO's star chains alternate",
-      "zenodo": "23846772",
-      "tier": 1,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "85",
-      "title": "Eccentric Pieces",
-      "zenodo": "23850490",
-      "tier": 1,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "86",
-      "title": "The HexOct Family",
-      "zenodo": "23896076",
-      "tier": 1,
-      "categories": [
-        "math.CO"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "87",
-      "title": "DICTO Vacuus Solids",
-      "zenodo": "23896015",
-      "tier": 1,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "88",
-      "title": "Every Platonic Solid Has Exactly Two Golden Cuts",
-      "zenodo": "23896439",
-      "tier": 1,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "89",
-      "title": "All Five Golden Pairs Are Slices of Four-Dimensional Solids",
-      "zenodo": "23917931",
-      "tier": 1,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "90",
-      "title": "Golden on the Octahedron, Silver on the Cube: Six Dimensions and the Golden Cut Cubes",
-      "zenodo": "23931136",
-      "tier": 1,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "91",
-      "title": "Four-Dimensional Solids Whose Every Cell Is a Golden Cut",
-      "zenodo": "23931389",
-      "tier": 1,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "92",
-      "title": "Aristotle's Pyramid in Layers",
-      "zenodo": "23931608",
-      "tier": 1,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "93",
-      "title": "One Double Pyramid, Two Splits",
-      "zenodo": "23933666",
-      "tier": 1,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "94",
-      "title": "The Silent Golden Station",
-      "zenodo": "23934349",
-      "tier": 1,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "95",
-      "title": "Pentagons for the Kites",
-      "zenodo": "23968270",
-      "tier": 1,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "97",
-      "title": "Narcissus Keyed",
-      "zenodo": "24005567",
-      "tier": 1,
-      "categories": [
-        "math.CO"
-      ],
-      "label": "ai-assisted",
-      "flag": "the Kari key design was worked out by Claude: ai-derived may fit better",
-      "status": "queued"
-    },
-    {
-      "n": "98",
-      "title": "Narcissus and Covenant",
-      "zenodo": "24005929",
-      "tier": 1,
-      "categories": [
-        "math.CO"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "99",
-      "title": "Plato's Five in the Octet",
-      "zenodo": "24012439",
-      "tier": 1,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "100",
-      "title": "The Dehn Test Picks the Lone Tilers",
-      "zenodo": "24030326",
-      "tier": 1,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "101",
-      "title": "Held by Shape Alone",
-      "zenodo": "24030328",
-      "tier": 1,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued",
-      "palomar": "PALOMAR-2026-12-21-000076",
-      "lean_repo": "https://github.com/DICTOR-Master/held-by-shape-lean"
-    },
-    {
-      "n": "103",
-      "title": "The DICTO Yantra: Unique and Traditional, Exact but Not Constructible",
-      "zenodo": "24052633",
-      "tier": 1,
-      "categories": [
-        "math.MG",
-        "cs.LO"
-      ],
-      "label": "ai-derived",
-      "flag": "DICTO 27 Nov: resume, #103 first (Lean verified); label ai-derived ('derived as much as possible', 12 Nov)",
-      "status": "submitted",
-      "aixiv": "2611.03165",
-      "date": "2026-11-27 20:03"
-    },
-    {
-      "n": "104",
-      "title": "Scutoid Tissues in Four Dimensions",
-      "zenodo": "24111864",
-      "tier": 1,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "106",
-      "title": "One World for the Platonic Solids",
-      "zenodo": "24126400",
-      "tier": 1,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "8",
-      "title": "The Euclid–Kepler–Pacioli Cell",
-      "zenodo": "23284106",
-      "tier": 2,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "13",
-      "title": "The DICTO Dodeca-13",
-      "zenodo": "23284281",
-      "tier": 2,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "14",
-      "title": "The DICTO-Star",
-      "zenodo": "23284213",
-      "tier": 2,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "17",
-      "title": "Kagome Hulls",
-      "zenodo": "23376317",
-      "tier": 2,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "18",
-      "title": "The DICTO Hexa",
-      "zenodo": "23376320",
-      "tier": 2,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "22",
-      "title": "The Chain of Karma",
-      "zenodo": "23310541",
-      "tier": 2,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "23",
-      "title": "Spheres of Dharma",
-      "zenodo": "23310833",
-      "tier": 2,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "24",
-      "title": "The Bodhi Seed",
-      "zenodo": "23311353",
-      "tier": 2,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "25",
-      "title": "DICTO Spheroid-13 RD",
-      "zenodo": "23332821",
-      "tier": 2,
-      "categories": [
-        "math.CO"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued",
-      "palomar": "PALOMAR-2026-12-23-000100",
-      "lean_repo": "https://github.com/DICTOR-Master/spheroid-13-rd-lean"
-    },
-    {
-      "n": "26",
-      "title": "DICTO ATOM-13×13",
-      "zenodo": "23333183",
-      "tier": 2,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "28",
-      "title": "The DICTO Hecatodihedron",
-      "zenodo": "23360857",
-      "tier": 2,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued",
-      "palomar": "PALOMAR-2026-12-24-000123",
-      "lean_repo": "https://github.com/DICTOR-Master/truncated-icosahedral-hecatodihedron-lean"
-    },
-    {
-      "n": "29",
-      "title": "Theaetetus",
-      "zenodo": "23378070",
-      "tier": 2,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "30",
-      "title": "A Fibonacci Spine",
-      "zenodo": "23396361",
-      "tier": 2,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "31",
-      "title": "The DICTO Ogdoecontahedron",
-      "zenodo": "23404688",
-      "tier": 2,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "31a",
-      "title": "The DICTO OCD Stella",
-      "zenodo": "23430870",
-      "tier": 2,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "32",
-      "title": "Inverted Shells: The Spheres of Dharma Turned Inside Out",
-      "zenodo": "23405029",
-      "tier": 2,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "33",
-      "title": "Double Vision – Both Cycles in One Space",
-      "zenodo": "23407106",
-      "tier": 2,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "34",
-      "title": "Progenitors",
-      "zenodo": "23413184",
-      "tier": 2,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "34a",
-      "title": "The DICTO Hecatogdoecontahedron",
-      "zenodo": "23430868",
-      "tier": 2,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued",
-      "palomar": "PALOMAR-2026-12-22-000189",
-      "lean_repo": "https://github.com/DICTOR-Master/hecatogdoecontahedron-lean"
-    },
-    {
-      "n": "35",
-      "title": "Vajrayana",
-      "zenodo": "23429911",
-      "tier": 2,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "35a",
-      "title": "The DICTO Metaxyhexecontahedron",
-      "zenodo": "23430864",
-      "tier": 2,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "35b",
-      "title": "The DICTO Palintriacontahedron",
-      "zenodo": "23430866",
-      "tier": 2,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "36",
-      "title": "Golden Bodhi Pyrochlore",
-      "zenodo": "23451210",
-      "tier": 2,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "37a",
-      "title": "The DICTO Ogdoecontahedron on the Gyrated Octet",
-      "zenodo": "23484012",
-      "tier": 2,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "38",
-      "title": "Universal PiTet",
-      "zenodo": "23463305",
-      "tier": 2,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "38a",
-      "title": "The DICTO Kepler–Poinsot–UP Cycle",
-      "zenodo": "23464021",
-      "tier": 2,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "40",
-      "title": "The DICTO OG Family on Every Stacking",
-      "zenodo": "23490114",
-      "tier": 2,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "59",
-      "title": "The Icosaxes Hexa: Bloom, Bud and Seed",
-      "zenodo": "23677485",
-      "tier": 2,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "60",
-      "title": "DICTO Janus c/h Pyrochlore",
-      "zenodo": "23678750",
-      "tier": 2,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "70",
-      "title": "The Hexagonality Law in Real Materials II",
-      "zenodo": "23723565",
-      "tier": 2,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "71",
-      "title": "The Hexagonality Law in Real Materials III",
-      "zenodo": "23726064",
-      "tier": 2,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "72",
-      "title": "The Hexagonality Law in Real Materials IV",
-      "zenodo": "23728287",
-      "tier": 2,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "73",
-      "title": "The Hexagonality Law in Real Materials V",
-      "zenodo": "23728921",
-      "tier": 2,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "74",
-      "title": "Spin Ice and Kagome Magnets on Every Stacking",
-      "zenodo": "23730421",
-      "tier": 2,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued"
-    },
-    {
-      "n": "96",
-      "title": "Reading the Voids",
-      "zenodo": "23968272",
-      "tier": 2,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "",
-      "status": "queued",
-      "palomar": "PALOMAR-2026-12-21-000041",
-      "lean_repo": "https://github.com/DICTOR-Master/reading-the-voids-lean"
-    },
-    {
-      "n": "116",
-      "title": "The Dehn–Hadwiger invariant in four dimensions",
-      "zenodo": "24393967",
-      "tier": 1,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "DICTO 5 Dec: drip resumed, Lean first",
-      "status": "submitted",
-      "aixiv": "2612.01859",
-      "date": "2026-12-05 08:54"
-    },
-    {
-      "n": "135",
-      "title": "Goldberg's Space-Fillers Revisited: Part III",
-      "zenodo": "10.5281/zenodo.25150972",
-      "tier": "lean",
-      "categories": "['math.MG']",
-      "label": "ai-derived",
-      "flag": "released 14 Dec",
-      "status": "submitted",
-      "aixiv": "2612.04421",
-      "date": "2026-12-14 09:30"
-    },
-    {
-      "n": "136",
-      "title": "The DICTO Heptahedra Networks",
-      "zenodo": "10.5281/zenodo.25179193",
-      "tier": "lean",
-      "categories": "['math.MG']",
-      "label": "ai-derived",
-      "flag": "released 14 Dec",
-      "status": "submitted",
-      "aixiv": "2612.04766",
-      "date": "2026-12-15 09:30"
-    },
-    {
-      "n": "119",
-      "title": "Cancelling Packets That Cannot Fill Space, in Lean",
-      "zenodo": "10.5281/zenodo.24518897",
-      "tier": 1,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "added 1 Jan 2027 (registered Palomar entry)",
-      "status": "queued",
-      "palomar": "PALOMAR-2026-11-26-000007",
-      "lean_repo": "https://github.com/DICTOR-Master/dehn-packets-lean"
-    },
-    {
-      "n": "120",
-      "title": "The Vacuus and the Resonus: Form and Emptiness in the Planes of Polyhedra",
-      "zenodo": "10.5281/zenodo.24521888",
-      "tier": 1,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "added 1 Jan 2027 (registered Palomar entry)",
-      "status": "queued",
-      "palomar": "PALOMAR-2026-11-27-000010",
-      "lean_repo": "https://github.com/DICTOR-Master/permutohedron-planes-lean"
-    },
-    {
-      "n": "121",
-      "title": "Fair Dice from Curvature: Alexandrov's Theorem, Machine-Checked",
-      "zenodo": "10.5281/zenodo.24522000",
-      "tier": 1,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "added 1 Jan 2027 (registered Palomar entry; cited on MathWorld Fair Die)",
-      "status": "queued",
-      "palomar": "PALOMAR-2026-11-26-000024",
-      "lean_repo": "https://github.com/DICTOR-Master/fair-dice-lean"
-    },
-    {
-      "n": "138",
-      "title": "The Hägg Sum",
-      "zenodo": "10.5281/zenodo.25442870",
-      "tier": 1,
-      "categories": [
-        "math.CO",
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "added 1 Jan 2027 (registered Palomar entry)",
-      "status": "queued",
-      "palomar": "PALOMAR-2026-12-20-000140",
-      "lean_repo": "https://github.com/DICTOR-Master/diamond-stacking-rules-lean"
-    },
-    {
-      "n": "142",
-      "title": "Goldberg's Space-Fillers Revisited: The Tetrahedra",
-      "zenodo": "10.5281/zenodo.25602215",
-      "tier": 1,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "added 1 Jan 2027 (registered Palomar entry)",
-      "status": "queued",
-      "palomar": "PALOMAR-2026-12-25-000058",
-      "lean_repo": "https://github.com/DICTOR-Master/goldberg-revisited-tetrahedra-lean"
-    },
-    {
-      "n": "143",
-      "title": "The Five-Tetrapak Solid",
-      "zenodo": "10.5281/zenodo.25641965",
-      "tier": 1,
-      "categories": [
-        "math.MG"
-      ],
-      "label": "ai-derived",
-      "flag": "added 1 Jan 2027 (registered Palomar entry)",
-      "status": "queued",
-      "palomar": "PALOMAR-2027-01-01-000125",
-      "lean_repo": "https://github.com/DICTOR-Master/tetrapak-five-lean"
-    }
-  ],
-  "PAUSED": "lifted 2026-11-25 (DICTO: 'start', Lean papers first); restart confirmed 26 Nov ('lean verified first was plan')",
-  "rule_palomar_only": "DICTO 21 Dec 2026 (a): from 22 Dec the daily run posts only papers with a registered Palomar entry, in the released version naming the ID (entry field 'palomar'); otherwise it skips the day. The papers already posted stay; a posted paper's new Palomar version may be posted as an update."
+  {
+   "n": "132",
+   "title": "Frustruus",
+   "zenodo": "10.5281/zenodo.24972605",
+   "tier": "1",
+   "categories": "['math.MG', 'cond-mat.mtrl-sci']",
+   "label": "ai-derived",
+   "flag": "released 8 Dec",
+   "status": "submitted",
+   "aixiv": "2612.04112",
+   "date": "2026-12-13 09:30"
+  },
+  {
+   "n": "133",
+   "title": "A Key for the Close-Packed Stackings",
+   "zenodo": "10.5281/zenodo.24973586",
+   "tier": "lean",
+   "categories": "['math.MG', 'cond-mat.mtrl-sci']",
+   "label": "ai-derived",
+   "flag": "released 8 Dec",
+   "status": "submitted",
+   "aixiv": "2612.03512",
+   "date": "2026-12-11 09:30"
+  },
+  {
+   "n": "134",
+   "title": "Goldberg's Space-Fillers Revisited: Part II",
+   "zenodo": "10.5281/zenodo.24992921",
+   "tier": "lean",
+   "categories": "['math.MG']",
+   "label": "ai-derived",
+   "flag": "released 9 Dec",
+   "status": "submitted",
+   "aixiv": "2612.03874",
+   "date": "2026-12-12 09:30"
+  },
+  {
+   "n": "127",
+   "title": "One Piece in Every Diamond Stacking",
+   "zenodo": "10.5281/zenodo.24816786",
+   "tier": "lean",
+   "categories": "['math.MG']",
+   "label": "ai-derived",
+   "flag": "DICTO 6 Dec: next #127, #129",
+   "status": "submitted",
+   "aixiv": "2612.02569",
+   "date": "2026-12-08 08:54"
+  },
+  {
+   "n": "129",
+   "title": "Goldberg's Space-Fillers Revisited: Part I",
+   "zenodo": "10.5281/zenodo.24885696",
+   "tier": "lean",
+   "categories": "['math.MG']",
+   "label": "ai-derived",
+   "flag": "DICTO 6 Dec: next #127, #129",
+   "status": "submitted",
+   "aixiv": "2612.02572",
+   "date": "2026-12-08 09:30"
+  },
+  {
+   "n": "126",
+   "title": "The DICTO Heptahedra: Every Tetrahedron Cut at Three Corners by a Third Fills Space. One Piece for Each Solid, from the Platonic to the Archimedean Solids",
+   "zenodo": "10.5281/zenodo.24698637",
+   "tier": "lean",
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "submitted",
+   "aixiv": "2612.02302",
+   "date": "2026-12-06 21:15"
+  },
+  {
+   "n": "113",
+   "title": "The Dehn Canon: Hilbert's Third Problem, Machine-Checked — From the solids up, deciding every pair of the canon",
+   "zenodo": "24383552",
+   "tier": 1,
+   "categories": [
+    "math.MG",
+    "cs.LO"
+   ],
+   "label": "ai-derived",
+   "flag": "DICTO 25 Nov: 'start', Lean papers first",
+   "status": "submitted",
+   "aixiv": "2611.02777",
+   "date": "2026-11-25 10:09"
+  },
+  {
+   "n": "115",
+   "title": "Ten Faces in Every Zone: Grünbaum's Question at k = 10",
+   "zenodo": "24389006",
+   "tier": 1,
+   "categories": [
+    "math.MG",
+    "cs.LO"
+   ],
+   "label": "ai-derived",
+   "flag": "DICTO 26 Nov: Lean verified first",
+   "status": "submitted",
+   "aixiv": "2611.02950",
+   "date": "2026-11-26 04:01"
+  },
+  {
+   "n": "37",
+   "title": "The DICTO Ogdoecontahedron on the Octet Truss",
+   "zenodo": "23457016",
+   "tier": 1,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "submitted",
+   "aixiv": "2611.01166",
+   "date": "2026-11-12 06:47",
+   "relabelled": "2026-11-12 PATCH ai-assisted -> ai-derived (DICTO)"
+  },
+  {
+   "n": "39",
+   "title": "The DICTO OG Family",
+   "zenodo": "23488944",
+   "tier": 1,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "submitted",
+   "aixiv": "2611.01167",
+   "date": "2026-11-12 08:11",
+   "relabelled": "2026-11-12 PATCH ai-assisted -> ai-derived (DICTO)"
+  },
+  {
+   "n": "41",
+   "title": "The DICTO Jewel",
+   "zenodo": "23496353",
+   "tier": 1,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "submitted",
+   "aixiv": "2612.06102",
+   "date": "2026-12-17 09:30"
+  },
+  {
+   "n": "42",
+   "title": "The DICTO Sunstar",
+   "zenodo": "23497702",
+   "tier": 1,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "submitted",
+   "aixiv": "2612.06625",
+   "date": "2026-12-18 09:30"
+  },
+  {
+   "n": "43",
+   "title": "DICTO Kyushindo Cores",
+   "zenodo": "24153218",
+   "tier": 1,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "DICTO 2026-11-12: \"yes set it to ai-derived\" (construction and questions his; Theorem 4 proof and Theorem 5 certificate by Claude)",
+   "status": "queued",
+   "note": "submit only after #43 v3 is on Zenodo (clean rerun og-certified-40-clean, then release)",
+   "note_v3": "v3 published 12 Nov 2026 (Zenodo 24153218); hold lifted"
+  },
+  {
+   "n": "44",
+   "title": "Aristotle's Pyramid",
+   "zenodo": "23529497",
+   "tier": 1,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "submitted",
+   "aixiv": "2612.07102",
+   "date": "2026-12-19 09:30"
+  },
+  {
+   "n": "45",
+   "title": "The Reuleaux Platonic Solids",
+   "zenodo": "23529499",
+   "tier": 1,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "submitted",
+   "aixiv": "2612.07479",
+   "date": "2026-12-20 09:30"
+  },
+  {
+   "n": "47",
+   "title": "Every Mix of the Platonic Solids Fills Space",
+   "zenodo": "23551326",
+   "tier": 1,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "submitted",
+   "aixiv": "2612.07845",
+   "date": "2026-12-21 09:30"
+  },
+  {
+   "n": "48",
+   "title": "The Golden Split",
+   "zenodo": "23596362",
+   "tier": 1,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "50",
+   "title": "One Move Each",
+   "zenodo": "23606894",
+   "tier": 1,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "51",
+   "title": "The Delian Bond",
+   "zenodo": "23606828",
+   "tier": 1,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "52",
+   "title": "The Web of Bonds",
+   "zenodo": "23629252",
+   "tier": 1,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "53",
+   "title": "The Global Web of Bonds",
+   "zenodo": "23631140",
+   "tier": 1,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "54",
+   "title": "One Turn Is a Gnomon",
+   "zenodo": "23633365",
+   "tier": 1,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "55",
+   "title": "David and Goliath",
+   "zenodo": "23632358",
+   "tier": 1,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "56",
+   "title": "Sonsam and Lahdeli",
+   "zenodo": "23635823",
+   "tier": 1,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "57",
+   "title": "The Rule of Halves",
+   "zenodo": "23647898",
+   "tier": 1,
+   "categories": [
+    "math.CO"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "61",
+   "title": "The Swap Rule",
+   "zenodo": "23682596",
+   "tier": 1,
+   "categories": [
+    "math.CO"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "62",
+   "title": "Shadows of the Fourth Dimension",
+   "zenodo": "23687223",
+   "tier": 1,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "63",
+   "title": "The White Queen 600-cell",
+   "zenodo": "23690856",
+   "tier": 1,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "64",
+   "title": "The Swap Rule in Crystals",
+   "zenodo": "23709753",
+   "tier": 1,
+   "categories": [
+    "math.CO"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "65",
+   "title": "The Red Queen 120-cell",
+   "zenodo": "23716140",
+   "tier": 1,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "submitted",
+   "palomar": "PALOMAR-2026-12-20-000044",
+   "lean_repo": "https://github.com/DICTOR-Master/white-red-queens-lean",
+   "aixiv": "2701.00914",
+   "date": "2027-01-02 09:30"
+  },
+  {
+   "n": "66",
+   "title": "The Focus",
+   "zenodo": "23717687",
+   "tier": 1,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "67",
+   "title": "Random Stackings and Stacking Faults",
+   "zenodo": "23718636",
+   "tier": 1,
+   "categories": [
+    "math.CO"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "68",
+   "title": "Real Polytypes and the Hexagonality Law",
+   "zenodo": "23719275",
+   "tier": 1,
+   "categories": [
+    "math.CO",
+    "cond-mat.stat-mech"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "69",
+   "title": "The Hexagonality Law and the Fibonacci Stacking",
+   "zenodo": "23721038",
+   "tier": 1,
+   "categories": [
+    "math.CO"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "75",
+   "title": "HexOct: Two Tiles for Every Stacking",
+   "zenodo": "23737639",
+   "tier": 1,
+   "categories": [
+    "math.CO"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "76",
+   "title": "Between the Queens",
+   "zenodo": "23780068",
+   "tier": 1,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "77",
+   "title": "Face to Face: A New Law of Aristotle's Pyramids",
+   "zenodo": "23779962",
+   "tier": 1,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "78",
+   "title": "The Truncated Icosahedron Star (TI Star)",
+   "zenodo": "23782577",
+   "tier": 1,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "79",
+   "title": "Star Cores of DICTO's Solids",
+   "zenodo": "23822905",
+   "tier": 1,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "80",
+   "title": "The Gains of DICTO's Growth Rule",
+   "zenodo": "23822907",
+   "tier": 1,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "81",
+   "title": "Core Cycles: when the cores of DICTO's star chains alternate",
+   "zenodo": "23846772",
+   "tier": 1,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "85",
+   "title": "Eccentric Pieces",
+   "zenodo": "23850490",
+   "tier": 1,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "86",
+   "title": "The HexOct Family",
+   "zenodo": "23896076",
+   "tier": 1,
+   "categories": [
+    "math.CO"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "87",
+   "title": "DICTO Vacuus Solids",
+   "zenodo": "23896015",
+   "tier": 1,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "88",
+   "title": "Every Platonic Solid Has Exactly Two Golden Cuts",
+   "zenodo": "23896439",
+   "tier": 1,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "89",
+   "title": "All Five Golden Pairs Are Slices of Four-Dimensional Solids",
+   "zenodo": "23917931",
+   "tier": 1,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "90",
+   "title": "Golden on the Octahedron, Silver on the Cube: Six Dimensions and the Golden Cut Cubes",
+   "zenodo": "23931136",
+   "tier": 1,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "91",
+   "title": "Four-Dimensional Solids Whose Every Cell Is a Golden Cut",
+   "zenodo": "23931389",
+   "tier": 1,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "92",
+   "title": "Aristotle's Pyramid in Layers",
+   "zenodo": "23931608",
+   "tier": 1,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "93",
+   "title": "One Double Pyramid, Two Splits",
+   "zenodo": "23933666",
+   "tier": 1,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "94",
+   "title": "The Silent Golden Station",
+   "zenodo": "23934349",
+   "tier": 1,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "95",
+   "title": "Pentagons for the Kites",
+   "zenodo": "23968270",
+   "tier": 1,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "97",
+   "title": "Narcissus Keyed",
+   "zenodo": "24005567",
+   "tier": 1,
+   "categories": [
+    "math.CO"
+   ],
+   "label": "ai-assisted",
+   "flag": "the Kari key design was worked out by Claude: ai-derived may fit better",
+   "status": "queued"
+  },
+  {
+   "n": "98",
+   "title": "Narcissus and Covenant",
+   "zenodo": "24005929",
+   "tier": 1,
+   "categories": [
+    "math.CO"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "99",
+   "title": "Plato's Five in the Octet",
+   "zenodo": "24012439",
+   "tier": 1,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "100",
+   "title": "The Dehn Test Picks the Lone Tilers",
+   "zenodo": "24030326",
+   "tier": 1,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "101",
+   "title": "Held by Shape Alone",
+   "zenodo": "24030328",
+   "tier": 1,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued",
+   "palomar": "PALOMAR-2026-12-21-000076",
+   "lean_repo": "https://github.com/DICTOR-Master/held-by-shape-lean"
+  },
+  {
+   "n": "103",
+   "title": "The DICTO Yantra: Unique and Traditional, Exact but Not Constructible",
+   "zenodo": "24052633",
+   "tier": 1,
+   "categories": [
+    "math.MG",
+    "cs.LO"
+   ],
+   "label": "ai-derived",
+   "flag": "DICTO 27 Nov: resume, #103 first (Lean verified); label ai-derived ('derived as much as possible', 12 Nov)",
+   "status": "submitted",
+   "aixiv": "2611.03165",
+   "date": "2026-11-27 20:03"
+  },
+  {
+   "n": "104",
+   "title": "Scutoid Tissues in Four Dimensions",
+   "zenodo": "24111864",
+   "tier": 1,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "106",
+   "title": "One World for the Platonic Solids",
+   "zenodo": "24126400",
+   "tier": 1,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "8",
+   "title": "The Euclid–Kepler–Pacioli Cell",
+   "zenodo": "23284106",
+   "tier": 2,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "13",
+   "title": "The DICTO Dodeca-13",
+   "zenodo": "23284281",
+   "tier": 2,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "14",
+   "title": "The DICTO-Star",
+   "zenodo": "23284213",
+   "tier": 2,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "17",
+   "title": "Kagome Hulls",
+   "zenodo": "23376317",
+   "tier": 2,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "18",
+   "title": "The DICTO Hexa",
+   "zenodo": "23376320",
+   "tier": 2,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "22",
+   "title": "The Chain of Karma",
+   "zenodo": "23310541",
+   "tier": 2,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "23",
+   "title": "Spheres of Dharma",
+   "zenodo": "23310833",
+   "tier": 2,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "24",
+   "title": "The Bodhi Seed",
+   "zenodo": "23311353",
+   "tier": 2,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "25",
+   "title": "DICTO Spheroid-13 RD",
+   "zenodo": "23332821",
+   "tier": 2,
+   "categories": [
+    "math.CO"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued",
+   "palomar": "PALOMAR-2026-12-23-000100",
+   "lean_repo": "https://github.com/DICTOR-Master/spheroid-13-rd-lean"
+  },
+  {
+   "n": "26",
+   "title": "DICTO ATOM-13×13",
+   "zenodo": "23333183",
+   "tier": 2,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "28",
+   "title": "The DICTO Hecatodihedron",
+   "zenodo": "23360857",
+   "tier": 2,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued",
+   "palomar": "PALOMAR-2026-12-24-000123",
+   "lean_repo": "https://github.com/DICTOR-Master/truncated-icosahedral-hecatodihedron-lean"
+  },
+  {
+   "n": "29",
+   "title": "Theaetetus",
+   "zenodo": "23378070",
+   "tier": 2,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "30",
+   "title": "A Fibonacci Spine",
+   "zenodo": "23396361",
+   "tier": 2,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "31",
+   "title": "The DICTO Ogdoecontahedron",
+   "zenodo": "23404688",
+   "tier": 2,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "31a",
+   "title": "The DICTO OCD Stella",
+   "zenodo": "23430870",
+   "tier": 2,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "32",
+   "title": "Inverted Shells: The Spheres of Dharma Turned Inside Out",
+   "zenodo": "23405029",
+   "tier": 2,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "33",
+   "title": "Double Vision – Both Cycles in One Space",
+   "zenodo": "23407106",
+   "tier": 2,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "34",
+   "title": "Progenitors",
+   "zenodo": "23413184",
+   "tier": 2,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "34a",
+   "title": "The DICTO Hecatogdoecontahedron",
+   "zenodo": "23430868",
+   "tier": 2,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued",
+   "palomar": "PALOMAR-2026-12-22-000189",
+   "lean_repo": "https://github.com/DICTOR-Master/hecatogdoecontahedron-lean"
+  },
+  {
+   "n": "35",
+   "title": "Vajrayana",
+   "zenodo": "23429911",
+   "tier": 2,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "35a",
+   "title": "The DICTO Metaxyhexecontahedron",
+   "zenodo": "23430864",
+   "tier": 2,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "35b",
+   "title": "The DICTO Palintriacontahedron",
+   "zenodo": "23430866",
+   "tier": 2,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "36",
+   "title": "Golden Bodhi Pyrochlore",
+   "zenodo": "23451210",
+   "tier": 2,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "37a",
+   "title": "The DICTO Ogdoecontahedron on the Gyrated Octet",
+   "zenodo": "23484012",
+   "tier": 2,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "38",
+   "title": "Universal PiTet",
+   "zenodo": "23463305",
+   "tier": 2,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "38a",
+   "title": "The DICTO Kepler–Poinsot–UP Cycle",
+   "zenodo": "23464021",
+   "tier": 2,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "40",
+   "title": "The DICTO OG Family on Every Stacking",
+   "zenodo": "23490114",
+   "tier": 2,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "59",
+   "title": "The Icosaxes Hexa: Bloom, Bud and Seed",
+   "zenodo": "23677485",
+   "tier": 2,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "60",
+   "title": "DICTO Janus c/h Pyrochlore",
+   "zenodo": "23678750",
+   "tier": 2,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "70",
+   "title": "The Hexagonality Law in Real Materials II",
+   "zenodo": "23723565",
+   "tier": 2,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "71",
+   "title": "The Hexagonality Law in Real Materials III",
+   "zenodo": "23726064",
+   "tier": 2,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "72",
+   "title": "The Hexagonality Law in Real Materials IV",
+   "zenodo": "23728287",
+   "tier": 2,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "73",
+   "title": "The Hexagonality Law in Real Materials V",
+   "zenodo": "23728921",
+   "tier": 2,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "74",
+   "title": "Spin Ice and Kagome Magnets on Every Stacking",
+   "zenodo": "23730421",
+   "tier": 2,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued"
+  },
+  {
+   "n": "96",
+   "title": "Reading the Voids",
+   "zenodo": "23968272",
+   "tier": 2,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "",
+   "status": "queued",
+   "palomar": "PALOMAR-2026-12-21-000041",
+   "lean_repo": "https://github.com/DICTOR-Master/reading-the-voids-lean"
+  },
+  {
+   "n": "116",
+   "title": "The Dehn–Hadwiger invariant in four dimensions",
+   "zenodo": "24393967",
+   "tier": 1,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "DICTO 5 Dec: drip resumed, Lean first",
+   "status": "submitted",
+   "aixiv": "2612.01859",
+   "date": "2026-12-05 08:54"
+  },
+  {
+   "n": "135",
+   "title": "Goldberg's Space-Fillers Revisited: Part III",
+   "zenodo": "10.5281/zenodo.25150972",
+   "tier": "lean",
+   "categories": "['math.MG']",
+   "label": "ai-derived",
+   "flag": "released 14 Dec",
+   "status": "submitted",
+   "aixiv": "2612.04421",
+   "date": "2026-12-14 09:30"
+  },
+  {
+   "n": "136",
+   "title": "The DICTO Heptahedra Networks",
+   "zenodo": "10.5281/zenodo.25179193",
+   "tier": "lean",
+   "categories": "['math.MG']",
+   "label": "ai-derived",
+   "flag": "released 14 Dec",
+   "status": "submitted",
+   "aixiv": "2612.04766",
+   "date": "2026-12-15 09:30"
+  },
+  {
+   "n": "119",
+   "title": "Cancelling Packets That Cannot Fill Space, in Lean",
+   "zenodo": "10.5281/zenodo.24518897",
+   "tier": 1,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "added 1 Jan 2027 (registered Palomar entry)",
+   "status": "queued",
+   "palomar": "PALOMAR-2026-11-26-000007",
+   "lean_repo": "https://github.com/DICTOR-Master/dehn-packets-lean"
+  },
+  {
+   "n": "120",
+   "title": "The Vacuus and the Resonus: Form and Emptiness in the Planes of Polyhedra",
+   "zenodo": "10.5281/zenodo.24521888",
+   "tier": 1,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "added 1 Jan 2027 (registered Palomar entry)",
+   "status": "queued",
+   "palomar": "PALOMAR-2026-11-27-000010",
+   "lean_repo": "https://github.com/DICTOR-Master/permutohedron-planes-lean"
+  },
+  {
+   "n": "121",
+   "title": "Fair Dice from Curvature: Alexandrov's Theorem, Machine-Checked",
+   "zenodo": "10.5281/zenodo.24522000",
+   "tier": 1,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "added 1 Jan 2027 (registered Palomar entry; cited on MathWorld Fair Die)",
+   "status": "queued",
+   "palomar": "PALOMAR-2026-11-26-000024",
+   "lean_repo": "https://github.com/DICTOR-Master/fair-dice-lean"
+  },
+  {
+   "n": "138",
+   "title": "The Hägg Sum",
+   "zenodo": "10.5281/zenodo.25442870",
+   "tier": 1,
+   "categories": [
+    "math.CO",
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "added 1 Jan 2027 (registered Palomar entry)",
+   "status": "queued",
+   "palomar": "PALOMAR-2026-12-20-000140",
+   "lean_repo": "https://github.com/DICTOR-Master/diamond-stacking-rules-lean"
+  },
+  {
+   "n": "142",
+   "title": "Goldberg's Space-Fillers Revisited: The Tetrahedra",
+   "zenodo": "10.5281/zenodo.25602215",
+   "tier": 1,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "added 1 Jan 2027 (registered Palomar entry)",
+   "status": "queued",
+   "palomar": "PALOMAR-2026-12-25-000058",
+   "lean_repo": "https://github.com/DICTOR-Master/goldberg-revisited-tetrahedra-lean"
+  },
+  {
+   "n": "143",
+   "title": "The Five-Tetrapak Solid",
+   "zenodo": "10.5281/zenodo.25641965",
+   "tier": 1,
+   "categories": [
+    "math.MG"
+   ],
+   "label": "ai-derived",
+   "flag": "added 1 Jan 2027 (registered Palomar entry)",
+   "status": "queued",
+   "palomar": "PALOMAR-2027-01-01-000125",
+   "lean_repo": "https://github.com/DICTOR-Master/tetrapak-five-lean"
+  }
+ ],
+ "PAUSED": "lifted 2026-11-25 (DICTO: 'start', Lean papers first); restart confirmed 26 Nov ('lean verified first was plan')",
+ "rule_palomar_only": "DICTO 21 Dec 2026 (a): from 22 Dec the daily run posts only papers with a registered Palomar entry, in the released version naming the ID (entry field 'palomar'); otherwise it skips the day. The papers already posted stay; a posted paper's new Palomar version may be posted as an update."
 }
