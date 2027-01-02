@@ -76,3 +76,8 @@ of one of the 24 `LinP`, or (cone `D`, axis `g`) of one of the 12 `PlaneP`; ever
 * G4 sum: every part but `Iq` is `O(n^{1/2+ε})` pointwise, so `Σ R′ = o(N²)` with `small_Iq`.
 - G1 DONE (GDCls1): `IT_edot` (listed triples off the special plane), `fiber` (integer version of `one_cone`),
   `same_tet`, `prop_eq`, `card_tet_le` (≤ 5 per cone), `wall_inj`, **`count_le`: every class has ≤ 330 members**.
+
+- 3 Jan 2027: G2 converses DONE in Lean (GDConv, standard axioms): `LinP.hidZ` (golden identity for all integer triples),
+  `pos_of_sd`, `lin_conv` (an H triple in the class of a D triple of the same linear position has an A/B child in that
+  class), `PlaneP.hidZ`, `plane_conv` (a D triple in the class of an axis vector of the same plane position has a plane
+  child in that class).
