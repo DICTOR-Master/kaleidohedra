@@ -12,6 +12,7 @@
 #   C(n)  = classes holding a corner of some whole shell m <= n                              [pair-complete, cumulative]
 #   R3(n) = distinct 3D rays (exact) holding a corner of some whole shell m <= n;  Xc(n) = R3(n) - C(n) >= 0 (coincidences)
 #   lag of a class with >= 2 rays = first arrival of its second ray - first arrival of its first ray (whole shells).
+#   h(s): cumulative count, rays of level s that are not the first of their class (corrected X), with E = sum_{d|s} h(d).
 # Usage: python3 shells_x.py NMAX    (exact integers in Z[sqrt5]; FINAL ok when the regression a(n) = table holds)
 import sys, json, math, time
 from collections import Counter, defaultdict
@@ -74,7 +75,7 @@ for p_ in range(2, L + 1):
         for k_ in range(p_, L + 1, p_): phi[k_] -= phi[k_] // p_
 def Fb(n): return 162 if n == 0 else 12 * (sum(phi[m] for m in range(2, n + 2)) + sum(phi[m] for m in range(n + 2, 2 * n + 4) if m % 2)) + 216 * n * n + 258 * n + 129 + 3 * (-1) ** n - 120 * (n % 3 == 0)
 CUBE = [(0,0,0),(2,0,0),(0,2,0),(0,0,2),(2,2,0),(2,0,2),(0,2,2),(2,2,2)]
-AXSET = set(); out = []; cum = dd(set); t0 = time.time(); ctrl = True
+AXSET = set(); out = []; cum = dd(dict); t0 = time.time(); ctrl = True
 for n in range(NMAX + 1):
     W, P, Q = dd(set), dd(set), dd(set)
     for ci in range(len(body)):
@@ -93,17 +94,29 @@ for n in range(NMAX + 1):
                 if r is None: continue
                 if r[2]: AXSET.add(r[1])
                 S_[r[0]].add(r[1])
-                if S_ is W: cum[r[0]].add(r[1])
+                if S_ is W and r[1] not in cum[r[0]]: cum[r[0]][r[1]] = (n, r[2] and 0 or sum(x for x in p) // gcd(gcd(p[0], p[1]), p[2]))
     def fix(S_):  # a 3D ray of an axis cone (also when reached from a middle cone) counts as the class's one axis marker
         return {k: {('ax', k) if x in AXSET else x for x in v} for k, v in S_.items()}
-    W, P, Q = fix(W), fix(P), fix(Q); cumf = fix(cum)
+    W, P, Q = fix(W), fix(P), fix(Q); cumf = fix({k: set(v) for k, v in cum.items()})
     row = dict(n=n)
     for nm_, S_ in (('W', W), ('P', P), ('Q', Q), ('C', cumf)):
         cl, x, gap = xcount(S_); row[nm_] = cl; row['X' + nm_] = x; row['gap' + nm_] = gap
     if n >= 1 and row['XW'] != Fb(n) - row['W']: ctrl = False
     out.append(row)
     print(f"PROGRESS {n / max(NMAX, 1):.3f} shell {n}: " + ' '.join(f"{k} {row[k]}" for k in ('W','XW','P','XP','Q','XQ','C','XC')) + f" ctrl {ctrl} t {time.time() - t0:.0f}s", flush=True)
-json.dump(dict(definitions=open(__file__).read().split('# Usage')[0], terms=out, control_XW_equals_F_minus_a=ctrl),
+# h(s) from the cumulative sets, corrected: axis rays merge into one marker (arrival = earliest), mirror classes left out
+sizes = sorted(((len(v), k) for k, v in cum.items()), reverse=True); mirror = {k for _, k in sizes[:6]}
+h = Counter()
+for k, v in cum.items():
+    if k in mirror: continue
+    items = {}
+    for x, (f, lv) in v.items():
+        kk = ('ax',) if x in AXSET else x
+        if kk not in items or (f, lv) < items[kk]: items[kk] = (f, lv)
+    L_ = sorted(items.values())
+    for f, lv in L_[1:]: h[lv] += 1
+E = {s_: sum(h.get(d_, 0) for d_ in range(1, s_ + 1) if s_ % d_ == 0) for s_ in range(1, NMAX + 1)}
+json.dump(dict(definitions=open(__file__).read().split('# Usage')[0], terms=out, control_XW_equals_F_minus_a=ctrl, h=sorted(h.items()), E=sorted(E.items())),
           open(os.path.join(STUDY, 'results', 'shells_x_%d.json' % NMAX), 'w'))
 print('control XW(n) = F(n) - a(n) at every shell 1..NMAX:', ctrl)
 print("FINAL ok" if ctrl else "FINAL FAIL")

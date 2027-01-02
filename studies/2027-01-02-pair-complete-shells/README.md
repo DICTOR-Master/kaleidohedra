@@ -47,3 +47,14 @@ Cumulative (pair-complete) count: a ray of level s first arrives at a shell fixe
 shell n have level n, n+1, n+2, 2n+1 or 2n+3, and dXC(n) = sum over these forms of h(form), h(s) = rays of level s whose class
 already holds an earlier ray: one form per term. Whether h has a totient-type formula is open; h must be recomputed with the
 corrected X before any test.
+
+## Shell 60, corrected h(s) (2 January 2027)
+
+`results/shells_x_60.json` (job shellsx60, FINAL ok): control XW(n) = F(n) - a(n) at every shell 1..60; sum of h(s) = XC(60) =
+150,576 (consistency). Test of E(s) = sum_{d|s} h(d) for a quasi-polynomial (a Möbius sum of a quasi-polynomial would make E one),
+levels 6..60, one quadratic per residue class: largest misfit 157 at period 12 against values near 2,846 (5.5%); periods 1, 2, 6
+worse. The misfits for periods 2, 6, 12 equal those of the uncorrected h: the removed trivial families (axis-cone same ratio,
+mirror classes) add an exact quasi-polynomial of period 2 to E, as Lemma 3 predicts; the irregular part belongs to the real
+coincidences. So no totient-type formula of period <= 12 fits the pair-complete count to level 60. Larger periods (60, needed if
+residues mod 5 matter) cannot be tested with 60 levels. Likely cause, not tested: the coincidences of the 2064 quadratic pairs of
+cones (conic windows, the part I_q of Theorem 4), whose lattice-point counts in regions bounded by conics are not quasi-polynomial.
