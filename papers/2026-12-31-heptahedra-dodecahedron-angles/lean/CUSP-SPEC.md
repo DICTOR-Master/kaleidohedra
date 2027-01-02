@@ -24,3 +24,9 @@ For a middle cone `W = (W₁, W₂, W₃)`:
 
 Modules planned: `CuspDefs` (κ, β, m, θ, the identities above as `ring` facts for arbitrary corners in a plane),
 `CuspCert` (per-pair data for the 108 pairs, checked by `decide`), `Thm141`, `LemmaB`, `Thm142`.
+
+**Check, 2 January 2027** (`scripts/cusp_explore.py`, exact, `results/cusp-explore-0201.log`; input: the 60 cones dumped from
+Lean `cone j` and `WinNE.nonEmptyW`): corners of the 48 middle cones lie in `dA^⟂`; `θ_j(v) = 0 ⇔ T_j(v) = 0` (random `v`);
+of the 156 non-empty windows 48 have proportional `θ` (linear) and 108 not (quadratic); for all 108 the Hermitian fit
+`H_j = e₁N(A) + Tr(μĀA′)` and `H_i = e₂N(A′) + Tr(μ′Ā′A)` is exact with no `N(A′)` (resp. `N(A)`) term; `μ`, `μ′*`
+independent for all 108; `e₁ = e₂ = 0` for none. This is the structure of the study record, rebuilt from the corners.
