@@ -29,4 +29,6 @@ The 216 `PairGeo` instances DONE (`GeoCones`: `cc_j`, `cg_j` for 36 cones; `GeoP
 of a cone of the pairs), `lk_le_first` (`h1`), `lk_swap`, `lk_le_second` (`h1′`). `GeoLB1` (`side_sizes`: relation and sizes of one side), `GeoLB2` (`Gz_scale`,
 `rcont_coprime`, `LinkTup`, **`link_good`**: a link gives a tuple with all conditions of Lemma B and its ray `rayOf`;
 `link_ray` now also returns the plane point with both partner triples open, for the zero lines) DONE.
-Next: `h2` (count: links to `(params, tuple)` injectively, then `lemmaB_eps`).
+`GeoLB3` DONE: `lbOf`, `lbOf_ok`, **`lk_relation`** (`h2`: links on `us − vs′ = d`, `|d| ≤ 6`, levels `≤ X`, at most `CX^{5/3+ε}`;
+links map injectively to (parameters, good tuple), `lemmaB_eps` on each fibre). Next: per pair the facts `hsw`, `q11 ≠ 0`,
+`(E₁, E₂) ≠ 0`, zero lines (from `zl_j_i`), and `Thm142.small_Icount` for the 108 pairs.
