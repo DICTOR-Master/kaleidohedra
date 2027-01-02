@@ -169,4 +169,92 @@ theorem sum_progression (g : ℕ → ℝ) (L u N : ℕ) (hL : 1 ≤ L) :
     congr 1
     rw [hq, Nat.mul_div_cancel_left _ (by omega)]; omega
 
+/-! ### Partial totients on two classes -/
+
+/-- The sum of `φ_ρ(A j + B)` over `j < J` in the class. -/
+noncomputable def clsSumR (ρ : ℝ) (A B M p s r J : ℕ) : ℝ :=
+  ∑ j ∈ range J, (if cls M p s r j then ((phiRho ρ (A * j + B) : ℕ) : ℝ) else 0)
+
+lemma clsSumR_sub (ρ : ℝ) (hρ : 0 ≤ ρ) (A B M p s r J : ℕ) (hA : 1 ≤ A) :
+    |clsSumR ρ A B M p s r J - ρ * clsSum A B M p s r J| ≤
+      ((A * J + B : ℕ) : ℝ) * (1 + Real.log ((A * J + B : ℕ) : ℝ)) := by
+  unfold clsSumR clsSum
+  rw [mul_sum, ← sum_sub_distrib]
+  calc _ ≤ ∑ j ∈ range J, |(if cls M p s r j then ((phiRho ρ (A * j + B) : ℕ) : ℝ) else 0) -
+        ρ * (if cls M p s r j then ((A * j + B).totient : ℝ) else 0)| := abs_sum_le_sum_abs _ _
+    _ ≤ ∑ j ∈ range J, ((A * j + B).divisors.card : ℝ) := sum_le_sum (fun j _ => by
+        split_ifs
+        · rcases Nat.eq_zero_or_pos (A * j + B) with h0 | h0
+          · rw [h0]; simp [phiRho, coprimeUpTo]
+          · refine le_trans (phiRho_sub hρ h0) ?_
+            have := card_sqf_le (A * j + B)
+            rw [ArithmeticFunction.sigma_zero_apply] at this
+            exact_mod_cast le_trans (card_filter_le _ _) le_rfl
+        · simp)
+    _ ≤ _ := sum_card_divisors_le A B J hA
+
+lemma tendsto_NlogN_div (A B : ℕ) (hA : 1 ≤ A) :
+    Tendsto (fun J : ℕ => ((A * J + B : ℕ) : ℝ) * (1 + Real.log ((A * J + B : ℕ) : ℝ)) / (J : ℝ) ^ 2)
+      atTop (𝓝 0) := by
+  set c : ℝ := A + B
+  have hc1 : (1 : ℝ) ≤ c := by simp only [c]; exact_mod_cast (by omega : 1 ≤ A + B)
+  have hnat := tendsto_natCast_atTop_atTop (R := ℝ)
+  have hs : Tendsto (fun J : ℕ => 1 / Real.sqrt J) atTop (𝓝 0) := by
+    simpa using (tendsto_const_nhds (x := (1 : ℝ))).div_atTop (Real.tendsto_sqrt_atTop.comp hnat)
+  have hl := tendsto_log_div_sqrt.comp hnat
+  have hlim : Tendsto (fun J : ℕ => c * (1 + Real.log c) * (1 / Real.sqrt J * (1 / Real.sqrt J)) +
+      c * ((1 + Real.log (J : ℝ)) / Real.sqrt J * (1 / Real.sqrt J))) atTop (𝓝 0) := by
+    have := ((hs.mul hs).const_mul (c * (1 + Real.log c))).add ((hl.mul hs).const_mul c)
+    simpa using this
+  refine squeeze_zero' (eventually_atTop.2 ⟨0, fun J _ => by positivity⟩)
+    (eventually_atTop.2 ⟨1, fun J hJ => ?_⟩) hlim
+  have hJR : (1 : ℝ) ≤ J := by exact_mod_cast hJ
+  have hJ0 : (0 : ℝ) < J := by linarith
+  have hs0 : 0 < Real.sqrt J := Real.sqrt_pos.2 hJ0
+  have hss : Real.sqrt J * Real.sqrt J = J := Real.mul_self_sqrt hJ0.le
+  set N : ℝ := ((A * J + B : ℕ) : ℝ)
+  have hN : N ≤ c * J := by simp only [N, c]; push_cast; nlinarith
+  have hN1 : (1 : ℝ) ≤ N := by simp only [N]; exact_mod_cast (by nlinarith : 1 ≤ A * J + B)
+  have hlogN : Real.log N ≤ Real.log c + Real.log J := by
+    rw [← Real.log_mul (by positivity) (by positivity)]
+    exact Real.log_le_log (by positivity) hN
+  have hlogc : 0 ≤ Real.log c := Real.log_nonneg hc1
+  have hlogJ : 0 ≤ Real.log J := Real.log_nonneg hJR
+  have hR : c * (1 + Real.log c) * (1 / Real.sqrt J * (1 / Real.sqrt J)) +
+      c * ((1 + Real.log (J : ℝ)) / Real.sqrt J * (1 / Real.sqrt J)) = c * (2 + Real.log c + Real.log J) / J := by
+    field_simp; rw [Real.sq_sqrt hJ0.le]; ring
+  rw [hR, div_le_div_iff₀ (by positivity) hJ0]
+  have h1 : N * (1 + Real.log N) ≤ c * J * (2 + Real.log c + Real.log J) := by
+    apply mul_le_mul hN (by linarith) (by linarith [Real.log_nonneg hN1]) (by positivity)
+  nlinarith
+
+/-- **Partial totients on two classes modulo a prime: the difference is `o(J²)`.** -/
+theorem phiRho_diff_littleO (ρ : ℝ) (hρ : 0 ≤ ρ) (A B M p : ℕ) (hA : 1 ≤ A) (hM : 1 ≤ M) (hp : p.Prime)
+    (hpM : ¬ p ∣ M) (s r1 r2 : ℕ) (hr1 : r1 < p) (hr2 : r2 < p)
+    (h1 : ∀ j, j % p = r1 → ¬ p ∣ A * j + B) (h2 : ∀ j, j % p = r2 → ¬ p ∣ A * j + B) :
+    Tendsto (fun J : ℕ => (clsSumR ρ A B M p s r1 J - clsSumR ρ A B M p s r2 J) / (J : ℝ) ^ 2) atTop (𝓝 0) := by
+  have hT := (tot_diff_littleO A B M p hA hM hp hpM s r1 r2 hr1 hr2 h1 h2).const_mul ρ
+  have hE := tendsto_NlogN_div A B hA
+  have hlim' : Tendsto (fun J : ℕ => |ρ * ((clsSum A B M p s r1 J - clsSum A B M p s r2 J) / (J : ℝ) ^ 2)| +
+      2 * (((A * J + B : ℕ) : ℝ) * (1 + Real.log ((A * J + B : ℕ) : ℝ)) / (J : ℝ) ^ 2)) atTop (𝓝 0) := by
+    have := (hT.abs).add (hE.const_mul 2)
+    simpa using this
+  refine squeeze_zero_norm' (eventually_atTop.2 ⟨1, fun J hJ => ?_⟩) hlim'
+  have hJ0 : (0 : ℝ) < (J : ℝ) ^ 2 := by positivity
+  have e1 := clsSumR_sub ρ hρ A B M p s r1 J hA
+  have e2 := clsSumR_sub ρ hρ A B M p s r2 J hA
+  rw [Real.norm_eq_abs, abs_div, abs_of_pos hJ0, div_le_iff₀ hJ0, add_mul, abs_mul, abs_div, abs_of_pos hJ0,
+    mul_div_assoc', div_mul_cancel₀ _ hJ0.ne', mul_div_assoc', div_mul_cancel₀ _ hJ0.ne']
+  rw [← abs_mul ρ] at *
+  have : clsSumR ρ A B M p s r1 J - clsSumR ρ A B M p s r2 J =
+      ρ * (clsSum A B M p s r1 J - clsSum A B M p s r2 J) +
+      ((clsSumR ρ A B M p s r1 J - ρ * clsSum A B M p s r1 J) -
+        (clsSumR ρ A B M p s r2 J - ρ * clsSum A B M p s r2 J)) := by ring
+  rw [this]
+  calc _ ≤ |ρ * (clsSum A B M p s r1 J - clsSum A B M p s r2 J)| +
+        (|clsSumR ρ A B M p s r1 J - ρ * clsSum A B M p s r1 J| +
+          |clsSumR ρ A B M p s r2 J - ρ * clsSum A B M p s r2 J|) :=
+        (abs_add_le _ _).trans (add_le_add le_rfl (abs_sub _ _))
+    _ ≤ _ := by linarith
+
 end DodAngles.FormulaSide
