@@ -51,3 +51,7 @@ U1 quadratic-pair links `≤ Icount` ⇒ part 1; U2 conics; U3 walls; U4 fixed r
   pair listed), `PlaneP.facts`, `PlaneP.inj`, 12 instances `plp_f`; `Cset` (children of the 36 positions, pairwise
   disjoint by `decide`), **`X_split`: `X(n) = 12A(n) + 12B(n) + 12·#Lfin(n) + R′(n)`** (`R′ = Rc`, a sum of natural
   numbers), `X_ge_links`. Left: `#Lfin(n) = L(n)` (Theorem 5(b)), and `Σ_{n<N} Rc(n) = o(N²)` (U1–U5).
+- Theorem 5(b) DONE (GDLcount): `phih_two_mul` (`2·#{b < d/2 : (b, d) = 1} = φ(d)`, `d ≥ 3`), `sum_phih`, `pres_ptri`,
+  `gcd_axis`, `axis_iff` (axis ray listed unless `2(a+2b) = N`, `4 ∣ N`, `3 ∤ b`), `card_DN`, `card_EN`, `Lfin_card`,
+  **`Lfin_eq_Lf`: `#Lfin(n) = L(n)` for `n ≥ 2`**. With `X_split`: `X(n) = 12(A+B)(n) + 12L(n) + R′(n)`, `R′ ≥ 0`, `n ≥ 2`.
+  Left for `GoldenDecomp`: `Σ_{n<N} R′(n) = o(N²)` (U1–U5).
