@@ -81,3 +81,6 @@ of one of the 24 `LinP`, or (cone `D`, axis `g`) of one of the 12 `PlaneP`; ever
   `pos_of_sd`, `lin_conv` (an H triple in the class of a D triple of the same linear position has an A/B child in that
   class), `PlaneP.hidZ`, `plane_conv` (a D triple in the class of an axis vector of the same plane position has a plane
   child in that class).
+- 3 Jan 2027: G2 DONE in Lean (GDCls2, standard axioms): `count_eq` (count = axis + wall + listed triples),
+  axis keys distinct (`axC_le_one`), bad keys `badK` (three kinds), `good_zero`, **`Rc_le : Rc n ≤ 330 · #badK n`**.
+  Left: G3 (#badK n summed over n < N is o(N²)), G4 assembly.
