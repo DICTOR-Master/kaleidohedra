@@ -96,3 +96,6 @@ of one of the 24 `LinP`, or (cone `D`, axis `g`) of one of the 12 `PlaneP`; ever
   (3456, kernel `cert_pc`; generator certgen/gd_wall_certs.py from the Lean export certgen/gd_wall_dump.lean.txt):
   separation, sign-empty, axis plane, Bezout count, axis conic. **`card_WIK`**: #WIK n ≤ Σ 4·τ(l·Δ) over walls, cones,
   present m, level forms, l | lf; **`card_AIK`**: #AIK n ≤ Σ 4(√d+1) over d | l·Δ. Left: G4 (sum over shells).
+- 3 Jan 2027: G4 DONE in Lean (GDFinal, standard axioms): per shell Rc n ≤ 330(Iq n + Psh n), Psh n = O(n^{2/3}) via
+  τ ≤ C L^{1/12} (`shell_bound`); **`small_Rc`**: Σ_{n<N} Rc n = o(N²); **`goldenDecomp`**, **`goldenSeparation`** and
+  **`dodecahedron_not_inT : ¬ ClassT.InT ClassT.aq`** (Theorem 1) WITHOUT HYPOTHESIS. GoldenDecomp route COMPLETE.
