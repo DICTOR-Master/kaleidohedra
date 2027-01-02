@@ -11,7 +11,7 @@ formula side (`FormulaMixed.formula_side`) makes the mixed difference of `X(n + 
 
 The golden part of the paper (Lemmas 7 and 8, Theorem 4(e), proved by hand in the paper) enters as one named
 hypothesis, `GoldenSeparation`: `Δ_X(𝒬₁) = o(N²)` and `Δ_X(𝒬₀) ≥ c₀ N²`, for all primes `p ≠ p′` larger than
-`2P + 5` and residues `c`, `c′` at which none of the five forms `n, n + 1, n + 2, 2n + 1, 2n + 3` of the presence
+`2P + 5` and than a bound `B₀` depending on `P` and residues `c`, `c′` at which none of the five forms `n, n + 1, n + 2, 2n + 1, 2n + 3` of the presence
 rule vanishes modulo `p` at `c`, `c + P`, or modulo `p′` at `c′`, `c′ + P`. Everything else is proved here: the
 choice of the primes and residues, the formula side, the transfer, and the size bound `X(n) = o(n²)` (Theorem 3,
 `DodAngles.X_pow`).
@@ -34,10 +34,12 @@ def FormsAvoid (p c : ℕ) : Prop :=
 
 /-- **The golden part of Theorem 1** (paper, Lemmas 7 and 8 with Theorem 4(e); proved by hand). -/
 structure GoldenSeparation : Prop where
-  shifted : ∀ P p p' c c' : ℕ, 1 ≤ P → p.Prime → p'.Prime → p ≠ p' → 2 * P + 5 < p → 2 * P + 5 < p' →
+  shifted : ∀ P : ℕ, 1 ≤ P → ∃ B0 : ℕ, ∀ p p' c c' : ℕ, p.Prime → p'.Prime → p ≠ p' → B0 < p → B0 < p' →
+    2 * P + 5 < p → 2 * P + 5 < p' →
     c < p → c' < p' → FormsAvoid p c → FormsAvoid p (c + P) → FormsAvoid p' c' → FormsAvoid p' (c' + P) →
     FormulaMixed.Small (mixD Xr p p' (P % p) ((c + P) % p) ((p' - 1 + P) % p') ((c' + P) % p'))
-  base : ∀ P p p' c c' : ℕ, 1 ≤ P → p.Prime → p'.Prime → p ≠ p' → 2 * P + 5 < p → 2 * P + 5 < p' →
+  base : ∀ P : ℕ, 1 ≤ P → ∃ B0 : ℕ, ∀ p p' c c' : ℕ, p.Prime → p'.Prime → p ≠ p' → B0 < p → B0 < p' →
+    2 * P + 5 < p → 2 * P + 5 < p' →
     c < p → c' < p' → FormsAvoid p c → FormsAvoid p (c + P) → FormsAvoid p' c' → FormsAvoid p' (c' + P) →
     ∃ c0 : ℝ, 0 < c0 ∧ ∀ᶠ N : ℕ in atTop, c0 * (N : ℝ) ^ 2 ≤ mixD Xr p p' 0 c (p' - 1) c' N
 
@@ -280,7 +282,10 @@ theorem not_inT (hG : GoldenSeparation) : ¬ InT aq := by
   obtain ⟨B, hB⟩ := formula_side (fun n => Xr (n + P2) - Xr n) hG' q hq L hL
     (hrep.mono fun n hn => by simp only [Xr]; exact_mod_cast hn)
   obtain ⟨Bt, hBt⟩ := terms_size L
-  set M := B + 2 * P2 + 5 + L.length + 10 + Bt with hM
+  have hP1 : 1 ≤ P2 := by omega
+  obtain ⟨B1, hB1⟩ := hG.shifted P2 hP1
+  obtain ⟨B2, hB2⟩ := hG.base P2 hP1
+  set M := B + 2 * P2 + 5 + L.length + 10 + Bt + B1 + B2 with hM
   obtain ⟨p, hMp, hp⟩ := Nat.exists_infinite_primes (M + 1)
   obtain ⟨p', hpp', hp'⟩ := Nat.exists_infinite_primes (p + 1)
   have hne : p ≠ p' := by omega
@@ -291,11 +296,10 @@ theorem not_inT (hG : GoldenSeparation) : ¬ InT aq := by
   have h1 := hB p p' c c' hp hp' hne (by omega) (by omega) hc hc' (fun t ht => ⟨hcT t ht, hc'T t ht⟩)
   have h2 := transfer Xr X_small P2 p p' 0 c (p' - 1) c' hp.pos hc (by have := hp'.two_le; omega) hc'
   simp only [zero_add] at h2
-  have hP1 : 1 ≤ P2 := by omega
-  have h3 := hG.shifted P2 p p' c c' hP1 hp hp' hne (by omega) (by omega) hc hc' hcF hcF2 hc'F hc'F2
+  have h3 := hB1 p p' c c' hp hp' hne (by omega) (by omega) (by omega) (by omega) hc hc' hcF hcF2 hc'F hc'F2
   have h4 : FormulaMixed.Small (mixD Xr p p' 0 c (p' - 1) c') :=
     ((h3.sub h1).add h2).congr' (Eventually.of_forall fun N => by ring)
-  obtain ⟨c0, hc0, hlow⟩ := hG.base P2 p p' c c' hP1 hp hp' hne (by omega) (by omega) hc hc' hcF hcF2 hc'F hc'F2
+  obtain ⟨c0, hc0, hlow⟩ := hB2 p p' c c' hp hp' hne (by omega) (by omega) (by omega) (by omega) hc hc' hcF hcF2 hc'F hc'F2
   have hle : ∀ᶠ N in atTop, c0 ≤ mixD Xr p p' 0 c (p' - 1) c' N / (N : ℝ) ^ 2 :=
     (hlow.and (eventually_ge_atTop 1)).mono fun N ⟨h, hN⟩ => by
       have : (0 : ℝ) < (N : ℝ) ^ 2 := by have : (1 : ℝ) ≤ N := by exact_mod_cast hN
