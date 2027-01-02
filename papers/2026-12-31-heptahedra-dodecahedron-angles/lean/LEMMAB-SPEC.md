@@ -22,4 +22,5 @@ Region I for the swapped data.
 `|d| ≤ 6`, each `O(N^{5/3+ε})`; `E = N^{1/9}`: `Σ_{n≤N} I_q(n) = O(N^{17/9+ε}) = o(N²)`.
 
 Lean: `NormBox` DONE (`card_norm_box`, 8b21cbce6); `LemmaB1` (data, swap, Region I), `LemmaB2` (Region II),
-`LemmaB3` (`lemmaB_explicit`), `LemmaBEps` (`lemmaB_eps`: `C(|D|+1)X^{5/3+ε}`) DONE. Next: Theorem 14.2 abstract, then the links of `X(n)` to tuples (both instances of a pair, `CuspEnt` scaling).
+`LemmaB3` (`lemmaB_explicit`), `LemmaBEps` (`lemmaB_eps`: `C(|D|+1)X^{5/3+ε}`) DONE. Theorem 14.2 abstract DONE (`Thm142.small_Icount`: a link count obeying Theorem 14.1 on both sides and Lemma B on
+every relation `us − vs′ = d`, `|d| ≤ 6`, has `Σ_{n<N} I(n) = O(N^{71/36}) = o(N²)`; `E = N^{1/9}`, `ε = 1/36`). Next: the links of `X(n)` to tuples (both instances of a pair, `CuspEnt` scaling).
