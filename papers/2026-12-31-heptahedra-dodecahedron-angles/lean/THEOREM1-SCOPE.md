@@ -114,3 +114,4 @@ Already in Lean and reusable: `X = Σ_classes (c − 1)` (`Identity.X_eq_sum`), 
    `s′(t) | α s(t) e + β` with `s′ = Q(t)/g(t)` needs the distribution of the content `g(t)`, governed by the norm
    `X(t)² − 5Y(t)²` in `ℤ[√5]` (round 7).
 4. Assembly.
+- **`ℤ[φ]` is Euclidean, in Lean** (`ZPhi`, 2 January 2027; standard axioms, no sorry): `ZPhi = QuadraticAlgebra ℤ 1 1`, `N(z) = 0 ↔ z = 0`, `euclid` (`|N(a − bq)| < |N(b)|`), the instance `EuclideanDomain ZPhi`, hence unique factorisation (class number one). First foundation of step 3 (Theorem 14.1, Lemma B of the study record, round 14).
