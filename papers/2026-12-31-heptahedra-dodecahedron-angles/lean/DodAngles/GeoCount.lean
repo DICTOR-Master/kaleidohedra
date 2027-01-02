@@ -129,7 +129,7 @@ theorem lk_le_first {d : PairData} {Wj Wi : C3} {Dj Di : ℤ} (G : PairGeo d Wj 
   intro t ht
   obtain ⟨p, hp, rfl⟩ := mem_image.mp ht
   obtain ⟨h1, h2, h3, h4, h5, h6, h7⟩ := mem_links.mp hp
-  obtain ⟨A, A', hc, hA, hA', o1, o2, l1, l2, r⟩ := link_ray G hj hi h1 h2 h3 h4 h7
+  obtain ⟨A, A', hc, hA, hA', o1, o2, l1, l2, r, -⟩ := link_ray G hj hi h1 h2 h3 h4 h7
   refine ⟨A, A', hc, hA, hA', o1, o2, ?_, ?_, r⟩
   · rw [← h5]; exact l1
   · rw [← h6]; exact l2

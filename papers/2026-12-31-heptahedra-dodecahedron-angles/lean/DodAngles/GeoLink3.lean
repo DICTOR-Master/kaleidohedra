@@ -53,7 +53,10 @@ theorem link_ray {d : PairData} {Wj Wi : C3} {Dj Di : ℤ} (G : PairGeo d Wj Wi 
         |d.xs A A' 0 + d.xs A A' 1 + d.xs A A' 2| ∧
       ((u.1 + u.2.1 + u.2.2 : ℕ) : ℤ) * ((Int.gcd (d.ys A A' 0) (Int.gcd (d.ys A A' 1) (d.ys A A' 2)) : ℕ) : ℤ) =
         |d.ys A A' 0 + d.ys A A' 1 + d.ys A A' 2| ∧
-      PairData.ray (d.xs A A' 0) (d.xs A A' 1) (d.xs A A' 2) = t := by
+      PairData.ray (d.xs A A' 0) (d.xs A A' 1) (d.xs A A' 2) = t ∧
+      ∃ x y : ZPhi, ∃ n : ℤ, n ≠ 0 ∧ star (thC Wj (planeV x y)) * thC Wi (planeV x y) = (n : ZPhi) * (star A * A') ∧
+        Open3 (TC Wj (planeV x y)).1 (TC Wj (planeV x y)).2.1 (TC Wj (planeV x y)).2.2 ∧
+        Open3 (TC Wi (planeV x y)).1 (TC Wi (planeV x y)).2.1 (TC Wi (planeV x y)).2.2 := by
   subst hj hi
   obtain ⟨P, hP⟩ : ∃ P, P = zv3 (lin3n Tj t) := ⟨_, rfl⟩
   obtain ⟨R, hR⟩ : ∃ R, R = zv3 (lin3n Ti u) := ⟨_, rfl⟩
@@ -144,12 +147,30 @@ theorem link_ray {d : PairData} {Wj Wi : C3} {Dj Di : ℤ} (G : PairGeo d Wj Wi 
   obtain ⟨o1, g1, s1, r1⟩ := ray_facts hl ⟨ht1, ht2, ht3⟩ htp
   obtain ⟨o2, g2, s2, -⟩ := ray_facts hl' ⟨hu1, hu2, hu3⟩ hup
   simp only at o1 g1 s1 r1 o2 g2 s2
-  refine ⟨B, B', hcop, hB, hB', ?_, ?_, ?_, ?_, ?_⟩
+  have hstar : star A * A' = ((QuadraticAlgebra.norm g : ℤ) : ZPhi) * (star B * B') := by
+    rw [hAB, hAB', star_mul, show star B * star g * (g * B') = (star g * g) * (star B * B') by ring,
+      star_mul_self_eq]
+  obtain ⟨oj, -, -, -⟩ := ray_facts hcj0 ⟨ht1, ht2, ht3⟩ htp
+  obtain ⟨oi, -, -, -⟩ := ray_facts (mul_ne_zero hNg hl') ⟨hu1, hu2, hu3⟩ hup
+  simp only at oj oi
+  have fy0 := G.hy0 P.1 P.2.1
+  have fy1 := G.hy1 P.1 P.2.1
+  have fy2 := G.hy2 P.1 P.2.1
+  rw [← hpl, ← hA, ← hA', hAB, hAB', ys_scale, hl0'] at fy0
+  rw [← hpl, ← hA, ← hA', hAB, hAB', ys_scale, hl1'] at fy1
+  rw [← hpl, ← hA, ← hA', hAB, hAB', ys_scale, hl2'] at fy2
+  have hOi : Open3 (Di * (TC (corners Ti) P).1) (Di * (TC (corners Ti) P).2.1) (Di * (TC (corners Ti) P).2.2) := by
+    rw [← fy0, ← fy1, ← fy2]; simpa only [mul_assoc] using oi
+  rw [open3_mul_iff G.hDi] at hOi
+  refine ⟨B, B', hcop, hB, hB', ?_, ?_, ?_, ?_, ?_, P.1, P.2.1, QuadraticAlgebra.norm g, hNg, ?_, ?_, ?_⟩
   · rw [hl0, hl1, hl2]; exact o1
   · rw [hl0', hl1', hl2']; exact o2
   · rw [hl0, hl1, hl2, g1, s1]; ring
   · rw [hl0', hl1', hl2', g2, s2]; ring
   · rw [hl0, hl1, hl2]; exact r1
+  · rw [← hpl, ← hA, ← hA', hstar]
+  · rw [← hpl, hTP]; simpa only [smul3] using oj
+  · rw [← hpl]; exact hOi
 
 lemma dot_ne_pos {a b c : ℤ} (ha : 0 ≤ a) (hb : 0 ≤ b) (hc : 0 ≤ c) (h : 0 < a + b + c)
     (t : ℕ × ℕ × ℕ) (ht : pos3 t) : dot ((t.1 : ℤ), (t.2.1 : ℤ), (t.2.2 : ℤ)) (a, b, c) ≠ 0 := by
