@@ -22,16 +22,25 @@ def rcross(p, q): return (p[1]*q[2]-p[2]*q[1], p[2]*q[0]-p[0]*q[2], p[0]*q[1]-p[
 def Tvec(W, v): b = beta(W, v); return rcross([x[0] for x in b], [x[1] for x in b])
 ok_plane = all(dot(W, dA) == Z for j in midI for W in PB[j])
 print('corners of the 48 middle cones in the plane dA-perp:', ok_plane)
-M = {}
+import math
+M = {}; KC = {}
 for j in midI:
     k = kappa(PB[j]); kk = cross(k, tuple(kc(x) for x in k))
     # kk is sqrt5 * rational: sqrt5 = 2phi - 1, so entry (a, b) with a = -b/2
     assert all(x[0] == -x[1]/2 for x in kk), j
-    M[j] = tuple(x[1] for x in kk)   # rational vector (times 1/2 sqrt5 scale)
+    mm = [int(x[1]) for x in kk]; g = math.gcd(*mm); M[j] = tuple(F(x // g) for x in mm)   # primitive rational vector
+    kv = [int(c) for x in k for c in x]; KC[j] = math.gcd(*kv)   # rational content of kappa
 def theta(j, v):
-    b = beta(PB[j], v); m = tuple((x, F(0)) for x in M[j]); k = kappa(PB[j])
-    return dot(cross(b, m), tuple(kc(x) for x in k))
+    b = beta(PB[j], v); m = tuple((x, F(0)) for x in M[j]); k = tuple(ksc(F(1, KC[j]), x) for x in kappa(PB[j]))
+    th = dot(cross(b, m), tuple(kc(x) for x in k))
+    return ksc(F(1, TC[j]), th) if j in TC else th
 phi2 = (F(1), F(1))
+TC = {}
+for j in midI:   # rational content of the linear form theta_j in the plane coordinates (x, y)
+    vals = []
+    for v in [((F(1),F(0)),Z,ksc(-1,km(phi2,(F(1),F(0))))), ((F(0),F(1)),Z,ksc(-1,km(phi2,(F(0),F(1))))), (Z,(F(1),F(0)),Z), (Z,(F(0),F(1)),Z)]:
+        vals += list(theta(j, v))
+    TC[j] = math.gcd(*[int(x) for x in vals])
 def rv():
     x = (F(random.randint(-9, 9)), F(random.randint(-9, 9))); y = (F(random.randint(-9, 9)), F(random.randint(-9, 9)))
     return (x, y, ksc(-1, km(phi2, x)))
@@ -81,3 +90,12 @@ for (j, i) in quad:
     if mu[0]*mc[1] - mu[1]*mc[0] == 0: indep_bad += 1
     if e1 == 0 and e2 == 0: e_both0 += 1
 print('Hermitian fit exact for all quadratic pairs:', allgood, '; nonzero N(A_other) terms:', zs, '; mu, conj(mu\') dependent:', indep_bad, '; e1 = e2 = 0:', e_both0)
+# integer certificate data: D*H_j = e1 N(A) + Tr(mu conj(A) A'), D*H_i = e2 N(A') + Tr(mu' conj(A') A), per quadratic pair
+import json, math
+out = []
+for (j, i) in quad:
+    (e1, z1, m0, m1), _ = fit(j, i, 0); (e2, z2, n0, n1), _ = fit(j, i, 1)
+    D1 = math.lcm(*[x.denominator for x in (e1, m0, m1)]); D2 = math.lcm(*[x.denominator for x in (e2, n0, n1)])
+    out.append([j, i, D1, int(e1*D1), int(m0*D1), int(m1*D1), D2, int(e2*D2), int(n0*D2), int(n1*D2)])
+json.dump({'M': {str(j): [int(x) for x in M[j]] if all(x.denominator == 1 for x in M[j]) else [str(x) for x in M[j]] for j in midI}, 'pairs': out}, open('cuspcert.json', 'w'))
+print('certificate rows:', len(out), '; M integral:', all(all(F(x).denominator == 1 for x in M[j]) for j in midI), '; first row:', out[0])
