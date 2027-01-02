@@ -237,14 +237,12 @@ lemma harm_le (D B : ℕ) (hDB : D ≤ B) : ∑ d ∈ Icc 1 D, (1 : ℝ) / d ≤
   rw [h2] at h1
   exact le_trans h1 (harmonic_le_one_add_log B)
 
-/-- **One cofactor `e`.** -/
-lemma tuple_bound (p p' r1 r2 s1 s2 : ℕ) (hP : PSide p p' r1 r2) (i : Fin 5) (K B N e : ℕ) (he1 : 1 ≤ e)
-    (hB1 : 1 ≤ B) :
+/-- One cofactor `e`, from any bound `C3` on the tuple terms. -/
+lemma tuple_bound_gen (p p' r1 r2 s1 s2 : ℕ) (C3 : ℝ) (hC3p : 0 ≤ C3) (i : Fin 5) (K B N e : ℕ) (he1 : 1 ≤ e)
+    (hB1 : 1 ≤ B) (h3 : ∀ e' g d c, 1 ≤ e' → 1 ≤ d → |∑ n ∈ range N, G3 p p' r1 r2 s1 s2 i K e e' g d c n| ≤ C3) :
     |∑ e' ∈ Icc 1 (15 * e), ∑ g ∈ Nat.divisors 9, ∑ d ∈ Icc 1 (B / e),
       mu' d * ∑ c ∈ Icc 1 (3 * B / (d * e)), ∑ n ∈ range N, G3 p p' r1 r2 s1 s2 i K e e' g d c n| ≤
-      135 * (4 * p' * 108) * (B : ℝ) * (1 + Real.log B) := by
-  set C3 : ℝ := 4 * p' * 108 with hC3
-  have hC3p : 0 ≤ C3 := by positivity
+      135 * C3 * (B : ℝ) * (1 + Real.log B) := by
   have he : 1 ≤ e ∧ True := ⟨he1, trivial⟩
   have he0 : (0 : ℝ) < e := by exact_mod_cast he.1
   -- one `d`
@@ -262,9 +260,8 @@ lemma tuple_bound (p p' r1 r2 s1 s2 : ℕ) (hP : PSide p p' r1 r2) (i : Fin 5) (
     have hsum : |∑ c ∈ Icc 1 (3 * B / (d * e)), ∑ n ∈ range N, G3 p p' r1 r2 s1 s2 i K e e' g d c n| ≤
         (3 * B / (d * e) : ℕ) * C3 := by
       refine le_trans (abs_sum_le_sum_abs _ _) ?_
-      refine le_trans (sum_le_sum (fun c _ => part2_same p p' r1 r2 s1 s2 hP i K e e' g d c he.1
-        he'.1 hd.1 N)) ?_
-      rw [sum_const, Nat.card_Icc, nsmul_eq_mul, add_tsub_cancel_right, hC3]
+      refine le_trans (sum_le_sum (fun c _ => h3 e' g d c he'.1 hd.1)) ?_
+      rw [sum_const, Nat.card_Icc, nsmul_eq_mul, add_tsub_cancel_right]
     have hdiv : ((3 * B / (d * e) : ℕ) : ℝ) ≤ 3 * (B : ℝ) / (d * e) := by
       have := Nat.cast_div_le (m := 3 * B) (n := d * e) (α := ℝ); push_cast at this; exact this
     calc |mu' d| * |∑ c ∈ Icc 1 (3 * B / (d * e)), ∑ n ∈ range N, G3 p p' r1 r2 s1 s2 i K e e' g d c n|
@@ -298,14 +295,22 @@ lemma tuple_bound (p p' r1 r2 s1 s2 : ℕ) (hP : PSide p p' r1 r2) (i : Fin 5) (
         rw [this]
         exact mul_le_mul_of_nonneg_left hh (mul_nonneg (mul_nonneg (by norm_num) hC3p) hBp)
 
+/-- **One cofactor `e`.** -/
+lemma tuple_bound (p p' r1 r2 s1 s2 : ℕ) (hP : PSide p p' r1 r2) (i : Fin 5) (K B N e : ℕ) (he1 : 1 ≤ e)
+    (hB1 : 1 ≤ B) :
+    |∑ e' ∈ Icc 1 (15 * e), ∑ g ∈ Nat.divisors 9, ∑ d ∈ Icc 1 (B / e),
+      mu' d * ∑ c ∈ Icc 1 (3 * B / (d * e)), ∑ n ∈ range N, G3 p p' r1 r2 s1 s2 i K e e' g d c n| ≤
+      135 * (4 * p' * 108) * (B : ℝ) * (1 + Real.log B) :=
+  tuple_bound_gen p p' r1 r2 s1 s2 _ (by positivity) i K B N e he1 hB1
+    (fun e' g d c he' hd => part2_same p p' r1 r2 s1 s2 hP i K e e' g d c he1 he' hd N)
+
 set_option maxHeartbeats 1000000 in
-/-- **Lemma 8(b)**, both rays through one form. -/
-theorem lemma8c (i : Fin 5) (p p' r1 r2 s1 s2 : ℕ) (hP : PSide p p' r1 r2) :
+/-- Lemma 8(b) for one form, from any bounds `C1`, `C3` on the terms (`|wt| ≤ 1` for both weights). -/
+theorem lemma8c_core (i : Fin 5) (p p' r1 r2 s1 s2 : ℕ) (C1 C3 : ℝ) (hC1p : 0 ≤ C1) (hC3p : 0 ≤ C3)
+    (h1 : ∀ N S S', 1 ≤ S → 1 ≤ S' → |∑ n ∈ range N, G1 p p' r1 r2 s1 s2 i i S S' n| ≤ C1)
+    (h3 : ∀ N K e e' g d c, 1 ≤ e → 1 ≤ e' → 1 ≤ d →
+      |∑ n ∈ range N, G3 p p' r1 r2 s1 s2 i K e e' g d c n| ≤ C3) :
     FormulaMixed.Small (mixD (fun n => (Z i i n : ℝ)) p p' r1 r2 s1 s2) := by
-  set C1 : ℝ := 4 * p' * 2 with hC1
-  set C3 : ℝ := 4 * p' * 108 with hC3
-  have hC1p : 0 ≤ C1 := by positivity
-  have hC3p : 0 ≤ C3 := by positivity
   have hZ0 : (0 : ℝ) ≤ (Z i i 0 : ℝ) := Nat.cast_nonneg _
   refine small_of_sqrt_log _ ((Z i i 0 : ℝ) + 240 * C1 + 1215 * C3) (by linarith) ?_
   filter_upwards [eventually_ge_atTop 1] with N hN
@@ -394,7 +399,7 @@ theorem lemma8c (i : Fin 5) (p p' r1 r2 s1 s2 : ℕ) (hP : PSide p p' r1 r2) :
         intro S' hS'
         rw [mem_Icc] at hS'
         rw [abs_mul, abs_of_nonneg (Nat.cast_nonneg _ : (0 : ℝ) ≤ Nij i i S S'), mul_comm]
-        exact mul_le_mul_of_nonneg_right (part1_same p p' r1 r2 s1 s2 hP i S S' hS.1 hS'.1 N) (Nat.cast_nonneg _)
+        exact mul_le_mul_of_nonneg_right (h1 N S S' hS.1 hS'.1) (Nat.cast_nonneg _)
       refine le_trans (sum_le_sum h1) ?_
       rw [← mul_sum]
       have h2 := sumNij_le i i S (Bd N)
@@ -418,7 +423,8 @@ theorem lemma8c (i : Fin 5) (p p' r1 r2 s1 s2 : ℕ) (hP : PSide p p' r1 r2) :
         135 * C3 * (Bd N : ℝ) * (1 + Real.log (Bd N)) := by
       intro e he
       rw [mem_Icc] at he
-      exact tuple_bound p p' r1 r2 s1 s2 hP i (Kd N) (Bd N) N e he.1 (by unfold Bd; omega)
+      exact tuple_bound_gen p p' r1 r2 s1 s2 C3 hC3p i (Kd N) (Bd N) N e he.1 (by unfold Bd; omega)
+        (fun e' g d c he' hd => h3 N (Kd N) e e' g d c he.1 he' hd)
     refine le_trans (sum_le_sum this) ?_
     rw [sum_const, Nat.card_Icc, nsmul_eq_mul]
     simp only [add_tsub_cancel_right]
@@ -459,5 +465,12 @@ theorem lemma8c (i : Fin 5) (p p' r1 r2 s1 s2 : ℕ) (hP : PSide p p' r1 r2) :
         · exact mul_le_mul_of_nonneg_left bb (mul_nonneg (mul_nonneg (by norm_num) hC3p) (by linarith))
         · exact mul_le_mul_of_nonneg_left (by nlinarith) hZ0
     _ = ((Z i i 0 : ℝ) + 240 * C1 + 1215 * C3) * ((N : ℝ) + 1) ^ 2 * LB := by ring
+
+/-- **Lemma 8(b)**, both rays through one form. -/
+theorem lemma8c (i : Fin 5) (p p' r1 r2 s1 s2 : ℕ) (hP : PSide p p' r1 r2) :
+    FormulaMixed.Small (mixD (fun n => (Z i i n : ℝ)) p p' r1 r2 s1 s2) :=
+  lemma8c_core i p p' r1 r2 s1 s2 (4 * p' * 2) (4 * p' * 108) (by positivity) (by positivity)
+    (fun N S S' hS hS' => part1_same p p' r1 r2 s1 s2 hP i S S' hS hS' N)
+    (fun N K e e' g d c he he' hd => part2_same p p' r1 r2 s1 s2 hP i K e e' g d c he he' hd N)
 
 end DodAngles.Lemma8c
