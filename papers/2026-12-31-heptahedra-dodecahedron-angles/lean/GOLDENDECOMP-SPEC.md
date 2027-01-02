@@ -89,3 +89,6 @@ of one of the 24 `LinP`, or (cone `D`, axis `g`) of one of the 12 `PlaneP`; ever
   hence have reduced pairs in a box of side 405000 (`cert_ww` kernel, `root_le`, `wall_pair`); exceptional keys `K0`
   (fixed, mirror lines, wall rays in the box; independent of n); **`badK_sub : badK n ⊆ K0 ∪ QK n ∪ WIK n ∪ AIK n`**
   (same-cone pairs impossible by `crossN_zero`). Left: #QK ≤ Iq (windows), #WIK, #AIK small, G4.
+- 3 Jan 2027: G3 part 2 DONE in Lean (GDBad2, standard axioms): covering cones = window cones (half cones with two
+  corners exchanged; `cert_idx`, kernel); linear window pairs are linked (`cert_lin_window`, kernel); **`QK_sub`:
+  QK n \ K0 ⊆ QKset n** and **`card_QKset`: #QKset n ≤ Iq n** (Theorem 4(a) windows + presence). Left: #WIK, #AIK, G4.
