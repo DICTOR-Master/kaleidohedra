@@ -47,3 +47,7 @@ U1 quadratic-pair links `≤ Icount` ⇒ part 1; U2 conics; U3 walls; U4 fixed r
   (a position: half cone `H`, cone `C`, full cone `D`, map, exchanges, golden identity); **`LinP.facts`**: each triple
   counted by `A(n)` (`B(n)`) gives a child in the half-cone block and a listed triple of `D` with the same key;
   **`LinP.inj`**; `Acnt_eq`, `Bcnt_eq` (`A(n) = #Afin`); the 24 positions `lp_j_i`, `linPs` (generated).
+- Plane children + assembly DONE (GDPlane, GDPlaneP, GDLowMain): `PlaneP`, `Lfin n` (plane rays with the primitive axis
+  pair listed), `PlaneP.facts`, `PlaneP.inj`, 12 instances `plp_f`; `Cset` (children of the 36 positions, pairwise
+  disjoint by `decide`), **`X_split`: `X(n) = 12A(n) + 12B(n) + 12·#Lfin(n) + R′(n)`** (`R′ = Rc`, a sum of natural
+  numbers), `X_ge_links`. Left: `#Lfin(n) = L(n)` (Theorem 5(b)), and `Σ_{n<N} Rc(n) = o(N²)` (U1–U5).
