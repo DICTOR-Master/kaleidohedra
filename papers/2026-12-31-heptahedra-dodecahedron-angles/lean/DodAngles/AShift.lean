@@ -1,6 +1,7 @@
 import Mathlib
 import DodAngles.Lemma8c
 import DodAngles.Lemma8a
+import DodAngles.Theorem1
 
 /-!
 # Lemma 8(b) for `A(n)`
@@ -65,5 +66,42 @@ theorem A_small (p p' r1 r2 s1 s2 : ℕ) (hP : PSide p p' r1 r2) :
   congr 1
   funext n
   ring
+
+/-! ### The residues of `𝒬₁` -/
+
+lemma dvd_lf_mod (k : Fin 5) (p n : ℕ) : p ∣ lf k n ↔ p ∣ lf k (n % p) := by
+  conv_lhs => rw [← Nat.mod_add_div n p]
+  exact dvd_shift k p (n % p) (p * (n / p)) (dvd_mul_right p _)
+
+lemma avoid_of_forms (p c : ℕ) (h : DodAngles.Theorem1.FormsAvoid p c) (k : Fin 5) : ¬ p ∣ lf k c := by
+  obtain ⟨h0, h1, h2, h3, h4⟩ := h
+  fin_cases k <;> simpa [lf] using ‹_›
+
+/-- **`PSide` at the residues of `𝒬₁`**: `r₁ = P mod p`, `r₂ = (c + P) mod p`. -/
+theorem pside_shift (P p p' c : ℕ) (hP1 : 1 ≤ P) (hp : p.Prime) (hp' : p'.Prime) (hpp : p ≠ p') (hP : 2 * P + 5 < p)
+    (hF : DodAngles.Theorem1.FormsAvoid p (c + P)) : PSide p p' (P % p) ((c + P) % p) where
+  prime := hp
+  prime' := hp'
+  ne := hpp
+  big := by omega
+  lt1 := Nat.mod_lt _ hp.pos
+  lt2 := Nat.mod_lt _ hp.pos
+  avoid := by
+    intro k n hn
+    rw [dvd_lf_mod]
+    rcases hn with hn | hn
+    · rw [hn, Nat.mod_eq_of_lt (by omega : P < p)]
+      intro hd
+      have hpos : 0 < lf k P := by fin_cases k <;> simp [lf] <;> omega
+      have hlt : lf k P < p := by fin_cases k <;> simp [lf] <;> omega
+      exact absurd (Nat.le_of_dvd hpos hd) (by omega)
+    · rw [hn, ← dvd_lf_mod]
+      exact avoid_of_forms p (c + P) hF k
+
+/-- **`A` on `𝒬₁`**, in the shape of `GoldenSeparation.shifted`. -/
+theorem A_small_shift (P p p' c c' : ℕ) (hP1 : 1 ≤ P) (hp : p.Prime) (hp' : p'.Prime) (hpp : p ≠ p') (hP : 2 * P + 5 < p)
+    (hF : DodAngles.Theorem1.FormsAvoid p (c + P)) :
+    Small (mixD (fun n => (Acnt n : ℝ)) p p' (P % p) ((c + P) % p) ((p' - 1 + P) % p') ((c' + P) % p')) :=
+  A_small p p' _ _ _ _ (pside_shift P p p' c hP1 hp hp' hpp hP hF)
 
 end DodAngles.AShift
