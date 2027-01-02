@@ -37,3 +37,8 @@ likewise `s′` from `Y`. A link: `Open3 X ∧ Open3 Y`.
 **Lean plan.** `Thm141` with the pair data abstract (a structure holding `e_k, μ_k, f_k, ν_k`, (L) as an explicit
 inverse with denominator `K₀`, and the certificate facts), the count as `card ≤` of an image of an explicit parameter
 `Finset` (steps 4, 5; divisor counts from `XSmall.tau_cube` or `ZPhiDiv`), then the 108 instances from the certificates.
+
+**Progress 2 January 2027.** Step 5 (the count) DONE in Lean: `Count141.card_S0`, the tuples `(c, c′, M, p₁, p₂)` in
+the box of size `X` satisfying (1) and (2)·M with (3) number at most `3·τ·|H(X)|` (`τ` bounds the divisor counts up to
+`|n| + X`; `card_H`: `|H(X)| ≤ Σ_{a≤X} 2⌊X/a⌋`); helpers `card_roots_le_two`, `card_fac`, `card_fac'`, `fiber_p2`.
+Standard axioms, no sorry.
