@@ -55,3 +55,22 @@ U1 quadratic-pair links `≤ Icount` ⇒ part 1; U2 conics; U3 walls; U4 fixed r
   `gcd_axis`, `axis_iff` (axis ray listed unless `2(a+2b) = N`, `4 ∣ N`, `3 ∤ b`), `card_DN`, `card_EN`, `Lfin_card`,
   **`Lfin_eq_Lf`: `#Lfin(n) = L(n)` for `n ≥ 2`**. With `X_split`: `X(n) = 12(A+B)(n) + 12L(n) + R′(n)`, `R′ ≥ 0`, `n ≥ 2`.
   Left for `GoldenDecomp`: `Σ_{n<N} R′(n) = o(N²)` (U1–U5).
+
+## The remainder: plan of the upper bound (3 January 2027)
+
+Entries of `covL n`: wall-like `(kind, index, p, q)` (axis 12 with `sector`, fixed 6 + 12, reg 54 and mid 6 with
+`wallSec`) and the triples `IT n`. A pair of entries in one class is **good** if it is (half cone `H`, full cone `D`)
+of one of the 24 `LinP`, or (cone `D`, axis `g`) of one of the 12 `PlaneP`; every other pair is **bad**.
+
+* G1 class size `≤ K` (`K = 5·48 + 60 + 1 + 18`): one primitive ray per cone in a class (`e·t ≠ 0` for listed
+  triples, the argument of `one_cone` for integer triples), at most 5 multiples; one entry per wall; axis keys distinct.
+* G2 a class with no bad pair has `c_k − 1 − #C_k = 0` (its members: `{H, D}` or `{D, axis}` or one entry; the
+  linear and plane converse put the `H`, resp. `D`, member in `Cset`). Hence `R′(n) ≤ K·#BP(n)`.
+* G3 bad pairs: same cone (proportional, primitive level `≤ 4`): `O(1)`; with a fixed vector or a mirror wall ray: `O(1)`;
+  wall–wall (72 walls): the 2×2 determinant is not identically 0 (≤ 2 rays) except the 36 antipodal pairs (corners
+  negated, `A·B > 0`: no same direction); interior–interior of different cones: `windows` ⇒ linear (good) or one of
+  the 108 `qList` pairs (`≤ 25·Iq`); wall–interior and axis–interior: `walls` ⇒ the 132 positions of
+  `scripts/gd_walls_study.py` (checked equal to `nonEmptyWall`, axis walls = middle walls `(j, w)`):
+  reg/mid 48 conic + 36 linear (partner `∥ R′(p, q)`, content `| Δ`, level form not `∝ (p+q)²`, resp. `(p+q)`: `O(τ²)`),
+  axis 36 conic (level `≥ (p+q)²`: `O(τ·√n)`), axis 12 plane (good).
+* G4 sum: every part but `Iq` is `O(n^{1/2+ε})` pointwise, so `Σ R′ = o(N²)` with `small_Iq`.
